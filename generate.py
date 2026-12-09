@@ -427,7 +427,9 @@ def _cover_html(article: dict, image_url: str | None, img_cls: str, wrap_fallbac
         f'<div class="cover-fallback {wrap_fallback_cls}" style="background:linear-gradient(135deg,{c1},{c2})">'
         f'<span class="cover-emoji">{emoji}</span><span class="cover-label">{label}</span></div>'
     )
-    url = article.get("cover")  # AI-generated cover (make_covers.py); news-site photos are never used
+    # Cards crop their image, so prefer our text-free AI photo; the typeset poster (with words) is
+    # shown uncropped on the first slide instead. News-site photos are never used.
+    url = _banner_photo(article) or article.get("cover")
     if not url:
         return fallback
     safe = url.replace('"', '%22')
@@ -3411,7 +3413,6 @@ SLIDE_SCHEMES = [
     {"name": "Matcha latte",    "b1": "#1E3D32", "b2": "#7BAE7F", "foot": "#1E3D32", "ft": "#E9DCC9", "hl": "#E9DCC9", "c1": "#2F6B45", "c2": "#B85C38", "c3": "#4B5D9E"},
     {"name": "Midnight neon",   "b1": "#0E1020", "b2": "#7C5CFF", "foot": "#0E1020", "ft": "#C6F432", "hl": "#E4F98F", "c1": "#5B3FE0", "c2": "#C2416A", "c3": "#0F7C99"},
 ]
-SLIDES_V2_PREVIEW = {"a3a08b086"}   # articles using the new slide design (preview first)
 
 
 def _banner_photo(a: dict):
@@ -3509,7 +3510,7 @@ def _slides_v2(a: dict, uid: str, scheme: dict | None = None) -> str:
 def _hidden_body(a: dict, uid: str) -> str:
     """Full article (EN + 中文 + notes + actions) loads on demand from a/<uid>.html."""
     _FRAGMENTS[uid] = (
-        (_slides_v2(a, uid) if uid in SLIDES_V2_PREVIEW else _slides_html(a, uid))
+        _slides_v2(a, uid)
         + _bilingual_html(a.get("summary_html", ""), a.get("summary_zh_html", ""), "news-body")
         + _study_notes_html(a, uid)
         + _actions_html(uid)
@@ -3612,7 +3613,7 @@ def build_topic_nav(articles: list[dict], trends: list[dict]) -> str:
     have = {_first_cat(a) for a in articles}
     items = ['<button class="line-stop active" data-cat="all" onclick="filterCards(\'all\',this)">Home</button>']
     if trends:
-        items.append('<button class="line-stop" data-cat="trends" onclick="filterCards(\'trends\',this)">Social trends</button>')
+        items.append('<button class="line-stop" data-cat="trends" onclick="filterCards(\'trends\',this)">Trending 🔥</button>')
     for cat in _CAT_ORDER:
         if cat in have:
             items.append(f'<button class="line-stop" data-cat="{cat}" onclick="filterCards(\'{cat}\',this)" '

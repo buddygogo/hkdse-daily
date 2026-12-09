@@ -1,882 +1,887 @@
 {
- "exam_date": null,
- "articles": [
-  {
-   "source_name": "South China Morning Post",
-   "source_url": "https://www.scmp.com/news/hong-kong/education/article/3374423/hong-kong-urged-look-beyond-university-rankings-attract-international-students",
-   "published_date": "14 November 2026",
-   "headline": "Hong Kong Told to Look Beyond Rankings to Win Over International Students",
-   "category": "school",
-   "summary_html": "<p>Hong Kong’s much-promoted \"Study in Hong Kong\" campaign should look past institutional <span class=\"bw\">league tables<span class=\"tip\"><span class=\"tip-en\">ranked lists comparing the performance of institutions</span><span class=\"tip-zh\">排名榜</span></span></span> if it genuinely wants to keep hold of overseas talent, leaders from several leading British universities argued recently, as the city’s publicly funded institutions prepare more than 160 recruitment events overseas and across the mainland this academic year.</p><p>Duncan Ivison, president and vice-chancellor of the University of Manchester, said Hong Kong could <span class=\"bw\">draw in<span class=\"tip\"><span class=\"tip-en\">attract and bring into a place</span><span class=\"tip-zh\">吸引</span></span></span> international scholars not merely through its rankings but through research initiatives such as InnoHK, which pair overseas academics with local laboratories. He and other speakers argued that rankings alone cannot <span class=\"bw\">compensate for<span class=\"tip\"><span class=\"tip-en\">make up for a lack or disadvantage</span><span class=\"tip-zh\">彌補</span></span></span> the absence of clear, government-backed career incentives once students graduate.</p><p>Hong Kong already offers the Immigration Arrangements for Non-local Graduates, which lets students who complete a full-time local degree stay for up to 24 months to search for work, alongside a dedicated <span class=\"bw\">entry route<span class=\"tip\"><span class=\"tip-en\">a pathway or channel for entering a place or system</span><span class=\"tip-zh\">入境途徑</span></span></span> under the Top Talent Pass Scheme for recent graduates of top overseas universities. Speakers at the forum argued that these schemes need to be <span class=\"bw\">publicised<span class=\"tip\"><span class=\"tip-en\">made widely known to the public</span><span class=\"tip-zh\">宣傳；公開</span></span></span> far more aggressively alongside academic rankings if Hong Kong hopes to compete with destinations such as Singapore and Australia, where post-study work rights are already a <span class=\"bw\">selling point<span class=\"tip\"><span class=\"tip-en\">an attractive feature used to persuade someone to choose something</span><span class=\"tip-zh\">賣點</span></span></span> in their own recruitment pitches, rather than an afterthought buried in immigration paperwork.</p>",
-   "summary_zh_html": "<p>香港大力推廣的「留學香港」計劃,若要真正留住海外人才,就應該不再只倚重院校<span class=\"bwz\">排名榜</span>,多位英國頂尖大學校長近日在一場論壇上提出這個觀點,同時香港多所資助大學正籌備在本學年舉辦逾160場海外及內地招生活動。</p><p>曼徹斯特大學校長伊維森(Duncan Ivison)表示,香港除了憑藉排名外,亦可透過InnoHK等研究計劃,將海外學者與本地實驗室配對,藉此<span class=\"bwz\">吸引</span>國際學者。他與其他發言者認為,單靠排名並不能<span class=\"bwz\">彌補</span>畢業後缺乏明確、由政府支持的職業激勵措施這個缺口。</p><p>香港現時已設有「非本地畢業生留港/回港就業安排」,讓完成本地全日制學位課程的學生可留港最多24個月求職,另設有「高端人才通行證計劃」下專為頂尖海外大學畢業生而設的<span class=\"bwz\">入境途徑</span>。論壇發言者認為,這些計劃需要與學術排名一併更積極地<span class=\"bwz\">宣傳</span>,香港才有望與新加坡、澳洲等地競爭——這些地方早已將畢業後工作權利列為招生宣傳中的<span class=\"bwz\">賣點</span>,而非埋藏在移民文件中的附帶條款。</p>",
-   "image_scene": "A university recruitment fair hall in Hong Kong, rows of booths with world maps and plain banners, a small group of teenage visitors browsing pamphlets at a table, a presenter gesturing at a projector screen showing a bar chart, large windows overlooking a hillside campus, no visible logos or institution names.",
-   "slides": {
-    "topic_en": "Hong Kong's Pitch to International Students",
-    "background_en": "British university leaders say Hong Kong's recruitment campaign should look past rankings alone.",
-    "background_zh": "英國大學領袖指,香港的招生計劃不應只倚重排名。",
-    "background_hl": "look past rankings alone",
-    "analysis_en": "They argue clear career incentives and visa pathways matter more than league-table position.",
-    "analysis_zh": "他們認為,明確的職業激勵及簽證途徑比排名更重要。",
-    "analysis_hl": "career incentives and visa pathways",
-    "support_en": "Supporters say schemes like InnoHK and the Top Talent Pass already give Hong Kong real advantages.",
-    "support_zh": "支持者指,InnoHK及高端人才通行證等計劃已為香港帶來實質優勢。",
-    "support_hl": "give Hong Kong real advantages",
-    "oppose_en": "Critics say these schemes remain poorly publicised compared with rivals like Singapore and Australia.",
-    "oppose_zh": "批評者指,相比新加坡及澳洲等對手,這些計劃的宣傳仍嫌不足。",
-    "oppose_hl": "poorly publicised compared with rivals",
-    "vocab5": [
-     {
-      "en": "league table",
-      "zh": "排名榜"
-     },
-     {
-      "en": "post-study work rights",
-      "zh": "畢業後工作權利"
-     },
-     {
-      "en": "career incentive",
-      "zh": "職業激勵措施"
-     },
-     {
-      "en": "recruitment drive",
-      "zh": "招生活動"
-     },
-     {
-      "en": "selling point",
-      "zh": "賣點"
-     }
-    ],
-    "question_en": "Should Hong Kong compete for international students mainly on rankings, or on career and visa support?",
-    "question_zh": "香港應主要靠排名吸引國際學生,還是應靠職業及簽證支援取勝?",
-    "question_hl": "career and visa support"
-   },
-   "cover_text": {
-    "zh_kicker": "留學香港",
-    "zh_title": [
-     "招生莫只",
-     "靠排名榜"
-    ],
-    "zh_hl": "排名榜",
-    "zh_sub": "英國校長籲增簽證誘因",
-    "en": "Hong Kong told to look past rankings to attract students"
-   },
-   "vocab": [
+  "exam_date": null,
+  "articles": [
     {
-     "phrase": "institutional ranking",
-     "zh": "院校排名",
-     "sample": "Officials were told that a strong institutional ranking is not enough on its own."
+      "source_name": "The Standard",
+      "source_url": "https://www.thestandard.com.hk/arts-and-culture/article/350047/French-Chinese-works-at-HKMoA-exhibit-about-color",
+      "published_date": "6 December 2026",
+      "headline": "Hong Kong Museum of Art Pairs French Jewellery With Chinese Treasures in New Colour Show",
+      "category": "arts",
+      "summary_html": "<p>The Hong Kong Museum of Art has <span class=\"bw\">unveiled<span class=\"tip\"><span class=\"tip-en\">revealed or presented something publicly for the first time</span><span class=\"tip-zh\">揭幕；首次展出</span></span></span> “Conversing Colours”, a major exhibition that brings together more than 600 works from its own holdings, the French jeweller Van Cleef &amp; Arpels, and two Parisian institutions, the Musée des Arts Décoratifs and the Musée des Confluences. Running until next April, the show is <span class=\"bw\">organised around<span class=\"tip\"><span class=\"tip-en\">structured or arranged according to a particular theme</span><span class=\"tip-zh\">以……為主軸編排</span></span></span> the traditional Chinese doctrine of the “five cardinal colours” — black, white, red, yellow and blue-green — tracing how each hue carried philosophical and ceremonial weight across centuries of Chinese court life.</p><p>Visitors can expect porcelain, textiles and gold ornaments displayed alongside Van Cleef &amp; Arpels’ jewelled brooches and clips, a juxtaposition meant to show that the instinct to <span class=\"bw\">encode meaning<span class=\"tip\"><span class=\"tip-en\">to represent an idea or value using a symbol or sign</span><span class=\"tip-zh\">以符號承載意義</span></span></span> in colour is not confined to any single culture or era. Curators argue that a Qing-dynasty robe and a twentieth-century French brooch, however <span class=\"bw\">disparate<span class=\"tip\"><span class=\"tip-en\">very different in kind; not able to be easily compared</span><span class=\"tip-zh\">迥然不同的</span></span></span> in origin, can be read as part of the same long conversation about how colour signals rank, emotion and belief.</p><p>The exhibition has drawn praise for its free admission and ambitious scale, with some commentators calling it a model for how a public museum might <span class=\"bw\">forge partnerships<span class=\"tip\"><span class=\"tip-en\">to form a strong working relationship, often through sustained effort</span><span class=\"tip-zh\">建立夥伴關係</span></span></span> with luxury brands without diluting its educational purpose. Others, however, worry that pairing a state-run museum with a commercial jeweller risks turning serious scholarship into little more than a <span class=\"bw\">marketing vehicle<span class=\"tip\"><span class=\"tip-en\">something used mainly to promote a brand or product</span><span class=\"tip-zh\">宣傳工具；市場推廣渠道</span></span></span> dressed up in cultural language. Supporters counter that such collaborations widen access to objects that would otherwise remain in private vaults, and that the museum retained full curatorial control throughout. The debate echoes a wider question facing Hong Kong’s museums as they compete for international attention: how to stay <span class=\"bw\">financially sustainable<span class=\"tip\"><span class=\"tip-en\">able to keep operating without running into money problems over time</span><span class=\"tip-zh\">財政上可持續的</span></span></span> while safeguarding scholarly independence.</p>",
+      "summary_zh_html": "<p>香港藝術館最近<span class=\"bwz\">揭幕</span>大型展覽「對話色彩」，匯聚館藏逾六百件作品，並聯同法國珠寶品牌梵克雅寶（Van Cleef &amp; Arpels），以及巴黎兩所機構——裝飾藝術博物館與匯流博物館——共同呈獻。展覽展期至明年四月，整個策展<span class=\"bwz\">以中國傳統「五正色」理論為軸</span>——黑、白、紅、黃、青——追溯歷代宮廷生活中每種顏色所承載的哲學與禮制意涵。</p><p>觀眾可以看到瓷器、織物與金飾，與梵克雅寶的珠寶胸針及髮夾並列展出，藉此對照說明以色彩<span class=\"bwz\">承載意義</span>的本能並非某一文化或時代的專利。策展人認為，一件清代朝服與一枚二十世紀的法國胸針，儘管來源<span class=\"bwz\">迥然不同</span>，卻可被視為同一場關於色彩如何象徵身份、情感與信仰的悠長對話的一部分。</p><p>這次展覽因免費入場及規模宏大而獲得讚賞，有評論形容它是公營博物館如何與奢侈品牌<span class=\"bwz\">建立夥伴關係</span>而不損教育本旨的範例。不過，亦有人擔心把官營博物館與商業珠寶商配對，會令嚴肅的學術研究淪為包裝成文化語言的<span class=\"bwz\">宣傳工具</span>。支持者則反駁，指此類合作能讓本來深藏私人珍藏的文物得以廣泛展示，而博物館在整個過程中仍保有完整策展自主權。這場爭論亦反映香港博物館界在爭取國際關注之際面臨的更大課題：如何在維持<span class=\"bwz\">財政上可持續</span>的同時，守住學術獨立性。</p>",
+      "image_scene": "Inside a bright, high-ceilinged gallery at an art museum, a glass display case holds an antique embroidered robe in deep red next to a sparkling jewelled brooch; nearby, anonymous museum visitors of different ages lean in to look closely at porcelain vases in blue-green and gold tones under soft spotlights, Victoria Harbour visible through a large window behind them.",
+      "slides": {
+        "topic_en": "Art Museum Meets Luxury Jewellery",
+        "background_en": "The Hong Kong Museum of Art has opened “Conversing Colours”, pairing Chinese treasures with French jewellery around a shared colour theme.",
+        "background_zh": "香港藝術館開設「對話色彩」展覽，以共同的色彩主題，將中國文物與法國珠寶並列展出。",
+        "background_hl": "pairing Chinese treasures with French jewellery",
+        "analysis_en": "The show raises a question about whether brand partnerships help or harm a public museum’s independence.",
+        "analysis_zh": "展覽引發一個問題：品牌合作究竟有助還是損害公營博物館的獨立性。",
+        "analysis_hl": "brand partnerships help or harm",
+        "support_en": "Supporters say such partnerships let people see rare private collections that would otherwise stay hidden.",
+        "support_zh": "支持者認為，這類合作讓大眾看到平時深藏不露的私人珍藏。",
+        "support_hl": "rare private collections",
+        "oppose_en": "Critics warn that mixing a state museum with a commercial brand could turn scholarship into marketing.",
+        "oppose_zh": "批評者則擔心，官方博物館與商業品牌結合，會令學術研究淪為市場推廣。",
+        "oppose_hl": "turn scholarship into marketing",
+        "vocab5": [
+          {
+            "en": "curatorial autonomy",
+            "zh": "策展自主權"
+          },
+          {
+            "en": "cross-cultural dialogue",
+            "zh": "跨文化對話"
+          },
+          {
+            "en": "commercial sponsorship",
+            "zh": "商業贊助"
+          },
+          {
+            "en": "cultural capital",
+            "zh": "文化資本"
+          },
+          {
+            "en": "public accessibility",
+            "zh": "公眾可及性"
+          }
+        ],
+        "question_en": "Should public museums partner with luxury brands to fund major exhibitions?",
+        "question_zh": "公營博物館應否與奢侈品牌合作，資助大型展覽？",
+        "question_hl": "partner with luxury brands"
+      },
+      "cover_text": {
+        "zh_kicker": "色彩對話",
+        "zh_title": [
+          "藝術館",
+          "牽手奢牌"
+        ],
+        "zh_hl": "奢牌",
+        "zh_sub": "六百文物免費展出",
+        "en": "Museum pairs Chinese treasures with French jewellery"
+      },
+      "vocab": [
+        {
+          "phrase": "cardinal colours",
+          "zh": "正色",
+          "sample": "The exhibition explores how the five cardinal colours shaped ceremonial dress in imperial China."
+        },
+        {
+          "phrase": "curatorial vision",
+          "zh": "策展理念",
+          "sample": "The curatorial vision behind the show links ancient porcelain to modern jewellery design."
+        },
+        {
+          "phrase": "on loan",
+          "zh": "借展",
+          "sample": "Several pieces on loan from Paris have never been shown in Hong Kong before."
+        },
+        {
+          "phrase": "gallery space",
+          "zh": "展廳空間",
+          "sample": "The museum redesigned its gallery space to let natural light fall on the jade exhibits."
+        },
+        {
+          "phrase": "loan period",
+          "zh": "借展期",
+          "sample": "The loan period for the Parisian pieces runs for the full length of the exhibition."
+        },
+        {
+          "phrase": "heritage conservation",
+          "zh": "文物保育",
+          "sample": "Heritage conservation experts helped prepare the fragile textiles for display."
+        },
+        {
+          "phrase": "brand collaboration",
+          "zh": "品牌合作",
+          "sample": "The brand collaboration drew both praise and scepticism from art critics."
+        },
+        {
+          "phrase": "visual symbolism",
+          "zh": "視覺象徵",
+          "sample": "Visual symbolism in the robes reveals the wearer's rank at court."
+        },
+        {
+          "phrase": "craftsmanship",
+          "zh": "工藝技術",
+          "sample": "The craftsmanship on display spans six centuries of jewellery and porcelain making."
+        },
+        {
+          "phrase": "museum attendance",
+          "zh": "博物館入場人次",
+          "sample": "Free admission is expected to boost museum attendance significantly this winter."
+        },
+        {
+          "phrase": "donor relations",
+          "zh": "捐贈者關係",
+          "sample": "Donor relations played a quiet but important role in securing the loaned pieces."
+        },
+        {
+          "phrase": "interdisciplinary exhibition",
+          "zh": "跨學科展覽",
+          "sample": "The interdisciplinary exhibition blends fashion, history and decorative arts in one space."
+        }
+      ],
+      "phrases": [
+        {
+          "en": "blur the line between culture and commerce",
+          "zh": "模糊文化與商業的界線",
+          "sample": "Some argue that brand tie-ins blur the line between culture and commerce."
+        },
+        {
+          "en": "democratise access to the arts",
+          "zh": "使藝術普及化",
+          "sample": "Free admission helps democratise access to the arts for ordinary families."
+        },
+        {
+          "en": "safeguard scholarly independence",
+          "zh": "維護學術獨立性",
+          "sample": "Museums must safeguard scholarly independence even when accepting corporate sponsorship."
+        },
+        {
+          "en": "a double-edged form of funding",
+          "zh": "一種雙刃劍式的資助方式",
+          "sample": "Corporate sponsorship can be a double-edged form of funding for public institutions."
+        },
+        {
+          "en": "lend legitimacy to a commercial brand",
+          "zh": "為商業品牌增添公信力",
+          "sample": "Critics fear that museum partnerships lend legitimacy to a commercial brand's image."
+        },
+        {
+          "en": "widen public exposure to rare artefacts",
+          "zh": "擴闊公眾接觸罕有文物的機會",
+          "sample": "The loan agreement helps widen public exposure to rare artefacts from overseas."
+        },
+        {
+          "en": "strike a balance between funding and integrity",
+          "zh": "在資金與操守之間取得平衡",
+          "sample": "Curators must strike a balance between funding and integrity when accepting sponsorship."
+        },
+        {
+          "en": "reduce scholarship to a promotional exercise",
+          "zh": "把學術研究降格為宣傳活動",
+          "sample": "Opponents worry the show could reduce scholarship to a promotional exercise for the brand."
+        },
+        {
+          "en": "retain full curatorial control",
+          "zh": "保留完整的策展自主權",
+          "sample": "The museum insists it retained full curatorial control throughout the partnership."
+        },
+        {
+          "en": "a model for cross-sector collaboration",
+          "zh": "跨界合作的典範",
+          "sample": "Supporters call the exhibition a model for cross-sector collaboration in the arts."
+        },
+        {
+          "en": "soften the boundary between high art and luxury goods",
+          "zh": "淡化高雅藝術與奢侈品之間的界線",
+          "sample": "The display seems designed to soften the boundary between high art and luxury goods."
+        },
+        {
+          "en": "broaden the museum's revenue base",
+          "zh": "擴闊博物館的收入來源",
+          "sample": "Sponsorship deals help broaden the museum's revenue base beyond government funding."
+        },
+        {
+          "en": "risk being perceived as self-serving",
+          "zh": "可能被視為別有用心",
+          "sample": "A museum too closely tied to one brand risks being perceived as self-serving."
+        }
+      ]
     },
     {
-     "phrase": "post-study work rights",
-     "zh": "畢業後工作權利",
-     "sample": "Singapore and Australia already market their post-study work rights heavily to prospective students."
+      "source_name": "The Standard",
+      "source_url": "https://www.thestandard.com.hk/finance/article/350676/Young-talent-should-sharpen-human-skills-in-AI-era-experts-urge",
+      "published_date": "8 December 2026",
+      "headline": "Experts Urge Hong Kong Graduates to Sharpen ‘Human Skills’ as AI Reshapes Entry-Level Jobs",
+      "category": "career",
+      "summary_html": "<p>Speaking at a higher-education careers expo in Hong Kong this week, a panel of industry experts <span class=\"bw\">cautioned<span class=\"tip\"><span class=\"tip-en\">warned someone about a possible risk or problem</span><span class=\"tip-zh\">提醒；警告</span></span></span> graduates against relying solely on technical qualifications, urging them instead to sharpen so-called “human skills” — independent thinking, interpersonal communication and adaptability — as artificial intelligence continues to <span class=\"bw\">reshape<span class=\"tip\"><span class=\"tip-en\">to change the form, nature or structure of something significantly</span><span class=\"tip-zh\">重塑；改變……的形態</span></span></span> the entry-level job market. One speaker noted that some junior roles have all but disappeared, either absorbed by AI tools or made redundant by rising skill thresholds, even as demand grows for emerging positions such as AI engineers and AI product strategists.</p><p>The warning is backed by data: one recent industry estimate suggests entry-level information-technology vacancies have fallen by nearly 70 per cent, while demand tied specifically to AI skills has risen by a comparatively modest 20 to 30 per cent — a gap experts say leaves many fresh graduates caught in a <span class=\"bw\">structural mismatch<span class=\"tip\"><span class=\"tip-en\">a lasting imbalance caused by changes in the underlying system, not a temporary dip</span><span class=\"tip-zh\">結構性錯配</span></span></span> between what they were trained for and what employers now want. The government’s 2026-27 Budget has already set aside HK$50 million for an “AI for All” inclusive programme, and officials have separately estimated that up to 30 per cent of existing positions across the economy could face some form of <span class=\"bw\">restructuring<span class=\"tip\"><span class=\"tip-en\">a major reorganisation of how a job, task or system is arranged</span><span class=\"tip-zh\">重組；改組</span></span></span> as automation spreads.</p><p>Not everyone agrees on how urgently schools and universities should respond. Some educators argue that curricula must be <span class=\"bw\">overhauled<span class=\"tip\"><span class=\"tip-en\">completely changed or reformed, usually to fix serious problems</span><span class=\"tip-zh\">徹底革新</span></span></span> immediately, embedding AI literacy and soft-skills training into every degree programme before another cohort graduates into a shrinking entry-level market. Others caution against <span class=\"bw\">overcorrecting<span class=\"tip\"><span class=\"tip-en\">reacting too strongly to a problem, which can create new problems</span><span class=\"tip-zh\">矯枉過正</span></span></span>, warning that chasing every new AI-related buzzword risks leaving students without the deeper, more <span class=\"bw\">transferable<span class=\"tip\"><span class=\"tip-en\">able to be usefully applied in different jobs or situations</span><span class=\"tip-zh\">可轉移、通用的</span></span></span> competencies that outlast any single technology cycle.</p>",
+      "summary_zh_html": "<p>在本週香港一個高等教育就業博覽上，多位業界專家向畢業生<span class=\"bwz\">提醒</span>，切勿只倚賴技術資歷，並促請他們加強所謂的「人類技能」——獨立思考、人際溝通及應變能力——因為人工智能正不斷<span class=\"bwz\">重塑</span>初級職位市場。有講者指出，部分初級職位已幾近消失，不是被人工智能工具取代，就是因技能門檻提高而遭淘汰，即使對人工智能工程師及人工智能產品策略師等新興職位的需求正在上升。</p><p>這個警示有數據支持：業界近日估計，初級資訊科技職位空缺已大跌近七成，而與人工智能技能直接相關的需求升幅則相對溫和，僅百分之二十至三十——專家指這個差距令不少新畢業生陷入訓練所學與僱主現時所需之間的<span class=\"bwz\">結構性錯配</span>。政府在二零二六至二七年度財政預算案中，已撥款五千萬港元推行「AI惠全民」計劃，而官方亦分別估計，隨着自動化普及，全經濟多達三成的現有職位或會面臨某種形式的<span class=\"bwz\">重組</span>。</p><p>學校及大學應以多急切的步伐回應，各方意見不一。部分教育界人士認為課程必須立即<span class=\"bwz\">徹底革新</span>，在另一批學生畢業、投入日益萎縮的初級市場前，將人工智能素養與軟技能訓練融入每個學位課程。亦有人警告不應<span class=\"bwz\">矯枉過正</span>，追逐每個新興人工智能術語，反而可能令學生缺乏更深層、更<span class=\"bwz\">可轉移</span>、不受單一科技周期淘汰的能力。</p>",
+      "image_scene": "A packed university careers-expo hall with rows of exhibition booths; anonymous young graduates in smart-casual clothing queue to speak with company representatives, some holding résumés, a large digital screen in the background showing abstract blue circuit-like graphics but no readable text or logos.",
+      "slides": {
+        "topic_en": "AI, Graduates and the Jobs Gap",
+        "background_en": "Experts told Hong Kong graduates to build human skills because AI is shrinking entry-level jobs.",
+        "background_zh": "專家告訴香港畢業生要培養人類技能，因為人工智能正在縮減初級職位。",
+        "background_hl": "AI is shrinking entry-level jobs",
+        "analysis_en": "The debate is whether schools should overhaul courses now or protect deeper, lasting skills instead.",
+        "analysis_zh": "爭論在於學校應否立即革新課程，還是應優先保障更深層、更持久的能力。",
+        "analysis_hl": "overhaul courses now",
+        "support_en": "Supporters say urgent curriculum reform can stop graduates from entering a shrinking job market unprepared.",
+        "support_zh": "支持者認為，及時革新課程可避免畢業生在毫無準備下投身萎縮的就業市場。",
+        "support_hl": "urgent curriculum reform",
+        "oppose_en": "Critics warn that chasing AI buzzwords could leave students without transferable, long-term career skills.",
+        "oppose_zh": "批評者則擔心，一味追逐人工智能術語，會令學生缺乏可轉移、具長遠價值的職業技能。",
+        "oppose_hl": "chasing AI buzzwords",
+        "vocab5": [
+          {
+            "en": "entry-level vacancy",
+            "zh": "初級職位空缺"
+          },
+          {
+            "en": "skills mismatch",
+            "zh": "技能錯配"
+          },
+          {
+            "en": "human skills",
+            "zh": "人類技能"
+          },
+          {
+            "en": "workforce restructuring",
+            "zh": "職場重組"
+          },
+          {
+            "en": "future-proof career",
+            "zh": "具前瞻性的職業"
+          }
+        ],
+        "question_en": "How should young people prepare for careers that AI is actively reshaping?",
+        "question_zh": "年輕人應如何為一個正被人工智能積極重塑的職業生涯作好準備？",
+        "question_hl": "AI is actively reshaping"
+      },
+      "cover_text": {
+        "zh_kicker": "AI搶飯碗",
+        "zh_title": [
+          "初級職位",
+          "買少見少"
+        ],
+        "zh_hl": "買少見少",
+        "zh_sub": "專家：要練人類技能",
+        "en": "Experts urge graduates to build stronger human skills"
+      },
+      "vocab": [
+        {
+          "phrase": "junior hire",
+          "zh": "初級聘用",
+          "sample": "Fewer junior hires are being brought on across the tech sector this year."
+        },
+        {
+          "phrase": "skills refresh",
+          "zh": "技能更新",
+          "sample": "The company launched a skills refresh programme to help clerks adapt to new software."
+        },
+        {
+          "phrase": "automation-proof role",
+          "zh": "不易被自動化取代的職位",
+          "sample": "Careers advisers recommend students target automation-proof roles that need strong judgement."
+        },
+        {
+          "phrase": "interpersonal communication",
+          "zh": "人際溝通",
+          "sample": "Interpersonal communication remains hard for AI systems to fully replicate."
+        },
+        {
+          "phrase": "graduate recruitment",
+          "zh": "畢業生招聘",
+          "sample": "Graduate recruitment has shrunk even as demand for AI specialists climbs."
+        },
+        {
+          "phrase": "competency gap",
+          "zh": "能力差距",
+          "sample": "The competency gap between graduates and employers has widened sharply this year."
+        },
+        {
+          "phrase": "career resilience",
+          "zh": "職業韌性",
+          "sample": "Career resilience now matters as much as technical expertise in a shifting job market."
+        },
+        {
+          "phrase": "workforce transition",
+          "zh": "勞動力轉型",
+          "sample": "The government's funding aims to ease the workforce transition caused by automation."
+        },
+        {
+          "phrase": "adaptive mindset",
+          "zh": "應變思維",
+          "sample": "An adaptive mindset helps young workers cope with constantly changing job requirements."
+        },
+        {
+          "phrase": "credential inflation",
+          "zh": "學歷貶值",
+          "sample": "Credential inflation means a degree alone no longer guarantees an interview."
+        },
+        {
+          "phrase": "mentorship scheme",
+          "zh": "師友計劃",
+          "sample": "Firms are investing more in mentorship schemes instead of hiring ready-made specialists."
+        },
+        {
+          "phrase": "labour market disruption",
+          "zh": "勞動市場震盪",
+          "sample": "Economists expect labour market disruption to continue as AI adoption accelerates."
+        }
+      ],
+      "phrases": [
+        {
+          "en": "render traditional qualifications less relevant",
+          "zh": "使傳統學歷的重要性降低",
+          "sample": "Rapid automation may render traditional qualifications less relevant within a decade."
+        },
+        {
+          "en": "equip students for an unpredictable job market",
+          "zh": "讓學生為變幻莫測的就業市場做好準備",
+          "sample": "Universities must equip students for an unpredictable job market shaped by AI."
+        },
+        {
+          "en": "outpace the speed of curriculum reform",
+          "zh": "超越課程改革的步伐",
+          "sample": "Technological change often seems to outpace the speed of curriculum reform."
+        },
+        {
+          "en": "narrow the gap between training and demand",
+          "zh": "縮窄培訓與需求之間的差距",
+          "sample": "Targeted internships can help narrow the gap between training and demand."
+        },
+        {
+          "en": "future-proof one's career",
+          "zh": "為自己的職業生涯做好長遠準備",
+          "sample": "Graduates are being advised to future-proof their careers by developing soft skills."
+        },
+        {
+          "en": "a short-term fix rather than a lasting solution",
+          "zh": "治標不治本的短期方案",
+          "sample": "Critics call the funding scheme a short-term fix rather than a lasting solution."
+        },
+        {
+          "en": "displace junior roles",
+          "zh": "取代初級職位",
+          "sample": "Automation continues to displace junior roles once seen as safe starting points."
+        },
+        {
+          "en": "cultivate skills that machines cannot easily replicate",
+          "zh": "培養機器難以輕易複製的技能",
+          "sample": "Educators now stress the need to cultivate skills that machines cannot easily replicate."
+        },
+        {
+          "en": "leave graduates ill-prepared",
+          "zh": "使畢業生準備不足",
+          "sample": "An outdated curriculum could leave graduates ill-prepared for AI-driven workplaces."
+        },
+        {
+          "en": "a knee-jerk response to a passing trend",
+          "zh": "對一時潮流的倉卒反應",
+          "sample": "Some professors dismiss the new course as a knee-jerk response to a passing trend."
+        },
+        {
+          "en": "bridge the divide between academia and industry",
+          "zh": "彌合學術界與產業界之間的分歧",
+          "sample": "Internship schemes are designed to bridge the divide between academia and industry."
+        },
+        {
+          "en": "a sink-or-swim transition into the workforce",
+          "zh": "進入職場時的生死存亡式過渡",
+          "sample": "Without support, graduates may face a sink-or-swim transition into the workforce."
+        },
+        {
+          "en": "hollow out the bottom rung of the career ladder",
+          "zh": "侵蝕職業階梯最底層的職位",
+          "sample": "Automation threatens to hollow out the bottom rung of the career ladder."
+        }
+      ]
     },
     {
-     "phrase": "career incentive",
-     "zh": "職業激勵措施",
-     "sample": "Without a clear career incentive, many graduates choose to leave once their studies end."
+      "source_name": "SCMP",
+      "source_url": "https://www.scmp.com/sport/hong-kong/article/3377036/nour-el-sherbini-hits-back-win-hong-kong-squash-thriller-mostafa-asal-extends-reign",
+      "published_date": "7 December 2026",
+      "headline": "Nour El Sherbini Claws Back From Two Games Down to Win Hong Kong Squash Open Thriller",
+      "category": "sports",
+      "summary_html": "<p>Egypt’s Nour El Sherbini staged a dramatic <span class=\"bw\">comeback<span class=\"tip\"><span class=\"tip-en\">a return to a winning position after being behind</span><span class=\"tip-zh\">逆轉；反勝</span></span></span> to retain her Hong Kong Open squash title on Sunday, recovering from two games down to beat compatriot Hania El Hammamy 3-2 in an all-Egyptian women’s final. El Hammamy had raced through the opening two games 11-3, 11-8, appearing to be cruising toward the title, before El Sherbini <span class=\"bw\">regrouped<span class=\"tip\"><span class=\"tip-en\">to recover and reorganise oneself after a setback, in order to try again</span><span class=\"tip-zh\">重新部署；重整狀態</span></span></span> and won three consecutive games to seal the match.</p><p>The men’s final saw Egypt’s Mostafa Asal <span class=\"bw\">extend his reign<span class=\"tip\"><span class=\"tip-en\">to continue holding a position of dominance or a title for a further period</span><span class=\"tip-zh\">延續……的統治地位</span></span></span> as Hong Kong Open champion, completing a clean sweep for Egyptian players across both divisions. The tournament, part of the PSA World Tour’s premier tier, has become one of the <span class=\"bw\">marquee<span class=\"tip\"><span class=\"tip-en\">especially important or high-profile; attracting major attention</span><span class=\"tip-zh\">矚目；重頭</span></span></span> fixtures on Hong Kong’s international sporting calendar, drawing some of the world’s top-ranked players to the city each winter.</p><p>For Hong Kong, hosting events of this calibre is widely seen as part of a broader strategy to <span class=\"bw\">cement its status<span class=\"tip\"><span class=\"tip-en\">to firmly establish or confirm a position, making it secure</span><span class=\"tip-zh\">鞏固其地位</span></span></span> as a hub for major international sport, alongside tennis, marathon and rugby events already on the city’s calendar. Supporters argue that such tournaments generate tourism revenue and raise the city’s profile, while sceptics question whether the <span class=\"bw\">return on investment<span class=\"tip\"><span class=\"tip-en\">the financial or strategic benefit gained compared with the money spent</span><span class=\"tip-zh\">投資回報</span></span></span> from hosting elite but relatively niche sports like squash justifies the public funding and venue resources involved, especially when local players rarely feature in the latter rounds.</p>",
+      "summary_zh_html": "<p>埃及球手艾爾沙比尼於星期日上演戲劇性<span class=\"bwz\">逆轉</span>，成功衛冕香港公開賽壁球女子單打冠軍——她在決賽先輸兩局，最終以3比2擊敗同胞艾爾哈瑪米，上演全埃及對決。艾爾哈瑪米在首兩局以11比3及11比8連勝，一度看似穩操勝券，但艾爾沙比尼隨即<span class=\"bwz\">重整狀態</span>，連贏三局鎖定勝局。</p><p>男子決賽方面，埃及球手阿薩爾<span class=\"bwz\">延續其統治地位</span>，成功衛冕香港公開賽男單冠軍，令埃及球手於兩個組別均包辦冠軍。這項賽事屬國際壁球聯會世界巡迴賽的頂級賽事，已成為香港國際體壇<span class=\"bwz\">矚目</span>的年度盛事之一，每年冬季均吸引多位世界排名頂尖的球手來港角逐。</p><p>對香港而言，主辦此類高水準賽事普遍被視為整體策略的一部分，旨在<span class=\"bwz\">鞏固其地位</span>，成為舉辦重大國際體育賽事的樞紐，與網球、馬拉松及欖球等賽事並列香港體壇年曆。支持者認為，此類賽事能帶動旅遊收入及提升城市形象；但質疑者則關注，主辦壁球這類高水平卻相對小眾的運動，其<span class=\"bwz\">投資回報</span>是否值得投入公共資金及場地資源，尤其在本地球手鮮少晉身賽事後段之時。</p>",
+      "image_scene": "Inside a glass-walled squash court at a packed stadium, two anonymous female athletes in sportswear are captured mid-rally, racquets raised and sweat visible, bright stadium lighting overhead and rows of spectators cheering in packed stands, a city skyline faintly visible through tall windows behind them.",
+      "slides": {
+        "topic_en": "Egyptian Sweep at Hong Kong Open",
+        "background_en": "Nour El Sherbini came back from two games down to win the Hong Kong Open squash title.",
+        "background_zh": "艾爾沙比尼在決賽先輸兩局，最終反勝奪得香港公開賽壁球冠軍。",
+        "background_hl": "came back from two games down",
+        "analysis_en": "Hong Kong hosts elite squash partly to boost its profile as a global sports hub.",
+        "analysis_zh": "香港主辦頂級壁球賽事，部分原因是要提升其作為全球體育樞紐的形象。",
+        "analysis_hl": "boost its profile as a global sports hub",
+        "support_en": "Hosting world-class tournaments draws tourists and strengthens Hong Kong's international sporting reputation.",
+        "support_zh": "主辦世界級賽事能吸引旅客，並加強香港的國際體壇聲譽。",
+        "support_hl": "draws tourists and strengthens",
+        "oppose_en": "Critics doubt the funding is worthwhile when local players rarely advance in the tournament.",
+        "oppose_zh": "批評者質疑，在本地球手鮮少晉級的情況下，這筆資助是否物有所值。",
+        "oppose_hl": "local players rarely advance",
+        "vocab5": [
+          {
+            "en": "title defence",
+            "zh": "衛冕"
+          },
+          {
+            "en": "world ranking",
+            "zh": "世界排名"
+          },
+          {
+            "en": "host city",
+            "zh": "主辦城市"
+          },
+          {
+            "en": "elite athlete",
+            "zh": "頂尖運動員"
+          },
+          {
+            "en": "sporting calendar",
+            "zh": "體育年曆"
+          }
+        ],
+        "question_en": "Is public money well spent on hosting elite but niche international sports events?",
+        "question_zh": "公共資金用於主辦高水平卻小眾的國際體育賽事，是否物有所值？",
+        "question_hl": "public money well spent"
+      },
+      "cover_text": {
+        "zh_kicker": "壁球大逆轉",
+        "zh_title": [
+          "先輸兩局",
+          "成功衛冕"
+        ],
+        "zh_hl": "衛冕",
+        "zh_sub": "埃及球手包辦男女冠軍",
+        "en": "Nour El Sherbini storms back to win Hong Kong Open"
+      },
+      "vocab": [
+        {
+          "phrase": "all-Egyptian final",
+          "zh": "全埃及對決決賽",
+          "sample": "The women's all-Egyptian final drew a packed crowd on the tournament's last day."
+        },
+        {
+          "phrase": "match point",
+          "zh": "賽末點",
+          "sample": "She held off three match points before finally sealing the fourth game."
+        },
+        {
+          "phrase": "world tour event",
+          "zh": "世界巡迴賽事",
+          "sample": "The Hong Kong Open is one of the most prestigious world tour events in squash."
+        },
+        {
+          "phrase": "seeded player",
+          "zh": "種子球手",
+          "sample": "Only two seeded players reached the semi-finals this year."
+        },
+        {
+          "phrase": "clean sweep",
+          "zh": "包辦全部獎項",
+          "sample": "Egyptian players completed a clean sweep of both the men's and women's titles."
+        },
+        {
+          "phrase": "centre court",
+          "zh": "中央球場",
+          "sample": "The centre court was upgraded with new glass panels ahead of the tournament."
+        },
+        {
+          "phrase": "ranking points",
+          "zh": "排名積分",
+          "sample": "Winning the final earned her crucial ranking points heading into next season."
+        },
+        {
+          "phrase": "sporting hub",
+          "zh": "體育樞紐",
+          "sample": "Officials hope the tournament cements Hong Kong's image as a regional sporting hub."
+        },
+        {
+          "phrase": "spectator turnout",
+          "zh": "觀眾入場人數",
+          "sample": "Spectator turnout for the final was the highest in the tournament's history."
+        },
+        {
+          "phrase": "public funding for sport",
+          "zh": "體育公共資助",
+          "sample": "Debate continues over how much public funding for sport the city should provide."
+        },
+        {
+          "phrase": "grassroots participation",
+          "zh": "草根參與",
+          "sample": "Critics say more money should go toward grassroots participation rather than elite events."
+        },
+        {
+          "phrase": "international sporting calendar",
+          "zh": "國際體育年曆",
+          "sample": "The squash open is now a fixture on Hong Kong's international sporting calendar."
+        }
+      ],
+      "phrases": [
+        {
+          "en": "justify the public expenditure involved",
+          "zh": "證明有關公共開支是合理的",
+          "sample": "Organisers must justify the public expenditure involved in hosting elite tournaments."
+        },
+        {
+          "en": "elevate a city's international standing",
+          "zh": "提升城市的國際地位",
+          "sample": "Hosting world-class sport can elevate a city's international standing almost overnight."
+        },
+        {
+          "en": "deliver only a fleeting economic boost",
+          "zh": "只帶來短暫的經濟刺激",
+          "sample": "Sceptics argue mega sporting events deliver only a fleeting economic boost."
+        },
+        {
+          "en": "crowd out funding for grassroots sport",
+          "zh": "擠佔草根體育的資源",
+          "sample": "Elite tournaments may crowd out funding for grassroots sport development."
+        },
+        {
+          "en": "translate into long-term tourism gains",
+          "zh": "轉化為長遠的旅遊收益",
+          "sample": "Whether a single tournament can translate into long-term tourism gains remains unclear."
+        },
+        {
+          "en": "a showcase rather than a solution",
+          "zh": "只是一場展示而非解決方案",
+          "sample": "Some call the event a showcase rather than a solution to local sport's problems."
+        },
+        {
+          "en": "benefit spectators more than participants",
+          "zh": "讓觀眾比參與者更受惠",
+          "sample": "Critics say such tournaments benefit spectators more than local participants."
+        },
+        {
+          "en": "burnish a city's sporting credentials",
+          "zh": "擦亮城市的體育聲譽",
+          "sample": "The tournament helps burnish Hong Kong's sporting credentials on the world stage."
+        },
+        {
+          "en": "draw an international spotlight to the host city",
+          "zh": "為主辦城市帶來國際焦點",
+          "sample": "Elite competitions draw an international spotlight to the host city for a few days."
+        },
+        {
+          "en": "come at the expense of local development",
+          "zh": "以犧牲本地發展為代價",
+          "sample": "Some worry that hosting big events comes at the expense of local development."
+        },
+        {
+          "en": "a return that is difficult to quantify",
+          "zh": "難以量化的回報",
+          "sample": "Officials admit that the tournament's benefits are a return that is difficult to quantify."
+        },
+        {
+          "en": "sustain interest beyond a single weekend",
+          "zh": "令關注度不止於一個週末",
+          "sample": "Organisers hope the tournament can sustain interest beyond a single weekend of matches."
+        }
+      ]
     },
     {
-     "phrase": "recruitment drive",
-     "zh": "招生活動",
-     "sample": "The universities' latest recruitment drive includes more than 160 overseas events this year."
-    },
-    {
-     "phrase": "selling point",
-     "zh": "賣點",
-     "sample": "Rival cities treat post-study work rights as a selling point rather than small print."
-    },
-    {
-     "phrase": "entry route",
-     "zh": "入境途徑",
-     "sample": "The Top Talent Pass Scheme offers a dedicated entry route for recent top-university graduates."
-    },
-    {
-     "phrase": "research initiative",
-     "zh": "研究計劃",
-     "sample": "InnoHK is one research initiative that pairs overseas scholars with local laboratories."
-    },
-    {
-     "phrase": "talent scheme",
-     "zh": "人才計劃",
-     "sample": "Hong Kong has rolled out several talent schemes aimed at keeping graduates in the city."
-    },
-    {
-     "phrase": "publicise aggressively",
-     "zh": "大力宣傳",
-     "sample": "Speakers urged the city to publicise its visa schemes far more aggressively."
-    },
-    {
-     "phrase": "academic ranking",
-     "zh": "學術排名",
-     "sample": "A high academic ranking alone cannot guarantee that graduates choose to stay and work."
-    },
-    {
-     "phrase": "overseas scholar",
-     "zh": "海外學者",
-     "sample": "The scheme is designed to draw overseas scholars into long-term local research projects."
-    },
-    {
-     "phrase": "competing destination",
-     "zh": "競爭對手地區",
-     "sample": "Hong Kong is up against competing destinations that already offer clearer post-study pathways."
+      "source_name": "SCMP",
+      "source_url": "https://www.scmp.com/news/hong-kong/society/article/3376868/middle-income-families-hong-kong-receive-least-support-having-babies-study",
+      "published_date": "4 December 2026",
+      "headline": "Study Finds Middle-Income Hong Kong Families Get Least Help With Birth Support Scheme",
+      "category": "family",
+      "summary_html": "<p>A new study has found that middle-income households in Hong Kong <span class=\"bw\">benefit least<span class=\"tip\"><span class=\"tip-en\">gain the smallest advantage, compared with other groups</span><span class=\"tip-zh\">得益最少</span></span></span> from the city’s expanding package of financial incentives for having children, even as average support for a firstborn has risen by 12 per cent since new pro-natal measures were introduced. Since 2023, parents of an eligible firstborn have received a one-off cash allowance of HK$20,000, rising to HK$30,000 for a second or subsequent child, alongside <span class=\"bw\">means-tested<span class=\"tip\"><span class=\"tip-en\">assessed according to a person’s income or financial resources, to decide eligibility</span><span class=\"tip-zh\">經濟審查的</span></span></span> housing and tax benefits layered on top.</p><p>Researchers argue that families earning too much to qualify for low-income subsidies, yet too little to comfortably absorb the cost of childcare, private tutoring and larger housing, fall into a <span class=\"bw\">policy blind spot<span class=\"tip\"><span class=\"tip-en\">an area a policy fails to notice or address, even though it affects real people</span><span class=\"tip-zh\">政策盲點</span></span></span>. The one-off cash allowance, while welcome, is widely seen as a <span class=\"bw\">drop in the bucket<span class=\"tip\"><span class=\"tip-en\">a small amount that makes little difference against a much larger cost</span><span class=\"tip-zh\">杯水車薪</span></span></span> compared with the recurring monthly expense of raising a child in one of the world’s most expensive cities.</p><p>Government officials counter that the cash allowance was never meant to be the sole lever, pointing to expanded childcare vouchers and priority public housing schemes as part of a broader <span class=\"bw\">pro-natal strategy<span class=\"tip\"><span class=\"tip-en\">a set of policies designed to encourage people to have more children</span><span class=\"tip-zh\">鼓勵生育的政策</span></span></span>. Family advocates, however, question whether incremental tweaks can meaningfully <span class=\"bw\">move the needle<span class=\"tip\"><span class=\"tip-en\">to cause a noticeable change in a situation that has been difficult to shift</span><span class=\"tip-zh\">帶來明顯改變</span></span></span> on a birth rate that has remained among the lowest in the world for over a decade, arguing that only a fundamental rethink of housing affordability and work-life balance will persuade more middle-income couples to have children.</p>",
+      "summary_zh_html": "<p>一項最新研究發現，香港中等收入家庭在政府一系列鼓勵生育的經濟資助措施中<span class=\"bwz\">得益最少</span>，儘管自推行新的鼓勵生育措施以來，首胎家庭所獲的平均資助已上升百分之十二。自二零二三年起，合資格首胎的父母可獲一次性二萬港元現金津貼，第二胎或以後子女則增至三萬港元，另加按<span class=\"bwz\">經濟審查</span>發放的房屋及稅務優惠。</p><p>研究人員指出，部分家庭收入高於申請低收入補助的門檻，卻又不足以輕鬆應付托兒、私人補習及更大居住空間等開支，正正跌入一個<span class=\"bwz\">政策盲點</span>。一次性現金津貼雖屬好意，但相對於在全球生活成本最高的城市之一養育子女所須承受的持續每月開支，普遍被視為<span class=\"bwz\">杯水車薪</span>。</p><p>政府官員則反駁，現金津貼從來不是唯一手段，並指出擴展後的幼兒照顧券及優先公屋計劃，同屬更廣泛<span class=\"bwz\">鼓勵生育政策</span>的一部分。然而，家庭權益倡導者質疑，這些零碎的微調能否真正<span class=\"bwz\">帶來明顯改變</span>，改善一個已持續低企超過十年、全球最低之一的出生率，並認為唯有從根本上重新審視住屋可負擔性及工作與生活平衡，才能說服更多中等收入夫婦生育子女。</p>",
+      "image_scene": "A modest public-housing living room, an anonymous young couple sitting on a sofa with baby items such as a crib and stroller nearby, bills and a calculator on a small table in front of them, a window showing dense residential towers outside.",
+      "slides": {
+        "topic_en": "Birth Incentives and the Missing Middle",
+        "background_en": "A study finds middle-income Hong Kong families benefit least from new financial incentives to have children.",
+        "background_zh": "一項研究發現，香港中等收入家庭在新的生育經濟獎勵中得益最少。",
+        "background_hl": "benefit least from new financial incentives",
+        "analysis_en": "The gap raises doubts about whether current cash handouts can meaningfully raise the birth rate.",
+        "analysis_zh": "這個落差令人質疑現有現金津貼能否真正提升出生率。",
+        "analysis_hl": "meaningfully raise the birth rate",
+        "support_en": "Officials say vouchers and housing priority form a broader strategy beyond the one-off cash payment.",
+        "support_zh": "官員表示，津貼及優先公屋屬於一套比一次性現金資助更廣泛的策略。",
+        "support_hl": "a broader strategy beyond the one-off cash payment",
+        "oppose_en": "Advocates argue that only cheaper housing and better work-life balance will truly change the birth rate.",
+        "oppose_zh": "倡導者認為，唯有更廉宜的住屋及更佳的工作與生活平衡，才能真正改變出生率。",
+        "oppose_hl": "cheaper housing and better work-life balance",
+        "vocab5": [
+          {
+            "en": "pro-natal policy",
+            "zh": "鼓勵生育政策"
+          },
+          {
+            "en": "birth allowance",
+            "zh": "生育津貼"
+          },
+          {
+            "en": "means test",
+            "zh": "經濟審查"
+          },
+          {
+            "en": "middle-income household",
+            "zh": "中等收入家庭"
+          },
+          {
+            "en": "birth rate",
+            "zh": "出生率"
+          }
+        ],
+        "question_en": "What would it really take to persuade more middle-income couples in Hong Kong to have children?",
+        "question_zh": "究竟要怎樣才能真正說服更多香港中等收入夫婦生育子女？",
+        "question_hl": "persuade more middle-income couples"
+      },
+      "cover_text": {
+        "zh_kicker": "生仔津貼",
+        "zh_title": [
+          "中產家庭",
+          "得益最少"
+        ],
+        "zh_hl": "得益最少",
+        "zh_sub": "一次性津貼僅杯水車薪",
+        "en": "Study finds middle-income families benefit least from birth incentives"
+      },
+      "vocab": [
+        {
+          "phrase": "one-off cash allowance",
+          "zh": "一次性現金津貼",
+          "sample": "The one-off cash allowance barely covers a month of childcare fees."
+        },
+        {
+          "phrase": "childcare voucher",
+          "zh": "幼兒照顧券",
+          "sample": "Expanded childcare vouchers are meant to ease the burden on working parents."
+        },
+        {
+          "phrase": "priority housing scheme",
+          "zh": "優先公屋計劃",
+          "sample": "Families with young children can apply for a priority housing scheme."
+        },
+        {
+          "phrase": "cost of raising a child",
+          "zh": "育兒成本",
+          "sample": "The cost of raising a child in Hong Kong is among the highest in the world."
+        },
+        {
+          "phrase": "income threshold",
+          "zh": "收入門檻",
+          "sample": "Many middle-income parents fall just above the income threshold for extra subsidies."
+        },
+        {
+          "phrase": "demographic decline",
+          "zh": "人口下降",
+          "sample": "Officials describe demographic decline as one of the city's most pressing long-term challenges."
+        },
+        {
+          "phrase": "shared parental duties",
+          "zh": "共同承擔育兒責任",
+          "sample": "Shared parental duties are often cited as more valuable to young couples than cash handouts."
+        },
+        {
+          "phrase": "housing affordability",
+          "zh": "住屋可負擔性",
+          "sample": "Housing affordability remains the single biggest obstacle for young couples considering parenthood."
+        },
+        {
+          "phrase": "fertility rate",
+          "zh": "生育率",
+          "sample": "Hong Kong's fertility rate has stayed near the bottom of global rankings for years."
+        },
+        {
+          "phrase": "financial incentive scheme",
+          "zh": "經濟獎勵計劃",
+          "sample": "The financial incentive scheme was expanded last year but take-up remains modest."
+        },
+        {
+          "phrase": "squeezed middle class",
+          "zh": "受壓中產階層",
+          "sample": "Analysts describe these households as the squeezed middle class of family policy."
+        },
+        {
+          "phrase": "recurring expense",
+          "zh": "持續性開支",
+          "sample": "A one-off payment cannot offset the recurring expense of raising a family."
+        }
+      ],
+      "phrases": [
+        {
+          "en": "fall through the cracks of a subsidy scheme",
+          "zh": "跌出資助計劃的保障範圍",
+          "sample": "Middle-income parents often fall through the cracks of a subsidy scheme aimed at the poorest."
+        },
+        {
+          "en": "ease the financial burden of parenthood",
+          "zh": "減輕為人父母的經濟負擔",
+          "sample": "The government says the new measures will ease the financial burden of parenthood."
+        },
+        {
+          "en": "a stopgap rather than a structural fix",
+          "zh": "治標而非治本的應急措施",
+          "sample": "Critics dismiss the cash allowance as a stopgap rather than a structural fix."
+        },
+        {
+          "en": "tip the scales toward starting a family",
+          "zh": "促使人傾向組織家庭",
+          "sample": "Officials hope better housing access will tip the scales toward starting a family."
+        },
+        {
+          "en": "underestimate the true cost of child-rearing",
+          "zh": "低估育兒的實際成本",
+          "sample": "Some economists argue the allowance underestimates the true cost of child-rearing in the city."
+        },
+        {
+          "en": "a symbolic gesture more than a solution",
+          "zh": "象徵意義大於實際解決方案",
+          "sample": "Opponents call the allowance a symbolic gesture more than a genuine solution."
+        },
+        {
+          "en": "address the root causes of a falling birth rate",
+          "zh": "針對出生率下降的根本原因",
+          "sample": "Experts say policy must address the root causes of a falling birth rate, not just its symptoms."
+        },
+        {
+          "en": "stretch a family's monthly budget to breaking point",
+          "zh": "令家庭每月預算瀕臨極限",
+          "sample": "Rising rents can stretch a family's monthly budget to breaking point."
+        },
+        {
+          "en": "overlook households caught in the middle",
+          "zh": "忽略了處於中間階層的家庭",
+          "sample": "Researchers say current policy tends to overlook households caught in the middle."
+        },
+        {
+          "en": "reward a one-time event rather than ongoing need",
+          "zh": "獎勵一次性事件而非持續需要",
+          "sample": "A birth bonus rewards a one-time event rather than ongoing need throughout a child's upbringing."
+        },
+        {
+          "en": "shift the policy focus toward long-term affordability",
+          "zh": "將政策焦點轉向長遠可負擔性",
+          "sample": "Advocates want the government to shift the policy focus toward long-term affordability."
+        },
+        {
+          "en": "disproportionately favour the lowest income bracket",
+          "zh": "不成比例地偏重最低收入階層",
+          "sample": "Critics say subsidy rules disproportionately favour the lowest income bracket, leaving others out."
+        }
+      ]
     }
-   ],
-   "phrases": [
+  ],
+  "trends": [
     {
-     "en": "look past rankings alone",
-     "zh": "不應只倚重排名",
-     "sample": "Universities are being told to look past rankings alone when courting overseas students."
-    },
-    {
-     "en": "compete for the same pool of overseas talent",
-     "zh": "爭奪同一批海外人才",
-     "sample": "Hong Kong is competing for the same pool of overseas talent as Singapore and Australia."
-    },
-    {
-     "en": "offer clear incentives beyond prestige",
-     "zh": "提供超越聲望本身的明確激勵",
-     "sample": "Speakers said the city must offer clear incentives beyond prestige to keep graduates."
-    },
-    {
-     "en": "bury a good scheme in paperwork",
-     "zh": "將好的計劃埋藏在繁瑣文件中",
-     "sample": "Officials risk burying a good scheme in paperwork that few students ever read."
-    },
-    {
-     "en": "struggle to compete with regional rivals",
-     "zh": "難以與區內對手競爭",
-     "sample": "Without better publicity, Hong Kong could struggle to compete with regional rivals."
-    },
-    {
-     "en": "pair overseas scholars with local research teams",
-     "zh": "將海外學者與本地研究團隊配對",
-     "sample": "InnoHK was designed to pair overseas scholars with local research teams."
-    },
-    {
-     "en": "treat visa support as an afterthought",
-     "zh": "將簽證支援視為次要考慮",
-     "sample": "Critics say Hong Kong has long treated visa support as an afterthought."
-    },
-    {
-     "en": "publicise a scheme far more aggressively",
-     "zh": "更積極地宣傳計劃",
-     "sample": "The forum urged officials to publicise the scheme far more aggressively overseas."
-    },
-    {
-     "en": "give graduates a reason to stay",
-     "zh": "給畢業生留下的理由",
-     "sample": "Clear career pathways give graduates a reason to stay in Hong Kong after their studies."
-    },
-    {
-     "en": "rest on reputation alone",
-     "zh": "單靠聲譽取勝",
-     "sample": "A university cannot rest on reputation alone when students have so many options abroad."
-    },
-    {
-     "en": "match rivals' post-study work rights",
-     "zh": "媲美對手的畢業後工作權利",
-     "sample": "Hong Kong needs to match rivals' post-study work rights to stay competitive."
-    },
-    {
-     "en": "turn a ranking into a recruitment pitch",
-     "zh": "將排名轉化為招生宣傳",
-     "sample": "Universities are learning to turn a ranking into a genuine recruitment pitch."
+      "platforms": [
+        "ig",
+        "tiktok"
+      ],
+      "headline": "⚠️🏔️ Viral Cliff-Edge Photo Stunt at Kowloon Peak Sparks Safety Backlash",
+      "summary_html": "<p>A video showing a hiker <span class=\"bw\">scaling down<span class=\"tip\"><span class=\"tip-en\">climbing down a steep or difficult surface, usually without equipment</span><span class=\"tip-zh\">攀爬而下</span></span></span> the sheer rock face of Kowloon Peak’s so-called “Suicide Cliff” without any safety gear has spread rapidly across social media, drawing a wave of criticism from hikers, rescue volunteers and ordinary commenters alike. The cliff, which sits roughly 600 metres above East Kowloon and is notorious for loose stones and sudden gusts, has seen several fatal falls over the years, making the stunt look to many like a <span class=\"bw\">reckless<span class=\"tip\"><span class=\"tip-en\">done without thinking about the danger or consequences involved</span><span class=\"tip-zh\">罔顧後果；魯莽</span></span></span> bid for online attention rather than genuine hiking.</p><p>Supporters of the clip’s creator argue the footage captures a genuinely breathtaking vantage point and that adults should be free to <span class=\"bw\">assume personal risk<span class=\"tip\"><span class=\"tip-en\">to knowingly accept a danger as one’s own responsibility</span><span class=\"tip-zh\">自行承擔個人風險</span></span></span> on public land. Mountain rescue volunteers counter that viral stunts like this <span class=\"bw\">normalise<span class=\"tip\"><span class=\"tip-en\">to make an unusual or risky behaviour seem ordinary or acceptable</span><span class=\"tip-zh\">使……變得普遍、理所當然</span></span></span> dangerous behaviour among less experienced hikers who may try to copy it without the same fitness or caution, potentially turning a single social-media clip into a real <span class=\"bw\">public-safety liability<span class=\"tip\"><span class=\"tip-en\">something that creates a risk or cost for public safety</span><span class=\"tip-zh\">公共安全隱患</span></span></span>.</p>",
+      "summary_zh_html": "<p>一段影片顯示一名行山人士在毫無安全裝備下，<span class=\"bwz\">攀爬而下</span>九龍坳俗稱「自殺崖」的陡峭岩壁，片段在社交媒體迅速瘋傳，引來行山人士、山野搜救義工以至一般網民的廣泛批評。該崖壁位於東九龍上方，高約六百米，以碎石鬆動及陣風突襲聞名，多年來曾發生多次致命墜崖事故，令不少人認為這次特技<span class=\"bwz\">罔顧後果</span>，與其說是真正行山，更似是為博取網上關注。</p><p>支持拍片者的網民認為，片段捕捉到一個確實壯麗的景觀，而成年人應有自由在公眾土地上<span class=\"bwz\">自行承擔個人風險</span>。然而，山野搜救義工反駁指，這類瘋傳特技會<span class=\"bwz\">使危險行為變得普遍</span>，令經驗較淺、體能及謹慎程度未必相若的行山人士貿然模仿，隨時令一段社交媒體短片演變成真正的<span class=\"bwz\">公共安全隱患</span>。</p>",
+      "causes": [
+        {
+          "label": "Suicide Cliff stunts and hiking safety risk",
+          "label_zh": "自殺崖特技與行山安全風險",
+          "text": "The footage shows a hiker without ropes, a helmet or a spotter on a slope already responsible for several deaths, turning a personal choice into a public-safety concern the moment thousands of viewers start treating it as inspiration rather than a warning.",
+          "text_zh": "影片顯示行山人士在沒有繩索、頭盔或同伴看守下，於一個已造成多宗死亡事故的斜坡上行動，一旦數以千計的觀眾將片段視為啟發而非警示，這個個人選擇便即時變成公共安全問題。"
+        },
+        {
+          "label": "Calls for stricter signage and access limits at Kowloon Peak",
+          "label_zh": "要求九龍坳加強警示標示及限制進入",
+          "text": "Some commentators are urging the government to install clearer warning signage, physical barriers or even seasonal access restrictions at the cliff, arguing that relying on individual judgement alone has repeatedly failed and that a few concrete safety measures could prevent future tragedies without banning hiking outright.",
+          "text_zh": "部分評論人士促請政府在崖邊加設更清晰的警示標示、實體圍欄，甚至季節性限制進入，認為單靠個人判斷已一再失效，幾項具體的安全措施便可避免日後悲劇，而不必全面禁止行山。"
+        },
+        {
+          "label": "Schools' role in teaching risk judgement online",
+          "label_zh": "學校在培養網上風險判斷能力中的角色",
+          "text": "Educators argue that schools should spend more time teaching students to critically evaluate viral outdoor-adventure content, since many teenagers encounter such clips long before they encounter any formal lesson on hiking safety, risk assessment or the gap between an edited clip and real danger.",
+          "text_zh": "教育工作者認為，學校應投放更多時間，教導學生批判性地看待病毒式瘋傳的戶外冒險內容，因為不少青少年接觸這類片段的時間，遠早於任何正式教授行山安全、風險評估，或剪輯片段與真實危險之間差距的課堂。"
+        },
+        {
+          "label": "Why one viral clip may not reflect a real behaviour shift",
+          "label_zh": "單一瘋傳片段未必反映真正的行為轉變",
+          "text": "Sceptics caution against overreacting to a single clip, pointing out that most viewers simply watch and move on without ever visiting the cliff themselves, and that treating every viral stunt as a looming public-safety crisis risks diverting attention and resources from more common, everyday hiking accidents.",
+          "text_zh": "懷疑論者提醒不應對單一片段反應過度，指出大部分觀眾只是觀看後便繼續其他事情，未必真的會親身前往該崖邊；將每個瘋傳特技都視為迫在眉睫的公共安全危機，反而可能分散注意力及資源，忽略更常見的日常行山意外。"
+        }
+      ],
+      "vocab": [
+        {
+          "phrase": "viral stunt",
+          "zh": "瘋傳特技",
+          "sample": "The viral stunt drew millions of views within a single day."
+        },
+        {
+          "phrase": "safety gear",
+          "zh": "安全裝備",
+          "sample": "Rescue teams stress that no hiker should attempt the climb without proper safety gear."
+        },
+        {
+          "phrase": "loose scree",
+          "zh": "鬆動碎石",
+          "sample": "Loose scree on the slope makes every step on the cliff dangerous."
+        },
+        {
+          "phrase": "mountain rescue team",
+          "zh": "山野搜救隊",
+          "sample": "The mountain rescue team has handled several emergencies at this same cliff before."
+        },
+        {
+          "phrase": "copycat behaviour",
+          "zh": "模仿行為",
+          "sample": "Experts worry the clip could trigger copycat behaviour among inexperienced hikers."
+        },
+        {
+          "phrase": "content for clout",
+          "zh": "為博取關注而製作的內容",
+          "sample": "Critics say the clip is content for clout rather than a genuine outdoor adventure."
+        },
+        {
+          "phrase": "restricted access area",
+          "zh": "受限制進入的地區",
+          "sample": "Officials are considering making the cliff edge a restricted access area."
+        },
+        {
+          "phrase": "fatal fall",
+          "zh": "致命墜崖",
+          "sample": "The cliff has recorded more than one fatal fall over the past decade."
+        },
+        {
+          "phrase": "online attention economy",
+          "zh": "網上關注度經濟",
+          "sample": "The stunt reflects how the online attention economy rewards ever riskier content."
+        },
+        {
+          "phrase": "platform responsibility",
+          "zh": "平台責任",
+          "sample": "Some argue platforms bear platform responsibility when such dangerous footage goes viral."
+        }
+      ],
+      "phrases": [
+        {
+          "en": "chase viral fame at any cost",
+          "zh": "不惜一切追求網絡爆紅",
+          "sample": "Some young content creators seem willing to chase viral fame at any cost."
+        },
+        {
+          "en": "romanticise reckless behaviour online",
+          "zh": "將魯莽行為浪漫化地呈現於網上",
+          "sample": "Critics say such clips romanticise reckless behaviour online for impressionable viewers."
+        },
+        {
+          "en": "invite imitation among less experienced followers",
+          "zh": "誘使經驗較淺的追隨者模仿",
+          "sample": "A single viral clip can invite imitation among less experienced followers overnight."
+        },
+        {
+          "en": "strain the resources of emergency services",
+          "zh": "加重緊急服務部門的資源負擔",
+          "sample": "Repeated rescue call-outs at the same spot strain the resources of emergency services."
+        },
+        {
+          "en": "prioritise spectacle over personal safety",
+          "zh": "將視覺效果置於個人安全之上",
+          "sample": "The hiker appeared to prioritise spectacle over personal safety for the sake of a clip."
+        },
+        {
+          "en": "draw a line between adventure and recklessness",
+          "zh": "在冒險與魯莽之間劃出界線",
+          "sample": "Hiking groups are urging the public to draw a line between adventure and recklessness."
+        },
+        {
+          "en": "a cautionary tale for social-media-driven tourism",
+          "zh": "社交媒體帶動旅遊風潮的警世故事",
+          "sample": "Rescue volunteers call the incident a cautionary tale for social-media-driven tourism."
+        },
+        {
+          "en": "amplify dangerous trends to a wider audience",
+          "zh": "將危險潮流放大傳播至更廣泛的觀眾",
+          "sample": "Algorithms can amplify dangerous trends to a wider audience within hours."
+        },
+        {
+          "en": "undercut years of public-safety messaging",
+          "zh": "削弱多年來的公共安全宣傳成效",
+          "sample": "A single viral clip can undercut years of public-safety messaging about hiking risks."
+        }
+      ]
     }
-   ]
-  },
-  {
-   "source_name": "South China Morning Post",
-   "source_url": "https://www.scmp.com/sport/hong-kong/article/3370612/hong-kong-athletics-team-face-make-or-break-period-after-0-medals-asian-games",
-   "published_date": "8 October 2026",
-   "headline": "Hong Kong Athletics Faces Funding Reckoning After Asian Games Shutout",
-   "category": "sports",
-   "summary_html": "<p>Hong Kong’s athletics squad returned from the Asian Games in Nagoya without a single medal, despite fielding 38 competitors across the track-and-field programme — a <span class=\"bw\">shutout<span class=\"tip\"><span class=\"tip-en\">a result in which a side scores or wins nothing at all</span><span class=\"tip-zh\">全軍覆沒</span></span></span> that has reopened a bruising debate over how elite sport is funded in the city. Only three of the 38 athletes managed to <span class=\"bw\">advance past<span class=\"tip\"><span class=\"tip-en\">progress beyond a stage in a competition</span><span class=\"tip-zh\">晉級；超越</span></span></span> the qualifying rounds in their medal events, underlining how far the discipline has fallen behind regional rivals.</p><p>Funding at the Hong Kong Sports Institute is explicitly <span class=\"bw\">tied to results<span class=\"tip\"><span class=\"tip-en\">linked directly to performance outcomes</span><span class=\"tip-zh\">與成績掛鈎</span></span></span>, and several national sports associations, including tennis, now sit in an \"observation period\" that could see their subsidies <span class=\"bw\">slashed<span class=\"tip\"><span class=\"tip-en\">cut drastically</span><span class=\"tip-zh\">大幅削減</span></span></span> after failing to reach the podium in Nagoya. One veteran coach went further, arguing that the current system is <span class=\"bw\">enabling mediocrity<span class=\"tip\"><span class=\"tip-en\">allowing an unremarkable standard to continue unchallenged</span><span class=\"tip-zh\">縱容平庸</span></span></span> by handing out cash to athletes with little chance of international success, and describing the sport as having been \"on life support\" through three barren years.</p><p>The contrast with Hong Kong’s broader Asian Games record only sharpens the criticism. Three years earlier, in Hangzhou, long jumper Tiffany Yue Nga-yan delivered athletics’ only bronze as the city as a whole <span class=\"bw\">racked up<span class=\"tip\"><span class=\"tip-en\">accumulated a large number of something</span><span class=\"tip-zh\">累積（大量）</span></span></span> a record 53 medals across all sports. Officials now face a <span class=\"bw\">balancing act<span class=\"tip\"><span class=\"tip-en\">a situation requiring careful management of competing demands</span><span class=\"tip-zh\">兩難局面；平衡難題</span></span></span> between nurturing promising but unproven athletes and <span class=\"bw\">redirecting<span class=\"tip\"><span class=\"tip-en\">sending resources to a different destination or purpose</span><span class=\"tip-zh\">重新調配</span></span></span> scarce funding toward sports that can still deliver medals, with the next major Games cycle offering little time to reverse the slide.</p>",
-   "summary_zh_html": "<p>香港田徑隊在名古屋亞運會上派出38名選手參賽,卻未能贏得任何一面獎牌,這次<span class=\"bwz\">全軍覆沒</span>再次引發外界對本港精英體育資助制度的猛烈爭議。38名選手之中,只有三人成功<span class=\"bwz\">晉級</span>其項目的獎牌輪次,反映本港田徑水平已大幅落後於區內對手。</p><p>香港體育學院的資助制度明確<span class=\"bwz\">與成績掛鈎</span>,包括網球等多個全國性體育協會因未能在名古屋站上頒獎台,目前正處於「觀察期」,一旦未達標,資助隨時會被<span class=\"bwz\">大幅削減</span>。有資深教練更直言,現行制度正在<span class=\"bwz\">縱容平庸</span>,把資金派給一些根本難以在國際賽事中取得成績的運動員,並形容該項目經歷了「三年乾旱」,一直「靠呼吸機維生」。</p><p>與香港在亞運會的整體成績相比,批評聲音更顯尖銳。三年前在杭州,跳遠選手余雅妍為田徑隊贏得唯一一面銅牌,當時全港代表團整體更<span class=\"bwz\">累積</span>破紀錄的53面獎牌。官員現時面對一項<span class=\"bwz\">兩難局面</span>:既要培育具潛質但尚未證明實力的運動員,亦要將有限資源<span class=\"bwz\">重新調配</span>至仍有能力奪牌的項目,而下一個亞運周期所餘時間已不多,難以逆轉這股下滑趨勢。</p>",
-   "image_scene": "An empty, floodlit outdoor athletics track at dusk in a Hong Kong sports ground, rows of vacant stadium seats, a lone set of hurdles still set up on the lanes, a coach's whistle and stopwatch resting on a bench in the foreground, distant housing blocks silhouetted against the sky.",
-   "slides": {
-    "topic_en": "Hong Kong Athletics Funding Crisis",
-    "background_en": "Hong Kong's 38-strong athletics team won zero medals at the Nagoya Asian Games.",
-    "background_zh": "香港38人田徑隊在名古屋亞運會上未能贏得任何一面獎牌。",
-    "background_hl": "won zero medals at the Nagoya Asian Games",
-    "analysis_en": "Since funding is tied to results, the shutout has triggered reviews that could cut support for weaker sports.",
-    "analysis_zh": "由於資助與成績掛鈎,這次全軍覆沒觸發檢討,弱勢項目的支持可能被削減。",
-    "analysis_hl": "funding is tied to results",
-    "support_en": "Supporters argue results-based funding pushes associations to perform and stops money being wasted on weak programmes.",
-    "support_zh": "支持者認為,以成績為本的資助可推動協會表現,避免資源浪費於弱勢項目。",
-    "support_hl": "stops money being wasted on weak programmes",
-    "oppose_en": "Critics warn that cutting funding after one bad Games could permanently damage programmes just before they mature.",
-    "oppose_zh": "批評者警告,僅因一次失利而削減資助,可能在項目尚未成熟前已永久扼殺其發展。",
-    "oppose_hl": "permanently damage programmes just before they mature",
-    "vocab5": [
-     {
-      "en": "results-based funding",
-      "zh": "以成績為本的資助"
-     },
-     {
-      "en": "observation period",
-      "zh": "觀察期"
-     },
-     {
-      "en": "bottom of the standings",
-      "zh": "排名榜尾"
-     },
-     {
-      "en": "grassroots development",
-      "zh": "基層發展"
-     },
-     {
-      "en": "medal shutout",
-      "zh": "獎牌掛零"
-     }
-    ],
-    "question_en": "Should sports funding depend strictly on medal results, or also reward long-term athlete development?",
-    "question_zh": "體育資助應否純粹取決於獎牌成績,還是應同時獎勵長遠的運動員培育?",
-    "question_hl": "depend strictly on medal results"
-   },
-   "cover_text": {
-    "zh_kicker": "田徑掛零",
-    "zh_title": [
-     "田徑隊",
-     "亞運零獎牌"
-    ],
-    "zh_hl": "零獎牌",
-    "zh_sub": "資助制度惹爭議",
-    "en": "Hong Kong athletics team wins zero medals at Asian Games"
-   },
-   "vocab": [
-    {
-     "phrase": "medal shutout",
-     "zh": "獎牌掛零",
-     "sample": "The athletics team suffered a complete medal shutout despite sending 38 competitors to Nagoya."
-    },
-    {
-     "phrase": "results-based funding",
-     "zh": "以成績為本的資助",
-     "sample": "Under results-based funding, an association that fails to medal can see its grant shrink overnight."
-    },
-    {
-     "phrase": "observation period",
-     "zh": "觀察期",
-     "sample": "Several associations have been placed in an observation period after missing their medal targets."
-    },
-    {
-     "phrase": "bottom of the standings",
-     "zh": "排名榜尾",
-     "sample": "Hong Kong's athletics team finished at the bottom of the standings in several key events."
-    },
-    {
-     "phrase": "grassroots development",
-     "zh": "基層發展",
-     "sample": "Coaches argue that grassroots development has been neglected in favour of short-term medal chasing."
-    },
-    {
-     "phrase": "qualifying round",
-     "zh": "資格賽輪次",
-     "sample": "Only three athletes even advanced past the qualifying round in their events."
-    },
-    {
-     "phrase": "elite sport",
-     "zh": "精英體育",
-     "sample": "Hong Kong's elite sport system now faces hard questions about how it allocates money."
-    },
-    {
-     "phrase": "subsidy cut",
-     "zh": "資助削減",
-     "sample": "A subsidy cut could force smaller associations to scale back their training programmes entirely."
-    },
-    {
-     "phrase": "barren run",
-     "zh": "連續失利期",
-     "sample": "The coach described the sport's barren run as three years without a single notable result."
-    },
-    {
-     "phrase": "national sports association",
-     "zh": "全國性體育協會",
-     "sample": "Every national sports association now faces closer scrutiny of its Games performance."
-    },
-    {
-     "phrase": "underperform",
-     "zh": "表現未如預期",
-     "sample": "Athletes who consistently underperform at major Games put their association's funding at risk."
-    },
-    {
-     "phrase": "funding review",
-     "zh": "資助檢討",
-     "sample": "A funding review is now underway following the disappointing results in Nagoya."
-    }
-   ],
-   "phrases": [
-    {
-     "en": "come under renewed scrutiny",
-     "zh": "再次受到嚴格審視",
-     "sample": "The funding model has come under renewed scrutiny after the shutout in Nagoya."
-    },
-    {
-     "en": "fall short of expectations on the biggest stage",
-     "zh": "在最大舞台上未能達到預期",
-     "sample": "The squad fell short of expectations on the biggest stage of the sporting calendar."
-    },
-    {
-     "en": "risk losing public funding",
-     "zh": "面臨失去公共資助的風險",
-     "sample": "Associations that keep missing targets risk losing public funding altogether."
-    },
-    {
-     "en": "strike a balance between punishing failure and nurturing talent",
-     "zh": "在懲罰失敗與培育人才之間取得平衡",
-     "sample": "Officials must strike a balance between punishing failure and nurturing talent that has yet to mature."
-    },
-    {
-     "en": "fail to deliver on the international stage",
-     "zh": "未能在國際舞台上有所表現",
-     "sample": "Despite heavy investment, the team failed to deliver on the international stage once again."
-    },
-    {
-     "en": "cast doubt on a sport's long-term viability",
-     "zh": "令人質疑該項運動的長遠可行性",
-     "sample": "Three barren years have cast doubt on the sport's long-term viability in Hong Kong."
-    },
-    {
-     "en": "widen the gap with regional rivals",
-     "zh": "擴大與區內對手的差距",
-     "sample": "Without reform, the shutout could widen the gap with regional rivals even further."
-    },
-    {
-     "en": "put a programme's future in jeopardy",
-     "zh": "令項目的前途陷入危機",
-     "sample": "Repeated underperformance has put the programme's future in jeopardy."
-    },
-    {
-     "en": "settle for consistent underachievement",
-     "zh": "滿足於持續表現不佳",
-     "sample": "Critics accuse the system of letting athletes settle for consistent underachievement."
-    },
-    {
-     "en": "justify continued investment",
-     "zh": "證明持續投資的合理性",
-     "sample": "Associations must justify continued investment with tangible results on the field."
-    },
-    {
-     "en": "signal a sport in decline",
-     "zh": "顯示該項運動正在衰落",
-     "sample": "A second shutout in a row would signal a sport in serious decline."
-    },
-    {
-     "en": "demand accountability from governing bodies",
-     "zh": "要求管理機構承擔問責",
-     "sample": "Fans and lawmakers alike are demanding accountability from the sport's governing bodies."
-    }
-   ]
-  },
-  {
-   "source_name": "South China Morning Post",
-   "source_url": "https://www.scmp.com/news/hong-kong/health-environment/article/3371819/hong-kong-elderly-urged-stay-indoors-air-pollution-spikes-serious-levels",
-   "published_date": "23 October 2026",
-   "headline": "Hong Kong Elderly Urged Indoors as Ozone Pushes Pollution to 'Serious' Levels",
-   "category": "env",
-   "summary_html": "<p>Hong Kong’s government warned of a \"serious\" health risk this week as two days of severe haze <span class=\"bw\">blanketed<span class=\"tip\"><span class=\"tip-en\">covered something completely, like a thick layer</span><span class=\"tip-zh\">籠罩</span></span></span> the city, with monitoring stations in Central/Western, Southern, Tsuen Wan, Tuen Mun and Sha Tin all recording \"high\" health-risk readings by mid-afternoon. Health experts urged elderly residents and other vulnerable groups to stay indoors until after sunset, when pollutant levels were expected to ease.</p><p>Officials attributed the spike chiefly to elevated ozone, a pollutant that forms when strong sunlight and high temperatures <span class=\"bw\">trigger<span class=\"tip\"><span class=\"tip-en\">cause something to start happening</span><span class=\"tip-zh\">引發；觸發</span></span></span> photochemical reactions in the air. It was not the first such episode this month: an earlier bout of weak winds had already <span class=\"bw\">trapped<span class=\"tip\"><span class=\"tip-en\">confined something so it cannot escape or disperse</span><span class=\"tip-zh\">困住；無法擴散</span></span></span> pollutants over the Pearl River Delta, pushing several stations into the \"Serious\" category and driving up nitrogen dioxide readings alongside ozone. Scientists could not entirely rule out some <span class=\"bw\">residual<span class=\"tip\"><span class=\"tip-en\">remaining after the main part of something has ended</span><span class=\"tip-zh\">殘餘的</span></span></span> influence from the subsiding air of a weakening tropical cyclone.</p><p>The government advised that children, the elderly and people with existing heart or respiratory illness reduce outdoor activity to a minimum, or avoid it altogether, until a fresh easterly airstream could <span class=\"bw\">disperse<span class=\"tip\"><span class=\"tip-en\">spread out and scatter something widely</span><span class=\"tip-zh\">驅散；擴散</span></span></span> the haze. Campaigners say such repeated ozone spikes, now a near-monthly occurrence in autumn, show that Hong Kong’s long-term reliance on <span class=\"bw\">favourable weather<span class=\"tip\"><span class=\"tip-en\">weather conditions that happen to help a situation</span><span class=\"tip-zh\">有利天氣</span></span></span> to clear its air is no substitute for tougher, year-round emission controls.</p>",
-   "summary_zh_html": "<p>香港政府本周發出「嚴重」健康風險警示,連續兩日嚴重煙霞<span class=\"bwz\">籠罩</span>全港,中西區、南區、荃灣、屯門及沙田的監測站在下午時段均錄得「高」健康風險水平。健康專家呼籲長者及其他高危人士留在室內,直至日落後污染水平料會緩和。</p><p>官員指,這次污染高峰主要由臭氧濃度上升<span class=\"bwz\">引發</span>,臭氧是在強烈陽光及高溫下,空氣中發生光化學反應而形成的污染物。這並非本月首次出現同類情況:較早前一輪風勢微弱,已令污染物<span class=\"bwz\">困住</span>於珠江三角洲上空無法擴散,導致多個監測站錄得「嚴重」級別,二氧化氮讀數亦隨臭氧一同上升。科學家未能完全排除一股減弱中的熱帶氣旋下沉氣流帶來的<span class=\"bwz\">殘餘</span>影響。</p><p>政府建議,兒童、長者及患有心臟或呼吸系統疾病人士應盡量減少戶外活動,甚至完全避免,直至一股清新東風能將煙霞<span class=\"bwz\">驅散</span>。環保人士指,這種臭氧濃度飆升的情況在秋季幾乎每月出現,反映香港長期依賴<span class=\"bwz\">有利天氣</span>來淨化空氣,並不能取代更嚴格、全年適用的排放管制。</p>",
-   "image_scene": "A hazy Hong Kong skyline viewed from a park bench at mid-afternoon, an elderly woman with a walking stick resting in the shade near a water fountain, an empty running track with no joggers, a faint grey smog layer blurring the outlines of distant high-rise buildings across the harbour, no visible text or signage.",
-   "slides": {
-    "topic_en": "Hong Kong's Ozone Pollution Spike",
-    "background_en": "Hong Kong issued a 'serious' health warning as ozone pushed air pollution to high levels citywide.",
-    "background_zh": "香港發出「嚴重」健康警示,臭氧令全港空氣污染升至高水平。",
-    "background_hl": "ozone pushed air pollution to high levels",
-    "analysis_en": "Experts say strong sunlight, high heat and weak winds combine to trap pollutants over the region.",
-    "analysis_zh": "專家指,強烈陽光、高溫及微弱風勢共同令污染物困於區內無法擴散。",
-    "analysis_hl": "trap pollutants over the region",
-    "support_en": "Officials say the advice to stay indoors protects vulnerable groups until natural winds clear the air.",
-    "support_zh": "官員指,留在室內的建議可保護高危人士,直至自然風勢吹散污染。",
-    "support_hl": "protects vulnerable groups",
-    "oppose_en": "Campaigners argue relying on favourable weather is no substitute for stricter, year-round emission controls.",
-    "oppose_zh": "環保人士認為,依賴有利天氣絕不能取代更嚴格的全年排放管制。",
-    "oppose_hl": "no substitute for stricter, year-round emission controls",
-    "vocab5": [
-     {
-      "en": "photochemical reaction",
-      "zh": "光化學反應"
-     },
-     {
-      "en": "health risk warning",
-      "zh": "健康風險警示"
-     },
-     {
-      "en": "trap pollutants",
-      "zh": "困住污染物"
-     },
-     {
-      "en": "vulnerable group",
-      "zh": "高危人士"
-     },
-     {
-      "en": "emission control",
-      "zh": "排放管制"
-     }
-    ],
-    "question_en": "Should Hong Kong focus more on long-term emission controls instead of short-term health warnings?",
-    "question_zh": "香港應否將重心放在長遠排放管制,而非短期健康警示之上?",
-    "question_hl": "long-term emission controls"
-   },
-   "cover_text": {
-    "zh_kicker": "臭氧爆表",
-    "zh_title": [
-     "煙霞連兩日",
-     "長者宜留室內"
-    ],
-    "zh_hl": "長者",
-    "zh_sub": "健康風險達嚴重級別",
-    "en": "Hong Kong warns elderly to stay indoors as smog spikes"
-   },
-   "vocab": [
-    {
-     "phrase": "photochemical reaction",
-     "zh": "光化學反應",
-     "sample": "Ozone forms through a photochemical reaction driven by strong sunlight and heat."
-    },
-    {
-     "phrase": "health risk warning",
-     "zh": "健康風險警示",
-     "sample": "The government issued a health risk warning after readings reached the 'serious' category."
-    },
-    {
-     "phrase": "trap pollutants",
-     "zh": "困住污染物",
-     "sample": "Weak winds can trap pollutants over the Pearl River Delta for days at a time."
-    },
-    {
-     "phrase": "vulnerable group",
-     "zh": "高危人士",
-     "sample": "Children and the elderly are considered a vulnerable group during pollution spikes."
-    },
-    {
-     "phrase": "emission control",
-     "zh": "排放管制",
-     "sample": "Campaigners want stricter, year-round emission control rather than reliance on the weather."
-    },
-    {
-     "phrase": "ozone spike",
-     "zh": "臭氧飆升",
-     "sample": "An ozone spike pushed several monitoring stations into the 'serious' category this week."
-    },
-    {
-     "phrase": "heart condition",
-     "zh": "心臟疾病",
-     "sample": "People with a heart condition were told to avoid outdoor activity almost entirely."
-    },
-    {
-     "phrase": "weak wind dispersal",
-     "zh": "風勢疲弱難以擴散",
-     "sample": "Weak wind dispersal left pollutants hanging over the city for most of the week."
-    },
-    {
-     "phrase": "tropical cyclone",
-     "zh": "熱帶氣旋",
-     "sample": "Scientists said a weakening tropical cyclone may have added to the pollution."
-    },
-    {
-     "phrase": "nitrogen dioxide reading",
-     "zh": "二氧化氮讀數",
-     "sample": "The nitrogen dioxide reading climbed alongside ozone during the two-day episode."
-    },
-    {
-     "phrase": "easterly airstream",
-     "zh": "東風氣流",
-     "sample": "A fresh easterly airstream was expected to finally clear the lingering haze."
-    },
-    {
-     "phrase": "year-round regulation",
-     "zh": "全年適用的規管",
-     "sample": "Campaigners argue year-round regulation matters more than seasonal health warnings."
-    }
-   ],
-   "phrases": [
-    {
-     "en": "blanket the city in haze",
-     "zh": "令全城籠罩在煙霞之中",
-     "sample": "Two days of ozone pollution blanketed the city in haze this week."
-    },
-    {
-     "en": "push readings into the 'serious' category",
-     "zh": "令讀數升至「嚴重」級別",
-     "sample": "Weak winds pushed several readings into the 'serious' category overnight."
-    },
-    {
-     "en": "reduce outdoor activity to a minimum",
-     "zh": "將戶外活動減至最少",
-     "sample": "Officials advised vulnerable residents to reduce outdoor activity to a minimum."
-    },
-    {
-     "en": "rely on favourable weather to clear the air",
-     "zh": "依賴有利天氣淨化空氣",
-     "sample": "Campaigners say Hong Kong cannot keep relying on favourable weather to clear the air."
-    },
-    {
-     "en": "become a near-monthly occurrence",
-     "zh": "幾乎每月發生一次",
-     "sample": "Ozone spikes like this one have become a near-monthly occurrence each autumn."
-    },
-    {
-     "en": "substitute short-term warnings for long-term policy",
-     "zh": "以短期警示取代長遠政策",
-     "sample": "Critics say the city cannot substitute short-term warnings for long-term policy."
-    },
-    {
-     "en": "trap pollutants over a wider region",
-     "zh": "令污染物困於更廣泛的地區",
-     "sample": "Weak winds can trap pollutants over a wider region for several days."
-    },
-    {
-     "en": "disperse once the wind direction shifts",
-     "zh": "隨風向轉變而消散",
-     "sample": "Forecasters said the haze would disperse once the wind direction shifts easterly."
-    },
-    {
-     "en": "put vulnerable residents at greater risk",
-     "zh": "令高危居民承受更大風險",
-     "sample": "Repeated spikes put vulnerable residents at greater risk each autumn."
-    },
-    {
-     "en": "demand stricter, year-round controls",
-     "zh": "要求更嚴格的全年管制",
-     "sample": "Green groups are demanding stricter, year-round controls rather than seasonal advice."
-    },
-    {
-     "en": "fail to address the root cause of pollution",
-     "zh": "未能處理污染的根源",
-     "sample": "Short-term warnings fail to address the root cause of pollution in the region."
-    },
-    {
-     "en": "treat clean air as a matter of luck",
-     "zh": "將潔淨空氣視為僥倖所得",
-     "sample": "Relying on wind patterns means treating clean air as a matter of luck."
-    }
-   ]
-  },
-  {
-   "source_name": "The Standard",
-   "source_url": "https://www.thestandard.com.hk/news/article/347820/HKJC-champions-youth-empowerment-at-flagship-Hong-Kong-Youth-Development-Summit-2026",
-   "published_date": "7 November 2026",
-   "headline": "Jockey Club Backs Youth Summit as Hong Kong Eyes Cross-Border Exchange",
-   "category": "social",
-   "summary_html": "<p>Government officials, business leaders and youth representatives from Hong Kong, the mainland, ASEAN countries and beyond gathered at the Hong Kong Convention and Exhibition Centre for the flagship Hong Kong Youth Development Summit 2026, an event <span class=\"bw\">underwritten<span class=\"tip\"><span class=\"tip-en\">financially supported or guaranteed</span><span class=\"tip-zh\">資助；擔保</span></span></span> by the Hong Kong Jockey Club Charities Trust. Organised by the Home and Youth Affairs Bureau, the summit was pitched as a <span class=\"bw\">platform for exchange<span class=\"tip\"><span class=\"tip-en\">a forum where different groups can share ideas</span><span class=\"tip-zh\">交流平台</span></span></span> rather than a one-off ceremony, bringing young delegates into direct contact with policymakers and employers.</p><p>In a video address, Chief Executive John Lee said that under the city’s first Five-Year Plan, covering 2026 to 2030, the government would <span class=\"bw\">step up<span class=\"tip\"><span class=\"tip-en\">increase the level or intensity of an effort</span><span class=\"tip-zh\">加強；提升</span></span></span> opportunities for young people’s development, framing youth policy as part of a longer-term strategic blueprint rather than a series of <span class=\"bw\">standalone<span class=\"tip\"><span class=\"tip-en\">existing or done separately from other things</span><span class=\"tip-zh\">獨立；單一</span></span></span> initiatives. The Jockey Club Charities Trust has committed HK$10 million to this year’s related youthfest@HK programme, continuing as the festival’s <span class=\"bw\">principal funder<span class=\"tip\"><span class=\"tip-en\">the main organisation providing financial backing</span><span class=\"tip-zh\">主要資助機構</span></span></span> since 2023.</p><p>Supporters say bringing overseas and mainland youth groups into the same room as local students helps widen horizons and build the kind of regional networks that can later translate into <span class=\"bw\">career pathways<span class=\"tip\"><span class=\"tip-en\">routes or sequences of jobs leading toward a career goal</span><span class=\"tip-zh\">職業發展路徑</span></span></span>. Sceptics, however, question whether a single annual summit can meaningfully address the deeper, day-to-day pressures — from housing costs to job insecurity — that <span class=\"bw\">weigh on<span class=\"tip\"><span class=\"tip-en\">cause worry or burden to someone</span><span class=\"tip-zh\">困擾；造成壓力</span></span></span> many young Hongkongers, warning that glossy flagship events risk becoming substitutes for sustained, harder-to-measure policy follow-through.</p>",
-   "summary_zh_html": "<p>來自香港、內地、東盟國家及其他地區的政府官員、商界領袖及青年代表,齊集香港會議展覽中心,出席由香港賽馬會慈善信託基金<span class=\"bwz\">資助</span>的旗艦活動——香港青年發展峰會2026。這次由民政及青年事務局主辦的峰會,被定位為一個<span class=\"bwz\">交流平台</span>,而非一次性的慶典儀式,讓青年代表直接與政策制定者及僱主接觸。</p><p>行政長官李家超在視像致辭中表示,在涵蓋2026至2030年的香港首個五年規劃下,政府將<span class=\"bwz\">加強</span>青年發展機會,將青年政策定位為長遠策略藍圖的一部分,而非一系列<span class=\"bwz\">單一</span>的計劃。賽馬會慈善信託基金已向今年相關的「青年節@香港」計劃捐出1000萬港元,自2023年起一直擔任該活動的<span class=\"bwz\">主要資助機構</span>。</p><p>支持者認為,讓海外及內地青年團體與本地學生共處一室,有助拓闊視野,建立日後可轉化為<span class=\"bwz\">職業發展路徑</span>的地區網絡。然而,質疑者則提出,單靠一年一度的峰會,能否真正解決那些<span class=\"bwz\">困擾</span>許多香港青年的深層日常壓力——例如房屋開支及就業不穩定,並警告亮麗的旗艦活動,可能淪為難以量度卻持續不斷的政策跟進工作的替代品。</p>",
-   "image_scene": "Inside a large modern Hong Kong convention centre hall, rows of young people in smart casual clothing seated at round tables listening to a stage presentation, a panel of adults seated at a long table on a raised platform, large glass windows showing Victoria Harbour in the background, no visible banners or text.",
-   "slides": {
-    "topic_en": "Hong Kong Youth Development Summit",
-    "background_en": "Hong Kong held its flagship Youth Development Summit 2026, backed by the Jockey Club Charities Trust.",
-    "background_zh": "香港舉行旗艦活動青年發展峰會2026,由賽馬會慈善信託基金資助。",
-    "background_hl": "backed by the Jockey Club Charities Trust",
-    "analysis_en": "The summit frames youth policy as part of a longer five-year plan rather than one-off events.",
-    "analysis_zh": "峰會將青年政策定位為長遠五年規劃的一部分,而非一次性活動。",
-    "analysis_hl": "part of a longer five-year plan",
-    "support_en": "Backers argue cross-border exchange with mainland and ASEAN youth widens horizons and builds future career networks.",
-    "support_zh": "支持者認為,與內地及東盟青年跨境交流有助拓闊視野,建立未來職業網絡。",
-    "support_hl": "builds future career networks",
-    "oppose_en": "Critics doubt a single annual summit can fix daily pressures like high housing costs and job insecurity.",
-    "oppose_zh": "批評者質疑,單一年度峰會難以解決房屋開支高昂及就業不穩定等日常壓力。",
-    "oppose_hl": "daily pressures like high housing costs and job insecurity",
-    "vocab5": [
-     {
-      "en": "flagship event",
-      "zh": "旗艦活動"
-     },
-     {
-      "en": "cross-border exchange",
-      "zh": "跨境交流"
-     },
-     {
-      "en": "career pathway",
-      "zh": "職業發展路徑"
-     },
-     {
-      "en": "job insecurity",
-      "zh": "就業不穩定"
-     },
-     {
-      "en": "policy follow-through",
-      "zh": "政策跟進"
-     }
-    ],
-    "question_en": "Can flagship summits like this genuinely improve young people's lives, or do they mainly serve as publicity?",
-    "question_zh": "此類旗艦峰會能否真正改善青年生活,還是主要只作宣傳之用?",
-    "question_hl": "mainly serve as publicity"
-   },
-   "cover_text": {
-    "zh_kicker": "青年峰會",
-    "zh_title": [
-     "賽馬會撐",
-     "青年發展峰會"
-    ],
-    "zh_hl": "青年發展峰會",
-    "zh_sub": "李家超視像致辭",
-    "en": "Jockey Club backs Hong Kong's flagship youth summit"
-   },
-   "vocab": [
-    {
-     "phrase": "flagship event",
-     "zh": "旗艦活動",
-     "sample": "The summit has become the government's flagship event for engaging young people each year."
-    },
-    {
-     "phrase": "cross-border exchange",
-     "zh": "跨境交流",
-     "sample": "Cross-border exchange with mainland and ASEAN youth groups was a central feature of the summit."
-    },
-    {
-     "phrase": "career pathway",
-     "zh": "職業發展路徑",
-     "sample": "Organisers hope the networking sessions will open up new career pathways for participants."
-    },
-    {
-     "phrase": "job insecurity",
-     "zh": "就業不穩定",
-     "sample": "Many young Hongkongers say job insecurity worries them more than any single summit can address."
-    },
-    {
-     "phrase": "policy follow-through",
-     "zh": "政策跟進",
-     "sample": "Critics are watching closely for policy follow-through after the summit's speeches end."
-    },
-    {
-     "phrase": "youth empowerment",
-     "zh": "青年賦權",
-     "sample": "The Jockey Club described its funding as part of a broader push for youth empowerment."
-    },
-    {
-     "phrase": "strategic blueprint",
-     "zh": "策略藍圖",
-     "sample": "The Chief Executive framed youth policy as part of a longer strategic blueprint."
-    },
-    {
-     "phrase": "principal funder",
-     "zh": "主要資助機構",
-     "sample": "The Jockey Club Charities Trust has been the festival's principal funder since 2023."
-    },
-    {
-     "phrase": "widen one's horizons",
-     "zh": "拓闊視野",
-     "sample": "Meeting delegates from across Asia can genuinely widen one's horizons."
-    },
-    {
-     "phrase": "day-to-day pressures",
-     "zh": "日常壓力",
-     "sample": "Housing costs remain one of the sharpest day-to-day pressures facing young people."
-    },
-    {
-     "phrase": "publicity stunt",
-     "zh": "宣傳噱頭",
-     "sample": "Sceptics worry the summit could become little more than a publicity stunt."
-    },
-    {
-     "phrase": "sustained follow-through",
-     "zh": "持續跟進",
-     "sample": "Lasting change requires sustained follow-through long after the cameras leave."
-    }
-   ],
-   "phrases": [
-    {
-     "en": "serve as a platform for exchange",
-     "zh": "充當交流平台",
-     "sample": "The summit was designed to serve as a platform for exchange rather than a ceremony."
-    },
-    {
-     "en": "frame policy as part of a longer blueprint",
-     "zh": "將政策定位為長遠藍圖的一部分",
-     "sample": "Officials framed youth policy as part of a longer blueprint running to 2030."
-    },
-    {
-     "en": "build cross-border professional networks",
-     "zh": "建立跨境專業網絡",
-     "sample": "Delegates hoped the summit would help them build cross-border professional networks."
-    },
-    {
-     "en": "widen young people's horizons",
-     "zh": "拓闊年輕人的視野",
-     "sample": "Supporters say such exchanges genuinely widen young people's horizons."
-    },
-    {
-     "en": "address day-to-day financial pressures",
-     "zh": "緩解日常的經濟壓力",
-     "sample": "Critics doubt a single summit can address day-to-day financial pressures like rent."
-    },
-    {
-     "en": "translate exchange into concrete career pathways",
-     "zh": "將交流轉化為具體的職業發展路徑",
-     "sample": "Organisers hope to translate exchange into concrete career pathways for participants."
-    },
-    {
-     "en": "risk becoming a substitute for real follow-through",
-     "zh": "可能淪為真正跟進工作的替代品",
-     "sample": "A glossy summit risks becoming a substitute for real policy follow-through."
-    },
-    {
-     "en": "commit substantial funding to a flagship cause",
-     "zh": "向旗艦項目投入大量資金",
-     "sample": "The Jockey Club has committed substantial funding to this flagship cause since 2023."
-    },
-    {
-     "en": "bring policymakers face to face with young people",
-     "zh": "讓政策制定者與青年面對面交流",
-     "sample": "The summit aims to bring policymakers face to face with young people directly."
-    },
-    {
-     "en": "struggle with job insecurity",
-     "zh": "受就業不穩定困擾",
-     "sample": "Many graduates still struggle with job insecurity despite the city's recovering economy."
-    },
-    {
-     "en": "measure success beyond a single annual event",
-     "zh": "以超越單一年度活動的方式衡量成效",
-     "sample": "Officials should measure success beyond a single annual event like this summit."
-    },
-    {
-     "en": "bridge the gap between policy and daily life",
-     "zh": "彌合政策與日常生活之間的差距",
-     "sample": "Real reform must bridge the gap between policy and daily life for young people."
-    }
-   ]
-  }
- ],
- "trends": [
-  {
-   "platforms": [
-    "ig",
-    "fb"
-   ],
-   "headline": "🪞 MIRROR's Nostalgic MV Has Hongkongers Reliving Classic Ads",
-   "summary_html": "<p>Local boy band MIRROR marked their seventh anniversary with a new music video, \"DNA is U,\" in which all twelve members take turns <span class=\"bw\">re-enacting<span class=\"tip\"><span class=\"tip-en\">performing again, acting out something that happened before</span><span class=\"tip-zh\">重演</span></span></span> a string of beloved Hong Kong television commercials from decades past. Within days the clip had drawn more than 230,000 YouTube views and 16,000 likes, while media-monitoring firm CARMA counted over 410 online mentions as fans <span class=\"bw\">dissected<span class=\"tip\"><span class=\"tip-en\">examined something in careful detail</span><span class=\"tip-zh\">仔細分析</span></span></span> each reference.</p><p>Marketing commentators say the video’s <span class=\"bw\">nostalgic appeal<span class=\"tip\"><span class=\"tip-en\">the emotional pull of fondly recalling the past</span><span class=\"tip-zh\">懷舊吸引力</span></span></span> taps into shared memories across generations of Hongkongers who grew up watching the original adverts on television, deepening fan loyalty in ways a conventional single rarely achieves. Not every reaction has been <span class=\"bw\">glowing<span class=\"tip\"><span class=\"tip-en\">extremely positive or favourable</span><span class=\"tip-zh\">極為正面；讚賞</span></span></span>, though: one commentator felt the rapid-fire tribute scenes play more like a disconnected <span class=\"bw\">collage<span class=\"tip\"><span class=\"tip-en\">a composition made of many different pieces combined together</span><span class=\"tip-zh\">拼貼</span></span></span> than a coherent story, leaving some younger viewers unfamiliar with the original ads to enjoy only the surface spectacle.</p>",
-   "summary_zh_html": "<p>本地男團MIRROR為慶祝出道七周年推出全新音樂錄像《DNA is U》,十二位成員輪流<span class=\"bwz\">重演</span>多個香港經典電視廣告場景。短短數日內,片段已錄得超過23萬次YouTube觀看及1.6萬個讚好,媒體監察公司CARMA統計網上提及次數逾410次,粉絲紛紛逐一<span class=\"bwz\">仔細分析</span>每個廣告彩蛋。</p><p>市場推廣評論員指出,這段影片的<span class=\"bwz\">懷舊吸引力</span>觸動了跨代香港人共同成長時收看這些廣告的記憶,其鞏固粉絲忠誠度的效果,遠超一般單曲所能達到的層次。不過,並非所有反應都十分<span class=\"bwz\">讚賞</span>:有評論認為,這些快速剪接的致敬片段更像一幅缺乏連貫故事的<span class=\"bwz\">拼貼</span>,令部分不熟悉原版廣告的年輕觀眾,只能停留在表面的視覺奇觀。</p>",
-   "causes": [
-    {
-     "label": "Reclaiming Local Memory Amid Global Pop Culture",
-     "label_zh": "在全球流行文化中重拾本地記憶",
-     "text": "By resurrecting homegrown adverts rather than chasing globally fashionable aesthetics, MIRROR reasserts a distinctly Hong Kong visual heritage at a time when K-pop and Mandopop dominate young people's feeds, inviting students to weigh whether local nostalgia can hold its own against global trends.",
-     "text_zh": "MIRROR選擇重現本土舊廣告,而非追逐全球潮流美學,在韓流及國語流行曲主導年輕人資訊feed的年代,重新肯定香港獨特的視覺傳承,促使學生思考本地懷舊文化能否在全球潮流夾擊下站穩陣腳。"
-    },
-    {
-     "label": "Packaging Collective Memory for Profit",
-     "label_zh": "將集體回憶包裝成商業產品",
-     "text": "An anniversary tribute built from genuinely shared childhood memories doubles as a commercial vehicle for the group's agency, prompting debate over whether packaging collective nostalgia for streaming numbers and merchandise sales cheapens the very memories it claims to honour.",
-     "text_zh": "一場建基於真切童年記憶的周年致敬,同時也是經紀公司的商業載體,引發爭議:將集體懷舊包裝成串流數字及周邊商品銷售,是否反而貶低了它本應紀念的那份記憶。"
-    },
-    {
-     "label": "A Collage Without a Story: the Limits of Nostalgia Bait",
-     "label_zh": "缺乏故事的拼貼：懷舊噱頭的局限",
-     "text": "Critics note the video strings together references with little narrative glue, meaning viewers too young to recognise the original advertisements may absorb only fast-moving spectacle, raising doubts about whether nostalgia-driven content actually deepens cultural understanding or simply performs well with short-attention algorithms.",
-     "text_zh": "批評者指出,影片將多個片段串連,卻缺乏敘事脈絡,意味著太年輕、未能認出原版廣告的觀眾,或只能吸收表面上快速閃現的奇觀,令人質疑懷舊內容究竟是深化文化理解,還是純粹迎合短注意力的演算法。"
-    },
-    {
-     "label": "Belonging Through Shared Screens",
-     "label_zh": "透過共同畫面建立歸屬感",
-     "text": "For Hongkongers who have emigrated or feel disconnected from a fast-changing city, watching twelve idols replay adverts everyone once gathered round the television to see offers a rare, unifying sense of belonging, suggesting popular culture can still stitch together a fragmented sense of local identity.",
-     "text_zh": "對於已移居海外或在急速變遷的城市中感到疏離的香港人而言,看著十二位偶像重演大家曾齊集電視機前觀看的廣告,帶來一種難得而團結的歸屬感,顯示流行文化仍能縫合日漸碎片化的本土身分認同。"
-    }
-   ],
-   "vocab": [
-    {
-     "phrase": "throwback moment",
-     "zh": "復古時刻",
-     "sample": "The music video's throwback moment drew in fans who grew up watching the original ads."
-    },
-    {
-     "phrase": "re-enact a scene",
-     "zh": "重演場景",
-     "sample": "Each member took turns to re-enact a scene from a different decade of local advertising."
-    },
-    {
-     "phrase": "take the internet by storm",
-     "zh": "席捲網絡",
-     "sample": "The tribute video took the internet by storm within days of its release."
-    },
-    {
-     "phrase": "fan loyalty",
-     "zh": "粉絲忠誠度",
-     "sample": "Nostalgic content like this tends to deepen fan loyalty more than an ordinary single."
-    },
-    {
-     "phrase": "media-monitoring firm",
-     "zh": "媒體監察公司",
-     "sample": "A media-monitoring firm tracked hundreds of online mentions within the first week."
-    },
-    {
-     "phrase": "tribute video",
-     "zh": "致敬影片",
-     "sample": "The tribute video pays homage to adverts most viewers have not seen in decades."
-    },
-    {
-     "phrase": "surface spectacle",
-     "zh": "表面奇觀",
-     "sample": "Without context, younger viewers may only enjoy the surface spectacle of the references."
-    },
-    {
-     "phrase": "disconnected collage",
-     "zh": "缺乏連貫的拼貼",
-     "sample": "One critic dismissed the video as a disconnected collage rather than a coherent story."
-    },
-    {
-     "phrase": "cross-generational memory",
-     "zh": "跨代記憶",
-     "sample": "The video relies on cross-generational memory to connect with older and younger fans alike."
-    },
-    {
-     "phrase": "online mention",
-     "zh": "網上提及",
-     "sample": "Every online mention added to the sense that the video had become a cultural moment."
-    }
-   ],
-   "phrases": [
-    {
-     "en": "tap into shared generational memories",
-     "zh": "觸動跨代共同記憶",
-     "sample": "The video taps into shared generational memories of watching television together as a family."
-    },
-    {
-     "en": "deepen fan loyalty",
-     "zh": "鞏固粉絲忠誠度",
-     "sample": "Nostalgic tributes like this one tend to deepen fan loyalty more than a typical release."
-    },
-    {
-     "en": "spark a wave of online nostalgia",
-     "zh": "引發一陣網上懷舊潮",
-     "sample": "The anniversary video sparked a wave of online nostalgia almost overnight."
-    },
-    {
-     "en": "divide opinion among viewers",
-     "zh": "令觀眾意見分歧",
-     "sample": "The rapid-fire editing style divided opinion among viewers online."
-    },
-    {
-     "en": "trade coherence for rapid-fire spectacle",
-     "zh": "以連貫性換取快速閃現的視覺奇觀",
-     "sample": "Some felt the video traded coherence for rapid-fire spectacle."
-    },
-    {
-     "en": "leave younger viewers out of the joke",
-     "zh": "令年輕觀眾無法理解其中趣味",
-     "sample": "References to decades-old adverts risk leaving younger viewers out of the joke."
-    },
-    {
-     "en": "turn an anniversary into a cultural moment",
-     "zh": "將周年紀念變成文化盛事",
-     "sample": "The group managed to turn a simple anniversary into a genuine cultural moment."
-    },
-    {
-     "en": "reward devoted fans with inside references",
-     "zh": "以內行彩蛋回饋忠實粉絲",
-     "sample": "The video rewards devoted fans with inside references few casual viewers would catch."
-    },
-    {
-     "en": "prioritise style over substance",
-     "zh": "重視形式多於內容",
-     "sample": "Detractors accuse the video of prioritising style over substance."
-    },
-    {
-     "en": "rekindle affection for a bygone era",
-     "zh": "重新燃起對昔日時代的情懷",
-     "sample": "The clip rekindled affection for a bygone era of Hong Kong television."
-    }
-   ]
-  }
- ]
+  ]
 }

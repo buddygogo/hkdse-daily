@@ -44682,6 +44682,775 @@
    ],
    "date": "2026-12-09",
    "id": "a514e835e"
+  },
+  {
+   "source_name": "SCMP",
+   "source_url": "https://www.scmp.com/news/hong-kong/politics/article/3377162/hong-kong-luxembourg-eye-closer-ties-wealth-management-green-finance",
+   "published_date": "7 December 2026",
+   "headline": "Hong Kong and Luxembourg Agree to Deepen Financial Ties",
+   "category": "global",
+   "summary_html": "<p>Hong Kong's Chief Executive John Lee Ka-chiu met Luxembourg's Deputy Prime Minister Xavier Bettel in Hong Kong on Monday, with both sides agreeing to <span class=\"bw\">forge closer cooperation<span class=\"tip\"><span class=\"tip-en\">build a stronger working relationship</span><span class=\"tip-zh\">建立更緊密的合作關係</span></span></span> in finance, as part of a wider five-day tour by Mr Bettel across mainland China. Mr Lee told reporters that Hong Kong, already recognised this year as the world's largest <span class=\"bw\">cross-boundary wealth management hub<span class=\"tip\"><span class=\"tip-en\">the leading centre for managing private wealth across different countries and regions</span><span class=\"tip-zh\">全球最大的跨境財富管理中心</span></span></span>, was keen to work more closely with Luxembourg, long regarded as one of Europe's leading centres for investment funds.</p><p>The two leaders singled out <span class=\"bw\">green finance<span class=\"tip\"><span class=\"tip-en\">financial activity that supports environmentally sustainable projects</span><span class=\"tip-zh\">支持環保可持續發展項目的金融活動</span></span></span> and <span class=\"bw\">digital finance<span class=\"tip\"><span class=\"tip-en\">the use of digital technology to issue, trade and manage financial assets</span><span class=\"tip-zh\">利用數碼科技發行、交易及管理金融資產</span></span></span> as priority areas for future collaboration. Mr Lee said he hoped more Luxembourg-based <span class=\"bw\">family offices<span class=\"tip\"><span class=\"tip-en\">private firms set up to manage the wealth of a single rich family</span><span class=\"tip-zh\">為單一富裕家族管理財富而設立的機構</span></span></span> and asset managers would consider setting up a presence in Hong Kong, citing recent tax incentives aimed at such firms.</p><p>Observers say the overture reflects Hong Kong's broader drive to <span class=\"bw\">diversify its economic partnerships<span class=\"tip\"><span class=\"tip-en\">build ties with a wider range of economies instead of depending on just one or two</span><span class=\"tip-zh\">拓展多元化的經濟夥伴關係</span></span></span> beyond its traditional reliance on mainland China and the United States, at a time when geopolitical tensions have made some Western investors more cautious. Strengthening links with a small but influential centre such as Luxembourg, analysts argue, could reinforce Hong Kong's standing as an <span class=\"bw\">international financial centre<span class=\"tip\"><span class=\"tip-en\">a city whose markets and institutions serve investors and businesses from around the world</span><span class=\"tip-zh\">國際金融中心</span></span></span> connecting Asian and European capital, even as rivals such as Singapore compete for the same funds.</p>",
+   "summary_zh_html": "<p>香港行政長官李家超星期一在香港會見盧森堡副總理貝特爾（Xavier Bettel），雙方同意在金融領域<span class=\"bwz\">加強合作</span>。貝特爾此行是其中國內地五日行程的一部分，先後到訪北京及鄭州，然後率代表團抵達香港。李家超向傳媒表示，香港今年已獲確認為全球最大的跨境<span class=\"bwz\">財富管理中心</span>，希望能與長期被視為歐洲首要基金中心之一的盧森堡加強合作。</p><p>兩位領導人特別提到<span class=\"bwz\">綠色金融</span>及<span class=\"bwz\">數字金融</span>為未來合作的重點領域，反映雙方都希望引導全球資金投向環保可持續發展項目，並推動金融資產發行及交易方式的現代化。李家超表示，希望更多盧森堡的<span class=\"bwz\">家族辦公室</span>及資產管理公司考慮在香港設點，並指出香港近期推出稅務優惠措施，以吸引此類機構落戶。</p><p>觀察人士指出，這次互訪反映香港正致力<span class=\"bwz\">拓展其經濟夥伴關係</span>，減少過度依賴中國內地及美國市場，尤其是在地緣政治緊張局勢令部分西方投資者趨向審慎之際。市場人士並補充，與盧森堡這個規模雖小但具高度影響力的歐洲金融中心加強聯繫，有助鞏固香港作為<span class=\"bwz\">國際金融中心</span>的地位，使其能連繫亞洲及歐洲資金，即使新加坡等對手同樣爭奪同一批全球資金。</p>",
+   "image_scene": "Two anonymous business delegations in formal suits shaking hands around a long polished table in a modern Hong Kong government reception hall, floor-to-ceiling windows behind them showing Victoria Harbour and the skyline, neat stacks of documents and pens arranged on the table, soft overhead lighting.",
+   "slides": {
+    "topic_en": "Hong Kong-Luxembourg Financial Ties",
+    "background_en": "Hong Kong's leader met Luxembourg's deputy prime minister to deepen cooperation in wealth management and green finance.",
+    "background_zh": "香港特首會見盧森堡副總理，同意加強財富管理及綠色金融合作。",
+    "background_hl": "deepen cooperation",
+    "analysis_en": "The visit reflects Hong Kong's effort to diversify its financial partnerships beyond its traditional reliance on China and the US.",
+    "analysis_zh": "此次訪問反映香港欲在過度依賴中美市場以外，拓展財經夥伴關係。",
+    "analysis_hl": "diversify its financial partnerships",
+    "support_en": "Deeper ties with Luxembourg could attract more European capital and strengthen Hong Kong's role as a global financial bridge.",
+    "support_zh": "加強與盧森堡的聯繫，有助吸引更多歐洲資金，鞏固香港作為全球金融橋樑的角色。",
+    "support_hl": "global financial bridge",
+    "oppose_en": "Some analysts argue such symbolic visits bring few concrete benefits unless they lead to real investment and binding agreements.",
+    "oppose_zh": "有分析認為，若未能轉化為實質投資及具約束力的協議，象徵性訪問帶來的實際效益有限。",
+    "oppose_hl": "real investment and binding agreements",
+    "vocab5": [
+     {
+      "en": "cross-boundary wealth management",
+      "zh": "跨境財富管理"
+     },
+     {
+      "en": "green finance",
+      "zh": "綠色金融"
+     },
+     {
+      "en": "digital finance",
+      "zh": "數字金融"
+     },
+     {
+      "en": "family office",
+      "zh": "家族辦公室"
+     },
+     {
+      "en": "diversify partnerships",
+      "zh": "拓展夥伴關係"
+     }
+    ],
+    "question_en": "Should Hong Kong focus more on building ties with smaller, highly specialised financial centres like Luxembourg, or prioritise its ties with bigger economies?",
+    "question_zh": "香港應否更著重與盧森堡等規模較小但高度專業化的金融中心建立聯繫，還是應優先發展與大型經濟體的關係？",
+    "question_hl": "smaller, highly specialised financial centres"
+   },
+   "cover_text": {
+    "zh_kicker": "金融外交",
+    "zh_title": [
+     "港盧深化",
+     "財金合作"
+    ],
+    "zh_hl": "合作",
+    "zh_sub": "力推綠色及數字金融",
+    "en": "Hong Kong and Luxembourg to deepen financial cooperation"
+   },
+   "vocab": [
+    {
+     "phrase": "cross-boundary wealth management",
+     "zh": "跨境財富管理",
+     "sample": "Hong Kong has become the world's leading centre for cross-boundary wealth management, attracting capital from across Asia and beyond."
+    },
+    {
+     "phrase": "digital finance",
+     "zh": "數字金融",
+     "sample": "Digital finance is reshaping how assets are issued, traded and settled across global markets."
+    },
+    {
+     "phrase": "family office",
+     "zh": "家族辦公室",
+     "sample": "A growing number of family offices have chosen Hong Kong as their base for managing private wealth."
+    },
+    {
+     "phrase": "bilateral cooperation",
+     "zh": "雙邊合作",
+     "sample": "The two governments agreed to strengthen bilateral cooperation in finance and trade."
+    },
+    {
+     "phrase": "fund domicile",
+     "zh": "基金註冊地",
+     "sample": "Luxembourg remains one of the world's most popular fund domiciles for international investors."
+    },
+    {
+     "phrase": "asset manager",
+     "zh": "資產管理公司",
+     "sample": "Several European asset managers are exploring whether to expand their operations into Hong Kong."
+    },
+    {
+     "phrase": "diplomatic visit",
+     "zh": "外交訪問",
+     "sample": "The diplomatic visit was seen as a signal of closer ties between the two financial centres."
+    },
+    {
+     "phrase": "tax incentive",
+     "zh": "稅務優惠",
+     "sample": "New tax incentives are designed to encourage overseas fund managers to relocate to the city."
+    },
+    {
+     "phrase": "sustainable investment",
+     "zh": "可持續投資",
+     "sample": "Sustainable investment has grown rapidly as more fund managers consider environmental impact."
+    },
+    {
+     "phrase": "wealth management institution",
+     "zh": "財富管理機構",
+     "sample": "Several wealth management institutions are weighing whether to expand their Hong Kong presence."
+    },
+    {
+     "phrase": "cross-border capital",
+     "zh": "跨境資金",
+     "sample": "Cross-border capital continues to flow steadily between Asia and Europe."
+    },
+    {
+     "phrase": "economic diplomacy",
+     "zh": "經濟外交",
+     "sample": "Economic diplomacy has become a key tool for small, open economies seeking new partners."
+    }
+   ],
+   "phrases": [
+    {
+     "en": "strengthen economic ties with",
+     "zh": "加強與...的經濟聯繫",
+     "sample": "Hong Kong is working hard to strengthen economic ties with smaller but influential financial centres."
+    },
+    {
+     "en": "position itself as a bridge between",
+     "zh": "將自己定位為...之間的橋樑",
+     "sample": "The city hopes to position itself as a bridge between Asian and European capital markets."
+    },
+    {
+     "en": "attract overseas investment",
+     "zh": "吸引海外投資",
+     "sample": "Tax incentives alone may not be enough to attract overseas investment on a large scale."
+    },
+    {
+     "en": "broaden its network of partners",
+     "zh": "擴闊夥伴網絡",
+     "sample": "Diversifying trade routes allows an economy to broaden its network of partners."
+    },
+    {
+     "en": "reduce overreliance on",
+     "zh": "減少對...的過度依賴",
+     "sample": "Officials hope the deal will reduce overreliance on any single market."
+    },
+    {
+     "en": "a mutually beneficial partnership",
+     "zh": "互惠互利的夥伴關係",
+     "sample": "Both sides described the agreement as a mutually beneficial partnership."
+    },
+    {
+     "en": "consolidate its status as",
+     "zh": "鞏固其...地位",
+     "sample": "The visit helps consolidate Hong Kong's status as an international financial hub."
+    },
+    {
+     "en": "compete for global capital",
+     "zh": "爭奪全球資金",
+     "sample": "Financial centres around the world compete for global capital more fiercely than ever."
+    },
+    {
+     "en": "translate goodwill into concrete deals",
+     "zh": "將善意轉化為具體協議",
+     "sample": "Some wonder whether such visits can translate goodwill into concrete deals."
+    },
+    {
+     "en": "navigate an uncertain global landscape",
+     "zh": "在不確定的全球局勢中應對",
+     "sample": "Smaller economies must learn to navigate an uncertain global landscape."
+    },
+    {
+     "en": "a symbolic show of friendship",
+     "zh": "象徵性的友好表態",
+     "sample": "Some dismissed the meeting as merely a symbolic show of friendship."
+    },
+    {
+     "en": "deepen financial cooperation",
+     "zh": "深化金融合作",
+     "sample": "Both governments pledged to deepen financial cooperation in the coming years."
+    },
+    {
+     "en": "open its doors to foreign firms",
+     "zh": "向外資企業開放",
+     "sample": "Hong Kong continues to open its doors to foreign firms seeking a regional base."
+    },
+    {
+     "en": "safeguard long-term competitiveness",
+     "zh": "維護長遠競爭力",
+     "sample": "Policymakers say the move is necessary to safeguard long-term competitiveness."
+    }
+   ],
+   "date": "2026-12-10",
+   "id": "a37715557"
+  },
+  {
+   "source_name": "SCMP",
+   "source_url": "https://www.scmp.com/business/markets/article/3377174/hong-kong-suspends-trading-contiocean-ipo-manipulation-crackdown-widens",
+   "published_date": "7 December 2026",
+   "headline": "Hong Kong Suspends ContiOcean Trading Over Suspected IPO Rigging",
+   "category": "econ",
+   "summary_html": "<p>Hong Kong's Securities and Futures Commission ordered a <span class=\"bw\">trading suspension<span class=\"tip\"><span class=\"tip-en\">an order stopping a stock from being bought or sold</span><span class=\"tip-zh\">勒令停牌</span></span></span> in ContiOcean Environment Tech, a green-shipping firm on the Main Board, from 9am Monday. The regulator said it had serious concerns the firm's <span class=\"bw\">initial public offering<span class=\"tip\"><span class=\"tip-en\">the first sale of a company's shares to the public</span><span class=\"tip-zh\">首次公開招股</span></span></span>, completed in January last year, may have been engineered to create an <span class=\"bw\">artificial impression of demand<span class=\"tip\"><span class=\"tip-en\">a false sense that many people wanted to buy the shares</span><span class=\"tip-zh\">虛假的需求印象</span></span></span> for its shares.</p><p>According to the watchdog, funds raised from some investors in the listing appear to have been <span class=\"bw\">channelled back to major investors<span class=\"tip\"><span class=\"tip-en\">sent back to large shareholders to help pay for their own share purchases</span><span class=\"tip-zh\">回流至主要投資者</span></span></span> to help finance their own share subscriptions, a pattern regulators say inflates apparent demand while leaving genuine shareholders exposed once trading resumes. ContiOcean is the fourth Hong Kong-listed company suspended in just three months over suspected <span class=\"bw\">market manipulation<span class=\"tip\"><span class=\"tip-en\">illegally interfering with normal trading to affect a share's price or demand</span><span class=\"tip-zh\">市場操縱</span></span></span>, following the biotechnology firm Cloudbreak in September and Silver Grant International Holdings Group later the same month.</p><p>The repeated suspensions form part of a widening <span class=\"bw\">regulatory crackdown<span class=\"tip\"><span class=\"tip-en\">a stepped-up campaign by officials to enforce rules more strictly</span><span class=\"tip-zh\">監管打擊行動</span></span></span> on what officials describe as coordinated schemes to rig newly listed stocks, and analysts say the pattern risks denting <span class=\"bw\">investor confidence<span class=\"tip\"><span class=\"tip-en\">investors' trust that a market is fair and well run</span><span class=\"tip-zh\">投資者信心</span></span></span> in Hong Kong's IPO market at a time when the exchange is competing hard with rivals such as Singapore and New York to attract new listings. The SFC has not said when trading in ContiOcean shares might resume, and the company has yet to issue a detailed public response to the allegations.</p>",
+   "summary_zh_html": "<p>香港證券及期貨監察委員會（證監會）下令對從事綠色航運業務、於主板上市的中網環保科技集團（ContiOcean Environment Tech Group）實施<span class=\"bwz\">停牌</span>，由星期一上午九時起生效。監管機構表示，該公司於去年一月完成的<span class=\"bwz\">首次公開招股</span>，可能經過精心安排，以<span class=\"bwz\">製造虛假需求印象</span>。</p><p>據監管機構指，部分投資者在上市時所認購股份的資金，似乎被<span class=\"bwz\">回流至主要投資者</span>，以協助其繳付本身的認股款項，監管機構指此模式會令表面需求被誇大，同時令真正股東在復牌後承受風險。中網環保科技是三個月內第四間因懷疑<span class=\"bwz\">市場操縱</span>而遭停牌的香港上市公司，之前包括九月停牌的生物科技公司Cloudbreak，以及同月稍後停牌的銀建國際集團。</p><p>連續多宗停牌事件，反映當局正擴大<span class=\"bwz\">監管打擊行動</span>，打擊被指協調操控新上市股份的集團，分析人士指，此現象可能削弱<span class=\"bwz\">投資者信心</span>，影響香港首次公開招股市場，尤其是在交易所正積極與新加坡及紐約等對手競逐新上市公司之際。證監會尚未公布中網環保科技股份何時復牌，該公司亦未就有關指控作出詳細公開回應。</p>",
+   "image_scene": "A view across Hong Kong's Central financial district at dusk, an anonymous trader in a suit sitting alone at a desk in a glass-walled office, several screens of red and green stock-price charts glowing in front of him, Victoria Harbour and the illuminated skyline visible through the window behind.",
+   "slides": {
+    "topic_en": "Hong Kong's IPO Manipulation Crackdown",
+    "background_en": "Hong Kong's securities regulator suspended trading in ContiOcean over suspected rigging of its initial public offering.",
+    "background_zh": "香港證監會懷疑中網環保科技首次公開招股涉及造假，故勒令其股份停牌。",
+    "background_hl": "suspected rigging",
+    "analysis_en": "It is the fourth Hong Kong listing suspended for suspected manipulation in just three months, raising concerns about IPO quality control.",
+    "analysis_zh": "這是三個月內第四間因懷疑造假而遭停牌的香港上市公司，令人關注首次公開招股的質量監管問題。",
+    "analysis_hl": "fourth Hong Kong listing suspended",
+    "support_en": "Strict, repeated enforcement shows regulators are serious about protecting ordinary investors from rigged listings.",
+    "support_zh": "監管機構嚴格並持續執法，顯示當局認真保障普通投資者，免受造假上市損害。",
+    "support_hl": "protecting ordinary investors",
+    "oppose_en": "Frequent suspensions risk scaring away legitimate companies and investors just as Hong Kong competes for new listings.",
+    "oppose_zh": "頻繁停牌可能嚇怕合法企業及投資者，正值香港積極爭取新上市公司之際。",
+    "oppose_hl": "scaring away legitimate companies",
+    "vocab5": [
+     {
+      "en": "IPO manipulation",
+      "zh": "新股造假"
+     },
+     {
+      "en": "trading suspension",
+      "zh": "股份停牌"
+     },
+     {
+      "en": "regulatory crackdown",
+      "zh": "監管打擊"
+     },
+     {
+      "en": "artificial demand",
+      "zh": "虛假需求"
+     },
+     {
+      "en": "investor protection",
+      "zh": "投資者保障"
+     }
+    ],
+    "question_en": "Should regulators suspend trading immediately on mere suspicion of manipulation, or wait until wrongdoing is proven?",
+    "question_zh": "監管機構應否在僅有懷疑時立即勒令停牌，還是應等待違規行為被證實後才採取行動？",
+    "question_hl": "mere suspicion of manipulation"
+   },
+   "cover_text": {
+    "zh_kicker": "新股造假",
+    "zh_title": [
+     "中網環保",
+     "遭勒令停牌"
+    ],
+    "zh_hl": "停牌",
+    "zh_sub": "證監會：懷疑新股被操控",
+    "en": "Hong Kong suspends ContiOcean trading over suspected IPO manipulation"
+   },
+   "vocab": [
+    {
+     "phrase": "IPO manipulation",
+     "zh": "新股造假",
+     "sample": "The regulator is investigating several suspected cases of IPO manipulation this year."
+    },
+    {
+     "phrase": "trading suspension",
+     "zh": "股份停牌",
+     "sample": "The trading suspension took effect immediately after the announcement."
+    },
+    {
+     "phrase": "market integrity",
+     "zh": "市場誠信",
+     "sample": "Regulators say strict enforcement protects market integrity."
+    },
+    {
+     "phrase": "artificial demand",
+     "zh": "虛假需求",
+     "sample": "Investigators believe the scheme created artificial demand for the newly listed shares."
+    },
+    {
+     "phrase": "share subscription",
+     "zh": "股份認購",
+     "sample": "Retail investors rushed to submit their share subscription applications."
+    },
+    {
+     "phrase": "minority shareholder",
+     "zh": "小股東",
+     "sample": "Minority shareholders often bear the greatest losses when a listing turns out to be rigged."
+    },
+    {
+     "phrase": "listing sponsor",
+     "zh": "上市保薦人",
+     "sample": "The listing sponsor is responsible for vetting a company before it goes public."
+    },
+    {
+     "phrase": "public float",
+     "zh": "公眾持股量",
+     "sample": "A low public float can make a stock easier to manipulate."
+    },
+    {
+     "phrase": "reputational risk",
+     "zh": "聲譽風險",
+     "sample": "Repeated scandals pose a serious reputational risk to Hong Kong's listing market."
+    },
+    {
+     "phrase": "suspected rigging",
+     "zh": "懷疑操控",
+     "sample": "The exchange is reviewing several listings over suspected rigging of early trading."
+    },
+    {
+     "phrase": "green-shipping company",
+     "zh": "綠色航運公司",
+     "sample": "The green-shipping company had attracted strong early interest from retail investors."
+    },
+    {
+     "phrase": "joint sponsor",
+     "zh": "聯席保薦人",
+     "sample": "A joint sponsor shares responsibility for checking a company's listing documents."
+    }
+   ],
+   "phrases": [
+    {
+     "en": "rig an initial public offering",
+     "zh": "操縱首次公開招股",
+     "sample": "Prosecutors allege the group conspired to rig an initial public offering."
+    },
+    {
+     "en": "erode investor confidence",
+     "zh": "削弱投資者信心",
+     "sample": "Repeated scandals can erode investor confidence in the exchange."
+    },
+    {
+     "en": "expose ordinary shareholders to risk",
+     "zh": "令普通股東承受風險",
+     "sample": "Such schemes expose ordinary shareholders to risk they never agreed to take."
+    },
+    {
+     "en": "widen a crackdown on",
+     "zh": "擴大對...的打擊行動",
+     "sample": "The commission plans to widen a crackdown on suspected market abuse."
+    },
+    {
+     "en": "cast doubt on a listing's credibility",
+     "zh": "令上市公司的可信度受質疑",
+     "sample": "The allegations cast doubt on a listing's credibility."
+    },
+    {
+     "en": "inflate apparent demand",
+     "zh": "誇大表面需求",
+     "sample": "The scheme appears designed to inflate apparent demand for the shares."
+    },
+    {
+     "en": "safeguard the integrity of the market",
+     "zh": "維護市場的誠信",
+     "sample": "Strict penalties are meant to safeguard the integrity of the market."
+    },
+    {
+     "en": "deter future wrongdoing",
+     "zh": "阻嚇日後的違規行為",
+     "sample": "Harsher penalties are intended to deter future wrongdoing."
+    },
+    {
+     "en": "undermine Hong Kong's standing as a listing venue",
+     "zh": "損害香港作為上市地的地位",
+     "sample": "Scandals like this undermine Hong Kong's standing as a listing venue."
+    },
+    {
+     "en": "restore public trust",
+     "zh": "重建公眾信任",
+     "sample": "Regulators face a long road to restore public trust after the scandal."
+    },
+    {
+     "en": "channel funds improperly",
+     "zh": "不當轉移資金",
+     "sample": "Investigators believe the company channelled funds improperly to insiders."
+    },
+    {
+     "en": "flag irregular trading patterns",
+     "zh": "識別異常交易模式",
+     "sample": "Automated systems can help flag irregular trading patterns early."
+    },
+    {
+     "en": "weigh the cost of strict enforcement",
+     "zh": "權衡嚴格執法的代價",
+     "sample": "Officials must weigh the cost of strict enforcement against market confidence."
+    }
+   ],
+   "date": "2026-12-10",
+   "id": "afd101725"
+  },
+  {
+   "source_name": "SCMP",
+   "source_url": "https://www.scmp.com/business/banking-finance/article/3377456/hong-kong-passes-bill-give-fund-managers-tax-breaks-carried-interest",
+   "published_date": "9 December 2026",
+   "headline": "Hong Kong Lawmakers Pass Bill to Widen Tax Breaks for Fund Managers",
+   "category": "law",
+   "summary_html": "<p>Hong Kong's Legislative Council passed a bill on Tuesday widening tax breaks on <span class=\"bw\">carried interest<span class=\"tip\"><span class=\"tip-en\">the share of investment profits a fund manager earns as performance pay</span><span class=\"tip-zh\">附帶權益</span></span></span>, in a move designed to keep the city competitive against rival financial centres. The bill broadens an existing <span class=\"bw\">tax concession<span class=\"tip\"><span class=\"tip-en\">a reduction in the tax that would otherwise be owed</span><span class=\"tip-zh\">稅務寬免</span></span></span> scheme first introduced a few years ago, removing several conditions that industry figures had long complained made the relief too narrow to be useful.</p><p>Under the revised law, funds will no longer need certification from the Hong Kong Monetary Authority to qualify, a minimum “hurdle rate” of investment return will no longer be required, and a wider range of fund managers, including some previously unlicensed ones, will be treated as <span class=\"bw\">qualifying fund managers<span class=\"tip\"><span class=\"tip-en\">fund managers who meet the conditions needed to receive the tax relief</span><span class=\"tip-zh\">合資格基金經理</span></span></span>. Crucially, the changes will apply <span class=\"bw\">retroactively<span class=\"tip\"><span class=\"tip-en\">applying to a period before the law was passed</span><span class=\"tip-zh\">追溯地</span></span></span>, backdated to cover profits earned from April last year, giving firms an immediate incentive to base more of their fund management activity in the city.</p><p>Lawmakers and industry groups had pushed hard for the overhaul after Singapore unveiled its own, more generous scheme for fund managers earlier this year, reigniting fears that Hong Kong could lose its <span class=\"bw\">competitive edge<span class=\"tip\"><span class=\"tip-en\">an advantage that helps a place win out over rivals</span><span class=\"tip-zh\">競爭優勢</span></span></span> in the battle to attract global capital. Supporters say the changes will help cement Hong Kong's position as Asia's leading <span class=\"bw\">asset and wealth management hub<span class=\"tip\"><span class=\"tip-en\">a leading centre where investment firms manage clients' money and assets</span><span class=\"tip-zh\">資產及財富管理中心</span></span></span>, though the bill still requires the <span class=\"bw\">chief executive's signature<span class=\"tip\"><span class=\"tip-en\">formal approval from the city's top leader</span><span class=\"tip-zh\">行政長官的簽署</span></span></span> before it formally becomes law.</p>",
+   "summary_zh_html": "<p>香港立法會星期二通過一項條例草案，擴大<span class=\"bwz\">附帶權益</span>（即基金經理從投資利潤中獲得的表現費）的稅務優惠，旨在維持香港相對其他金融中心的競爭力。條例草案擴大了數年前首次推出的<span class=\"bwz\">稅務寬免</span>計劃，撤銷多項業界長期批評過於狹隘、令寬免形同虛設的條件。</p><p>根據新修訂的法例，基金將不再需要香港金融管理局認證才符合資格，亦不再要求最低「門檻回報率」，而更多基金經理，包括部分原本無牌經營者，將被視為<span class=\"bwz\">合資格基金經理</span>。更重要的是，新措施將<span class=\"bwz\">追溯</span>至去年四月起計算的利潤，令企業有即時動機將更多基金管理業務設於香港。</p><p>議員及業界團體早前大力爭取改革，原因是新加坡今年推出更優厚的基金經理稅務計劃，令人憂慮香港可能在爭奪全球資金方面失去<span class=\"bwz\">競爭優勢</span>。支持者認為，新措施有助鞏固香港作為亞洲首要<span class=\"bwz\">資產及財富管理中心</span>的地位，不過條例草案仍需經<span class=\"bwz\">行政長官簽署</span>，才能正式成為法例。</p>",
+   "image_scene": "Inside Hong Kong's Legislative Council chamber, anonymous lawmakers in business suits seated in rows raise their hands during a vote, a large wall-mounted display panel glowing with rows of green and red indicator lights, soft daylight streaming through tall windows onto the polished wooden benches.",
+   "slides": {
+    "topic_en": "Tax Breaks for Fund Managers",
+    "background_en": "Hong Kong's legislature passed a bill expanding tax breaks on carried interest for fund managers, backdated to April last year.",
+    "background_zh": "香港立法會通過法案擴大基金經理的附帶權益稅務優惠，追溯至去年四月生效。",
+    "background_hl": "backdated to April last year",
+    "analysis_en": "The reform responds to fierce competition from Singapore's own fund tax scheme, which threatened to lure managers away from Hong Kong.",
+    "analysis_zh": "這項改革回應新加坡自身基金稅務計劃帶來的激烈競爭，該計劃曾威脅吸走香港的基金經理。",
+    "analysis_hl": "fierce competition from Singapore",
+    "support_en": "Lower taxes could draw more global fund managers to base their operations in Hong Kong, boosting jobs and tax revenue.",
+    "support_zh": "減稅可望吸引更多環球基金經理將業務設於香港，帶動就業及稅收增長。",
+    "support_hl": "boosting jobs and tax revenue",
+    "oppose_en": "Some lawmakers worry the tax break mainly benefits wealthy fund managers while ordinary taxpayers see little direct gain.",
+    "oppose_zh": "部分議員擔心，稅務優惠主要惠及富裕的基金經理，而普通納稅人卻未能直接受惠。",
+    "oppose_hl": "little direct gain",
+    "vocab5": [
+     {
+      "en": "carried interest",
+      "zh": "附帶權益"
+     },
+     {
+      "en": "tax concession",
+      "zh": "稅務寬免"
+     },
+     {
+      "en": "retroactive legislation",
+      "zh": "追溯性法例"
+     },
+     {
+      "en": "competitive edge",
+      "zh": "競爭優勢"
+     },
+     {
+      "en": "fund management hub",
+      "zh": "基金管理中心"
+     }
+    ],
+    "question_en": "Should governments offer special tax breaks to attract wealthy fund managers, even if ordinary taxpayers gain little directly?",
+    "question_zh": "政府應否為吸引富裕的基金經理而提供特別稅務優惠，即使普通納稅人未能直接受惠？",
+    "question_hl": "attract wealthy fund managers"
+   },
+   "cover_text": {
+    "zh_kicker": "附帶權益",
+    "zh_title": [
+     "基金稅務",
+     "優惠大擴"
+    ],
+    "zh_hl": "優惠",
+    "zh_sub": "對抗新加坡爭基金經理",
+    "en": "Hong Kong passes bill widening tax breaks for fund managers"
+   },
+   "vocab": [
+    {
+     "phrase": "carried interest",
+     "zh": "附帶權益",
+     "sample": "Carried interest allows fund managers to share in the profits they generate for investors."
+    },
+    {
+     "phrase": "tax concession",
+     "zh": "稅務寬免",
+     "sample": "The new tax concession is expected to attract more fund managers to the city."
+    },
+    {
+     "phrase": "retroactive legislation",
+     "zh": "追溯性法例",
+     "sample": "Retroactive legislation applies to profits earned before the law was formally passed."
+    },
+    {
+     "phrase": "hurdle rate",
+     "zh": "門檻回報率",
+     "sample": "Removing the hurdle rate requirement makes the scheme easier for funds to qualify."
+    },
+    {
+     "phrase": "fund manager",
+     "zh": "基金經理",
+     "sample": "Fund managers welcomed the change as a long-overdue reform."
+    },
+    {
+     "phrase": "qualifying entity",
+     "zh": "合資格實體",
+     "sample": "Only a qualifying entity can benefit from the expanded tax relief."
+    },
+    {
+     "phrase": "policy competitiveness",
+     "zh": "政策競爭力",
+     "sample": "Lawmakers stressed the need to maintain policy competitiveness against rival hubs."
+    },
+    {
+     "phrase": "unlicensed manager",
+     "zh": "無牌經理",
+     "sample": "The reform extends the relief to some previously unlicensed managers."
+    },
+    {
+     "phrase": "legislative council",
+     "zh": "立法會",
+     "sample": "The bill cleared the Legislative Council after a lengthy debate."
+    },
+    {
+     "phrase": "offshore fund",
+     "zh": "離岸基金",
+     "sample": "Many offshore funds are considering relocating part of their operations to the city."
+    }
+   ],
+   "phrases": [
+    {
+     "en": "fend off competition from rival hubs",
+     "zh": "抵禦競爭對手的挑戰",
+     "sample": "The reform aims to fend off competition from rival financial hubs."
+    },
+    {
+     "en": "level the playing field for",
+     "zh": "為...締造公平競爭環境",
+     "sample": "Supporters say the change helps level the playing field for smaller fund managers."
+    },
+    {
+     "en": "incentivise firms to relocate",
+     "zh": "鼓勵企業遷移",
+     "sample": "Tax breaks are designed to incentivise firms to relocate their operations."
+    },
+    {
+     "en": "come at a cost to public revenue",
+     "zh": "以公共收入為代價",
+     "sample": "Generous tax breaks may come at a cost to public revenue."
+    },
+    {
+     "en": "secure a legislative majority",
+     "zh": "取得立法會多數支持",
+     "sample": "The bill secured a legislative majority after amendments were made."
+    },
+    {
+     "en": "backdate a tax benefit",
+     "zh": "將稅務優惠追溯生效",
+     "sample": "Lawmakers agreed to backdate the tax benefit to last year."
+    },
+    {
+     "en": "widen the scope of a scheme",
+     "zh": "擴大計劃的涵蓋範圍",
+     "sample": "The amendment widens the scope of the scheme considerably."
+    },
+    {
+     "en": "disproportionately benefit the wealthy",
+     "zh": "不成比例地惠及富裕人士",
+     "sample": "Some lawmakers argue such reforms disproportionately benefit the wealthy."
+    },
+    {
+     "en": "await the chief executive's assent",
+     "zh": "等待行政長官簽署通過",
+     "sample": "The bill now awaits the chief executive's assent before taking effect."
+    },
+    {
+     "en": "respond to a rival jurisdiction's move",
+     "zh": "回應另一司法管轄區的舉措",
+     "sample": "The reform was partly a response to a rival jurisdiction's move."
+    },
+    {
+     "en": "lower the barrier to entry",
+     "zh": "降低進入門檻",
+     "sample": "Removing the certification requirement lowers the barrier to entry for new funds."
+    },
+    {
+     "en": "anchor an industry in the city",
+     "zh": "將某行業根植本地",
+     "sample": "Officials hope the reform will help anchor the fund industry in the city."
+    },
+    {
+     "en": "trigger a wave of relocations",
+     "zh": "引發一輪遷移潮",
+     "sample": "Analysts expect the reform to trigger a wave of relocations from rival centres."
+    },
+    {
+     "en": "weigh fairness against competitiveness",
+     "zh": "權衡公平與競爭力",
+     "sample": "Lawmakers had to weigh fairness against competitiveness when drafting the bill."
+    }
+   ],
+   "date": "2026-12-10",
+   "id": "a16f4e09a"
+  },
+  {
+   "source_name": "SCMP",
+   "source_url": "https://www.scmp.com/business/article/3377009/can-hong-kongs-student-housing-boom-keep-growing-supply-starts-build",
+   "published_date": "8 December 2026",
+   "headline": "Can Hong Kong's Student Housing Boom Keep Growing?",
+   "category": "urban",
+   "summary_html": "<p>Hong Kong's <span class=\"bw\">purpose-built student housing<span class=\"tip\"><span class=\"tip-en\">accommodation specially designed and built for students to rent</span><span class=\"tip-zh\">專用學生宿舍</span></span></span> sector has posted some of the fastest <span class=\"bw\">rental growth<span class=\"tip\"><span class=\"tip-en\">the rate at which rents are rising</span><span class=\"tip-zh\">租金增長</span></span></span> of any major city in the world this year, according to a new industry report, as a surge in demand for places near local universities continues to outstrip the number of beds available. Annual rents in the sector rose by about 9 per cent, comfortably ahead of London and Sydney, two cities long regarded as global hubs for international student accommodation.</p><p>The surge is being driven largely by a sharp rise in the number of <span class=\"bw\">mainland Chinese students<span class=\"tip\"><span class=\"tip-en\">students from mainland China studying in Hong Kong</span><span class=\"tip-zh\">內地學生</span></span></span> enrolling in Hong Kong's universities, many of whom are willing to pay a full year's rent upfront to secure a room close to campus. Analysts say the resulting <span class=\"bw\">supply shortfall<span class=\"tip\"><span class=\"tip-en\">a situation where there is not enough of something to meet demand</span><span class=\"tip-zh\">供應短缺</span></span></span> has made the sector increasingly attractive to <span class=\"bw\">institutional investors<span class=\"tip\"><span class=\"tip-en\">large organisations, rather than individuals, that invest money</span><span class=\"tip-zh\">機構投資者</span></span></span>, who have been buying up older residential blocks and converting them into dedicated student accommodation.</p><p>Developers now have several large purpose-built projects due to open over the next two years, and some analysts believe this new supply could eventually help <span class=\"bw\">cool rents<span class=\"tip\"><span class=\"tip-en\">slow down or reduce the rise in rents</span><span class=\"tip-zh\">令租金降溫</span></span></span> as competition among landlords intensifies. Others are more sceptical, however, warning that demand from mainland students shows no sign of slowing and that genuine <span class=\"bw\">rental affordability<span class=\"tip\"><span class=\"tip-en\">how easily people can afford to pay rent</span><span class=\"tip-zh\">租金可負擔性</span></span></span> for ordinary students may remain out of reach for years to come.</p>",
+   "summary_zh_html": "<p>根據一份行業最新報告，香港<span class=\"bwz\">專用學生宿舍</span>市場今年的<span class=\"bwz\">租金增長</span>幅度在全球主要城市中名列前茅，原因是鄰近大學校園的住宿需求持續超過可供應的床位數目。該行業年度租金升幅約9%，明顯高於倫敦及悉尼——兩個長期被視為國際學生宿舍樞紐的城市。</p><p>這股升勢主要由<span class=\"bwz\">內地學生</span>人數大幅上升帶動，他們當中不少人願意一次過預繳全年租金，以確保能租到鄰近校園的房間。分析人士指，由此造成的<span class=\"bwz\">供應短缺</span>令此市場對<span class=\"bwz\">機構投資者</span>日益具吸引力，他們紛紛收購舊有住宅大廈，並改建為專用學生宿舍。</p><p>發展商未來兩年內將有多個大型專用宿舍項目落成，部分分析認為，隨著業主之間競爭加劇，新增供應最終或有助<span class=\"bwz\">令租金降溫</span>。不過亦有分析人士較為審慎，指內地學生的需求未見放緩迹象，一般學生要負擔得起<span class=\"bwz\">租金可負擔性</span>，相關情況恐怕仍要等待多年才能改善。</p>",
+   "image_scene": "A modern purpose-built student residence tower in a Hong Kong university district, anonymous young people with backpacks and suitcases wheeling luggage through the bright lobby entrance, bunk-style beds visible through a large window of a compact dormitory room, a second tower still under construction with cranes rising in the background.",
+   "slides": {
+    "topic_en": "Hong Kong's Student Housing Squeeze",
+    "background_en": "Rents for purpose-built student housing in Hong Kong rose about 9 per cent this year, faster than London or Sydney.",
+    "background_zh": "香港專用學生宿舍今年租金升幅約9%，快過倫敦及悉尼。",
+    "background_hl": "9 per cent this year",
+    "analysis_en": "Surging demand from mainland Chinese students is outpacing supply, drawing institutional investors into the student housing market.",
+    "analysis_zh": "內地學生需求激增，供應追不上，吸引機構投資者進入學生宿舍市場。",
+    "analysis_hl": "outpacing supply",
+    "support_en": "New purpose-built projects opening soon could finally ease the shortage and help bring rents down for students.",
+    "support_zh": "即將落成的新建專用宿舍項目，有望緩解短缺，並有助壓低學生租金。",
+    "support_hl": "ease the shortage",
+    "oppose_en": "Some warn that steady demand from mainland students means genuine rental relief for students may still be years away.",
+    "oppose_zh": "有人警告，內地學生需求持續不減，意味學生要真正減輕租金負擔，恐怕仍需等待多年。",
+    "oppose_hl": "years away",
+    "vocab5": [
+     {
+      "en": "purpose-built student housing",
+      "zh": "專用學生宿舍"
+     },
+     {
+      "en": "rental growth",
+      "zh": "租金增長"
+     },
+     {
+      "en": "supply shortfall",
+      "zh": "供應短缺"
+     },
+     {
+      "en": "institutional investor",
+      "zh": "機構投資者"
+     },
+     {
+      "en": "rental affordability",
+      "zh": "租金可負擔性"
+     }
+    ],
+    "question_en": "Should the government step in to regulate student housing rents, or let market forces balance supply and demand?",
+    "question_zh": "政府應否介入規管學生宿舍租金，還是應讓市場力量自行平衡供求？",
+    "question_hl": "let market forces balance"
+   },
+   "cover_text": {
+    "zh_kicker": "學生宿舍",
+    "zh_title": [
+     "學生宿舍",
+     "租金狂升"
+    ],
+    "zh_hl": "狂升",
+    "zh_sub": "內地生湧港供不應求",
+    "en": "Hong Kong student housing rents surge amid soaring mainland demand"
+   },
+   "vocab": [
+    {
+     "phrase": "purpose-built student housing",
+     "zh": "專用學生宿舍",
+     "sample": "Purpose-built student housing is springing up near several Hong Kong campuses."
+    },
+    {
+     "phrase": "rental growth",
+     "zh": "租金增長",
+     "sample": "Rental growth in the sector has outpaced almost every other property type this year."
+    },
+    {
+     "phrase": "supply shortfall",
+     "zh": "供應短缺",
+     "sample": "The supply shortfall has left many students scrambling to find affordable rooms."
+    },
+    {
+     "phrase": "institutional investor",
+     "zh": "機構投資者",
+     "sample": "Institutional investors are increasingly drawn to the student housing sector."
+    },
+    {
+     "phrase": "rental affordability",
+     "zh": "租金可負擔性",
+     "sample": "Rental affordability remains a major concern for students without family support in the city."
+    },
+    {
+     "phrase": "non-local student",
+     "zh": "非本地學生",
+     "sample": "The number of non-local students has risen sharply over the past two years."
+    },
+    {
+     "phrase": "upfront payment",
+     "zh": "預繳款項",
+     "sample": "Some landlords now demand a full year's upfront payment from tenants."
+    },
+    {
+     "phrase": "land supply",
+     "zh": "土地供應",
+     "sample": "Limited land supply makes it difficult to build enough student accommodation quickly."
+    },
+    {
+     "phrase": "housing policy",
+     "zh": "房屋政策",
+     "sample": "Housing policy has struggled to keep pace with the rapid rise in student numbers."
+    },
+    {
+     "phrase": "dormitory room",
+     "zh": "宿舍房間",
+     "sample": "A single dormitory room near campus can cost several times a typical home-town rent."
+    },
+    {
+     "phrase": "campus proximity",
+     "zh": "鄰近校園",
+     "sample": "Campus proximity remains the single biggest factor driving up student housing prices."
+    },
+    {
+     "phrase": "residential conversion",
+     "zh": "住宅改建",
+     "sample": "Residential conversion projects have turned several old buildings into student dormitories."
+    }
+   ],
+   "phrases": [
+    {
+     "en": "outstrip available supply",
+     "zh": "超出可供應的數量",
+     "sample": "Demand for student rooms continues to outstrip available supply."
+    },
+    {
+     "en": "drive up rents",
+     "zh": "推高租金",
+     "sample": "A wave of mainland arrivals has helped drive up rents near major campuses."
+    },
+    {
+     "en": "ease the pressure on housing",
+     "zh": "緩解房屋壓力",
+     "sample": "New projects are expected to ease the pressure on student housing."
+    },
+    {
+     "en": "secure accommodation in advance",
+     "zh": "提前確保住宿",
+     "sample": "Many families now secure accommodation in advance, months before term starts."
+    },
+    {
+     "en": "convert ageing buildings",
+     "zh": "改建舊式樓宇",
+     "sample": "Investors have begun to convert ageing buildings into modern dormitories."
+    },
+    {
+     "en": "fall out of reach for ordinary students",
+     "zh": "超出普通學生的負擔能力",
+     "sample": "Decent housing risks falling out of reach for ordinary students."
+    },
+    {
+     "en": "absorb a growing student population",
+     "zh": "容納日益增多的學生人口",
+     "sample": "The city's housing stock must absorb a growing student population."
+    },
+    {
+     "en": "intensify competition among landlords",
+     "zh": "加劇業主之間的競爭",
+     "sample": "New supply could eventually intensify competition among landlords."
+    },
+    {
+     "en": "widen the gap between supply and demand",
+     "zh": "擴大供求差距",
+     "sample": "Slow construction timelines have widened the gap between supply and demand."
+    },
+    {
+     "en": "cater to a specific tenant group",
+     "zh": "迎合特定租戶群體",
+     "sample": "These projects are designed to cater to a specific tenant group."
+    },
+    {
+     "en": "put pressure on the private rental market",
+     "zh": "向私人租務市場施加壓力",
+     "sample": "Spillover demand continues to put pressure on the private rental market."
+    },
+    {
+     "en": "offer a long-term fix",
+     "zh": "提供長遠解決方案",
+     "sample": "Officials insist the new projects offer a long-term fix, not a quick one."
+    },
+    {
+     "en": "crowd out local tenants",
+     "zh": "排擠本地租戶",
+     "sample": "Some residents worry that student housing projects could crowd out local tenants."
+    },
+    {
+     "en": "track changes in rental demand",
+     "zh": "追蹤租務需求的變化",
+     "sample": "Analysts closely track changes in rental demand each semester."
+    }
+   ],
+   "date": "2026-12-10",
+   "id": "a62301fb8"
   }
  ],
  "trends": [
@@ -52736,6 +53505,147 @@
    ],
    "date": "2026-12-09",
    "id": "tb4a7db16"
+  },
+  {
+   "platforms": [
+    "threads",
+    "ig"
+   ],
+   "headline": "😅 'Do I Look Like a Hongkonger?' Challenge Goes Viral",
+   "summary_html": "<p>A short video by Singapore-based musician Caleb Tay <span class=\"bw\">went viral<span class=\"tip\"><span class=\"tip-en\">spread very quickly and was watched by huge numbers of people online</span><span class=\"tip-zh\">在網上爆紅</span></span></span> in Hong Kong this month after he asked netizens whether he could <span class=\"bw\">pass as a local<span class=\"tip\"><span class=\"tip-en\">be mistaken for someone who actually lives there</span><span class=\"tip-zh\">被當成本地人</span></span></span> during his first visit to the city since 2018. Filming himself walking down a busy street, Tay invited the <span class=\"bw\">online community<span class=\"tip\"><span class=\"tip-en\">the group of people who interact with each other on the internet</span><span class=\"tip-zh\">網上社群</span></span></span> to judge whether he looked like a genuine Hongkonger.</p><p>Commenters named tell-tale signs: too much smiling, too slow a walk, hair slicked back too neatly. Amused, since the feedback leaned on familiar <span class=\"bw\">stereotypes<span class=\"tip\"><span class=\"tip-en\">oversimplified, fixed ideas about a group of people</span><span class=\"tip-zh\">刻板印象</span></span></span>, Tay filmed a faster, more serious 'Hongkonger walk,' drawing 4.3 million views combined. Before flying home, he posted one final clip, headphones on and deadpan, asking whether he had 'graduated.'</p><p>Tay later said the stunt began from simple curiosity about <span class=\"bw\">authenticity<span class=\"tip\"><span class=\"tip-en\">the quality of being genuine or real rather than imitated</span><span class=\"tip-zh\">真實性</span></span></span> and how people read <span class=\"bw\">cultural identity<span class=\"tip\"><span class=\"tip-en\">the sense of belonging to a particular culture or place</span><span class=\"tip-zh\">文化身份</span></span></span> from small, everyday gestures.</p>",
+   "summary_zh_html": "<p>新加坡音樂人Caleb Tay一條短片本月在香港社交媒體<span class=\"bwz\">爆紅</span>，事緣他在2018年後首次重返香港期間，在網上詢問網民，他能否<span class=\"bwz\">被當成本地人</span>。他拍下自己在繁忙街頭行走的片段，邀請<span class=\"bwz\">網上社群</span>評論他是否看似真正的香港人。</p><p>網民很快指出多個「穿煲」之處，笑說他笑得太多、走得太慢，髮型又梳得太整齊。Tay對這些依賴常見<span class=\"bwz\">刻板印象</span>的本地行為評語感到有趣，於是拍片練習較快、較嚴肅的「香港人式走路」，多條短片合共錄得430萬觀看次數。臨離港前，他再上載最後一段片段，戴著耳機、表情木然，問網民自己是否終於「畢業」。</p><p>Tay事後表示，這場玩鬧源於他對<span class=\"bwz\">真實性</span>的單純好奇，以及人們如何從日常小動作中判斷一個人的<span class=\"bwz\">文化身份</span>。</p>",
+   "causes": [
+    {
+     "label": "Turning Hongkonger identity into a performance",
+     "label_zh": "將香港人身份變成一場表演",
+     "text": "By reducing 'looking like a Hongkonger' to a checklist of mannerisms, not smiling, walking briskly, the trend risks treating a complex local identity as a costume anyone can try on for online likes, rather than something rooted in shared history, language and lived experience.",
+     "text_zh": "將「像香港人」簡化成一系列舉止清單——不苟言笑、步履匆忙——這種玩法可能令複雜的本地身份淪為任何人皆可穿上以換取網上點讚的「戲服」，而非植根於共同歷史、語言及生活經驗的身份。"
+    },
+    {
+     "label": "Fun stereotype or lazy generalisation?",
+     "label_zh": "有趣的刻板印象，還是草率的概括？",
+     "text": "The viral checklist, don't smile, walk fast, skip the slicked-back hair, is affectionate rather than hostile, but it still flattens a city of over seven million people into a handful of exaggerated mannerisms, the kind of shorthand that can quietly shape how outsiders see Hongkongers.",
+     "text_zh": "這份爆紅清單——不要笑、走快點、別梳太整齊的頭——語氣友善而非敵意，但仍將一個逾七百萬人口的城市簡化成幾個誇張的舉止特徵，而這類簡化描述，或會悄悄影響外界對香港人的觀感。"
+    },
+    {
+     "label": "Why the joke lands differently across generations",
+     "label_zh": "笑話為何在不同年齡層引起不同反應",
+     "text": "Younger netizens mostly treated the clips as light entertainment, piling on playful comments, while some older residents saw the exercise as trivialising real markers of local identity shaped by decades of social change, revealing a generational gap in how seriously 'being a Hongkonger' should be taken.",
+     "text_zh": "年輕網民大多將短片視為輕鬆娛樂，紛紛留言玩味評論，但部分年長居民則認為，這種玩法將經歷數十年社會變遷所塑造的本地身份標記過於輕率化，反映不同年齡層對「做香港人」應有多認真，存在明顯分歧。"
+    },
+    {
+     "label": "A light-hearted joke, not a cultural crisis",
+     "label_zh": "一個輕鬆笑話，而非文化危機",
+     "text": "Supporters argue the clips are ultimately harmless fun between a visiting friend and curious locals, pointing out that Tay himself has family roots in the city; reading too much social commentary into a few comedic videos, they say, risks turning a cheerful online moment into an overblown debate.",
+     "text_zh": "支持者認為，這些片段歸根究底只是到訪友人與好奇本地人之間的無害玩樂，並指出Tay本身與香港有家族淵源；他們認為，將幾條搞笑短片過度解讀為嚴肅社會議題，恐怕會把一個輕鬆的網絡時刻變成被誇大的爭論。"
+    }
+   ],
+   "vocab": [
+    {
+     "phrase": "stereotype",
+     "zh": "刻板印象",
+     "sample": "The comments relied on familiar stereotypes about local behaviour."
+    },
+    {
+     "phrase": "authenticity",
+     "zh": "真實性",
+     "sample": "He said the whole exercise began from curiosity about authenticity."
+    },
+    {
+     "phrase": "mannerism",
+     "zh": "舉止",
+     "sample": "Netizens picked out small mannerisms that gave the visitor away."
+    },
+    {
+     "phrase": "online community",
+     "zh": "網上社群",
+     "sample": "He invited the online community to judge whether he passed as a local."
+    },
+    {
+     "phrase": "generational gap",
+     "zh": "代際差異",
+     "sample": "Reactions to the clip revealed a generational gap in how seriously to take it."
+    },
+    {
+     "phrase": "trivialise",
+     "zh": "輕率化",
+     "sample": "Some worried the trend could trivialise genuine markers of local identity."
+    },
+    {
+     "phrase": "pass as a local",
+     "zh": "扮得似本地人",
+     "sample": "He asked netizens whether he could pass as a local during his short trip."
+    },
+    {
+     "phrase": "tell-tale sign",
+     "zh": "穿煲跡象",
+     "sample": "Commenters spotted several tell-tale signs that gave the visitor away."
+    },
+    {
+     "phrase": "deadpan expression",
+     "zh": "木然表情",
+     "sample": "He kept a deadpan expression throughout the entire follow-up clip."
+    },
+    {
+     "phrase": "combined view count",
+     "zh": "合計觀看次數",
+     "sample": "The series racked up a combined view count in the millions within days."
+    }
+   ],
+   "phrases": [
+    {
+     "en": "reduce something to a checklist",
+     "zh": "將某事簡化成清單",
+     "sample": "The trend reduces a complex identity to a checklist of mannerisms."
+    },
+    {
+     "en": "shape how outsiders perceive",
+     "zh": "影響外界對...的觀感",
+     "sample": "Such clips can shape how outsiders perceive an entire city."
+    },
+    {
+     "en": "flatten a diverse population into",
+     "zh": "將多元人口簡化成",
+     "sample": "Jokes like this risk flattening a diverse population into a few exaggerated traits."
+    },
+    {
+     "en": "a harmless source of amusement",
+     "zh": "無害的娛樂來源",
+     "sample": "For most viewers, the clip was simply a harmless source of amusement."
+    },
+    {
+     "en": "trivialise genuine cultural markers",
+     "zh": "輕率化真正的文化標記",
+     "sample": "Critics worry the trend could trivialise genuine cultural markers."
+    },
+    {
+     "en": "spark a wider debate about identity",
+     "zh": "引發對身份的更廣泛討論",
+     "sample": "The playful video unexpectedly sparked a wider debate about identity."
+    },
+    {
+     "en": "blur the line between humour and stereotype",
+     "zh": "模糊幽默與刻板印象之間的界線",
+     "sample": "Online challenges like this often blur the line between humour and stereotype."
+    },
+    {
+     "en": "rooted in shared history and experience",
+     "zh": "植根於共同歷史與經驗",
+     "sample": "A city's identity is rooted in shared history and experience, not a checklist."
+    },
+    {
+     "en": "read too much into a joke",
+     "zh": "把笑話過度解讀",
+     "sample": "Some say it is easy to read too much into a lighthearted joke."
+    },
+    {
+     "en": "a lighthearted take on local identity",
+     "zh": "對本地身份的輕鬆演繹",
+     "sample": "The series offered a lighthearted take on local identity rather than a serious critique."
+    }
+   ],
+   "date": "2026-12-10",
+   "id": "t1da70acb"
   }
  ]
 }

@@ -46195,6 +46195,755 @@
    ],
    "date": "2026-12-11",
    "id": "ae2e75f77"
+  },
+  {
+   "source_name": "The Standard",
+   "source_url": "https://www.thestandard.com.hk/news/article/351052/Over-38600-volunteers-data-at-risk-after-Jockey-Club-platform-breach",
+   "published_date": "11 December 2026",
+   "headline": "Over 38,600 Volunteers' Data at Risk After Jockey Club Platform Breach",
+   "category": "social",
+   "summary_html": "<p>The operator of a Hong Kong Jockey Club charity platform has suspended its service after <span class=\"bw\">detecting abnormal network activity<span class=\"tip\"><span class=\"tip-en\">noticing unusual computer activity that may signal an attack</span><span class=\"tip-zh\">偵測到異常網絡活動</span></span></span> on its servers, placing the personal data of more than 38,600 volunteers at risk. Social Career Limited, which runs the \"JC Volunteer Together\" platform on behalf of the Jockey Club, filed a <span class=\"bw\">data breach notification<span class=\"tip\"><span class=\"tip-en\">an official report telling the privacy watchdog that personal data may have leaked</span><span class=\"tip-zh\">資料外洩通知</span></span></span> with the Office of the Privacy Commissioner for Personal Data on Thursday.</p><p>Preliminary findings suggest that about 38,646 volunteers could have had their information <span class=\"bw\">compromised<span class=\"tip\"><span class=\"tip-en\">exposed to unauthorised access, and therefore no longer secure</span><span class=\"tip-zh\">被洩露</span></span></span>, although the operator stressed the final count has yet to be confirmed. The <span class=\"bw\">exposed data set<span class=\"tip\"><span class=\"tip-en\">the group of information records affected by a leak</span><span class=\"tip-zh\">外洩的資料範圍</span></span></span> reportedly includes names, dates of birth, phone numbers, email addresses and postal addresses, though not credit card details. Social Career has notified both the privacy watchdog and the police, and says it is carrying out a thorough <span class=\"bw\">regulatory compliance check<span class=\"tip\"><span class=\"tip-en\">a review to make sure the company is following the rules set by regulators</span><span class=\"tip-zh\">監管合規檢查</span></span></span> while the platform remains offline.</p><p>The incident adds to a <span class=\"bw\">string of cybersecurity lapses<span class=\"tip\"><span class=\"tip-en\">a series of security failures happening one after another</span><span class=\"tip-zh\">一連串的網絡保安漏洞</span></span></span> that have hit Hong Kong organisations this year, from ticketing systems to insurers, and comes at a time when charities rely heavily on volunteers' goodwill and personal information to run community programmes. Privacy advocates warn that repeated breaches risk <span class=\"bw\">eroding public trust<span class=\"tip\"><span class=\"tip-en\">slowly weakening people's confidence in something</span><span class=\"tip-zh\">削弱公眾信任</span></span></span> in digital platforms, even those run by well-established institutions, and have urged operators to adopt stronger <span class=\"bw\">data-handling safeguards<span class=\"tip\"><span class=\"tip-en\">protective measures used when storing or processing personal information</span><span class=\"tip-zh\">資料處理保障措施</span></span></span> before, not after, an attack occurs.</p>",
+   "summary_zh_html": "<p>香港賽馬會一個慈善平台的營運機構，在伺服器上<span class=\"bwz\">偵測到異常網絡活動</span>後暫停服務，令超過三萬八千六百名義工的個人資料面臨外洩風險。代表馬會營運「義工同盟」（JC Volunteer Together）平台的Social Career Limited，星期四已向個人資料私隱專員公署提交<span class=\"bwz\">資料外洩通知</span>。</p><p>初步調查顯示，約三萬八千六百四十六名義工的資料可能<span class=\"bwz\">被洩露</span>，不過營運機構強調最終數字仍有待確實。據報<span class=\"bwz\">外洩的資料範圍</span>包括姓名、出生日期、電話號碼、電郵地址及郵寄地址，但不包括信用卡資料。Social Career已通知私隱專員公署及警方，並表示在平台暫停服務期間，正進行全面的<span class=\"bwz\">監管合規檢查</span>。</p><p>這宗事故，令本港今年由票務系統到保險公司接連發生的<span class=\"bwz\">一連串的網絡保安漏洞</span>再添一例，而慈善機構推行社區計劃時，往往高度依賴義工的善意及個人資料。私隱倡議人士警告，接連發生的資料外洩事件，即使涉及歷史悠久的機構，亦有可能<span class=\"bwz\">削弱公眾信任</span>，並促請營運機構在遭受攻擊前，而非之後，採取更嚴謹的<span class=\"bwz\">資料處理保障措施</span>。</p>",
+   "image_scene": "A modern Hong Kong office at night: a lone IT technician in business-casual clothing sits before a wall of computer monitors filled with abstract network diagrams and blinking red lights, a tall server rack humming behind him. A second anonymous staff member stands nearby on the phone, looking concerned, while through a window the distant floodlit towers of a racecourse grandstand glow softly in the dark.",
+   "slides": {
+    "topic_en": "Data Breach at a Jockey Club Charity Platform",
+    "background_en": "A Hong Kong Jockey Club charity platform suspended service after a breach exposed data belonging to more than 38,600 volunteers.",
+    "background_zh": "香港賽馬會一個慈善平台在資料外洩後暫停服務，涉及超過三萬八千六百名義工的個人資料。",
+    "background_hl": "more than 38,600 volunteers",
+    "analysis_en": "The breach raises fresh questions about whether charities and their partners are investing enough in cybersecurity to protect volunteers' trust.",
+    "analysis_zh": "這次事故令人質疑慈善機構及其合作夥伴，在保障義工信任方面，網絡保安投資是否足夠。",
+    "analysis_hl": "investing enough in cybersecurity",
+    "support_en": "Tougher data-protection rules would push organisations to secure sensitive volunteer records before an attack happens, not after.",
+    "support_zh": "更嚴格的資料保障規定，可推動機構在遭受攻擊前，而非之後，保障義工敏感的個人紀錄。",
+    "support_hl": "secure sensitive volunteer records before an attack happens",
+    "oppose_en": "Overly strict regulation could burden small charities with compliance costs they cannot afford, discouraging volunteer programmes altogether.",
+    "oppose_zh": "過於嚴苛的監管，可能令小型慈善機構承受難以負擔的合規成本，反而阻礙義工計劃的推行。",
+    "oppose_hl": "burden small charities with compliance costs",
+    "vocab5": [
+     {
+      "en": "data breach",
+      "zh": "資料外洩"
+     },
+     {
+      "en": "privacy watchdog",
+      "zh": "私隱監管機構"
+     },
+     {
+      "en": "cybersecurity safeguard",
+      "zh": "網絡保安措施"
+     },
+     {
+      "en": "personal information",
+      "zh": "個人資料"
+     },
+     {
+      "en": "public trust",
+      "zh": "公眾信任"
+     }
+    ],
+    "question_en": "Should charities be held to the same data-security standards as banks, given how sensitive volunteers' personal information is?",
+    "question_zh": "既然義工的個人資料如此敏感，慈善機構是否應該遵守與銀行相同的資料保安標準？",
+    "question_hl": "same data-security standards as banks"
+   },
+   "cover_text": {
+    "zh_kicker": "義工資料外洩",
+    "zh_title": [
+     "近4萬義工外洩",
+     "馬會平台遭入侵"
+    ],
+    "zh_hl": "外洩",
+    "zh_sub": "姓名電話地址疑外洩",
+    "en": "Jockey Club volunteer platform breach affects 38,600 people"
+   },
+   "vocab": [
+    {
+     "phrase": "data breach notification",
+     "zh": "資料外洩通知",
+     "sample": "The company filed a data breach notification with the privacy watchdog within three days of discovering the intrusion."
+    },
+    {
+     "phrase": "unauthorised access",
+     "zh": "未經授權的查閱",
+     "sample": "Investigators are still trying to confirm how unauthorised access to the server was first gained."
+    },
+    {
+     "phrase": "personal data protection",
+     "zh": "個人資料保障",
+     "sample": "Charities handling sensitive personal data protection issues must train staff on basic cybersecurity practices."
+    },
+    {
+     "phrase": "server vulnerability",
+     "zh": "伺服器漏洞",
+     "sample": "Security researchers traced the breach to a previously unpatched server vulnerability."
+    },
+    {
+     "phrase": "identity theft risk",
+     "zh": "身份盜用風險",
+     "sample": "Affected volunteers were warned of an increased identity theft risk and advised to monitor their bank accounts."
+    },
+    {
+     "phrase": "service suspension",
+     "zh": "服務暫停",
+     "sample": "The platform's service suspension left thousands of volunteers unable to log their charity hours."
+    },
+    {
+     "phrase": "compliance audit",
+     "zh": "合規審查",
+     "sample": "A full compliance audit was launched to check whether the operator had followed basic data security rules."
+    },
+    {
+     "phrase": "data minimisation",
+     "zh": "資料最小化原則",
+     "sample": "Experts recommend data minimisation so platforms only collect the personal details they truly need."
+    },
+    {
+     "phrase": "volunteer registry",
+     "zh": "義工名冊",
+     "sample": "The leaked volunteer registry included contact details collected over several years of charity events."
+    },
+    {
+     "phrase": "third-party contractor",
+     "zh": "外判承辦商",
+     "sample": "The breach occurred on systems managed by a third-party contractor rather than the charity itself."
+    },
+    {
+     "phrase": "breach containment measures",
+     "zh": "事故遏止措施",
+     "sample": "Critics argued the platform lacked clear breach containment measures before the leak was made public."
+    },
+    {
+     "phrase": "online data security",
+     "zh": "網上資料保安",
+     "sample": "Repeated breaches at well-known institutions are gradually undermining online data security among ordinary users."
+    }
+   ],
+   "phrases": [
+    {
+     "en": "raises serious concerns about",
+     "zh": "引起對...的嚴重關注",
+     "sample": "The breach raises serious concerns about how charities safeguard the data of those who give their time for free."
+    },
+    {
+     "en": "calls into question",
+     "zh": "令人質疑",
+     "sample": "The incident calls into question whether current privacy laws are strict enough to deter repeat offenders."
+    },
+    {
+     "en": "falls short of public expectations",
+     "zh": "未能符合公眾期望",
+     "sample": "Many felt the operator's slow response fell short of public expectations for transparency."
+    },
+    {
+     "en": "a wake-up call for",
+     "zh": "對...的一個警號",
+     "sample": "The breach should serve as a wake-up call for every organisation that stores personal data online."
+    },
+    {
+     "en": "chips away at confidence in",
+     "zh": "逐漸侵蝕對...的信心",
+     "sample": "Each new leak chips away at confidence in the institutions Hongkongers once trusted without question."
+    },
+    {
+     "en": "leaves individuals exposed to",
+     "zh": "令個人暴露於...的風險",
+     "sample": "A leaked phone number and address can leave individuals exposed to scams and harassment."
+    },
+    {
+     "en": "accountability for safeguarding",
+     "zh": "對保障...的問責",
+     "sample": "Clearer accountability for safeguarding user data would discourage organisations from treating cybersecurity as an afterthought."
+    },
+    {
+     "en": "a proactive rather than reactive approach",
+     "zh": "主動而非被動的應對方式",
+     "sample": "Regulators are pushing charities to adopt a proactive rather than reactive approach to data protection."
+    },
+    {
+     "en": "the cost of complacency",
+     "zh": "自滿所付出的代價",
+     "sample": "This breach illustrates the cost of complacency when an organisation delays investing in basic security upgrades."
+    },
+    {
+     "en": "weighs the trade-off between",
+     "zh": "權衡...之間的取捨",
+     "sample": "Lawmakers must weigh the trade-off between protecting personal data and keeping compliance affordable for small charities."
+    },
+    {
+     "en": "exposes a blind spot in",
+     "zh": "暴露...的盲點",
+     "sample": "The breach exposes a blind spot in how outsourced platforms are monitored for security weaknesses."
+    },
+    {
+     "en": "goodwill should not come at the expense of",
+     "zh": "善意不應以...為代價",
+     "sample": "Volunteers' goodwill should not come at the expense of their personal privacy."
+    },
+    {
+     "en": "win back public confidence",
+     "zh": "重新贏得公眾信心",
+     "sample": "The organisation now faces a long road to win back public confidence after the leak became public."
+    }
+   ],
+   "date": "2026-12-12",
+   "id": "a1e4b7490"
+  },
+  {
+   "source_name": "SCMP",
+   "source_url": "https://www.scmp.com/lifestyle/arts/article/3369317/german-artist-anne-imhofs-hong-kong-show-ambitious-it-disjointed",
+   "published_date": "19 October 2026",
+   "headline": "German Artist Anne Imhof's First Major Asian Show Divides Critics at Tai Kwun",
+   "category": "arts",
+   "summary_html": "<p>German artist Anne Imhof, winner of the Golden Lion at the Venice Biennale, has brought her first major solo exhibition in Asia to Tai Kwun Contemporary, and critics are divided over the result. \"House of Swans,\" which fills three floors of the JC Contemporary and F Hall galleries until early January, pairs large-scale installation art with live performance, turning the exhibition into something closer to a <span class=\"bw\">multi-sensory spectacle<span class=\"tip\"><span class=\"tip-en\">an experience designed to engage several senses, such as sight, sound and movement, at once</span><span class=\"tip-zh\">多感官奇觀</span></span></span> than a conventional gallery show.</p><p>On selected dates, dancers from the Hong Kong Ballet move through the galleries among Imhof's sculptures and video works, <span class=\"bw\">blurring the boundary<span class=\"tip\"><span class=\"tip-en\">making the dividing line between two things less clear</span><span class=\"tip-zh\">模糊界線</span></span></span> between visual art and live performance. The show was <span class=\"bw\">jointly curated<span class=\"tip\"><span class=\"tip-en\">planned and organised together by more than one person</span><span class=\"tip-zh\">共同策展</span></span></span> by Hong Kong-based curator Ying Kwok and Tiffany Leung, who works between the city and the United Kingdom, and is intended as an <span class=\"bw\">intense, ambiguous statement<span class=\"tip\"><span class=\"tip-en\">a strong artistic expression whose exact meaning is deliberately left unclear</span><span class=\"tip-zh\">強烈而含糊的表述</span></span></span> on self-discovery and vulnerability.</p><p>Reviewers, however, have been split. One review in the South China Morning Post judged the show \"as ambitious as it is disjointed,\" praising its scale while questioning whether its many <span class=\"bw\">disparate elements<span class=\"tip\"><span class=\"tip-en\">parts that are very different from each other and do not fit together easily</span><span class=\"tip-zh\">各不相干的元素</span></span></span>, dance, sculpture, video and sound, ever truly <span class=\"bw\">cohere<span class=\"tip\"><span class=\"tip-en\">come together to form a single, unified whole</span><span class=\"tip-zh\">融合成一體</span></span></span> into a single artistic statement. Even so, organisers say the show's arrival confirms Hong Kong's growing <span class=\"bw\">pulling power<span class=\"tip\"><span class=\"tip-en\">the ability to attract people or attention</span><span class=\"tip-zh\">吸引力</span></span></span> as a stop for major international contemporary artists, not only established museums but also living, boundary-pushing performance art.</p>",
+   "summary_zh_html": "<p>德國藝術家安妮·伊姆霍夫，威尼斯雙年展金獅獎得主，將她在亞洲首個大型個人展覽帶到大館當代美術館，評論界對這次展覽反應兩極。「天鵝社」展覽佔據JC Contemporary及F倉三層展廊，展至明年一月初，將大型裝置藝術與現場表演結合，令整個展覽更像一場<span class=\"bwz\">多感官奇觀</span>，而非傳統的畫廊展覽。</p><p>在指定日子，香港芭蕾舞團的舞者會在展廳內，於伊姆霍夫的雕塑及錄像作品之間穿梭演出，令視覺藝術與現場表演之間的界線變得<span class=\"bwz\">模糊</span>。展覽由香港策展人郭瑛及於香港與英國之間工作的Tiffany Leung<span class=\"bwz\">共同策展</span>，意在對自我發現與脆弱性，作出一次<span class=\"bwz\">強烈而含糊的表述</span>。</p><p>然而，評論反應不一。《南華早報》一篇評論形容這個展覽「雄心勃勃卻又支離破碎」，一方面讚賞其規模，另一方面質疑舞蹈、雕塑、錄像及聲音等眾多<span class=\"bwz\">各不相干的元素</span>，能否真正<span class=\"bwz\">融合成一體</span>，形成單一的藝術表述。即使如此，主辦方表示，這次展覽的到來，確認了香港對國際頂尖當代藝術家日益增強的<span class=\"bwz\">吸引力</span>，不僅限於成熟的博物館展覽，更包括富有突破性的現場表演藝術。</p>",
+   "image_scene": "Inside a cavernous former prison warder's hall converted into an art gallery, a solitary dancer in flowing pale clothing moves through a dim, atmospheric space lit by shafts of blue light, surrounded by large abstract metal sculptures and a giant video screen, a handful of anonymous visitors in dark coats watching quietly from the shadows, no readable text visible.",
+   "slides": {
+    "topic_en": "Anne Imhof's Divisive Tai Kwun Show",
+    "background_en": "Golden Lion winner Anne Imhof brought her first major Asian exhibition to Tai Kwun, blending large-scale art with live ballet performance.",
+    "background_zh": "金獅獎得主安妮·伊姆霍夫，將她在亞洲首個大型展覽帶到大館，把大型藝術裝置與現場芭蕾表演結合。",
+    "background_hl": "blending large-scale art with live ballet performance",
+    "analysis_en": "Critics are split on whether combining dance, sculpture and video actually strengthens the work or simply makes it feel scattered.",
+    "analysis_zh": "評論界對於結合舞蹈、雕塑及錄像能否真正提升作品，還是只會令作品顯得零散，意見分歧。",
+    "analysis_hl": "makes it feel scattered",
+    "support_en": "Blending different art forms into one show can create a richer, more memorable experience than any single medium alone.",
+    "support_zh": "將不同藝術形式融合於一個展覽，能夠創造比單一媒介更豐富、更令人難忘的體驗。",
+    "support_hl": "richer, more memorable experience than any single medium alone",
+    "oppose_en": "Mixing too many artistic mediums at once risks producing a confusing show that fails to leave a clear, lasting impression.",
+    "oppose_zh": "同時混合太多藝術媒介，有可能令展覽顯得混亂，未能留下清晰而持久的印象。",
+    "oppose_hl": "fails to leave a clear, lasting impression",
+    "vocab5": [
+     {
+      "en": "multidisciplinary art",
+      "zh": "跨媒介藝術"
+     },
+     {
+      "en": "live performance art",
+      "zh": "現場表演藝術"
+     },
+     {
+      "en": "critical reception",
+      "zh": "評論反應"
+     },
+     {
+      "en": "artistic vision",
+      "zh": "藝術視野"
+     },
+     {
+      "en": "contemporary gallery",
+      "zh": "當代藝術館"
+     }
+    ],
+    "question_en": "Does combining several art forms in one exhibition enrich the experience, or does it simply overwhelm the audience?",
+    "question_zh": "在同一個展覽結合多種藝術形式，究竟能豐富觀眾的體驗，還是只會令觀眾感到不知所措？",
+    "question_hl": "overwhelm the audience"
+   },
+   "cover_text": {
+    "zh_kicker": "天鵝社展",
+    "zh_title": [
+     "金獅獎藝術家",
+     "大館評論兩極"
+    ],
+    "zh_hl": "金獅獎",
+    "zh_sub": "舞蹈裝置錄像三合一",
+    "en": "Anne Imhof's first major Asia show divides critics"
+   },
+   "vocab": [
+    {
+     "phrase": "immersive installation",
+     "zh": "沉浸式裝置藝術",
+     "sample": "The immersive installation filled an entire floor with shifting light and sound."
+    },
+    {
+     "phrase": "site-specific performance",
+     "zh": "場地特定表演",
+     "sample": "The dancers' site-specific performance was designed to respond to the gallery's unusual architecture."
+    },
+    {
+     "phrase": "divided reviews",
+     "zh": "評論兩極",
+     "sample": "Despite divided reviews, the show still attracted large crowds thanks to its ambition and scale."
+    },
+    {
+     "phrase": "artistic ambiguity",
+     "zh": "藝術上的含糊性",
+     "sample": "Some viewers found the work's artistic ambiguity frustrating rather than thought-provoking."
+    },
+    {
+     "phrase": "cross-disciplinary collaboration",
+     "zh": "跨學科合作",
+     "sample": "The project relied on cross-disciplinary collaboration between visual artists, dancers and sound designers."
+    },
+    {
+     "phrase": "gallery-goer",
+     "zh": "觀展人士",
+     "sample": "Many a casual gallery-goer left unsure whether they had just watched a dance or an art show."
+    },
+    {
+     "phrase": "avant-garde sensibility",
+     "zh": "前衛美學取向",
+     "sample": "The artist's avant-garde sensibility has long divided audiences used to more traditional exhibitions."
+    },
+    {
+     "phrase": "exhibition run",
+     "zh": "展期",
+     "sample": "The exhibition run stretches over three months, giving visitors several chances to catch a live performance date."
+    },
+    {
+     "phrase": "curatorial risk",
+     "zh": "策展上的風險",
+     "sample": "Programming a show this experimental was a clear curatorial risk for the venue."
+    },
+    {
+     "phrase": "boundary-pushing work",
+     "zh": "具突破性的作品",
+     "sample": "Critics praised the boundary-pushing work even as they questioned its coherence."
+    },
+    {
+     "phrase": "mixed critical response",
+     "zh": "評論反應不一",
+     "sample": "The mixed critical response has not stopped ticket sales from remaining strong."
+    },
+    {
+     "phrase": "visual spectacle",
+     "zh": "視覺奇觀",
+     "sample": "As a visual spectacle alone, the show's scale is difficult to dispute."
+    }
+   ],
+   "phrases": [
+    {
+     "en": "pushes the boundaries of what counts as",
+     "zh": "挑戰...的定義界限",
+     "sample": "The show pushes the boundaries of what counts as a traditional exhibition."
+    },
+    {
+     "en": "leaves audiences divided over",
+     "zh": "令觀眾對...意見分歧",
+     "sample": "The work leaves audiences divided over whether ambition can excuse a lack of clarity."
+    },
+    {
+     "en": "sacrifices coherence for spectacle",
+     "zh": "以奇觀犧牲連貫性",
+     "sample": "Critics argued the show sacrifices coherence for spectacle in its final act."
+    },
+    {
+     "en": "rewards patient, attentive viewing",
+     "zh": "回饋耐心細看的觀眾",
+     "sample": "The layered installation rewards patient, attentive viewing rather than a quick walkthrough."
+    },
+    {
+     "en": "signals growing international confidence in",
+     "zh": "標誌著國際對...日漸增強的信心",
+     "sample": "Hosting the artist's first Asian show signals growing international confidence in the city's art scene."
+    },
+    {
+     "en": "resists easy interpretation",
+     "zh": "難以輕易解讀",
+     "sample": "The work deliberately resists easy interpretation, forcing viewers to sit with ambiguity."
+    },
+    {
+     "en": "elevates a venue's international standing",
+     "zh": "提升場館的國際地位",
+     "sample": "Landing a major European artist's debut Asian show elevates a venue's international standing."
+    },
+    {
+     "en": "tests the limits of a traditional gallery space",
+     "zh": "考驗傳統展覽空間的極限",
+     "sample": "Combining dance with sculpture tests the limits of a traditional gallery space."
+    },
+    {
+     "en": "invites both admiration and bewilderment",
+     "zh": "同時引來讚賞與困惑",
+     "sample": "The piece invites both admiration and bewilderment in equal measure."
+    },
+    {
+     "en": "a bold but uneven experiment",
+     "zh": "大膽卻參差的實驗",
+     "sample": "Reviewers largely agreed it was a bold but uneven experiment rather than a complete success."
+    },
+    {
+     "en": "challenges conventional expectations of a gallery visit",
+     "zh": "挑戰觀眾對畫廊參觀的傳統期望",
+     "sample": "Scheduling live dancers among the artworks challenges conventional expectations of a gallery visit."
+    },
+    {
+     "en": "earns its reputation through sheer scale",
+     "zh": "單憑規模已贏得名聲",
+     "sample": "Whatever its flaws, the show earns its reputation through sheer scale alone."
+    }
+   ],
+   "date": "2026-12-12",
+   "id": "a4cc26e73"
+  },
+  {
+   "source_name": "The Standard",
+   "source_url": "https://www.thestandard.com.hk/news/article/348932/BIGBANG-sets-record-with-over-150000-fans-at-Kai-Tak-concerts",
+   "published_date": "18 November 2026",
+   "headline": "BIGBANG Exhibition Draws Crowds to Festival Walk After Record-Breaking Hong Kong Concerts",
+   "category": "pop",
+   "summary_html": "<p>Hong Kong's K-pop fans turned out in force this winter for BIGBANG's 20th-anniversary celebrations, first filling Kai Tak Stadium for four <span class=\"bw\">sold-out shows<span class=\"tip\"><span class=\"tip-en\">performances for which every ticket has been bought</span><span class=\"tip-zh\">全部售罄的演出</span></span></span> on their \"XX: COSMOS\" world tour, then flocking to Festival Walk in Kowloon Tong for a companion exhibition. Organisers say the Kai Tak concerts drew more than 150,000 fans in total, setting a new <span class=\"bw\">attendance record<span class=\"tip\"><span class=\"tip-en\">the highest number of people ever recorded attending an event of this kind</span><span class=\"tip-zh\">入場人數紀錄</span></span></span> for a Korean group's concert series in the city.</p><p>Riding that momentum, the \"COSMOS\" 20th-anniversary media exhibition opened at Festival Walk the day after the final show, marking the <span class=\"bw\">first overseas stop<span class=\"tip\"><span class=\"tip-en\">the first location outside the group's home country where the show has been held</span><span class=\"tip-zh\">首個海外站</span></span></span> of a tour that will later travel to Ho Chi Minh City, Shanghai, Taipei and Kuala Lumpur. Spread across nine themed zones, the show uses <span class=\"bw\">holographic projections<span class=\"tip\"><span class=\"tip-en\">three-dimensional light images that appear to float in space</span><span class=\"tip-zh\">全息投影</span></span></span> and virtual reality to walk fans through two decades of the group's music and visual style, while an interactive zone called \"COSMOS OF US\" lets visitors upload their own photos with the group for display on giant screens.</p><p>A dedicated merchandise area, \"PIECES OF COSMOS,\" is selling <span class=\"bw\">city-exclusive items<span class=\"tip\"><span class=\"tip-en\">products made available only in one particular place</span><span class=\"tip-zh\">城市限定商品</span></span></span>, including a 20th-anniversary lightstick, feeding what analysts describe as a thriving <span class=\"bw\">fan economy<span class=\"tip\"><span class=\"tip-en\">the business activity built around dedicated fans spending money on a celebrity or group</span><span class=\"tip-zh\">粉絲經濟</span></span></span> around K-pop tours in Hong Kong. With the exhibition running until December 27, organisers hope it will <span class=\"bw\">sustain the enthusiasm<span class=\"tip\"><span class=\"tip-en\">keep strong interest and excitement going over time</span><span class=\"tip-zh\">延續熱情</span></span></span> generated by the sold-out concerts well into the new year.</p>",
+   "summary_zh_html": "<p>香港的K-pop歌迷今個冬天反應熱烈，先是擁入啟德體育場，觀看BIGBANG「XX: COSMOS」世界巡迴演唱會四場<span class=\"bwz\">全部售罄的演出</span>，之後又湧到九龍塘又一城，參觀同系列展覽。主辦單位表示，啟德演唱會合共吸引超過十五萬名歌迷入場，創下韓國組合在本港舉行演唱會系列的新<span class=\"bwz\">入場人數紀錄</span>。</p><p>乘著這股熱潮，「COSMOS」二十週年媒體展覽於最後一場演唱會翌日，在又一城開幕，標誌著這個巡迴展覽的<span class=\"bwz\">首個海外站</span>，日後將陸續移師胡志明市、上海、台北及吉隆坡。展覽分為九個主題區，利用<span class=\"bwz\">全息投影</span>及虛擬實境技術，帶領歌迷回顧組合二十年來的音樂及視覺風格；其中一個名為「COSMOS OF US」的互動區，更讓參觀者上載與組合的合照，於巨型屏幕上展示。</p><p>專屬周邊商品區「PIECES OF COSMOS」，發售<span class=\"bwz\">城市限定商品</span>，包括二十週年紀念應援棒，助長分析員所形容、圍繞韓國組合巡演而蓬勃發展的<span class=\"bwz\">粉絲經濟</span>。展覽將展至十二月二十七日，主辦單位希望能夠<span class=\"bwz\">延續熱情</span>，讓售罄演唱會帶來的熱度延續至新一年。</p>",
+   "image_scene": "Inside a brightly lit shopping-mall atrium decorated for a concert exhibition, several anonymous young fans in winter jackets pose for photos in front of a giant glowing screen showing colourful abstract light patterns, a tall display case of collectible merchandise nearby, soft purple and blue stage lighting washing over the open-plan space, no readable signage or logos visible.",
+   "slides": {
+    "topic_en": "BIGBANG's Record-Breaking Hong Kong Comeback",
+    "background_en": "BIGBANG's four sold-out Kai Tak concerts drew over 150,000 fans, and a companion exhibition then opened at Festival Walk.",
+    "background_zh": "BIGBANG在啟德連開四場售罄演唱會，吸引超過十五萬名歌迷，隨後又一城更開設同系列展覽。",
+    "background_hl": "drew over 150,000 fans",
+    "analysis_en": "The event highlights how K-pop tours now generate huge economic activity in Hong Kong well beyond ticket sales alone.",
+    "analysis_zh": "活動顯示韓國組合巡演，現時在香港帶動的經濟活動，遠遠超出門票銷售本身。",
+    "analysis_hl": "generate huge economic activity in Hong Kong",
+    "support_en": "Hosting record-breaking K-pop events boosts tourism, retail spending and Hong Kong's image as a major Asian entertainment hub.",
+    "support_zh": "舉辦破紀錄的韓國流行音樂活動，有助帶動旅遊業、零售消費，並提升香港作為亞洲主要娛樂樞紐的形象。",
+    "support_hl": "boosts tourism, retail spending and Hong Kong's image",
+    "oppose_en": "Critics worry that overreliance on imported fandom culture overshadows support for local musicians and homegrown entertainment.",
+    "oppose_zh": "有人擔心過度依賴外來的追星文化，會掩蓋對本地音樂人及本土娛樂發展的支持。",
+    "oppose_hl": "overshadows support for local musicians",
+    "vocab5": [
+     {
+      "en": "fan economy",
+      "zh": "粉絲經濟"
+     },
+     {
+      "en": "sold-out concert",
+      "zh": "售罄演唱會"
+     },
+     {
+      "en": "limited-edition merchandise",
+      "zh": "限量周邊商品"
+     },
+     {
+      "en": "entertainment hub",
+      "zh": "娛樂樞紐"
+     },
+     {
+      "en": "touring exhibition",
+      "zh": "巡迴展覽"
+     }
+    ],
+    "question_en": "Should Hong Kong invest more in promoting local Cantopop talent alongside hosting these large-scale international K-pop events?",
+    "question_zh": "香港在舉辦大型國際韓流活動的同時，應否投放更多資源推廣本地粵語流行音樂人才？",
+    "question_hl": "promoting local Cantopop talent"
+   },
+   "cover_text": {
+    "zh_kicker": "韓團巡展",
+    "zh_title": [
+     "15萬人破紀錄",
+     "又一城辦展覽"
+    ],
+    "zh_hl": "15萬人",
+    "zh_sub": "演唱會後展覽開幕",
+    "en": "BIGBANG exhibition opens after record Hong Kong concerts"
+   },
+   "vocab": [
+    {
+     "phrase": "resale ticket market",
+     "zh": "二手票務市場",
+     "sample": "The resale ticket market pushed prices for the Kai Tak shows to several times their face value."
+    },
+    {
+     "phrase": "stadium capacity crowd",
+     "zh": "爆滿的場館人潮",
+     "sample": "A stadium capacity crowd packed Kai Tak for all four nights of the tour."
+    },
+    {
+     "phrase": "tourism spillover",
+     "zh": "旅遊帶動效應",
+     "sample": "Hotels near the venue reported a clear tourism spillover from fans travelling in just for the concerts."
+    },
+    {
+     "phrase": "immersive fan experience",
+     "zh": "沉浸式粉絲體驗",
+     "sample": "The exhibition's VR zone was designed to create an immersive fan experience beyond a normal concert."
+    },
+    {
+     "phrase": "merchandise sales",
+     "zh": "周邊商品銷售",
+     "sample": "Merchandise sales at the venue reportedly sold out within the first hour of opening."
+    },
+    {
+     "phrase": "devoted fan base",
+     "zh": "忠實粉絲群體",
+     "sample": "The group's devoted fan base helped make Hong Kong one stop on a much larger world tour."
+    },
+    {
+     "phrase": "brand endorsement deal",
+     "zh": "品牌代言合約",
+     "sample": "Several local brands signed a brand endorsement deal timed to coincide with the group's visit."
+    },
+    {
+     "phrase": "box office record",
+     "zh": "票房紀錄",
+     "sample": "The four-night run broke the previous box office record for a Korean act in the city."
+    },
+    {
+     "phrase": "cross-border cultural appeal",
+     "zh": "跨境文化吸引力",
+     "sample": "Analysts point to K-pop's cross-border cultural appeal as a reason governments now court these tours."
+    },
+    {
+     "phrase": "anniversary branding",
+     "zh": "週年品牌推廣",
+     "sample": "The 20th-anniversary theme relied heavily on anniversary branding aimed at fans who grew up with the group."
+    },
+    {
+     "phrase": "venue logistics",
+     "zh": "場館物流安排",
+     "sample": "Organisers praised the venue logistics for moving 150,000 fans through Kai Tak without major incident."
+    },
+    {
+     "phrase": "secondary market demand",
+     "zh": "二手市場需求",
+     "sample": "Secondary market demand for tickets remained high right up until the final show."
+    }
+   ],
+   "phrases": [
+    {
+     "en": "fuels a thriving fan economy",
+     "zh": "推動蓬勃的粉絲經濟",
+     "sample": "Four sold-out nights fuel a thriving fan economy around hotels, restaurants and retailers."
+    },
+    {
+     "en": "cements the city's status as",
+     "zh": "鞏固這個城市作為...的地位",
+     "sample": "The record turnout cements the city's status as a preferred Asian tour stop."
+    },
+    {
+     "en": "draws attention away from",
+     "zh": "分散對...的關注",
+     "sample": "Some worry that promoting imported idols draws attention away from local artists."
+    },
+    {
+     "en": "capitalises on fan loyalty",
+     "zh": "利用粉絲的忠誠",
+     "sample": "The exclusive merchandise range capitalises on fan loyalty built up over two decades."
+    },
+    {
+     "en": "generates significant economic spillover",
+     "zh": "帶來顯著的經濟帶動效應",
+     "sample": "Large-scale concerts generate significant economic spillover for hotels and transport operators."
+    },
+    {
+     "en": "deepens the bond between artist and audience",
+     "zh": "加深藝人與觀眾之間的連繫",
+     "sample": "Interactive exhibition zones deepen the bond between artist and audience long after a concert ends."
+    },
+    {
+     "en": "a calculated marketing strategy",
+     "zh": "經過計算的營銷策略",
+     "sample": "Pairing a concert with a touring exhibition is a calculated marketing strategy to extend fan spending."
+    },
+    {
+     "en": "risks overshadowing homegrown talent",
+     "zh": "有可能令本土人才被忽視",
+     "sample": "Heavy promotion of overseas acts risks overshadowing homegrown talent competing for the same stages."
+    },
+    {
+     "en": "reflects shifting consumer priorities",
+     "zh": "反映消費者取向的轉變",
+     "sample": "Record spending on fan merchandise reflects shifting consumer priorities among younger audiences."
+    },
+    {
+     "en": "strengthens cultural exchange between",
+     "zh": "加強...之間的文化交流",
+     "sample": "Large K-pop tours strengthen cultural exchange between Hong Kong and the wider region."
+    },
+    {
+     "en": "a lucrative touring circuit",
+     "zh": "一個利潤豐厚的巡演網絡",
+     "sample": "Hong Kong has become part of a lucrative touring circuit for major Korean acts."
+    },
+    {
+     "en": "blurs the line between concert and marketplace",
+     "zh": "模糊演唱會與市場的界線",
+     "sample": "Merchandise-heavy exhibitions blur the line between concert and marketplace."
+    }
+   ],
+   "date": "2026-12-12",
+   "id": "a72b6f208"
+  },
+  {
+   "source_name": "SCMP",
+   "source_url": "https://www.scmp.com/lifestyle/arts/article/3375692/can-hong-kongs-dragon-kiln-roar-once-more-people-behind-ceramic-art-fair-think-so",
+   "published_date": "28 November 2026",
+   "headline": "Hong Kong's Last Dragon Kiln Finds New Life Through Local Ceramic Art Fair",
+   "category": "hk",
+   "summary_html": "<p>Tucked into a hillside in Tuen Mun, the Castle Peak kiln is the last <span class=\"bw\">intact dragon kiln<span class=\"tip\"><span class=\"tip-en\">a long, sloped wood-fired kiln built into a hillside, still complete and usable</span><span class=\"tip-zh\">保存完整的龍窰</span></span></span> left in Hong Kong, a structure once common across the city's old pottery villages but now reduced to a single survivor. This December, the kiln became the centrepiece of the 2026 Hong Kong Local Ceramic Art Fair, a <span class=\"bw\">biennial event<span class=\"tip\"><span class=\"tip-en\">something that happens once every two years</span><span class=\"tip-zh\">兩年一度的活動</span></span></span> staged at the Jao Tsung-I Academy in Lai Chi Kok from December 4 to 6.</p><p>This year's edition expanded beyond its usual stalls and workshops to include a major <span class=\"bw\">curated exhibition<span class=\"tip\"><span class=\"tip-en\">a show whose artworks have been carefully selected and arranged around a theme</span><span class=\"tip-zh\">策劃展覽</span></span></span>, \"Ceramic Voices of the Dragon Kiln,\" staged at the Castle Peak site itself. Organisers say the show was designed to <span class=\"bw\">rally support<span class=\"tip\"><span class=\"tip-en\">gather people together to back a cause or idea</span><span class=\"tip-zh\">凝聚支持</span></span></span> for the kiln as a piece of living heritage, rather than a relic to be admired only from a distance. The kiln was closed in 1982 but <span class=\"bw\">refired<span class=\"tip\"><span class=\"tip-en\">lit and used again after being shut down</span><span class=\"tip-zh\">重新點火運作</span></span></span> in May 1985 as a working \"living museum,\" and in 2018 a petition against redeveloping the site drew more than 1,800 signatures.</p><p>For fair organisers, the goal goes beyond nostalgia: they hope to show the public that local ceramics are far more <span class=\"bw\">diverse<span class=\"tip\"><span class=\"tip-en\">varied, including many different styles or forms</span><span class=\"tip-zh\">多元化</span></span></span> than commonly assumed, and to draw newcomers into working with clay themselves. With <span class=\"bw\">redevelopment pressure<span class=\"tip\"><span class=\"tip-en\">the pressure put on a site or building to be demolished or rebuilt for other use</span><span class=\"tip-zh\">重建壓力</span></span></span> a recurring threat to Hong Kong's older industrial sites, advocates argue that keeping the kiln active, rather than simply preserved behind glass, offers the best chance of passing the craft on to a new generation.</p>",
+   "summary_zh_html": "<p>屯門山坡上一座不起眼的建築——青山龍窰，是香港現存唯一一座<span class=\"bwz\">保存完整的龍窰</span>，曾經在本港舊日的陶瓷村落十分常見，如今卻只剩下這座孤例。今年十二月，這座龍窰成為二零二六年香港本地陶瓷藝術節的主要場地，這個<span class=\"bwz\">兩年一度的活動</span>，十二月四日至六日在荔枝角的饒宗頤文化館舉行。</p><p>今年的藝術節，不再局限於平日的攤位及工作坊，新增一個大型<span class=\"bwz\">策劃展覽</span>「龍窰迴響」，於青山龍窰現場舉行。主辦單位表示，這個展覽旨在為龍窰<span class=\"bwz\">凝聚支持</span>，將其視為活生生的文化遺產，而非只能遠觀的遺蹟。龍窰於一九八二年停用，但在一九八五年五月<span class=\"bwz\">重新點火運作</span>，成為一座運作中的「活博物館」；二零一八年，一份反對重建該地點的請願，更一度錄得超過一千八百個簽名。</p><p>對藝術節的主辦單位而言，目標不止於懷緬過去：他們希望向公眾展示，本地陶瓷其實遠比一般人想像中<span class=\"bwz\">多元化</span>，並吸引更多新手親身接觸陶泥創作。隨著<span class=\"bwz\">重建壓力</span>一直威脅著香港眾多老舊的工業用地，支持者認為，讓龍窰保持運作，而非僅僅放在玻璃背後保存，才是將這門手藝傳承給下一代的最佳方法。</p>",
+   "image_scene": "A long, sloped brick kiln built into a hillside in a quiet industrial corner of Tuen Mun, smoke drifting gently from its chimney, with anonymous visitors in casual clothing gathered nearby examining handmade clay pots arranged on wooden tables, green hillside vegetation framing the scene, no readable signage.",
+   "slides": {
+    "topic_en": "Saving Hong Kong's Last Dragon Kiln",
+    "background_en": "A ceramic art fair staged a special exhibition at Castle Peak kiln, the only intact dragon kiln left in Hong Kong.",
+    "background_zh": "一個陶瓷藝術節，在青山龍窰舉辦特別展覽，這是香港現存唯一一座保存完整的龍窰。",
+    "background_hl": "the only intact dragon kiln left in Hong Kong",
+    "analysis_en": "Organisers hope that keeping the kiln in active use, rather than only preserving it, will protect this craft for future generations.",
+    "analysis_zh": "主辦單位希望讓龍窰保持活躍運作，而非只是加以保存，藉此為後代保護這門手藝。",
+    "analysis_hl": "keeping the kiln in active use",
+    "support_en": "Treating heritage sites as living spaces, not static museum pieces, keeps traditional skills alive and relevant to younger generations.",
+    "support_zh": "將文物古蹟視為具生命力的空間，而非靜態的博物館展品，有助保持傳統技藝的活力及與年輕一代的關連。",
+    "support_hl": "keeps traditional skills alive and relevant",
+    "oppose_en": "Preservationists worry that heavy public use could accelerate wear on a fragile, century-old structure that cannot easily be repaired.",
+    "oppose_zh": "保育人士擔心，過度公開使用，可能加速這座脆弱百年建築的損耗，而這類建築難以輕易修復。",
+    "oppose_hl": "accelerate wear on a fragile, century-old structure",
+    "vocab5": [
+     {
+      "en": "intangible cultural heritage",
+      "zh": "非物質文化遺產"
+     },
+     {
+      "en": "living museum",
+      "zh": "活博物館"
+     },
+     {
+      "en": "heritage conservation",
+      "zh": "文物保育"
+     },
+     {
+      "en": "artisan craft",
+      "zh": "工匠手藝"
+     },
+     {
+      "en": "redevelopment pressure",
+      "zh": "重建壓力"
+     }
+    ],
+    "question_en": "Should Hong Kong prioritise keeping historic industrial sites like this kiln actively working, even at the risk of greater wear?",
+    "question_zh": "香港應否優先讓這類歷史工業遺址如龍窰保持實際運作，即使要承受更大的損耗風險？",
+    "question_hl": "actively working, even at the risk of greater wear"
+   },
+   "cover_text": {
+    "zh_kicker": "青山龍窰",
+    "zh_title": [
+     "全港僅存龍窰",
+     "辦藝術節救遺產"
+    ],
+    "zh_hl": "僅存",
+    "zh_sub": "屯門龍窰續命工程",
+    "en": "Hong Kong's only intact dragon kiln gets ceramic festival"
+   },
+   "vocab": [
+    {
+     "phrase": "kiln firing",
+     "zh": "燒窰",
+     "sample": "A kiln firing can take several days and requires constant attention to temperature."
+    },
+    {
+     "phrase": "wood-fired pottery",
+     "zh": "柴燒陶瓷",
+     "sample": "Wood-fired pottery produces unpredictable textures that collectors prize for their uniqueness."
+    },
+    {
+     "phrase": "grassroots conservation group",
+     "zh": "草根保育團體",
+     "sample": "A grassroots conservation group first petitioned to protect the site back in 2018."
+    },
+    {
+     "phrase": "apprenticeship scheme",
+     "zh": "師徒制學習計劃",
+     "sample": "An apprenticeship scheme now lets young potters train directly under the kiln's remaining masters."
+    },
+    {
+     "phrase": "intangible skill",
+     "zh": "非物質技藝",
+     "sample": "Firing a dragon kiln is considered an intangible skill passed down through generations of potters."
+    },
+    {
+     "phrase": "industrial heritage site",
+     "zh": "工業文物遺址",
+     "sample": "Campaigners argue the kiln deserves the same protection given to other industrial heritage sites."
+    },
+    {
+     "phrase": "community-led revival",
+     "zh": "社區主導的復興",
+     "sample": "The fair represents a community-led revival of a craft many assumed had already disappeared."
+    },
+    {
+     "phrase": "clay craftsmanship",
+     "zh": "陶泥工藝",
+     "sample": "Visitors tried basic clay craftsmanship techniques at hands-on stations throughout the fair."
+    },
+    {
+     "phrase": "site redevelopment proposal",
+     "zh": "地點重建建議",
+     "sample": "A site redevelopment proposal in 2018 nearly led to the kiln's demolition."
+    },
+    {
+     "phrase": "cultural custodian",
+     "zh": "文化守護者",
+     "sample": "Local potters now see themselves as cultural custodians rather than just craftspeople."
+    },
+    {
+     "phrase": "hands-on workshop",
+     "zh": "親身體驗工作坊",
+     "sample": "A hands-on workshop let children shape their own clay bowls under expert guidance."
+    },
+    {
+     "phrase": "heritage trail",
+     "zh": "文物徑",
+     "sample": "A new heritage trail connects the kiln to other historic pottery sites in the district."
+    }
+   ],
+   "phrases": [
+    {
+     "en": "keeps a tradition alive",
+     "zh": "讓傳統延續下去",
+     "sample": "Firing the kiln for public events keeps a tradition alive that might otherwise fade away."
+    },
+    {
+     "en": "treats heritage as a living practice",
+     "zh": "將文物遺產視為活的實踐",
+     "sample": "The fair treats heritage as a living practice rather than something frozen behind glass."
+    },
+    {
+     "en": "sparks a renewed sense of identity",
+     "zh": "激發重新建立的身份認同感",
+     "sample": "Seeing the kiln in use again sparks a renewed sense of identity among residents of the district."
+    },
+    {
+     "en": "walks a tightrope between use and preservation",
+     "zh": "在使用與保存之間走鋼線",
+     "sample": "Heritage sites like this one walk a tightrope between use and preservation."
+    },
+    {
+     "en": "offers a tangible link to the past",
+     "zh": "提供與過去實質的聯繫",
+     "sample": "A working kiln offers a tangible link to the past that a museum display cannot replicate."
+    },
+    {
+     "en": "risks being lost to redevelopment",
+     "zh": "有可能因重建而消失",
+     "sample": "Without active advocacy, sites like this risk being lost to redevelopment within a decade."
+    },
+    {
+     "en": "a grassroots effort to safeguard",
+     "zh": "草根努力以守護",
+     "sample": "The petition was a grassroots effort to safeguard a site the government had overlooked."
+    },
+    {
+     "en": "passes a craft on to the next generation",
+     "zh": "將技藝傳承給下一代",
+     "sample": "Apprenticeship schemes aim to pass a craft on to the next generation before it disappears entirely."
+    },
+    {
+     "en": "redefines what counts as heritage",
+     "zh": "重新定義何謂文化遺產",
+     "sample": "Treating an industrial kiln as heritage redefines what counts as heritage in a city focused on modern skyscrapers."
+    },
+    {
+     "en": "anchors a community's sense of place",
+     "zh": "穩固社區的地方感",
+     "sample": "The kiln anchors a community's sense of place in a rapidly changing district."
+    },
+    {
+     "en": "demands sustained public investment",
+     "zh": "需要持續的公共投資",
+     "sample": "Keeping century-old structures safe for public use demands sustained public investment, not a one-off grant."
+    },
+    {
+     "en": "a quiet act of resistance against erasure",
+     "zh": "對抹去歷史的一種無聲抵抗",
+     "sample": "For some residents, simply keeping the kiln lit feels like a quiet act of resistance against erasure."
+    }
+   ],
+   "date": "2026-12-12",
+   "id": "a8d1f7610"
   }
  ],
  "trends": [
@@ -54521,6 +55270,141 @@
    ],
    "date": "2026-12-11",
    "id": "t1bd36a48"
+  },
+  {
+   "platforms": [
+    "ig"
+   ],
+   "headline": "📸 Hong Kong's Festive Photo Challenge Takes Over Social Media",
+   "summary_html": "<p>Hong Kong's winter social media feeds have been flooded with twinkling lights and skyline shots since the city's tourism board launched a <span class=\"bw\">festive photo challenge<span class=\"tip\"><span class=\"tip-en\">an online competition inviting people to post photos around a holiday theme</span><span class=\"tip-zh\">節慶相片挑戰</span></span></span>, inviting residents and visitors to share images of the city's winter decorations for a chance to win a <span class=\"bw\">five-star hotel stay<span class=\"tip\"><span class=\"tip-en\">a paid night at a top-rated luxury hotel</span><span class=\"tip-zh\">五星級酒店住宿</span></span></span>. Entrants post to Instagram alongside two platforms popular with mainland visitors, tagging their posts with a <span class=\"bw\">designated hashtag<span class=\"tip\"><span class=\"tip-en\">a specific word or phrase marked with a # symbol that groups related posts together</span><span class=\"tip-zh\">指定主題標籤</span></span></span> so organisers can track entries.</p><p>The challenge runs until early January, timed to coincide with the city's winter lighting displays and giant Christmas trees along the harbourfront, and is widely seen as part of a broader push to <span class=\"bw\">capitalise on<span class=\"tip\"><span class=\"tip-en\">take advantage of an opportunity to gain benefit</span><span class=\"tip-zh\">把握...的機會</span></span></span> social media buzz to draw tourists back to the city. Local influencers have jumped in enthusiastically, turning the challenge into something of an <span class=\"bw\">unofficial competition<span class=\"tip\"><span class=\"tip-en\">a contest that develops informally, without being the organiser's original plan</span><span class=\"tip-zh\">非官方的比賽</span></span></span> over who can capture the most striking shot, while some critics note that such campaigns mainly <span class=\"bw\">reward the aesthetically privileged<span class=\"tip\"><span class=\"tip-en\">give an advantage to those who already have better equipment, skills or access</span><span class=\"tip-zh\">偏重有能力呈現美感的人</span></span></span>, since winning photos typically rely on expensive cameras or editing skills.</p>",
+   "summary_zh_html": "<p>自從旅遊發展局推出一個<span class=\"bwz\">節慶相片挑戰</span>，香港的冬日社交媒體版面，便佈滿閃爍燈飾及天際線照片，吸引市民及旅客分享本港冬日佈置的相片，爭奪一晚<span class=\"bwz\">五星級酒店住宿</span>的機會。參加者除了在Instagram上載相片，亦可使用內地旅客常用的兩個平台，並附上<span class=\"bwz\">指定主題標籤</span>，方便主辦單位追蹤參賽作品。</p><p>這個挑戰將進行至一月初，時間配合維港沿岸的冬日燈飾及巨型聖誕樹，普遍被視為旅遊業<span class=\"bwz\">把握</span>社交媒體熱度、吸引旅客重臨香港的更大策略之一。不少本地網紅積極參與，令這場挑戰演變成一場<span class=\"bwz\">非官方的比賽</span>，比較誰能拍出最矚目的作品；但亦有批評指出，這類活動往往<span class=\"bwz\">偏重有能力呈現美感的人</span>，因為獲勝作品通常依賴昂貴相機或後製技巧。</p>",
+   "causes": [
+    {
+     "label": "Tourism marketing through user-generated content",
+     "label_zh": "透過用戶生成內容進行旅遊推廣",
+     "text": "By turning everyday residents into unpaid promoters, the tourism board effectively crowdsources its marketing at a fraction of the cost of a traditional advertising campaign, while the resulting photos carry more credibility with potential visitors than official tourism board imagery ever could.",
+     "text_zh": "旅遊發展局透過將普通市民變成無償推廣者，以遠低於傳統廣告的成本，將市場推廣外判予公眾；而由市民拍攝的照片，對潛在旅客而言，往往比官方宣傳相片更具說服力。"
+    },
+    {
+     "label": "Equity and access in viral challenges",
+     "label_zh": "病毒式挑戰中的公平與參與機會",
+     "text": "Although the challenge is technically open to everyone, winning consistently favours entrants who already own high-end cameras, drones or professional editing skills, meaning the campaign may unintentionally reward existing economic advantage rather than genuine creativity, enthusiasm or a deep connection to the city.",
+     "text_zh": "雖然挑戰向所有人開放，但獲勝往往偏向本身擁有高階相機、無人機或專業後製技巧的參加者，意味著這類活動可能無意間獎勵既有的經濟優勢，而非真正的創意、熱情或對這座城市的深厚感情。"
+    },
+    {
+     "label": "Hong Kong identity and civic pride",
+     "label_zh": "香港身份認同與市民自豪感",
+     "text": "For many local participants, the appeal goes beyond the prize itself: sharing a well-composed shot of the skyline becomes a small act of civic pride, a way of publicly affirming affection for a city often defined in the media by crisis rather than everyday beauty.",
+     "text_zh": "對不少本地參加者而言，吸引力不止在於獎品：分享一張構圖精美的天際線照片，成為一種微小的公民自豪表現，公開肯定對這座往往被媒體聚焦於危機、而非日常美態的城市的情感。"
+    },
+    {
+     "label": "A counter-argument: does virality actually convert to tourism?",
+     "label_zh": "反論點：病毒式熱度能否真正轉化為旅遊收益？",
+     "text": "Sceptics point out that social media engagement does not automatically translate into hotel bookings or flight purchases, and that similar past campaigns generated plenty of likes and shares without any measurable rise in actual visitor numbers, raising doubts about the campaign's real return on investment.",
+     "text_zh": "懷疑論者指出，社交媒體的參與度，不一定能夠轉化為酒店訂房或機票銷售；過往類似活動雖然獲得大量讚好及分享，卻未見實際旅客數字有可量度的上升，令人質疑這類活動的實際投資回報。"
+    }
+   ],
+   "vocab": [
+    {
+     "phrase": "crowd-sourced photography",
+     "zh": "群眾攝影投稿",
+     "sample": "Crowd-sourced photography from the challenge gave the tourism board thousands of authentic images for free."
+    },
+    {
+     "phrase": "crowdsourced marketing",
+     "zh": "眾包式市場推廣",
+     "sample": "Crowdsourced marketing campaigns like this one rely on ordinary citizens instead of paid actors."
+    },
+    {
+     "phrase": "engagement metrics",
+     "zh": "互動數據",
+     "sample": "Organisers tracked engagement metrics such as likes, shares and hashtag mentions throughout the campaign."
+    },
+    {
+     "phrase": "influencer participation",
+     "zh": "網紅參與",
+     "sample": "Influencer participation helped the hashtag trend within days of the challenge's launch."
+    },
+    {
+     "phrase": "branded hashtag campaign",
+     "zh": "品牌主題標籤活動",
+     "sample": "The branded hashtag campaign was designed to be easy for casual users to join."
+    },
+    {
+     "phrase": "actual booking numbers",
+     "zh": "實際訂房數字",
+     "sample": "Whether the campaign increases actual booking numbers remains difficult to measure."
+    },
+    {
+     "phrase": "algorithmic visibility",
+     "zh": "演算法曝光度",
+     "sample": "Photos with higher algorithmic visibility tended to come from accounts with large existing followings."
+    },
+    {
+     "phrase": "digital word of mouth",
+     "zh": "數碼口碑傳播",
+     "sample": "Officials hope the challenge generates digital word of mouth among overseas followers."
+    },
+    {
+     "phrase": "return on investment",
+     "zh": "投資回報",
+     "sample": "Measuring the campaign's return on investment is harder than simply counting likes."
+    },
+    {
+     "phrase": "aspirational imagery",
+     "zh": "嚮往式影像",
+     "sample": "Winning entries often rely on aspirational imagery that most casual visitors cannot easily recreate."
+    }
+   ],
+   "phrases": [
+    {
+     "en": "blurs the line between citizen and marketer",
+     "zh": "模糊市民與推廣者的界線",
+     "sample": "Campaigns like this blur the line between citizen and marketer by rewarding everyday posts."
+    },
+    {
+     "en": "lowers the barrier to participation",
+     "zh": "降低參與門檻",
+     "sample": "Using a free app lowers the barrier to participation compared with a professional photography contest."
+    },
+    {
+     "en": "difficult to measure in concrete terms",
+     "zh": "難以具體量度",
+     "sample": "The campaign's real impact on tourist numbers is difficult to measure in concrete terms."
+    },
+    {
+     "en": "amplifies a city's image at minimal cost",
+     "zh": "以最低成本放大城市形象",
+     "sample": "User-generated photos amplify a city's image at minimal cost compared with traditional advertising."
+    },
+    {
+     "en": "rewards visibility over substance",
+     "zh": "重視曝光度而非內涵",
+     "sample": "Critics argue viral challenges sometimes reward visibility over substance."
+    },
+    {
+     "en": "taps into civic sentiment",
+     "zh": "觸動市民情感",
+     "sample": "The campaign taps into civic sentiment by inviting ordinary residents to showcase their home city."
+    },
+    {
+     "en": "invites scrutiny of its actual payoff",
+     "zh": "引來對其實際成效的審視",
+     "sample": "Any publicly funded campaign invites scrutiny of its actual payoff once the initial buzz fades."
+    },
+    {
+     "en": "widens the gap between amateur and professional",
+     "zh": "擴大業餘與專業之間的差距",
+     "sample": "Judging criteria that favour polished editing widens the gap between amateur and professional entrants."
+    },
+    {
+     "en": "exploits existing goodwill toward a place",
+     "zh": "利用人們對一個地方既有的好感",
+     "sample": "The challenge exploits existing goodwill toward the city rather than creating new appeal from scratch."
+    }
+   ],
+   "date": "2026-12-12",
+   "id": "t395db621"
   }
  ]
 }

@@ -46944,6 +46944,760 @@
    ],
    "date": "2026-12-12",
    "id": "a8d1f7610"
+  },
+  {
+   "source_name": "SCMP",
+   "source_url": "https://www.scmp.com/news/hong-kong/education/article/3377247/solina-chau-charity-donates-hk150-million-women-graduate-entry-medical-programmes",
+   "published_date": "8 December 2026",
+   "headline": "Hong Kong Charity Pledges HK$150 Million to Train More Women as Doctors",
+   "category": "health",
+   "summary_html": "<p>A Hong Kong charity founded by businesswoman Solina Chau Hoi-shuen has made a <span class=\"bw\">philanthropic pledge<span class=\"tip\"><span class=\"tip-en\">a public promise to donate money for a good cause</span><span class=\"tip-zh\">慈善承諾</span></span></span> of HK$150 million to help more women become doctors, at a time when the city is scrambling to train enough medical staff for its rapidly ageing population. The H.S. Chau Foundation announced on Tuesday that the University of Hong Kong, the Chinese University of Hong Kong and the Hong Kong University of Science and Technology will each receive HK$50 million to set up a new scholarship under the foundation’s long-running “Dear Girlfriends” programme, which has for years supported women pursuing careers in science and medicine.</p><p>The awards are strictly <span class=\"bw\">need-based<span class=\"tip\"><span class=\"tip-en\">given according to financial hardship rather than merit alone</span><span class=\"tip-zh\">按經濟需要而非單憑成績發放</span></span></span> and target women who already hold a university degree and are now studying full-time on a <span class=\"bw\">graduate-entry medical programme<span class=\"tip\"><span class=\"tip-en\">a shortened medical degree for people who already have a first degree in another subject</span><span class=\"tip-zh\">銜接學位醫科課程</span></span></span>, a route designed for students who did not originally train as doctors. Both HKU and CUHK have offered this <span class=\"bw\">second-degree pathway<span class=\"tip\"><span class=\"tip-en\">a route to a qualification for someone who already holds one degree</span><span class=\"tip-zh\">第二學位途徑</span></span></span> since 2025, admitting around 25 students a year each, while HKUST’s share will fund the <span class=\"bw\">inaugural cohort<span class=\"tip\"><span class=\"tip-en\">the very first group of students admitted to a new programme</span><span class=\"tip-zh\">首屆學生</span></span></span> of its brand-new School of Medicine, due to welcome its first students in 2028-29 as the city’s third medical school.</p><p>The foundation says the grants are meant to ease the financial burden of giving up paid work to study again, letting women who originally trained in science or engineering redirect that background into <span class=\"bw\">clinical practice<span class=\"tip\"><span class=\"tip-en\">the hands-on treatment of patients, as opposed to laboratory research</span><span class=\"tip-zh\">臨床實務</span></span></span>. The donation lands amid a long-running <span class=\"bw\">doctor shortage<span class=\"tip\"><span class=\"tip-en\">a situation where there are not enough qualified physicians to meet demand</span><span class=\"tip-zh\">醫生短缺</span></span></span> that the government has tried to tackle by <span class=\"bw\">fast-tracking overseas-trained doctors<span class=\"tip\"><span class=\"tip-en\">speeding up approval for doctors qualified abroad to practise locally</span><span class=\"tip-zh\">加快海外受訓醫生的註冊程序</span></span></span> and building a third medical school, and comes as educators increasingly argue that widening who gets to enter medicine, not simply how many places exist, is part of the solution to the city’s healthcare strain.</p>",
+   "summary_zh_html": "<p>香港女商人周凱旋創立的慈善機構，為協助更多女性成為醫生，作出一項一億五千萬港元的<span class=\"bwz\">慈善承諾</span>；此時正值本港人口急速老化，醫療人手正告急。周凱旋基金會於星期二宣布，香港大學、香港中文大學及香港科技大學將各獲五千萬港元，在基金會長期推行的「閨蜜情」計劃下設立新獎學金，該計劃多年來一直支持女性投身科學及醫學事業。</p><p>有關獎學金<span class=\"bwz\">按經濟需要發放</span>，對象為已持有大學學位、現正全日修讀<span class=\"bwz\">銜接學位醫科課程</span>的女性，該課程專為並非原本修讀醫科的學生而設。港大及中大自二零二五年起已提供這個<span class=\"bwz\">第二學位途徑</span>，每年各取錄約二十五名學生；至於科大的部分，則將資助其全新醫學院的<span class=\"bwz\">首屆學生</span>，該醫學院預計於二零二八至二九學年迎來首批新生，成為本港第三間醫學院。</p><p>基金會表示，資助旨在減輕女性為重返校園而放棄有薪工作所承受的經濟負擔，讓原本修讀理科或工程的女性，得以將過往所學轉投<span class=\"bwz\">臨床實務</span>。這筆捐款，正值本港長期面對<span class=\"bwz\">醫生短缺</span>之際，政府一直嘗試透過<span class=\"bwz\">加快海外受訓醫生註冊</span>及興建第三間醫學院應對；與此同時，教育界亦愈趨認為，擴闊誰人可以入讀醫科，而非單單增加學額數目，同樣是紓緩本港醫療壓力的部分方案。</p>",
+   "image_scene": "A bright university lecture theatre or teaching hospital corridor, with a handful of young women in plain white coats and stethoscopes walking together and reviewing notes; a Hong Kong skyline or MTR station visible faintly through a nearby window, warm natural light, no readable signage, no named individuals, conveying quiet determination and everyday study life rather than a ceremony.",
+   "slides": {
+    "topic_en": "Funding Women's Path Into Medicine",
+    "background_en": "A Hong Kong charity pledged HK$150 million so more women can train as doctors.",
+    "background_zh": "一間香港慈善機構承諾捐出一億五千萬港元，讓更多女性可以修讀醫科。",
+    "background_hl": "HK$150 million",
+    "analysis_en": "The scholarships target women retraining through a second-degree route into medicine, not school leavers.",
+    "analysis_zh": "獎學金的對象，是透過第二學位途徑轉讀醫科的女性，而非應屆中學畢業生。",
+    "analysis_hl": "second-degree route into medicine",
+    "support_en": "Letting career-changers become doctors helps ease Hong Kong's long-term shortage of medical staff.",
+    "support_zh": "讓轉行人士得以成為醫生，有助紓緩香港長期的醫療人手短缺。",
+    "support_hl": "ease Hong Kong's long-term shortage of medical staff",
+    "oppose_en": "Critics ask whether private scholarships can fix a shortage that needs far more funded places overall.",
+    "oppose_zh": "也有人質疑，單靠私人獎學金，能否解決根本上學額不足的問題。",
+    "oppose_hl": "private scholarships can fix a shortage",
+    "vocab5": [
+     {
+      "en": "graduate-entry programme",
+      "zh": "銜接學位課程"
+     },
+     {
+      "en": "need-based scholarship",
+      "zh": "經濟需要獎學金"
+     },
+     {
+      "en": "doctor shortage",
+      "zh": "醫生短缺"
+     },
+     {
+      "en": "career changer",
+      "zh": "轉行人士"
+     },
+     {
+      "en": "medical school place",
+      "zh": "醫科學額"
+     }
+    ],
+    "question_en": "Should medical scholarships prioritise widening access over simply adding more places?",
+    "question_zh": "醫科獎學金應否以擴闊入學機會為先，多於單純增加學額？",
+    "question_hl": "widening access over simply adding more places"
+   },
+   "cover_text": {
+    "zh_kicker": "醫科獎學金",
+    "zh_title": [
+     "捐一億五千萬",
+     "助女性讀醫"
+    ],
+    "zh_hl": "一億五千萬",
+    "zh_sub": "三大院校各獲5000萬",
+    "en": "Charity gives HK$150 million for women training as doctors"
+   },
+   "vocab": [
+    {
+     "phrase": "graduate-entry medical programme",
+     "zh": "銜接學位醫科課程",
+     "sample": "The graduate-entry medical programme lets degree-holders qualify as doctors in just four years."
+    },
+    {
+     "phrase": "need-based scholarship",
+     "zh": "經濟需要獎學金",
+     "sample": "A need-based scholarship considers an applicant's financial circumstances rather than academic results alone."
+    },
+    {
+     "phrase": "doctor-to-population ratio",
+     "zh": "醫生與人口比例",
+     "sample": "Hong Kong's doctor-to-population ratio still lags behind many advanced economies."
+    },
+    {
+     "phrase": "inaugural cohort",
+     "zh": "首屆學生",
+     "sample": "The inaugural cohort of the new medical school will begin classes in 2028."
+    },
+    {
+     "phrase": "philanthropic foundation",
+     "zh": "慈善基金會",
+     "sample": "The philanthropic foundation has funded women's education for over a decade."
+    },
+    {
+     "phrase": "career changer",
+     "zh": "轉行人士",
+     "sample": "As a career changer, she gave up an engineering job to study medicine."
+    },
+    {
+     "phrase": "clinical placement",
+     "zh": "臨床實習",
+     "sample": "Students on the programme complete clinical placements in public hospitals."
+    },
+    {
+     "phrase": "underrepresented in medicine",
+     "zh": "醫學界代表性不足",
+     "sample": "Women remain underrepresented in medicine's most senior hospital positions."
+    },
+    {
+     "phrase": "tuition and living costs",
+     "zh": "學費及生活開銷",
+     "sample": "The scholarship covers tuition and living costs for the four-year course."
+    },
+    {
+     "phrase": "healthcare workforce planning",
+     "zh": "醫療人力規劃",
+     "sample": "Long-term healthcare workforce planning depends on training enough doctors locally."
+    },
+    {
+     "phrase": "second medical degree",
+     "zh": "第二個醫科學位",
+     "sample": "Pursuing a second medical degree after years in another career takes both courage and funding."
+    },
+    {
+     "phrase": "selection criteria",
+     "zh": "甄選準則",
+     "sample": "Each university sets its own selection criteria for the scholarship."
+    }
+   ],
+   "phrases": [
+    {
+     "en": "redress a long-standing gender imbalance",
+     "zh": "糾正長期存在的性別失衡",
+     "sample": "The scholarship aims to redress a long-standing gender imbalance in senior medical posts."
+    },
+    {
+     "en": "lower the financial barrier to entry",
+     "zh": "降低入行的經濟門檻",
+     "sample": "Need-based funding can lower the financial barrier to entry for mature students."
+    },
+    {
+     "en": "relieve pressure on an overstretched system",
+     "zh": "紓緩人手緊絀系統的壓力",
+     "sample": "Training more doctors locally could relieve pressure on an overstretched healthcare system."
+    },
+    {
+     "en": "reward academic merit as well as need",
+     "zh": "兼顧學業成績與經濟需要",
+     "sample": "Some scholarships reward academic merit as well as need, unlike this one."
+    },
+    {
+     "en": "papers over a deeper structural gap",
+     "zh": "掩蓋更深層的結構性缺口",
+     "sample": "Critics say a single donation merely papers over a deeper structural gap in doctor training."
+    },
+    {
+     "en": "translate goodwill into tangible opportunity",
+     "zh": "將善意轉化為實質機會",
+     "sample": "The donation translates goodwill into tangible opportunity for aspiring female doctors."
+    },
+    {
+     "en": "widen the talent pipeline",
+     "zh": "擴闊人才來源",
+     "sample": "Universities hope the scheme will widen the talent pipeline into medicine."
+    },
+    {
+     "en": "come at a personal financial cost",
+     "zh": "需付出個人經濟代價",
+     "sample": "Returning to full-time study after years of working comes at a personal financial cost."
+    },
+    {
+     "en": "set a precedent for future donors",
+     "zh": "為日後捐助者樹立先例",
+     "sample": "The three-way split between universities may set a precedent for future donors."
+    },
+    {
+     "en": "ease the burden of retraining",
+     "zh": "減輕轉型進修的負擔",
+     "sample": "The grant is designed to ease the burden of retraining for a new career."
+    },
+    {
+     "en": "fall short of the scale needed",
+     "zh": "未能達到所需規模",
+     "sample": "Some argue that even generous donations fall short of the scale needed to fix the shortage."
+    },
+    {
+     "en": "open a path previously closed to them",
+     "zh": "開啟一條原本對她們封閉的路",
+     "sample": "For many women in other fields, the programme opens a path previously closed to them."
+    },
+    {
+     "en": "hinges on sustained funding",
+     "zh": "取決於持續的資助",
+     "sample": "Whether the scheme succeeds hinges on sustained funding beyond this single donation."
+    }
+   ],
+   "date": "2026-12-13",
+   "id": "aac666a1c"
+  },
+  {
+   "source_name": "The Standard",
+   "source_url": "https://www.thestandard.com.hk/finance/article/350883/Hong-Kong-IPO-proceeds-to-surge-45pc-to-410-bln-this-year-second-highest-on-record-KPMG",
+   "published_date": "9 December 2026",
+   "headline": "Hong Kong's IPO Market Heads for Best Year Since 2010",
+   "category": "econ",
+   "summary_html": "<p>Hong Kong’s <span class=\"bw\">initial public offering<span class=\"tip\"><span class=\"tip-en\">the first sale of a company’s shares to the public on a stock exchange, often shortened to IPO</span><span class=\"tip-zh\">首次公開招股</span></span></span> market is on track for its best year since 2010, according to a new forecast from accounting firm KPMG. The report predicts that companies listing in Hong Kong this year will raise more than HK$410 billion from over 130 new listings, a 45 per cent jump from last year and the city’s second-highest <span class=\"bw\">fundraising total<span class=\"tip\"><span class=\"tip-en\">the overall amount of money raised through selling shares</span><span class=\"tip-zh\">集資總額</span></span></span> on record.</p><p>The <span class=\"bw\">rally<span class=\"tip\"><span class=\"tip-en\">a sustained rise in activity or prices after a period of weakness</span><span class=\"tip-zh\">市場反彈</span></span></span> is being driven overwhelmingly by so-called <span class=\"bw\">A+H listings<span class=\"tip\"><span class=\"tip-en\">shares of a mainland Chinese company traded both in Shanghai or Shenzhen and in Hong Kong</span><span class=\"tip-zh\">A+H股兩地上市</span></span></span>, in which mainland companies already listed on Shanghai or Shenzhen exchanges add a second listing in Hong Kong to tap international investors. KPMG counted roughly 40 such <span class=\"bw\">dual listings<span class=\"tip\"><span class=\"tip-en\">when the same company’s shares are listed on two separate stock exchanges</span><span class=\"tip-zh\">雙重上市</span></span></span> this year, together contributing about two-thirds of the city’s total IPO proceeds and underlining how dependent Hong Kong’s exchange has become on mainland firms seeking an <span class=\"bw\">offshore capital-raising channel<span class=\"tip\"><span class=\"tip-en\">a route for raising investment money outside one’s home market</span><span class=\"tip-zh\">境外集資渠道</span></span></span>.</p><p>Looking ahead, KPMG partner Louis Lau expects the number of new listings next year to stay broadly stable, supported by a solid pipeline of companies waiting to list, but total fundraising is likely to soften to a more modest level as momentum is unlikely to pick up again until at least the second quarter. Analysts say the figures nonetheless reinforce Hong Kong’s position as a leading global listing venue, even as questions persist over how much of that <span class=\"bw\">momentum<span class=\"tip\"><span class=\"tip-en\">the strength or speed with which an activity continues once it has started</span><span class=\"tip-zh\">市場動力</span></span></span> reflects genuine investor confidence rather than a narrow reliance on mainland listings.</p>",
+   "summary_zh_html": "<p>根據會計師事務所畢馬威（KPMG）最新預測，香港的<span class=\"bwz\">首次公開招股</span>市場今年有望創下二零一零年以來最佳表現。報告預計，今年在香港上市的公司，將透過超過一百三十宗新上市，集資逾四千一百億港元，按年大升百分之四十五，為本港史上第二高的<span class=\"bwz\">集資總額</span>。</p><p>這波<span class=\"bwz\">市場反彈</span>幾乎完全由所謂的「<span class=\"bwz\">A+H股兩地上市</span>」帶動，即已在上海或深圳上市的內地公司，再於香港進行第二上市，藉此吸引國際投資者。畢馬威統計，今年約有四十宗這類<span class=\"bwz\">雙重上市</span>，合共佔本港全年集資總額約三分之二，亦反映本港交易所愈來愈依賴內地企業，視香港為尋求<span class=\"bwz\">境外集資渠道</span>的首選。</p><p>展望未來，畢馬威合夥人劉大昌預期，明年新上市宗數將大致保持穩定，有賴充裕的上市申請儲備支持；但整體集資額則可能回落至較溫和水平，因為市場氣氛最快也要到明年第二季才會重新轉強。分析人士指，有關數字仍然印證香港作為全球主要上市地點的地位，惟亦有人質疑，這股<span class=\"bwz\">市場動力</span>當中有多少反映真正的投資者信心，多少只是過度依賴內地上市公司所致。</p>",
+   "image_scene": "A busy stock-exchange trading floor or bank dealing room in Central, several anonymous finance professionals in business suits watching large digital screens filled with abstract rising line charts and ticker numbers, floor-to-ceiling windows showing Hong Kong's skyscrapers and harbour beyond, bright overhead lighting, no readable company names or logos.",
+   "slides": {
+    "topic_en": "Hong Kong's IPO Boom",
+    "background_en": "KPMG predicts Hong Kong IPOs will raise over HK$410 billion this year, the best since 2010.",
+    "background_zh": "畢馬威預測，香港新股今年集資額將超過4100億港元，為2010年以來最佳。",
+    "background_hl": "best since 2010",
+    "analysis_en": "Dual mainland-Hong Kong listings, not purely local demand, are driving almost all of this year's growth.",
+    "analysis_zh": "帶動今年增長的，幾乎全是內地與香港兩地同時上市的公司，而非單純本地需求。",
+    "analysis_hl": "Dual mainland-Hong Kong listings",
+    "support_en": "A strong IPO market creates jobs in finance and reinforces Hong Kong's role as Asia's capital hub.",
+    "support_zh": "蓬勃的新股市場，為金融業創造就業機會，亦鞏固香港作為亞洲資本樞紐的地位。",
+    "support_hl": "reinforces Hong Kong's role as Asia's capital hub",
+    "oppose_en": "Relying so heavily on mainland listings leaves Hong Kong's market exposed if mainland firms lose interest.",
+    "oppose_zh": "過度依賴內地上市公司，一旦內地企業意興闌珊，香港市場將首當其衝。",
+    "oppose_hl": "leaves Hong Kong's market exposed",
+    "vocab5": [
+     {
+      "en": "A+H listing",
+      "zh": "A+H股兩地上市"
+     },
+     {
+      "en": "fundraising total",
+      "zh": "集資總額"
+     },
+     {
+      "en": "capital hub",
+      "zh": "資本樞紐"
+     },
+     {
+      "en": "listing pipeline",
+      "zh": "上市申請儲備"
+     },
+     {
+      "en": "market momentum",
+      "zh": "市場動力"
+     }
+    ],
+    "question_en": "Should Hong Kong worry that so much of its IPO growth depends on mainland companies?",
+    "question_zh": "香港應否擔心，其新股市場增長過度依賴內地公司？",
+    "question_hl": "depends on mainland companies"
+   },
+   "cover_text": {
+    "zh_kicker": "港股IPO",
+    "zh_title": [
+     "新股集資破紀錄",
+     "創16年新高"
+    ],
+    "zh_hl": "16年新高",
+    "zh_sub": "兩地上市撐起三分二",
+    "en": "Hong Kong IPO fundraising set for best year since 2010"
+   },
+   "vocab": [
+    {
+     "phrase": "dual listing",
+     "zh": "兩地上市",
+     "sample": "The company's dual listing let it raise funds from both mainland and overseas investors."
+    },
+    {
+     "phrase": "capital-raising venue",
+     "zh": "集資地點",
+     "sample": "Hong Kong remains a popular capital-raising venue for Chinese technology firms."
+    },
+    {
+     "phrase": "pending listing applications",
+     "zh": "待審批上市申請",
+     "sample": "A long list of pending listing applications suggests confidence will carry into next year."
+    },
+    {
+     "phrase": "retail investor demand",
+     "zh": "散戶投資者需求",
+     "sample": "Strong retail investor demand helped several new listings trade higher after debut."
+    },
+    {
+     "phrase": "institutional subscription",
+     "zh": "機構認購",
+     "sample": "Heavy institutional subscription for the share offer reassured smaller investors."
+    },
+    {
+     "phrase": "secondary listing",
+     "zh": "第二上市",
+     "sample": "Many mainland firms choose a secondary listing in Hong Kong rather than a primary one."
+    },
+    {
+     "phrase": "market capitalisation",
+     "zh": "市值",
+     "sample": "The newly listed firm's market capitalisation exceeded analysts' early estimates."
+    },
+    {
+     "phrase": "underwriting fee",
+     "zh": "包銷費",
+     "sample": "Investment banks earn an underwriting fee for managing each new listing."
+    },
+    {
+     "phrase": "first day of trading",
+     "zh": "掛牌首日",
+     "sample": "Shares often see heavy volatility on their first day of trading."
+    },
+    {
+     "phrase": "offshore capital",
+     "zh": "境外資金",
+     "sample": "Mainland companies look to Hong Kong to access offshore capital."
+    },
+    {
+     "phrase": "regulatory scrutiny abroad",
+     "zh": "海外監管審查",
+     "sample": "Tighter regulatory scrutiny abroad has pushed more firms to list closer to home."
+    },
+    {
+     "phrase": "investor appetite",
+     "zh": "投資者胃納",
+     "sample": "Investor appetite for new listings has clearly strengthened this year."
+    }
+   ],
+   "phrases": [
+    {
+     "en": "reinforces its status as a financial hub",
+     "zh": "鞏固其作為金融樞紐的地位",
+     "sample": "The surge in listings reinforces Hong Kong's status as a financial hub."
+    },
+    {
+     "en": "hinges on a narrow source of demand",
+     "zh": "取決於單一的需求來源",
+     "sample": "Some warn the rally hinges on a narrow source of demand."
+    },
+    {
+     "en": "a welcome but fragile recovery",
+     "zh": "可喜卻脆弱的復甦",
+     "sample": "Analysts call the rebound a welcome but fragile recovery."
+    },
+    {
+     "en": "raises questions about over-reliance",
+     "zh": "引起對過度依賴的質疑",
+     "sample": "The figures raise questions about over-reliance on mainland capital."
+    },
+    {
+     "en": "translates into real economic benefit",
+     "zh": "轉化為實質經濟效益",
+     "sample": "Whether the boom translates into real economic benefit for ordinary residents is unclear."
+    },
+    {
+     "en": "softens from this year's peak",
+     "zh": "由今年高位回落",
+     "sample": "Fundraising is expected to soften from this year's peak."
+    },
+    {
+     "en": "attracts capital that might go elsewhere",
+     "zh": "吸引本可能流向別處的資金",
+     "sample": "A strong listing market attracts capital that might otherwise go elsewhere."
+    },
+    {
+     "en": "underscores an uneven recovery",
+     "zh": "凸顯復甦並不平均",
+     "sample": "The figures underscore an uneven recovery across different sectors."
+    },
+    {
+     "en": "comes with its own risks attached",
+     "zh": "本身亦附帶風險",
+     "sample": "Rapid growth in listings comes with its own risks attached."
+    },
+    {
+     "en": "sustain the current rate of growth",
+     "zh": "維持目前的增長速度",
+     "sample": "Few expect the market to sustain the current rate of growth."
+    },
+    {
+     "en": "a yardstick for investor confidence",
+     "zh": "衡量投資者信心的指標",
+     "sample": "IPO volume often serves as a yardstick for investor confidence."
+    },
+    {
+     "en": "widen the base of participation",
+     "zh": "擴闊參與的基礎",
+     "sample": "Regulators hope reforms will widen the base of participation beyond large institutions."
+    },
+    {
+     "en": "a cautious note amid the optimism",
+     "zh": "在樂觀情緒中帶來謹慎提醒",
+     "sample": "KPMG struck a cautious note amid the optimism surrounding 2026's results."
+    }
+   ],
+   "date": "2026-12-13",
+   "id": "a025c3fd8"
+  },
+  {
+   "source_name": "SCMP",
+   "source_url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3376017/hongkongs-top-court-quashes-flag-desecration-conviction-autistic-man",
+   "published_date": "27 November 2026",
+   "headline": "Top Court Clears Autistic Man Convicted Over Bent Flagpoles",
+   "category": "law",
+   "summary_html": "<p>Hong Kong’s <span class=\"bw\">top court<span class=\"tip\"><span class=\"tip-en\">the Court of Final Appeal, the highest court in Hong Kong’s legal system</span><span class=\"tip-zh\">終審法院</span></span></span> has unanimously quashed the flag desecration convictions of a young man with autism, ruling that prosecutors never proved he meant to insult the flags he was accused of damaging. Wong Chun-lok was 19 when he was accused of bending flagpoles in Sham Shui Po on National Day in 2022, and was convicted of one count under the national flag ordinance and two counts under the regional flag ordinance.</p><p>Wong, who has been diagnosed with autism spectrum disorder since childhood, also presented new evidence of Irlen Syndrome, a condition that causes <span class=\"bw\">hypersensitivity to visual stimuli<span class=\"tip\"><span class=\"tip-en\">an unusually strong, uncomfortable reaction to certain lights, patterns or colours</span><span class=\"tip-zh\">對視覺刺激過度敏感</span></span></span>, during an earlier appeal to the High Court, which nonetheless dismissed his case. The Court of Final Appeal took a different view, accepting fresh psychiatric, psychological and <span class=\"bw\">occupational-therapy<span class=\"tip\"><span class=\"tip-en\">therapy that helps people develop the practical skills needed for daily life</span><span class=\"tip-zh\">職業治療</span></span></span> reports as both credible and relevant to his state of mind at the time.</p><p>Writing for the court, Justice Joseph Fok held that both flag offences require proof that a defendant <span class=\"bw\">intended<span class=\"tip\"><span class=\"tip-en\">meant to do something on purpose, rather than by accident or without thinking</span><span class=\"tip-zh\">蓄意</span></span></span> to undermine the flag’s dignity as a symbol, and that mere <span class=\"bw\">recklessness<span class=\"tip\"><span class=\"tip-en\">acting without caring about the likely harmful consequences</span><span class=\"tip-zh\">罔顧後果</span></span></span> is not enough to convict. The court found no <span class=\"bw\">reasonable prospect of conviction<span class=\"tip\"><span class=\"tip-en\">no realistic chance that a defendant could fairly be found guilty based on the evidence</span><span class=\"tip-zh\">合理定罪機會</span></span></span> on the evidence available, and said upholding the convictions would cause “<span class=\"bw\">substantial and grave injustice<span class=\"tip\"><span class=\"tip-en\">serious unfairness that goes well beyond a minor technical error</span><span class=\"tip-zh\">嚴重及重大的不公義</span></span></span>.” No retrial was ordered, and the judgment noted that Wong had already spent time in a rehabilitation centre over the case.</p>",
+   "summary_zh_html": "<p>香港<span class=\"bwz\">終審法院</span>一致裁定，撤銷一名患有自閉症青年的侮辱旗幟罪名，裁定控方未能證明他蓄意侮辱被指損毀的旗幟。黃俊樂（譯音）於二零二二年國慶日被指在深水埗屈曲多支旗杆時，年僅十九歲，其後被裁定一項違反國旗條例及兩項違反區旗條例的罪名成立。</p><p>黃自幼確診患有自閉症譜系障礙，早年向高等法院上訴時，亦提出患有「<span class=\"bwz\">對視覺刺激過度敏感</span>」的艾爾氏症候群新證據，惟高院當時仍然駁回其上訴。終審法院則持不同看法，接納全新的精神科、心理學及<span class=\"bwz\">職業治療</span>報告，認為該等報告既可信，亦與他案發時的精神狀態有關。</p><p>終審法院法官霍兆剛在判詞中指出，兩項侮辱旗幟罪行，均須證明被告<span class=\"bwz\">蓄意</span>損害旗幟作為象徵的尊嚴，單憑<span class=\"bwz\">罔顧後果</span>並不足以入罪。法院認為，按現有證據，並無<span class=\"bwz\">合理定罪機會</span>，若維持原判，將造成「<span class=\"bwz\">嚴重及重大的不公義</span>」。法院最終沒有下令重審，判詞亦指出，黃俊樂早已因案件而於男童院服刑一段時間。</p>",
+   "image_scene": "A quiet exterior view of a Hong Kong courthouse, its grey stone columns and wide steps empty in soft morning light, with a handful of anonymous people in plain clothes walking past at a distance; a flagpole stands in the background with no visible flag or text, conveying solemnity rather than any individual's identity.",
+   "slides": {
+    "topic_en": "Autism and the Flag Law",
+    "background_en": "Hong Kong's top court cleared a young autistic man of bending flagpoles on National Day.",
+    "background_zh": "香港終審法院裁定，一名患自閉症的青年屈曲國慶日旗杆一案脫罪。",
+    "background_hl": "cleared a young autistic man",
+    "analysis_en": "Judges said prosecutors must prove intent to insult a flag, not just reckless damage.",
+    "analysis_zh": "法官指出，控方須證明被告蓄意侮辱旗幟，而非單純魯莽損毀。",
+    "analysis_hl": "prove intent to insult a flag",
+    "support_en": "Protecting defendants with disabilities from unfair convictions upholds basic fairness in the justice system.",
+    "support_zh": "保障殘疾被告免受不公裁決，是維護司法制度基本公平的重要一環。",
+    "support_hl": "upholds basic fairness in the justice system",
+    "oppose_en": "Some worry that requiring proof of intent could make flag-protection laws harder to enforce.",
+    "oppose_zh": "亦有意見擔心，要求證明蓄意，或令保護旗幟的法例更難執行。",
+    "oppose_hl": "make flag-protection laws harder to enforce",
+    "vocab5": [
+     {
+      "en": "burden of proof",
+      "zh": "舉證責任"
+     },
+     {
+      "en": "criminal intent",
+      "zh": "犯罪意圖"
+     },
+     {
+      "en": "wrongful conviction",
+      "zh": "冤案"
+     },
+     {
+      "en": "mitigating circumstances",
+      "zh": "情有可原的情況"
+     },
+     {
+      "en": "appellate court",
+      "zh": "上訴法院"
+     }
+    ],
+    "question_en": "Should courts set a higher bar for intent when a defendant has a diagnosed disability?",
+    "question_zh": "當被告確診殘疾時，法庭應否就蓄意程度設立更高的舉證門檻？",
+    "question_hl": "set a higher bar for intent"
+   },
+   "cover_text": {
+    "zh_kicker": "辱旗案",
+    "zh_title": [
+     "自閉青年脫罪",
+     "終院一致裁決"
+    ],
+    "zh_hl": "脫罪",
+    "zh_sub": "官指證據不足定罪",
+    "en": "Top court clears autistic man of flag desecration charges"
+   },
+   "vocab": [
+    {
+     "phrase": "flag desecration",
+     "zh": "侮辱旗幟",
+     "sample": "The court overturned his conviction for flag desecration after hearing new medical evidence."
+    },
+    {
+     "phrase": "criminal intent",
+     "zh": "犯罪意圖",
+     "sample": "Prosecutors failed to prove the criminal intent required for a conviction."
+    },
+    {
+     "phrase": "wrongful conviction",
+     "zh": "冤案",
+     "sample": "Campaigners say the case highlights the risk of wrongful conviction for vulnerable defendants."
+    },
+    {
+     "phrase": "fresh evidence",
+     "zh": "新證據",
+     "sample": "The Court of Final Appeal accepted fresh evidence that the lower court had rejected."
+    },
+    {
+     "phrase": "statutory interpretation",
+     "zh": "法例詮釋",
+     "sample": "The ruling turned on a careful statutory interpretation of the word 'wilfully'."
+    },
+    {
+     "phrase": "autism spectrum disorder",
+     "zh": "自閉症譜系障礙",
+     "sample": "He was diagnosed with autism spectrum disorder as a young child."
+    },
+    {
+     "phrase": "appeal committee",
+     "zh": "上訴委員會",
+     "sample": "An appeal committee first had to decide whether the case deserved a full hearing."
+    },
+    {
+     "phrase": "mitigating condition",
+     "zh": "可予體諒的狀況",
+     "sample": "His lawyers argued his sensory condition was a mitigating condition the lower court ignored."
+    },
+    {
+     "phrase": "standard of proof",
+     "zh": "舉證標準",
+     "sample": "Criminal cases demand a high standard of proof beyond reasonable doubt."
+    },
+    {
+     "phrase": "miscarriage of justice",
+     "zh": "司法不公",
+     "sample": "Lawyers called the original verdict a clear miscarriage of justice."
+    },
+    {
+     "phrase": "rehabilitation centre",
+     "zh": "男童院",
+     "sample": "He had already spent time in a rehabilitation centre by the time his appeal succeeded."
+    },
+    {
+     "phrase": "judicial reasoning",
+     "zh": "司法推理",
+     "sample": "The judgment's judicial reasoning clarified how future flag cases should be decided."
+    }
+   ],
+   "phrases": [
+    {
+     "en": "sets an important legal precedent",
+     "zh": "確立重要法律先例",
+     "sample": "The ruling sets an important legal precedent for future flag-related cases."
+    },
+    {
+     "en": "raises the threshold for conviction",
+     "zh": "提高定罪門檻",
+     "sample": "Requiring proof of intent raises the threshold for conviction in such cases."
+    },
+    {
+     "en": "draws a clear line between intent and accident",
+     "zh": "清楚劃分蓄意與意外的界線",
+     "sample": "The judgment draws a clear line between intent and accident."
+    },
+    {
+     "en": "casts doubt on the original verdict",
+     "zh": "令原審裁決受質疑",
+     "sample": "New medical evidence cast doubt on the original verdict."
+    },
+    {
+     "en": "corrects an injustice after the fact",
+     "zh": "事後糾正不公",
+     "sample": "Appeal courts exist precisely to correct an injustice after the fact."
+    },
+    {
+     "en": "weighs heavily in the court's reasoning",
+     "zh": "在法庭的考量中舉足輕重",
+     "sample": "His medical history weighed heavily in the court's reasoning."
+    },
+    {
+     "en": "narrows the scope of an offence",
+     "zh": "收窄罪行的範圍",
+     "sample": "The ruling narrows the scope of the offence to cases of genuine intent."
+    },
+    {
+     "en": "exposes a gap in the original trial",
+     "zh": "揭露原審的漏洞",
+     "sample": "The appeal exposes a gap in how the original trial handled his condition."
+    },
+    {
+     "en": "forces lawmakers to reconsider the wording",
+     "zh": "迫使立法者重新考慮條文字眼",
+     "sample": "The case may force lawmakers to reconsider the wording of the ordinance."
+    },
+    {
+     "en": "comes too late to undo the harm already done",
+     "zh": "來得太遲，無法彌補已造成的傷害",
+     "sample": "For some, the acquittal comes too late to undo the harm already done."
+    },
+    {
+     "en": "tests the limits of a strict law",
+     "zh": "考驗嚴苛法例的界線",
+     "sample": "The case tests the limits of a strict law meant to protect national symbols."
+    },
+    {
+     "en": "hinges on a single word in the statute",
+     "zh": "取決於條文中的單一字眼",
+     "sample": "The entire appeal hinges on a single word in the statute: 'wilfully'."
+    }
+   ],
+   "date": "2026-12-13",
+   "id": "af2a8c47f"
+  },
+  {
+   "source_name": "SCMP",
+   "source_url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3374441/hong-kong-rail-giant-warns-cash-crunch-despite-northern-metropolis-land-grant",
+   "published_date": "14 November 2026",
+   "headline": "MTR Warns of Cash Crunch Despite Huge Land Grant for New Towns",
+   "category": "urban",
+   "summary_html": "<p>The MTR Corporation has warned that it faces serious <span class=\"bw\">cash-flow pressure<span class=\"tip\"><span class=\"tip-en\">difficulty in having enough money on hand to cover ongoing costs</span><span class=\"tip-zh\">現金流壓力</span></span></span> over the next two to three years, even after the government handed it valuable land as part of the city’s flagship <span class=\"bw\">Northern Metropolis<span class=\"tip\"><span class=\"tip-en\">a huge planned new urban area in Hong Kong’s northern New Territories, close to the mainland border</span><span class=\"tip-zh\">北部都會區</span></span></span> plan. The Chief Executive granted the rail operator development rights to sites in Ngau Tam Mei, San Tin, Kwu Tung North and Au Tau, in exchange for MTR building the new Northern Link railway connecting these emerging districts.</p><p>The arrangement works through a familiar <span class=\"bw\">rail-plus-property model<span class=\"tip\"><span class=\"tip-en\">a funding approach where a rail operator profits from developing the land around its new stations, not just ticket sales</span><span class=\"tip-zh\">鐵路加物業發展模式</span></span></span>: MTR’s land premium, the fee normally owed to the government for developing a site, is cut by roughly HK$39 billion, which is meant to broadly offset the railway’s targeted spending. The Northern Link and its spur line, now estimated to cost about HK$86.2 billion after using <span class=\"bw\">mainland-referenced construction standards<span class=\"tip\"><span class=\"tip-en\">building rules and methods copied from mainland China to cut costs</span><span class=\"tip-zh\">參考內地標準的建造規格</span></span></span> to trim 28 per cent off the original budget, are due for completion in 2034.</p><p>Even so, MTR says running seven railway projects at once, including the Northern Link, will strain its finances over the coming years. Critics at the Liber Research Community have also questioned the land grant itself, noting that roughly a third of the sites involved were already <span class=\"bw\">idle plots<span class=\"tip\"><span class=\"tip-en\">land that is sitting unused, not currently being built on</span><span class=\"tip-zh\">閒置地塊</span></span></span> where earlier developers had chosen <span class=\"bw\">cash compensation<span class=\"tip\"><span class=\"tip-en\">a cash payment accepted instead of pursuing a development project</span><span class=\"tip-zh\">現金賠償</span></span></span> rather than building on them. The episode underlines how heavily Hong Kong’s vision for new, denser towns near the border depends on a single, increasingly stretched rail operator.</p>",
+   "summary_zh_html": "<p>港鐵公司警告，未來兩至三年將面臨嚴重<span class=\"bwz\">現金流壓力</span>，即使政府已因應本港重點發展計劃「<span class=\"bwz\">北部都會區</span>」向其批出大片土地。行政長官已向這間鐵路公司批出牛潭尾、新田、古洞北及凹頭多幅土地的發展權，以換取港鐵興建連接這些新興地區的北環綫。</p><p>這項安排依循港鐵一貫的「<span class=\"bwz\">鐵路加物業發展模式</span>」運作：港鐵原本須向政府繳付的地價，獲削減約三百九十億港元，藉此大致抵銷鐵路工程的預算支出。北環綫連同支線，在採用<span class=\"bwz\">參考內地標準的建造規格</span>削減百分之二十八建築成本後，估計造價約八百六十二億港元，預計二零三四年完工。</p><p>儘管如此，港鐵表示，同時推進七項鐵路工程，包括北環綫在內，未來數年仍會令其財政百上加斤。本土研究社亦質疑這次批地安排，指出當中約三分之一地塊原為<span class=\"bwz\">閒置地塊</span>，早前的發展商已選擇接受<span class=\"bwz\">現金賠償</span>，而非落實發展。事件凸顯香港興建邊境附近新興密集市鎮的願景，是如何高度依賴這間財政日益緊絀的單一鐵路營運商。</p>",
+   "image_scene": "A wide, flat construction site in the rural northern New Territories near the border, yellow excavators and scaffolding against a backdrop of distant low hills and half-built elevated railway piers, anonymous workers in hard hats and high-visibility vests walking along a dirt access road, overcast sky, no readable signage or company logos.",
+   "slides": {
+    "topic_en": "MTR's Northern Metropolis Squeeze",
+    "background_en": "The government gave MTR land to build a new railway, but MTR still warns of cash problems.",
+    "background_zh": "政府批地予港鐵興建新鐵路，但港鐵仍警告將面對現金問題。",
+    "background_hl": "MTR still warns of cash problems",
+    "analysis_en": "Running seven railway projects at once is straining MTR's finances despite valuable land it received.",
+    "analysis_zh": "同時推進七項鐵路工程，正令港鐵財政緊絀，儘管它已獲批珍貴土地。",
+    "analysis_hl": "Running seven railway projects at once",
+    "support_en": "Letting MTR develop land alongside new stations has long funded Hong Kong's rail expansion efficiently.",
+    "support_zh": "讓港鐵在新車站旁發展物業，一直是香港鐵路擴展行之有效的資金來源。",
+    "support_hl": "funded Hong Kong's rail expansion efficiently",
+    "oppose_en": "Handing idle land to one company again raises questions about fairness and transparency in planning.",
+    "oppose_zh": "再次將閒置土地交予同一間公司，令人質疑規劃過程是否公平及透明。",
+    "oppose_hl": "raises questions about fairness and transparency",
+    "vocab5": [
+     {
+      "en": "rail-plus-property model",
+      "zh": "鐵路加物業模式"
+     },
+     {
+      "en": "land premium",
+      "zh": "地價"
+     },
+     {
+      "en": "cash-flow pressure",
+      "zh": "現金流壓力"
+     },
+     {
+      "en": "new town development",
+      "zh": "新市鎮發展"
+     },
+     {
+      "en": "infrastructure financing",
+      "zh": "基建融資"
+     }
+    ],
+    "question_en": "Should Hong Kong rely so heavily on one rail company to build its new towns?",
+    "question_zh": "香港應否如此依賴單一鐵路公司興建新市鎮？",
+    "question_hl": "rely so heavily on one rail company"
+   },
+   "cover_text": {
+    "zh_kicker": "北環綫",
+    "zh_title": [
+     "批地建鐵路",
+     "港鐵仍現金荒"
+    ],
+    "zh_hl": "現金荒",
+    "zh_sub": "七大工程同步進行",
+    "en": "MTR warns of cash crunch despite big land grant"
+   },
+   "vocab": [
+    {
+     "phrase": "land premium waiver",
+     "zh": "豁免地價",
+     "sample": "MTR's land premium waiver for the site was meant to help fund the new railway."
+    },
+    {
+     "phrase": "station-top development",
+     "zh": "車站上蓋發展",
+     "sample": "Hong Kong has long relied on station-top development to pay for new MTR lines."
+    },
+    {
+     "phrase": "new town",
+     "zh": "新市鎮",
+     "sample": "Ngau Tam Mei is set to become one of the Northern Metropolis's new towns."
+    },
+    {
+     "phrase": "spur line",
+     "zh": "支線",
+     "sample": "A short spur line will connect the main railway to a nearby development."
+    },
+    {
+     "phrase": "construction cost overrun",
+     "zh": "建築成本超支",
+     "sample": "Officials hope the revised design will avoid any construction cost overrun."
+    },
+    {
+     "phrase": "land grant",
+     "zh": "批地",
+     "sample": "The land grant was meant to help MTR fund the Northern Link."
+    },
+    {
+     "phrase": "capital expenditure",
+     "zh": "資本開支",
+     "sample": "MTR's capital expenditure will stay high for years as several lines are built at once."
+    },
+    {
+     "phrase": "border district",
+     "zh": "邊境地區",
+     "sample": "The new railway links several border districts to the rest of Hong Kong."
+    },
+    {
+     "phrase": "transit-oriented development",
+     "zh": "以交通為導向的發展",
+     "sample": "Transit-oriented development places homes and shops within walking distance of a station."
+    },
+    {
+     "phrase": "vacant land parcel",
+     "zh": "空置地塊",
+     "sample": "Critics say several vacant land parcels were simply handed over rather than newly acquired."
+    },
+    {
+     "phrase": "project financing",
+     "zh": "項目融資",
+     "sample": "Project financing for the Northern Link relies partly on reduced land premiums."
+    },
+    {
+     "phrase": "long-term liability",
+     "zh": "長期負債",
+     "sample": "Analysts warn the railway could become a long-term liability if costs keep rising."
+    }
+   ],
+   "phrases": [
+    {
+     "en": "stretches finances to breaking point",
+     "zh": "將財政拉緊至極限",
+     "sample": "Running so many projects at once stretches MTR's finances to breaking point."
+    },
+    {
+     "en": "offsets the cost on paper",
+     "zh": "在帳面上抵銷成本",
+     "sample": "The reduced land premium offsets the cost on paper, but cash still has to flow somewhere."
+    },
+    {
+     "en": "depends on a single operator's health",
+     "zh": "取決於單一營運商的財政狀況",
+     "sample": "The entire timetable depends on a single operator's financial health."
+    },
+    {
+     "en": "raises doubts about long-term viability",
+     "zh": "令人質疑長遠的可行性",
+     "sample": "The warning raises doubts about the long-term viability of the funding model."
+    },
+    {
+     "en": "trims costs without cutting corners",
+     "zh": "在不犧牲質素下削減成本",
+     "sample": "Officials insist the new standards trim costs without cutting corners on safety."
+    },
+    {
+     "en": "comes at the expense of transparency",
+     "zh": "犧牲透明度為代價",
+     "sample": "Some argue speed comes at the expense of transparency in how land is allocated."
+    },
+    {
+     "en": "locks in years of financial strain",
+     "zh": "鎖定長年的財政壓力",
+     "sample": "Committing to seven projects locks in years of financial strain for the company."
+    },
+    {
+     "en": "a gamble on future demand",
+     "zh": "押注於未來需求",
+     "sample": "Building new towns before residents arrive is something of a gamble on future demand."
+    },
+    {
+     "en": "shifts risk from government to operator",
+     "zh": "將風險由政府轉嫁至營運商",
+     "sample": "The arrangement shifts risk from government to the rail operator."
+    },
+    {
+     "en": "undermines confidence in the timetable",
+     "zh": "削弱對時間表的信心",
+     "sample": "Repeated cost warnings undermine confidence in the 2034 completion timetable."
+    },
+    {
+     "en": "rewards companies that sat on their land",
+     "zh": "獎勵一直閒置土地的公司",
+     "sample": "Critics say the scheme rewards companies that sat on their land instead of building."
+    },
+    {
+     "en": "tests how far public-private models can stretch",
+     "zh": "考驗公私合作模式的極限",
+     "sample": "The project tests how far public-private financing models can really stretch."
+    }
+   ],
+   "date": "2026-12-13",
+   "id": "a187889f5"
   }
  ],
  "trends": [
@@ -55405,6 +56159,141 @@
    ],
    "date": "2026-12-12",
    "id": "t395db621"
+  },
+  {
+   "platforms": [
+    "threads"
+   ],
+   "headline": "🍱🔥 Yuen Long Café's 'Best in Asia' Meat Patty Rice Goes Viral (Again) on Threads",
+   "summary_html": "<p>A tiny Yuen Long cha chaan teng has once again been swamped with customers after a <span class=\"bw\">copypasta<span class=\"tip\"><span class=\"tip-en\">a block of text that gets copied and pasted repeatedly across many posts, often as an in-joke</span><span class=\"tip-zh\">洗版潮文</span></span></span> calling its meat patty rice “the best in all of Asia” <span class=\"bw\">resurfaced<span class=\"tip\"><span class=\"tip-en\">appeared again after a period of being less noticed</span><span class=\"tip-zh\">再次爆紅</span></span></span> across Threads. The exaggerated praise, first posted by one user months ago and repeated under unrelated threads until the platform’s <span class=\"bw\">algorithm<span class=\"tip\"><span class=\"tip-en\">the automated system that decides which posts get shown to more users</span><span class=\"tip-zh\">演算法</span></span></span> picked it up, now draws customers from across the city, many of whom admit they know it is a joke but try the dish anyway.</p><p>The shop, run by a family that <span class=\"bw\">fries each patty to order<span class=\"tip\"><span class=\"tip-en\">cooks each item only after it has been requested, rather than preparing it in advance</span><span class=\"tip-zh\">即叫即煎</span></span></span>, has struggled to cope, cutting off its queue early and capping sales at around 300 servings a day. The owner’s daughter says her father is completely overwhelmed, while brands including a furniture chain have jumped on the joke for their own marketing, and fans have even recreated the dish as a birthday cake, turning a <span class=\"bw\">throwaway in-joke<span class=\"tip\"><span class=\"tip-en\">a joke made casually, without serious intent, that was not expected to matter</span><span class=\"tip-zh\">隨口而出的玩笑</span></span></span> into a genuine commercial phenomenon.</p>",
+   "summary_zh_html": "<p>元朗一間細小的茶餐廳，因一篇形容其肉餅飯為「全亞洲最優秀」的<span class=\"bwz\">洗版潮文</span>在Threads上<span class=\"bwz\">再次爆紅</span>，再度被大批顧客擠得水洩不通。這段誇張讚詞，數月前由一名網民首次發帖，並不斷在不同帖文下重複留言，直至平台的<span class=\"bwz\">演算法</span>將其推送開去；如今不少來自全港各區的顧客，即使心知只是玩笑，仍特意前來一試。</p><p>這間<span class=\"bwz\">即叫即煎</span>的家庭式餐廳一度應接不暇，須提早截龍，並將每日供應上限定於約三百份。店主女兒表示，父親完全招架不住；同時亦有家具連鎖店等品牌借勢宣傳，更有網民將肉餅飯改造成生日蛋糕，令一句<span class=\"bwz\">隨口而出的玩笑</span>，變成真正的商業現象。</p>",
+   "causes": [
+    {
+     "label": "Commercialisation of a grassroots cha chaan teng",
+     "label_zh": "基層茶餐廳文化的商業化",
+     "text": "A modest family-run cha chaan teng, the kind found in every Hong Kong neighbourhood, has been turned into a tourist attraction almost overnight by online hype rather than deliberate marketing, raising questions about whether viral fame helps or distorts small, grassroots food businesses that were never built to handle citywide demand.",
+     "text_zh": "一間在香港隨處可見的基層家庭式茶餐廳，單憑網上熱潮，幾乎一夜之間變成打卡熱點，而非透過刻意的市場推廣；事件令人反思，病毒式爆紅究竟是幫助了這類基層食肆，還是扭曲了它們本來的經營模式，因為它們從未準備好應付全港湧至的人潮。"
+    },
+    {
+     "label": "How platform algorithms manufacture a trend",
+     "label_zh": "平台演算法如何製造熱潮",
+     "text": "The praise began as one person's repeated, half-joking comment, not a genuine consensus, yet Threads' recommendation system kept surfacing it until it looked like an authentic grassroots opinion, illustrating how easily an algorithm can manufacture the appearance of popular demand from a single determined user's repetition.",
+     "text_zh": "這番讚美最初只是一人半開玩笑地反覆留言，並非真正的集體共識，但Threads的推薦機制卻不斷將其推送，令其看似真實的基層意見；事件說明，演算法單憑一名執着用戶的不斷重複，便足以製造出看似真確的民意熱潮。"
+    },
+    {
+     "label": "Sudden virality straining a tiny kitchen",
+     "label_zh": "突如其來的爆紅令細小廚房百上加斤",
+     "text": "Unlike a chain restaurant built for volume, this cha chaan teng fries every patty individually to order, so a sudden surge in customers directly overwhelms its kitchen rather than simply boosting revenue, forcing the family to cap daily sales and turn paying customers away at the very moment demand is highest.",
+     "text_zh": "與連鎖食肆不同，這間茶餐廳每塊肉餅均即叫即煎，故顧客人數驟增，只會直接令廚房不勝負荷，而非單純增加收入；店家被迫將每日供應設限，甚至在需求最高之時，拒絕部分顧客光顧。"
+    },
+    {
+     "label": "A counter-argument: is viral fame actually good for the shop?",
+     "label_zh": "反論點：爆紅對食肆真的是好事嗎？",
+     "text": "Sceptics point out that overwhelming crowds, longer queues and visitors who come only for social media content, not genuine appreciation of the food, can exhaust staff, damage the dining experience for regular neighbourhood customers, and ultimately push away the loyal local clientele the shop depended on long before anyone online noticed it.",
+     "text_zh": "懷疑論者指出，蜂擁而至的人潮、冗長的輪候，以及只為拍照打卡而非真正欣賞食物的訪客，可能令員工疲於奔命，損害街坊熟客原有的用餐體驗，長遠甚至趕走這間食肆在爆紅之前早已依賴多年的忠實街坊顧客。"
+    }
+   ],
+   "vocab": [
+    {
+     "phrase": "copypasta",
+     "zh": "洗版潮文",
+     "sample": "The copypasta spread across Threads until almost everyone had seen it."
+    },
+    {
+     "phrase": "viral hype",
+     "zh": "爆紅熱潮",
+     "sample": "Viral hype can bring a small shop far more customers than it can handle."
+    },
+    {
+     "phrase": "algorithmic amplification",
+     "zh": "演算法放大效應",
+     "sample": "Algorithmic amplification turned one user's joke into a citywide talking point."
+    },
+    {
+     "phrase": "grassroots eatery",
+     "zh": "基層食肆",
+     "sample": "The grassroots eatery had no marketing budget before the trend began."
+    },
+    {
+     "phrase": "queue-cutting",
+     "zh": "截龍",
+     "sample": "Staff resorted to queue-cutting once the daily quota of patties ran out."
+    },
+    {
+     "phrase": "daily quota",
+     "zh": "每日限額",
+     "sample": "The shop introduced a daily quota to manage the sudden rush."
+    },
+    {
+     "phrase": "brand jump-on",
+     "zh": "品牌借勢",
+     "sample": "Several brands joined the brand jump-on, referencing the meme in their own posts."
+    },
+    {
+     "phrase": "fan-made parody",
+     "zh": "網民二次創作",
+     "sample": "One fan-made parody turned the dish into an elaborate birthday cake."
+    },
+    {
+     "phrase": "authentic demand",
+     "zh": "真實需求",
+     "sample": "It's unclear how much of the rush reflects authentic demand rather than curiosity."
+    },
+    {
+     "phrase": "online in-joke",
+     "zh": "網上玩梗",
+     "sample": "What started as an online in-joke ended up reshaping a real business."
+    }
+   ],
+   "phrases": [
+    {
+     "en": "snowballs beyond anyone's control",
+     "zh": "越滾越大至失控",
+     "sample": "A single joke can snowball beyond anyone's control once an algorithm picks it up."
+    },
+    {
+     "en": "blurs the line between irony and sincerity",
+     "zh": "模糊反諷與真心的界線",
+     "sample": "Online humour increasingly blurs the line between irony and sincerity."
+    },
+    {
+     "en": "was never designed to handle this scale",
+     "zh": "從未為此規模而設計",
+     "sample": "The tiny kitchen was never designed to handle this scale of demand."
+    },
+    {
+     "en": "turns a private joke into public spectacle",
+     "zh": "將私下玩笑變成公眾奇觀",
+     "sample": "A platform's algorithm can turn a private joke into a public spectacle."
+    },
+    {
+     "en": "outpaces the business's capacity to cope",
+     "zh": "超出店舖的應付能力",
+     "sample": "Demand quickly outpaces the business's capacity to cope."
+    },
+    {
+     "en": "feeds on repetition rather than truth",
+     "zh": "靠重複而非事實滋長",
+     "sample": "Online virality often feeds on repetition rather than truth."
+    },
+    {
+     "en": "strains a business built for a quiet neighbourhood",
+     "zh": "令原本服務街坊的小店百上加斤",
+     "sample": "Sudden fame strains a business built for a quiet neighbourhood, not citywide crowds."
+    },
+    {
+     "en": "risks burning out before the hype fades",
+     "zh": "可能在熱潮消退前已經筋疲力盡",
+     "sample": "Staff risk burning out before the hype fades."
+    },
+    {
+     "en": "rewards whoever shouts loudest and longest",
+     "zh": "獎勵最大聲、最堅持的人",
+     "sample": "The algorithm effectively rewards whoever shouts loudest and longest, not whoever is right."
+    }
+   ],
+   "date": "2026-12-13",
+   "id": "tdaf581c0"
   }
  ]
 }

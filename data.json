@@ -3,747 +3,737 @@
   "articles": [
     {
       "source_name": "The Standard",
-      "source_url": "https://www.thestandard.com.hk/news/article/351228/Almost-600-firms-apply-for-AI-security-scans-as-departments-build-cryptographic-inventories",
-      "published_date": "13 December 2026",
-      "headline": "Almost 600 Firms Apply for Free AI Security Scans as Hong Kong Preps for Quantum Threats",
-      "category": "tech",
-      "summary_html": "<p>Almost 600 small businesses and charities had signed up for Hong Kong's free one-off artificial intelligence security scans as of last weekend, Secretary for Innovation, Technology and Industry Sun Dong revealed on Sunday, as the government presses on with efforts to <span class=\"bw\">shore up the city's cyber defences<span class=\"tip\"><span class=\"tip-en\">strengthen and reinforce digital protection systems against attack</span><span class=\"tip-zh\">加強本港的網絡防禦</span></span></span> after a recent string of <span class=\"bw\">high-profile data breaches<span class=\"tip\"><span class=\"tip-en\">well-publicised incidents in which confidential information was stolen or exposed</span><span class=\"tip-zh\">備受矚目的資料外洩事故</span></span></span>. Jointly run by the Digital Policy Office and the Hong Kong Computer Emergency Response Team Coordination Centre, the scans use AI to probe a company's systems for weaknesses at no cost, on condition that participants <span class=\"bw\">commit to remedying<span class=\"tip\"><span class=\"tip-en\">promise to fix or correct a problem once it has been identified</span><span class=\"tip-zh\">承諾加以補救</span></span></span> whatever flaws the exercise turns up. Uptake has roughly doubled in the space of a week, climbing from about 300 applications on 6 December to almost 600 by the 13th.</p><p>The scans form part of an 18-measure package the government rolled out on 30 November in response to the breaches, and officials are now looking further ahead. Sun said every government bureau and department has been told to <span class=\"bw\">compile an inventory of its cryptographic assets<span class=\"tip\"><span class=\"tip-en\">draw up a complete list of the encryption systems and digital keys an organisation relies on</span><span class=\"tip-zh\">整理其密碼資產的清單</span></span></span>, a first step toward eventually migrating to <span class=\"bw\">post-quantum cryptography<span class=\"tip\"><span class=\"tip-en\">a newer generation of encryption designed to resist being broken by future quantum computers</span><span class=\"tip-zh\">後量子密碼技術</span></span></span>, since a sufficiently powerful quantum computer could in theory crack the codes that currently protect financial transactions, medical records and government files. He stressed, however, that quantum computing still faces real <span class=\"bw\">technical bottlenecks<span class=\"tip\"><span class=\"tip-en\">practical obstacles that slow progress toward a goal</span><span class=\"tip-zh\">技術瓶頸</span></span></span>, and that the threat, for now, remains \"safe and controllable.\"</p><p>Separately, the Hong Kong Internet Registration Corporation, which administers the city's \".hk\" domain names, is preparing to launch an <span class=\"bw\">early-warning scheme<span class=\"tip\"><span class=\"tip-en\">a system that detects trouble signs and alerts people before real damage occurs</span><span class=\"tip-zh\">預警機制</span></span></span> within the next one to two weeks. It will monitor every \".hk\" domain for signs of intrusion and notify website owners the moment hackers appear to be targeting them. Critics note that a clear <span class=\"bw\">migration roadmap<span class=\"tip\"><span class=\"tip-en\">a step-by-step plan setting out the stages and timing of a major technical transition</span><span class=\"tip-zh\">遷移路線圖</span></span></span> for the cryptography overhaul has yet to be published, leaving small firms uncertain how quickly they will need to act once the scans are complete.</p>",
-      "summary_zh_html": "<p>創新科技及工業局局長孫東星期日透露，截至上週末，已有接近六百間中小企及慈善機構登記參加本港提供的免費一次性人工智能保安檢測，顯示政府正致力<span class=\"bwz\">加強本港的網絡防禦</span>，以應對近期一連串<span class=\"bwz\">備受矚目的資料外洩事故</span>。檢測由數字政策辦公室與香港電腦保安事故協調中心聯合推行，利用人工智能免費檢查企業系統的漏洞，惟參加機構須<span class=\"bwz\">承諾加以補救</span>檢測中發現的任何缺陷。申請人數在短短一週內大幅上升，由十二月六日約三百宗，增至十三日接近六百宗。</p><p>有關檢測屬政府應對資料外洩事故而於十一月三十日推出的十八項措施之一，當局目前亦正籌劃更長遠的部署。孫東表示，各政府決策局及部門已獲指示<span class=\"bwz\">整理其密碼資產的清單</span>，作為日後逐步過渡至<span class=\"bwz\">後量子密碼技術</span>的第一步，原因是一旦出現運算能力足夠強大的量子電腦，理論上便有可能破解現時保障金融交易、醫療紀錄及政府檔案的加密方式。不過，他強調量子運算目前仍面臨實際的<span class=\"bwz\">技術瓶頸</span>，形容相關威脅現階段依然「安全可控」。</p><p>另一方面，負責管理本港「.hk」域名的香港互聯網註冊管理有限公司，正準備於未來一至兩星期內推出<span class=\"bwz\">預警機制</span>，監測所有「.hk」域名的異常入侵跡象，一旦發現黑客似乎正針對某個網站，便會即時通知相關網站擁有人。有批評指出，是次加密技術改革的具體<span class=\"bwz\">遷移路線圖</span>至今仍未公布，令中小企在完成保安檢測後，仍未能掌握日後須於多快時間內採取行動。</p>",
-      "image_scene": "A modern open-plan office in Hong Kong's Cyberport, early evening: a small business owner and an IT technician sit at a desk watching a laptop screen showing abstract, blurred lines of programming code and a green checkmark icon; a wall-mounted digital clock and Kowloon's skyline through floor-to-ceiling windows behind them, no readable text or logos.",
+      "source_url": "https://www.thestandard.com.hk/entertainment/article/351452/Faye-Wong-releases-new-EP-after-23-years-reunites-with-Zhang-Yadong",
+      "published_date": "15 December 2026",
+      "headline": "Faye Wong Breaks 23-Year Silence With Surprise New EP",
+      "category": "pop",
+      "summary_html": "<p>Hong Kong-born singer Faye Wong stunned the music industry on Monday by releasing a six-track extended play <span class=\"bw\">without any advance publicity<span class=\"tip\"><span class=\"tip-en\">with no promotional announcement or build-up beforehand</span><span class=\"tip-zh\">事前未作任何宣傳</span></span></span>, marking her first new studio material in twenty-three years. The EP appeared on major streaming platforms overnight, catching fans and critics equally <span class=\"bw\">off guard<span class=\"tip\"><span class=\"tip-en\">unprepared and surprised by something unexpected</span><span class=\"tip-zh\">措手不及</span></span></span>. For an artist whose last full-length release predates the births of most secondary school students today, the sudden appearance of new material has reignited interest in a career many assumed had quietly ended.</p><p>The project reunites Wong with Zhang Yadong, the producer behind many of the <span class=\"bw\">genre-defining albums<span class=\"tip\"><span class=\"tip-en\">records so influential that they come to represent an entire musical style or era</span><span class=\"tip-zh\">奠定音樂類型風格的經典專輯</span></span></span> that cemented her reputation in the 1990s and early 2000s. Industry observers describe the pairing as a deliberate return to the <span class=\"bw\">artistic roots<span class=\"tip\"><span class=\"tip-en\">the original creative style or influences that shaped someone's early work</span><span class=\"tip-zh\">藝術根源</span></span></span> that built Wong's reputation, rather than an attempt to chase current chart trends. Wong, now in her fifties, retains a <span class=\"bw\">cult following<span class=\"tip\"><span class=\"tip-en\">a small but extremely loyal and devoted group of fans</span><span class=\"tip-zh\">忠實擁躉</span></span></span> that spans several generations, from listeners who grew up with her 1990s hits to younger fans who discovered her through streaming playlists and social media clips.</p><p>Rather than holding a concert or press conference, Wong will present the new songs through an <span class=\"bw\">immersive multimedia exhibition<span class=\"tip\"><span class=\"tip-en\">an interactive art show combining sound, visuals and space to surround visitors in an experience</span><span class=\"tip-zh\">沉浸式多媒體展覽</span></span></span> in Beijing, running from 1 to 14 January, with tickets going on sale on 17 December. The decision to <span class=\"bw\">forgo conventional marketing<span class=\"tip\"><span class=\"tip-en\">to deliberately avoid the usual methods of advertising and promoting something</span><span class=\"tip-zh\">捨棄傳統宣傳手法</span></span></span> has divided opinion: some commentators argue it proves a strong enough reputation can still <span class=\"bw\">carry a release<span class=\"tip\"><span class=\"tip-en\">be the main reason a product succeeds, without needing extra support</span><span class=\"tip-zh\">單憑聲望帶動作品</span></span></span> on word of mouth alone, while others warn that even established artists risk being buried by <span class=\"bw\">streaming algorithms<span class=\"tip\"><span class=\"tip-en\">the automated systems that decide which songs are recommended to listeners on a platform</span><span class=\"tip-zh\">串流演算法</span></span></span> that favour heavily promoted new releases. For now, fans on social media appear firmly on Wong's side, with clips of the new tracks already racking up millions of views within a single day.</p>",
+      "summary_zh_html": "<p>香港出生的歌手王菲星期一令樂壇震驚，<span class=\"bwz\">事前未作任何宣傳</span>，突然推出一張六首歌曲的迷你專輯，是她二十三年來首張全新錄音室作品。這張EP一夜之間在各大串流平台上架，令樂迷和樂評人同樣<span class=\"bwz\">措手不及</span>。對於這位上一張完整專輯面世時，今天大部分中學生尚未出生的歌手而言，新作的突然登場，重新燃起外界對她這段原被認為早已靜悄悄結束的音樂事業的興趣。</p><p>這次企劃讓王菲與張亞東重逢——後者正是在九十年代及二千年代初為她打造多張<span class=\"bwz\">奠定音樂類型風格的經典專輯</span>的幕後功臣。業界人士形容，二人再度合作是刻意回歸造就王菲名聲的<span class=\"bwz\">藝術根源</span>，而非追逐當下的榜單潮流。現年五十多歲的王菲，依然擁有橫跨多個世代的<span class=\"bwz\">忠實擁躉</span>——既有伴隨她九十年代金曲成長的聽眾，也有透過串流歌單及社交媒體短片而認識她的年輕樂迷。</p><p>王菲今次沒有舉行演唱會或記者會，而是選擇透過一個於北京舉行、由一月一日至十四日展出的<span class=\"bwz\">沉浸式多媒體展覽</span>來呈現新曲，門票將於十二月十七日發售。這種<span class=\"bwz\">捨棄傳統宣傳手法</span>的做法引起兩極討論：部分評論認為，足夠深厚的聲望足以<span class=\"bwz\">單憑聲望帶動作品</span>，單靠口碑便能成功；但亦有人警告，即使是地位穩固的歌手，亦可能被偏重大力宣傳新作的<span class=\"bwz\">串流演算法</span>淹沒。目前社交媒體上的樂迷顯然站在王菲一方，新歌片段在短短一日內已錄得數以百萬計的觀看次數。</p>",
+      "image_scene": "A quiet, dimly lit recording studio in Hong Kong late at night: a vintage microphone stands beside a large mixing console glowing with faint lights, an anonymous sound engineer's hands adjusting dials, a pair of headphones resting on the desk, and the city's skyline visible through a window behind, no text, signs or logos visible.",
       "slides": {
-        "topic_en": "Hong Kong's AI Security Scan Drive",
-        "background_en": "Almost 600 Hong Kong firms have applied for free government AI security scans after recent data breaches.",
-        "background_zh": "近六百間香港企業在近期資料外洩事故後，申請政府提供的免費人工智能保安檢測。",
-        "background_hl": "free government AI security scans",
-        "analysis_en": "The scans are a first step toward tougher cyber defences and an eventual shift to post-quantum cryptography.",
-        "analysis_zh": "有關檢測是加強網絡防禦、並最終過渡至後量子密碼技術的第一步。",
-        "analysis_hl": "post-quantum cryptography",
-        "support_en": "Free scans and cryptographic inventories help small firms close security gaps before hackers can exploit them.",
-        "support_zh": "免費檢測及整理密碼資產清單，有助中小企在黑客有機可乘前堵塞保安漏洞。",
-        "support_hl": "close security gaps",
-        "oppose_en": "Without a clear migration roadmap, small firms may not know how urgently they must act on the results.",
-        "oppose_zh": "若無清晰的遷移路線圖，中小企或難以掌握須以多快速度回應檢測結果。",
-        "oppose_hl": "clear migration roadmap",
+        "topic_en": "Faye Wong's Surprise Comeback EP",
+        "background_en": "Faye Wong quietly released a surprise new EP on December 15, her first new music in 23 years.",
+        "background_zh": "王菲於十二月十五日悄悄推出一張全新EP，是她二十三年來首次發表新音樂作品。",
+        "background_hl": "her first new music in 23 years",
+        "analysis_en": "The move skipped all promotion, testing whether reputation alone can still reach today's streaming audiences.",
+        "analysis_zh": "今次完全沒有宣傳，考驗單憑聲譽能否仍然觸及今天的串流聽眾。",
+        "analysis_hl": "reputation alone",
+        "support_en": "A surprise release lets an artist's work speak for itself without relying on manufactured hype.",
+        "support_zh": "突襲發片讓作品本身說話，毋須依靠人為炒作的宣傳手法。",
+        "support_hl": "speak for itself",
+        "oppose_en": "Without any publicity push, the EP risks being buried by streaming algorithms built to reward promotion.",
+        "oppose_zh": "若缺乏宣傳攻勢，作品有可能被傾向獎勵宣傳的串流演算法淹沒。",
+        "oppose_hl": "buried by streaming algorithms",
         "vocab5": [
           {
-            "en": "cyber defences",
-            "zh": "網絡防禦"
+            "en": "surprise release",
+            "zh": "突襲發片"
           },
           {
-            "en": "data breach",
-            "zh": "資料外洩"
+            "en": "word-of-mouth popularity",
+            "zh": "口碑效應"
           },
           {
-            "en": "cryptographic asset",
-            "zh": "密碼資產"
+            "en": "streaming platform",
+            "zh": "串流平台"
           },
           {
-            "en": "post-quantum cryptography",
-            "zh": "後量子密碼技術"
+            "en": "musical legacy",
+            "zh": "音樂遺產"
           },
           {
-            "en": "migration roadmap",
-            "zh": "遷移路線圖"
+            "en": "low-key promotion",
+            "zh": "低調宣傳"
           }
         ],
-        "question_en": "Should the government make free cybersecurity scans compulsory for all small businesses, not just voluntary?",
-        "question_zh": "政府應否將免費網絡保安檢測列為所有中小企的強制措施，而非純屬自願？",
-        "question_hl": "compulsory for all small businesses"
+        "question_en": "Can an established artist's reputation alone guarantee success without any modern marketing campaign?",
+        "question_zh": "資深藝人單憑聲譽，是否足以在沒有任何現代宣傳攻勢下仍然獲得成功？",
+        "question_hl": "without any modern marketing campaign"
       },
       "cover_text": {
-        "zh_kicker": "網絡保安",
+        "zh_kicker": "樂壇震撼",
         "zh_title": [
-          "近600企業",
-          "申請AI檢測"
+          "王菲沉寂23年",
+          "突襲出新EP"
         ],
-        "zh_hl": "600",
-        "zh_sub": "政府加強網絡防禦部署",
-        "en": "Nearly 600 firms sign up for free government AI security scans"
+        "zh_hl": "23",
+        "zh_sub": "靠口碑掀起熱議",
+        "en": "Faye Wong releases surprise EP after 23 years of silence"
       },
       "vocab": [
         {
-          "phrase": "one-off security scan",
-          "zh": "一次性保安檢測",
-          "sample": "The one-off security scan is free for any small business that signs up before the deadline."
+          "phrase": "surprise release",
+          "zh": "突襲發片",
+          "sample": "The surprise release caught even her record label off guard."
         },
         {
-          "phrase": "vulnerability assessment",
-          "zh": "漏洞評估",
-          "sample": "A thorough vulnerability assessment can reveal weaknesses long before hackers find them."
+          "phrase": "chart-topping hit",
+          "zh": "冠軍金曲",
+          "sample": "Her chart-topping hits from the 1990s still receive airplay today."
         },
         {
-          "phrase": "cryptographic asset inventory",
-          "zh": "密碼資產清單",
-          "sample": "Compiling a cryptographic asset inventory is the first step toward any encryption upgrade."
+          "phrase": "extended play (EP)",
+          "zh": "迷你專輯",
+          "sample": "The six-track EP is her shortest release in over two decades."
         },
         {
-          "phrase": "quantum computing threat",
-          "zh": "量子運算威脅",
-          "sample": "Officials insist the quantum computing threat remains distant but worth preparing for now."
+          "phrase": "music veteran",
+          "zh": "樂壇前輩",
+          "sample": "As a music veteran, she rarely grants interviews about her creative process."
         },
         {
-          "phrase": "domain-level intrusion alert",
-          "zh": "域名層級入侵警示",
-          "sample": "A domain-level intrusion alert can warn a website owner within minutes of an attack."
+          "phrase": "comeback single",
+          "zh": "復出單曲",
+          "sample": "Fans debated which track should be released as the comeback single."
         },
         {
-          "phrase": "patch a known vulnerability",
-          "zh": "修補已知漏洞",
-          "sample": "Every participant must patch a known vulnerability before the scan is considered complete."
+          "phrase": "word-of-mouth popularity",
+          "zh": "口碑效應",
+          "sample": "Word-of-mouth popularity alone pushed the EP into streaming charts within hours."
         },
         {
-          "phrase": "encryption migration",
-          "zh": "加密技術遷移",
-          "sample": "The encryption migration is expected to take several years to complete across government."
+          "phrase": "immersive exhibition",
+          "zh": "沉浸式展覽",
+          "sample": "Tickets for the immersive exhibition sold briskly once they went on sale."
         },
         {
-          "phrase": "small and medium-sized enterprise",
-          "zh": "中小企業",
-          "sample": "A small and medium-sized enterprise often lacks the budget to hire its own cybersecurity team."
+          "phrase": "streaming platform",
+          "zh": "串流平台",
+          "sample": "Almost every streaming platform added the EP to its new-release playlist."
         },
         {
-          "phrase": "cyberattack surge",
-          "zh": "網絡攻擊激增",
-          "sample": "The scheme was launched in direct response to a cyberattack surge earlier this year."
+          "phrase": "decades-spanning body of work",
+          "zh": "橫跨數十年的作品",
+          "sample": "Critics say the EP adds a thoughtful new chapter to her decades-spanning body of work."
         },
         {
-          "phrase": "scan application backlog",
-          "zh": "檢測申請積壓",
-          "sample": "Officials say the scan application backlog is being cleared faster than expected."
+          "phrase": "creative hiatus",
+          "zh": "創作空窗期",
+          "sample": "Twenty-three years is an unusually long creative hiatus for any recording artist."
         },
         {
-          "phrase": "cybersecurity uptake rate",
-          "zh": "網絡保安參與率",
-          "sample": "The cybersecurity uptake rate has roughly doubled since the scheme first opened for applications."
+          "phrase": "niche fan base",
+          "zh": "小眾樂迷群",
+          "sample": "Even decades later, she commands a devoted niche fan base across generations."
         },
         {
-          "phrase": "post-quantum encryption standard",
-          "zh": "後量子加密標準",
-          "sample": "Adopting a post-quantum encryption standard early could save costly system overhauls later on."
+          "phrase": "low-key promotion",
+          "zh": "低調宣傳",
+          "sample": "Her choice of low-key promotion contrasts sharply with typical pop comebacks."
         }
       ],
       "phrases": [
         {
-          "en": "stay one step ahead of attackers",
-          "zh": "搶先於攻擊者之前部署",
-          "sample": "Regular scans allow a company to stay one step ahead of attackers rather than reacting after the fact."
+          "en": "prove its staying power",
+          "zh": "證明其持久魅力",
+          "sample": "A truly great body of work can prove its staying power without constant reinvention."
         },
         {
-          "en": "a race against an evolving threat",
-          "zh": "與不斷演變的威脅競賽",
-          "sample": "Cybersecurity has become a race against an evolving threat that never stands still."
+          "en": "defy industry conventions",
+          "zh": "違反業界慣例",
+          "sample": "By skipping any promotion, she chose to defy industry conventions."
         },
         {
-          "en": "close the gap before it is exploited",
-          "zh": "在漏洞被利用前堵塞它",
-          "sample": "The scheme exists to close the gap before it is exploited by criminals."
+          "en": "built on reputation alone",
+          "zh": "單憑聲譽建立",
+          "sample": "Some careers are built on reputation alone rather than aggressive marketing."
         },
         {
-          "en": "voluntary participation has its limits",
-          "zh": "自願參與始終有其局限",
-          "sample": "Voluntary participation has its limits when the firms most at risk are the least aware of it."
+          "en": "risk fading into obscurity",
+          "zh": "有可能漸被遺忘",
+          "sample": "Without visibility, even skilled artists risk fading into obscurity."
         },
         {
-          "en": "future-proof critical infrastructure",
-          "zh": "為關鍵基建做好未來準備",
-          "sample": "Upgrading now is meant to future-proof critical infrastructure against threats that do not yet exist."
+          "en": "command public attention",
+          "zh": "牽動公眾注意力",
+          "sample": "A respected name can still command public attention without a single advertisement."
         },
         {
-          "en": "a prudent response rather than a panic",
-          "zh": "是審慎應對而非恐慌反應",
-          "sample": "Officials describe the inventory exercise as a prudent response rather than a panic measure."
+          "en": "strike a delicate balance",
+          "zh": "取得微妙平衡",
+          "sample": "Any marketing strategy must strike a delicate balance between visibility and authenticity."
         },
         {
-          "en": "the cost of inaction could be steep",
-          "zh": "不作為的代價可能相當沉重",
-          "sample": "For small businesses, the cost of inaction could be steep if a breach ever occurs."
+          "en": "resonate across generations",
+          "zh": "跨世代引起共鳴",
+          "sample": "Few works manage to resonate across generations the way her early albums did."
         },
         {
-          "en": "build resilience from the ground up",
-          "zh": "從根本建立應變能力",
-          "sample": "The programme aims to build resilience from the ground up, starting with the smallest firms."
+          "en": "a calculated risk",
+          "zh": "經過計算的風險",
+          "sample": "Skipping promotion entirely was a calculated risk rather than mere carelessness."
         },
         {
-          "en": "no system is entirely immune",
-          "zh": "沒有任何系統能完全免疫",
-          "sample": "Experts warn that no system is entirely immune, however many scans are carried out."
+          "en": "reshape audience expectations",
+          "zh": "重塑觀眾期望",
+          "sample": "The move could reshape audience expectations about how music should be marketed."
         },
         {
-          "en": "a measured rather than alarmist tone",
-          "zh": "語氣審慎而非危言聳聽",
-          "sample": "The minister adopted a measured rather than alarmist tone when discussing the quantum threat."
+          "en": "underscore the value of authenticity",
+          "zh": "凸顯真誠的價值",
+          "sample": "The quiet release helped underscore the value of authenticity over hype."
         },
         {
-          "en": "shift the burden of proof onto operators",
-          "zh": "將舉證責任轉移至營運者身上",
-          "sample": "The new rules effectively shift the burden of proof onto operators to show their systems are safe."
+          "en": "outlast fleeting trends",
+          "zh": "比短暫潮流更持久",
+          "sample": "Genuine artistry tends to outlast fleeting trends driven by algorithms."
         },
         {
-          "en": "buy time rather than solve the problem outright",
-          "zh": "只是爭取時間而非徹底解決問題",
-          "sample": "Critics say the scans buy time rather than solve the problem outright."
-        },
-        {
-          "en": "a patchwork of voluntary measures",
-          "zh": "一套零散的自願措施",
-          "sample": "Some lawmakers worry the response amounts to a patchwork of voluntary measures rather than binding law."
-        },
-        {
-          "en": "keep pace with a fast-moving field",
-          "zh": "跟上一個急速變化的領域",
-          "sample": "Regulators admit it is hard to keep pace with a fast-moving field like quantum computing."
-        }
-      ]
-    },
-    {
-      "source_name": "The Standard",
-      "source_url": "https://www.thestandard.com.hk/news/article/350904/Hong-Kong-student-happiness-index-hits-record-high-despite-rising-academic-pressure",
-      "published_date": "9 December 2026",
-      "headline": "Hong Kong Student Happiness Hits Record High, But Bullying and Pressure Still Climb",
-      "category": "school",
-      "summary_html": "<p>Hong Kong's schoolchildren are, on paper, happier than they have been in years, according to a joint survey released this month by Lingnan University, the Chinese University of Hong Kong and the University of Hong Kong. The study, which <span class=\"bw\">polled<span class=\"tip\"><span class=\"tip-en\">asked a large group of people for their opinions as part of a formal survey</span><span class=\"tip-zh\">以問卷調查</span></span></span> more than 1,150 primary pupils, 2,630 secondary students and 110 teachers over the 2025-26 school year, found that the student happiness index reached 6.98 out of 10 and a related life-value index hit 7.14, both the highest scores the series has recorded in recent years. Researchers described the improvement as a <span class=\"bw\">modest but welcome rebound<span class=\"tip\"><span class=\"tip-en\">a small yet encouraging recovery after a period of decline</span><span class=\"tip-zh\">溫和但可喜的回升</span></span></span> from the lows of previous years.</p><p>Yet the same data reveals a more complicated picture. Academic pressure rose most sharply among pupils moving from Primary Four through to Secondary Three, the stretch of schooling that spans the transition from <span class=\"bw\">relatively carefree<span class=\"tip\"><span class=\"tip-en\">free from serious worry or responsibility</span><span class=\"tip-zh\">相對無憂無慮</span></span></span> primary classrooms to the far more competitive secondary curriculum. More troublingly, the index measuring how free students feel from bullying actually fell by 1.34 percent on the year, with Secondary One pupils recording the steepest drop, of roughly 4 percent, suggesting that the <span class=\"bw\">awkward adjustment<span class=\"tip\"><span class=\"tip-en\">a difficult period of getting used to new and unfamiliar surroundings</span><span class=\"tip-zh\">尷尬的適應期</span></span></span> to secondary school remains a <span class=\"bw\">flashpoint for peer conflict<span class=\"tip\"><span class=\"tip-en\">a point at which tension between classmates is especially likely to erupt into conflict</span><span class=\"tip-zh\">同儕衝突的導火線</span></span></span>.</p><p>Taken together, the figures suggest that broader wellbeing initiatives, from smaller class sizes to <span class=\"bw\">mental-health first-aid training<span class=\"tip\"><span class=\"tip-en\">basic skills taught to teachers or peers to recognise and respond to a student in psychological distress</span><span class=\"tip-zh\">心理健康急救訓練</span></span></span> for teachers, may be paying off even as the pressures of banding, streaming and university admissions continue to <span class=\"bw\">bear down on<span class=\"tip\"><span class=\"tip-en\">press heavily upon, causing stress or strain</span><span class=\"tip-zh\">加諸於</span></span></span> students as they grow older. Education researchers argue that any policy response must now <span class=\"bw\">decouple<span class=\"tip\"><span class=\"tip-en\">separate two things that have become linked, so one can be addressed without the other</span><span class=\"tip-zh\">區分開來</span></span></span> rising happiness from the persistent problem of bullying, rather than treating the overall figure as proof that schools have become uniformly safer or kinder places.</p>",
-      "summary_zh_html": "<p>根據嶺南大學、香港中文大學及香港大學本月初聯合發表的一項調查，香港學童的快樂程度，在紙面上看來，已是近年最高。研究於二零二五至二六學年<span class=\"bwz\">以問卷調查</span>了逾一千一百五十名小學生、二千六百三十名中學生及一百一十名教師，結果發現學童快樂指數達10分滿分中的6.98分，相關的生命價值指數則達7.14分，均為該調查系列近年的最高紀錄。研究人員形容，相較過往低位，這次改善屬於<span class=\"bwz\">溫和但可喜的回升</span>。</p><p>然而，同一組數據亦呈現較為複雜的局面。學業壓力在由小四升至中三的階段升幅最為明顯，這段學習歷程正正橫跨由<span class=\"bwz\">相對無憂無慮</span>的小學課堂，過渡至競爭遠為激烈的中學課程。更值得關注的是，量度學生免受欺凌程度的指數按年下跌百分之1.34，當中中一學生跌幅最大，達約百分之4，顯示升中這段<span class=\"bwz\">尷尬的適應期</span>，仍是<span class=\"bwz\">同儕衝突的導火線</span>。</p><p>綜合而言，上述數字似乎顯示，由縮小班級規模到為教師提供<span class=\"bwz\">心理健康急救訓練</span>等更廣泛的學生福祉措施，即使分band、分組編班及升學壓力仍隨年級上升持續<span class=\"bwz\">加諸於</span>學生身上，亦可能正逐漸見效。教育研究者認為，政策上必須將快樂指數上升與欺凌問題持續存在<span class=\"bwz\">區分開來</span>處理，而非將整體數字視為學校已普遍變得更安全或更友善的證據。</p>",
-      "image_scene": "A Hong Kong secondary school classroom in late afternoon: a Secondary One student sits alone at a desk near the window, looking down at an open exercise book, while two anonymous classmates chat quietly near a bulletin board in the background; a half-eaten lunch box sits untouched on the desk, soft daylight through the window, no readable text.",
-      "slides": {
-        "topic_en": "Student Happiness Hits a Record High",
-        "background_en": "A new survey finds Hong Kong students happier than before, even as bullying and academic pressure both rise.",
-        "background_zh": "一項新調查發現，香港學生比以往更快樂，但欺凌及學業壓力同時上升。",
-        "background_hl": "bullying and academic pressure both rise",
-        "analysis_en": "The mixed results suggest wellbeing programmes may be working even as structural pressures on students keep mounting.",
-        "analysis_zh": "結果好壞參半，顯示學生福祉計劃或許奏效，但學生面對的結構性壓力仍持續加劇。",
-        "analysis_hl": "wellbeing programmes may be working",
-        "support_en": "A record happiness score shows schools' wellbeing efforts, like mental-health training for teachers, are starting to pay off.",
-        "support_zh": "快樂指數創新高，顯示學校的福祉措施，例如為教師提供的心理健康訓練，開始見效。",
-        "support_hl": "wellbeing efforts",
-        "oppose_en": "A rising bullying index among Secondary One pupils shows the transition to secondary school remains genuinely difficult.",
-        "oppose_zh": "中一學生欺凌指數上升，顯示升中過渡階段依然相當艱難。",
-        "oppose_hl": "transition to secondary school remains genuinely difficult",
-        "vocab5": [
-          {
-            "en": "wellbeing index",
-            "zh": "福祉指數"
-          },
-          {
-            "en": "academic pressure",
-            "zh": "學業壓力"
-          },
-          {
-            "en": "bullying index",
-            "zh": "欺凌指數"
-          },
-          {
-            "en": "transition to secondary school",
-            "zh": "升中適應"
-          },
-          {
-            "en": "mental-health first-aid training",
-            "zh": "心理健康急救訓練"
-          }
-        ],
-        "question_en": "Can a school be considered happier overall if bullying among its youngest pupils is actually getting worse?",
-        "question_zh": "如果最年輕的學生所面對的欺凌問題正在惡化，學校整體又是否仍能稱得上更快樂？",
-        "question_hl": "bullying among its youngest pupils is actually getting worse"
-      },
-      "cover_text": {
-        "zh_kicker": "學童快樂",
-        "zh_title": [
-          "快樂指數",
-          "創新高"
-        ],
-        "zh_hl": "創新高",
-        "zh_sub": "惟欺凌壓力未見紓緩",
-        "en": "Student happiness hits record high, but bullying still rises"
-      },
-      "vocab": [
-        {
-          "phrase": "wellbeing survey",
-          "zh": "福祉調查",
-          "sample": "The wellbeing survey covers thousands of pupils across both primary and secondary schools."
-        },
-        {
-          "phrase": "life-value index",
-          "zh": "生命價值指數",
-          "sample": "The life-value index asks students how meaningful they find their daily lives."
-        },
-        {
-          "phrase": "banding and streaming",
-          "zh": "分band分組編班",
-          "sample": "Banding and streaming still shape how much academic pressure a student feels each term."
-        },
-        {
-          "phrase": "peer conflict",
-          "zh": "同儕衝突",
-          "sample": "Peer conflict tends to spike whenever students move into an unfamiliar social environment."
-        },
-        {
-          "phrase": "secondary school transition",
-          "zh": "升中適應期",
-          "sample": "The secondary school transition is often the most stressful year of a student's early education."
-        },
-        {
-          "phrase": "mental-health first-aider",
-          "zh": "心理健康急救員",
-          "sample": "Every form teacher is now expected to act as a mental-health first-aider for their class."
-        },
-        {
-          "phrase": "university admissions pressure",
-          "zh": "升學壓力",
-          "sample": "University admissions pressure builds steadily from Secondary Four onward."
-        },
-        {
-          "phrase": "class-size reduction",
-          "zh": "縮班措施",
-          "sample": "Class-size reduction is often cited as one reason teachers can respond faster to bullying."
-        },
-        {
-          "phrase": "longitudinal survey data",
-          "zh": "縱向調查數據",
-          "sample": "Longitudinal survey data lets researchers track the same cohort's happiness over several years."
-        },
-        {
-          "phrase": "rebound from a low base",
-          "zh": "從低位回升",
-          "sample": "Some experts caution that the improvement is simply a rebound from a low base."
-        },
-        {
-          "phrase": "headline happiness score",
-          "zh": "整體快樂指數",
-          "sample": "A headline happiness score can mask very different experiences among younger and older pupils."
-        },
-        {
-          "phrase": "early intervention in schools",
-          "zh": "學校及早介入",
-          "sample": "Early intervention in schools is seen as key to stopping bullying before it escalates."
-        }
-      ],
-      "phrases": [
-        {
-          "en": "a welcome sign, not a final verdict",
-          "zh": "可喜的跡象，但非最終定論",
-          "sample": "Researchers called the rise a welcome sign, not a final verdict on student wellbeing."
-        },
-        {
-          "en": "mask a more complicated reality",
-          "zh": "掩蓋更複雜的現實",
-          "sample": "A single average score can mask a more complicated reality within different year groups."
-        },
-        {
-          "en": "pressures mount with every school year",
-          "zh": "壓力隨年級逐年加劇",
-          "sample": "Students report that pressures mount with every school year as examinations loom larger."
-        },
-        {
-          "en": "progress on one front, regression on another",
-          "zh": "一方面有進展，另一方面卻倒退",
-          "sample": "The survey shows progress on one front, regression on another within the same cohort."
-        },
-        {
-          "en": "a difficult adjustment rather than a personal failing",
-          "zh": "是艱難的適應而非個人的過失",
-          "sample": "Counsellors stress that struggling in Secondary One is a difficult adjustment rather than a personal failing."
-        },
-        {
-          "en": "invest in the earliest years of secondary school",
-          "zh": "投資於中學最初的歲月",
-          "sample": "Schools are being urged to invest in the earliest years of secondary school to curb bullying."
-        },
-        {
-          "en": "wellbeing cannot be measured by one figure alone",
-          "zh": "福祉不能單靠一個數字衡量",
-          "sample": "Educators insist that wellbeing cannot be measured by one figure alone."
-        },
-        {
-          "en": "a cohort still finding its footing",
-          "zh": "仍在摸索適應的一屆學生",
-          "sample": "Secondary One pupils are often a cohort still finding its footing socially and academically."
-        },
-        {
-          "en": "treat the warning signs seriously",
-          "zh": "認真看待警號",
-          "sample": "Parents are being urged to treat the warning signs seriously rather than wait for a crisis."
-        },
-        {
-          "en": "narrow the gap between policy and classroom reality",
-          "zh": "縮窄政策與課堂現實的差距",
-          "sample": "The findings show how far schools still need to go to narrow the gap between policy and classroom reality."
-        },
-        {
-          "en": "resilience built through everyday support, not one-off events",
-          "zh": "透過日常支援而非一次性活動建立的韌性",
-          "sample": "Lasting resilience built through everyday support, not one-off events, is what researchers say truly helps students."
-        },
-        {
-          "en": "a statistic that cuts both ways",
-          "zh": "一個可作雙重解讀的數字",
-          "sample": "The happiness survey is a statistic that cuts both ways, offering both reassurance and warning."
-        }
-      ]
-    },
-    {
-      "source_name": "The Standard",
-      "source_url": "https://www.thestandard.com.hk/news/article/351358/HK-plans-547b-upgrade-to-replace-570km-of-aging-water-pipes",
-      "published_date": "14 December 2026",
-      "headline": "Hong Kong Unveils HK$54.7 Billion Plan to Replace 570km of Ageing Water Pipes",
-      "category": "env",
-      "summary_html": "<p>Hong Kong's Water Supplies Department has put forward a ten-year, HK$54.7 billion programme to <span class=\"bw\">overhaul the city's ageing water main network<span class=\"tip\"><span class=\"tip-en\">completely rebuild or replace an old system of underground pipes that carries water</span><span class=\"tip-zh\">全面革新本港老化的供水網絡</span></span></span>, targeting roughly 570 kilometres of the highest-risk pipes for replacement or rehabilitation. Much of the work focuses on <span class=\"bw\">phasing out<span class=\"tip\"><span class=\"tip-en\">gradually removing or stopping the use of something over time</span><span class=\"tip-zh\">逐步淘汰</span></span></span> cast-iron and asbestos-cement mains, materials once standard but now decades past their intended lifespan, with officials aiming to bring the city's <span class=\"bw\">fresh-water leakage rate<span class=\"tip\"><span class=\"tip-en\">the percentage of treated water lost before it reaches consumers, mainly through pipe leaks</span><span class=\"tip-zh\">淡水滲漏率</span></span></span> down from around 12.8 percent today to below 10 percent by 2030. The Legislative Council's Development Panel is due to discuss the proposal in the coming weeks.</p><p>The package goes well beyond simply swapping out old pipes. It also covers roughly 500 valves, pressure-reduction upgrades across eight <span class=\"bw\">saltwater supply zones<span class=\"tip\"><span class=\"tip-en\">districts served by a separate pipe network that delivers seawater, mainly for flushing toilets</span><span class=\"tip-zh\">鹹水供應區域</span></span></span>, and an ambitious \"smart water network\" built around some 5,000 sensors and remote pressure-control devices, alongside about 315,000 <span class=\"bw\">smart water meters<span class=\"tip\"><span class=\"tip-en\">devices that measure water use digitally and can send readings automatically, without a manual check</span><span class=\"tip-zh\">智能水錶</span></span></span> for individual households and businesses. Engineers describe the system as a <span class=\"bw\">closed-loop<span class=\"tip\"><span class=\"tip-en\">a system in which information constantly feeds back into itself, allowing continuous automatic adjustment</span><span class=\"tip-zh\">閉環</span></span></span> setup for predictive maintenance, designed to flag a leak or a coming burst before it floods a street.</p><p>Officials hope the five-year goal of cutting pipe bursts and serious leaks by 20 to 30 percent will prove more achievable than Hong Kong's last major push, a 15-year scheme completed in 2015 that cost HK$23.6 billion and covered about 3,000km, after which the network grew to roughly 8,400km and kept ageing regardless. Lawmaker Michael Tien has already voiced <span class=\"bw\">scepticism<span class=\"tip\"><span class=\"tip-en\">a doubtful attitude, not readily believing that something will work as claimed</span><span class=\"tip-zh\">懷疑態度</span></span></span>, warning that a fully functioning smart grid could take five years to materialise, meaning conditions on the ground may look little different from today when that milestone finally arrives. Supporters counter that without this <span class=\"bw\">long-term funding commitment<span class=\"tip\"><span class=\"tip-en\">a promise to provide money over an extended period, rather than approving it year by year</span><span class=\"tip-zh\">長期撥款承擔</span></span></span>, the city's water infrastructure will simply keep falling further behind.</p>",
-      "summary_zh_html": "<p>香港水務署提出一項為期十年、涉資547億港元的計劃，旨在<span class=\"bwz\">全面革新本港老化的供水網絡</span>，目標是更換或復修約570公里風險最高的水管。工程重點是<span class=\"bwz\">逐步淘汰</span>鑄鐵及石棉水泥水管——這類物料昔日雖屬標準規格，惟現已遠超其原定使用年限——當局期望將本港的<span class=\"bwz\">淡水滲漏率</span>由現時約百分之12.8，於二零三零年前降至百分之十以下。立法會發展事務委員會將於未來數週內討論有關建議。</p><p>整個計劃的範圍遠不止更換舊水管。方案亦涵蓋約500個水掣、八個<span class=\"bwz\">鹹水供應區域</span>的減壓升級工程，以及一個以約5,000個感應器及遙距水壓控制裝置為核心的「智能供水網絡」，並為個別住戶及商戶安裝約31.5萬個<span class=\"bwz\">智能水錶</span>。工程人員形容，整套系統屬於一個供預測性維修之用的<span class=\"bwz\">閉環</span>設計，旨在於水管爆裂令道路水浸之前，及早偵測滲漏或潛在爆裂風險。</p><p>當局期望，將五年內減少水管爆裂及嚴重滲漏個案百分之20至30的目標，較香港上一次的大型工程更容易達成——該項為期十五年、已於二零一五年完成的計劃，耗資236億港元，更換約3,000公里水管，惟其後供水網絡擴展至約8,400公里，仍持續老化。立法會議員田北辰已表達<span class=\"bwz\">懷疑態度</span>，警告指全面運作的智能供水網絡最快亦須五年才能落實，意味到時實際情況或與現時相差無幾。支持者則反駁，若無這項<span class=\"bwz\">長期撥款承擔</span>，本港供水基建只會進一步落後。</p>",
-      "image_scene": "A Hong Kong residential street at dusk: construction workers in hard hats and hi-vis vests dig a trench beside an old apartment block, exposing a rusted section of underground water pipe propped on wooden blocks; a yellow excavator and orange traffic cones line the roadside, water-main warning barriers nearby, no legible signage or faces visible.",
-      "slides": {
-        "topic_en": "HK$54.7 Billion Water Pipe Overhaul",
-        "background_en": "Hong Kong plans to spend HK$54.7 billion over ten years replacing 570km of ageing, leak-prone water pipes.",
-        "background_zh": "香港計劃於未來十年斥資547億港元，更換570公里老化且容易滲漏的水管。",
-        "background_hl": "replacing 570km of ageing, leak-prone water pipes",
-        "analysis_en": "The plan pairs physical pipe replacement with a smart, sensor-based network meant to catch leaks before they burst.",
-        "analysis_zh": "計劃結合實體換管工程與感應器為本的智能網絡，旨在水管爆裂前及早偵測滲漏。",
-        "analysis_hl": "catch leaks before they burst",
-        "support_en": "A smarter network could finally let engineers predict bursts instead of reacting after streets are already flooded.",
-        "support_zh": "更智能的網絡或終能讓工程人員預測爆裂，而非待街道已經水浸後才作出反應。",
-        "support_hl": "predict bursts",
-        "oppose_en": "A similarly ambitious scheme ran for fifteen years last time, yet the network simply kept growing and ageing.",
-        "oppose_zh": "上一次同樣宏大的計劃足足推行十五年，惟供水網絡其後仍不斷擴展及老化。",
-        "oppose_hl": "kept growing and ageing",
-        "vocab5": [
-          {
-            "en": "ageing water main",
-            "zh": "老化水管"
-          },
-          {
-            "en": "leakage rate",
-            "zh": "滲漏率"
-          },
-          {
-            "en": "smart water meter",
-            "zh": "智能水錶"
-          },
-          {
-            "en": "predictive maintenance",
-            "zh": "預測性維修"
-          },
-          {
-            "en": "pipe burst",
-            "zh": "水管爆裂"
-          }
-        ],
-        "question_en": "Is a ten-year, multi-billion-dollar plan the right way to fix ageing infrastructure, or just delaying tougher choices?",
-        "question_zh": "一項耗資數百億元、為期十年的計劃，是否修復老化基建的正確方法，還是只是延遲更艱難的抉擇？",
-        "question_hl": "delaying tougher choices"
-      },
-      "cover_text": {
-        "zh_kicker": "供水革新",
-        "zh_title": [
-          "547億換水管",
-          "十年大翻新"
-        ],
-        "zh_hl": "547億",
-        "zh_sub": "目標降滲漏率至一成",
-        "en": "HK unveils $54.7b plan to replace ageing water pipes"
-      },
-      "vocab": [
-        {
-          "phrase": "water main network",
-          "zh": "供水管網",
-          "sample": "Much of the water main network dates back several decades and badly needs an upgrade."
-        },
-        {
-          "phrase": "cast-iron pipe",
-          "zh": "鑄鐵水管",
-          "sample": "A cast-iron pipe laid half a century ago is far more likely to crack under pressure."
-        },
-        {
-          "phrase": "asbestos-cement main",
-          "zh": "石棉水泥水管",
-          "sample": "An asbestos-cement main poses extra challenges because the material itself requires careful handling."
-        },
-        {
-          "phrase": "pressure-reduction valve",
-          "zh": "減壓閥",
-          "sample": "A pressure-reduction valve can extend a pipe's working life by easing the strain on weak joints."
-        },
-        {
-          "phrase": "remote sensor network",
-          "zh": "遙距感應器網絡",
-          "sample": "A remote sensor network lets engineers monitor hundreds of kilometres of pipe without digging anywhere."
-        },
-        {
-          "phrase": "water loss reduction target",
-          "zh": "減少水損目標",
-          "sample": "Meeting the water loss reduction target will require years of sustained investment."
-        },
-        {
-          "phrase": "burst pipe incident",
-          "zh": "水管爆裂事故",
-          "sample": "A burst pipe incident on a busy road can disrupt traffic for an entire morning."
-        },
-        {
-          "phrase": "underground infrastructure upgrade",
-          "zh": "地下基建升級",
-          "sample": "An underground infrastructure upgrade is far more disruptive to build than anything above ground."
-        },
-        {
-          "phrase": "multi-year funding cycle",
-          "zh": "多年撥款周期",
-          "sample": "A multi-year funding cycle avoids the need to request a huge sum of money all at once."
-        },
-        {
-          "phrase": "fresh water supply system",
-          "zh": "淡水供應系統",
-          "sample": "The fresh water supply system serves millions of households across the territory every day."
-        },
-        {
-          "phrase": "pipe rehabilitation works",
-          "zh": "水管復修工程",
-          "sample": "Pipe rehabilitation works can sometimes repair a main from the inside without digging it up."
-        },
-        {
-          "phrase": "infrastructure replacement backlog",
-          "zh": "基建更換積壓",
-          "sample": "Critics say the infrastructure replacement backlog has built up over several decades of underinvestment."
-        }
-      ],
-      "phrases": [
-        {
-          "en": "outpace the rate of decay",
-          "zh": "追上老化的速度",
-          "sample": "Engineers admit the scheme must outpace the rate of decay across the entire network."
-        },
-        {
-          "en": "a race between repair and failure",
-          "zh": "是修復與失效之間的競賽",
-          "sample": "Maintaining old pipes has become a race between repair and failure."
-        },
-        {
-          "en": "buried out of sight, easy to neglect",
-          "zh": "埋藏於地下，容易被忽視",
-          "sample": "Water pipes are buried out of sight, easy to neglect until something actually goes wrong."
-        },
-        {
-          "en": "prevention is cheaper than disaster recovery",
-          "zh": "預防遠比災後補救便宜",
-          "sample": "Officials argue that prevention is cheaper than disaster recovery once a major pipe bursts."
-        },
-        {
-          "en": "lessons learned from the last overhaul",
-          "zh": "汲取上次大翻新的經驗教訓",
-          "sample": "The new plan draws on lessons learned from the last overhaul, which took fifteen years."
-        },
-        {
-          "en": "infrastructure that ages faster than it can be replaced",
-          "zh": "老化速度快過更換速度的基建",
-          "sample": "Critics warn Hong Kong still has infrastructure that ages faster than it can be replaced."
-        },
-        {
-          "en": "a long-term liability hidden underground",
-          "zh": "隱藏在地下的長期隱患",
-          "sample": "Ageing pipes represent a long-term liability hidden underground that few residents ever think about."
-        },
-        {
-          "en": "technology alone cannot fix a funding gap",
-          "zh": "單靠科技無法填補撥款缺口",
-          "sample": "Officials concede that technology alone cannot fix a funding gap of this scale."
-        },
-        {
-          "en": "a target worth setting even if hard to hit",
-          "zh": "即使難以達到，仍值得設下的目標",
-          "sample": "Some engineers call the 2030 leakage target a target worth setting even if hard to hit."
-        },
-        {
-          "en": "disruption today in exchange for reliability tomorrow",
-          "zh": "以今日的不便換取明日的可靠",
-          "sample": "Residents are being asked to accept disruption today in exchange for reliability tomorrow."
-        },
-        {
-          "en": "a problem that only grows more expensive with delay",
-          "zh": "一個拖延只會令成本更高昂的問題",
-          "sample": "Ageing infrastructure is a problem that only grows more expensive with delay."
-        },
-        {
-          "en": "resilience against the next sudden failure",
-          "zh": "應對下一次突發故障的韌性",
-          "sample": "The smart network is designed to build resilience against the next sudden failure."
+          "en": "leave a lasting impression",
+          "zh": "留下深刻印象",
+          "sample": "A single understated project can still leave a lasting impression on listeners."
         }
       ]
     },
     {
       "source_name": "SCMP",
-      "source_url": "https://www.youngpostclub.com/posties/kids/big-read/article/3375598/heritage-fiesta-2026-celebrates-historic-buildings-hong-kongs-northern-metropolis",
-      "published_date": "30 November 2026",
-      "headline": "Heritage Fiesta Invites Hong Kong's Youth to Rediscover the Northern Metropolis's Past",
-      "category": "hk",
-      "summary_html": "<p>As bulldozers and planners race to turn the Northern Metropolis into Hong Kong's next hub for housing and technology, the government is running a parallel campaign to make sure the area's history is not simply <span class=\"bw\">bulldozed into oblivion<span class=\"tip\"><span class=\"tip-en\">completely destroyed and forgotten, as if it had never existed</span><span class=\"tip-zh\">徹底被推土機夷平、消失得無影無蹤</span></span></span>. Heritage Fiesta 2026, themed \"Traversing Northern Metropolis,\" spotlights twelve declared monuments and graded historic buildings scattered across Yuen Long and the northern New Territories, running from October through December with free guided tours, a roving exhibition, public talks and, new this year, open-top heritage bus tours along three routes through Ping Shan and Ha Tsuen, Lung Yeuk Tau, and San Tin.</p><p>Commissioner for Heritage David Leung Chee-kay said he hopes the events will encourage young people to <span class=\"bw\">champion<span class=\"tip\"><span class=\"tip-en\">actively support and promote a cause, speaking up for it to others</span><span class=\"tip-zh\">積極推廣</span></span></span> Hong Kong history themselves, rather than leaving conservation to <span class=\"bw\">a narrow circle of specialists<span class=\"tip\"><span class=\"tip-en\">a small, closed group of experts, excluding ordinary people</span><span class=\"tip-zh\">一小撮專家的小圈子</span></span></span>. He linked the fiesta to the Policy Address's \"Heritage + Tourism\" direction, which treats old buildings not as <span class=\"bw\">obstacles to development<span class=\"tip\"><span class=\"tip-en\">things standing in the way of progress or new construction</span><span class=\"tip-zh\">發展的障礙</span></span></span>, but as attractions that can draw visitors to parts of the city they might otherwise never see. One stop on the trail, the Tat Tak Communal Hall in Ping Shan, built in 1857 during the Qing dynasty, is the city's only surviving hall built specifically for village alliances and market management, and sits along the Ping Shan Heritage Trail, Hong Kong's very first such trail.</p><p>The approach reflects a <span class=\"bw\">delicate balancing act<span class=\"tip\"><span class=\"tip-en\">a difficult effort to manage two competing demands at the same time</span><span class=\"tip-zh\">微妙的平衡工作</span></span></span> at the heart of the Northern Metropolis project: the same walled villages, ancestral halls and market towns now being marketed to tourists could just as easily be <span class=\"bw\">swallowed up<span class=\"tip\"><span class=\"tip-en\">completely absorbed or taken over, leaving no visible trace</span><span class=\"tip-zh\">吞併</span></span></span> by new towns, railway lines and housing estates in the years ahead. Whether a few weekends of bus tours and lectures can genuinely shift how the next generation of Hongkongers relates to these sites, or merely offer a brief <span class=\"bw\">send-off<span class=\"tip\"><span class=\"tip-en\">a farewell gesture given to something or someone before it disappears or departs</span><span class=\"tip-zh\">送別</span></span></span> before redevelopment proceeds regardless, remains an open question.</p>",
-      "summary_zh_html": "<p>隨着推土機與規劃師爭分奪秒，將北部都會區打造成香港下一個房屋及科技樞紐，政府同時推行一項相應行動，確保區內歷史不致<span class=\"bwz\">徹底被推土機夷平、消失得無影無蹤</span>。以「穿越北都」為主題的「2026古蹟周遊樂」，聚焦元朗及新界北部一帶十二幢法定古蹟及已獲評級的歷史建築，活動由十月橫跨至十二月，提供免費導賞團、巡迴展覽、公眾講座，以及今年新增、沿屏山及廈村、龍躍頭和新田三條路線行駛的開篷古蹟巴士遊。</p><p>文物保育專員辦事處專員梁志基表示，希望有關活動能鼓勵年輕人自己<span class=\"bwz\">積極推廣</span>香港歷史，而非將文物保育工作，留給<span class=\"bwz\">一小撮專家的小圈子</span>。他將是次活動與《施政報告》中「文物+旅遊」的方向連繫起來，強調舊建築並非<span class=\"bwz\">發展的障礙</span>，而是能夠吸引旅客前往他們本來未必會踏足的地區的賣點。路線其中一站、位於屏山、建於一八五七年清朝年間的達德公所，是本港唯一一座專為鄉村聯盟及市集管理而建的公所，現存至今，亦坐落於屏山文物徑——香港首條文物徑之上。</p><p>這種取態反映出北部都會區計劃核心的一項<span class=\"bwz\">微妙的平衡工作</span>：同一批現正向旅客推廣的圍村、祠堂及墟市，日後亦同樣有可能被新市鎮、鐵路線及公營房屋發展<span class=\"bwz\">吞併</span>。究竟數個周末的巴士遊及講座，能否真正改變下一代香港人與這些古蹟的關係，還是只不過是在重建工程無論如何都會繼續進行之前，一場短暫的<span class=\"bwz\">送別</span>，目前仍是未知之數。</p>",
-      "image_scene": "A restored Qing-dynasty communal hall in rural Yuen Long on a sunny afternoon: a small group of anonymous teenagers in school uniform follow a guide pointing at carved wooden roof beams, an open-top double-decker tour bus parked on the narrow village road behind them, green hills and a distant construction crane visible in the background, no readable signage.",
+      "source_url": "https://www.scmp.com/news/hong-kong/health-environment/article/3378218/hong-kong-blood-reserves-fall-4-days-amid-young-donor-slump-red-cross-warns",
+      "published_date": "15 December 2026",
+      "headline": "Hong Kong Blood Reserves Fall to Four Days Amid Youth Donor Slump",
+      "category": "social",
+      "summary_html": "<p>Hong Kong's blood reserves have fallen to just four days' worth of supply, the Red Cross warned this week, as a <span class=\"bw\">steep decline in young donors<span class=\"tip\"><span class=\"tip-en\">a sharp fall in the number of blood donors from younger age groups</span><span class=\"tip-zh\">年輕捐血者人數大幅下跌</span></span></span> leaves hospitals increasingly reliant on an ageing pool of regular donors. The city consumes roughly 550 bags of blood a day, yet recent collection has averaged only about 500 bags, well short of the Red Cross's 650-bag daily target, leaving stocks <span class=\"bw\">perilously low<span class=\"tip\"><span class=\"tip-en\">dangerously close to running out</span><span class=\"tip-zh\">處於極度緊張的水平</span></span></span> heading into the winter season.</p><p>The figures reveal a striking generational shift. Donors under 30 now make up only around 17 percent of total donations, down from about half of all donors in 2009. Officials partly attribute the drop to the shortening of secondary education from seven years to six, which <span class=\"bw\">shrank the pool of eligible donors<span class=\"tip\"><span class=\"tip-en\">reduced the number of people who meet the requirements to give blood</span><span class=\"tip-zh\">減少了符合捐血資格的人數</span></span></span> among senior secondary students, who were once a reliable source of first-time donors recruited through school visits.</p><p>Lawmakers and health officials are now <span class=\"bw\">weighing a range of measures<span class=\"tip\"><span class=\"tip-en\">carefully considering several possible solutions before deciding</span><span class=\"tip-zh\">審視多項可行措施</span></span></span> to reverse the trend. Legislator Rebecca Chan Hoi-yan proposed sending mobile donation vehicles to busy locations and large events such as concerts, arguing that inconvenience, not reluctance, often <span class=\"bw\">deters would-be donors<span class=\"tip\"><span class=\"tip-en\">discourages people who might otherwise be willing to give blood</span><span class=\"tip-zh\">令有意捐血的人卻步</span></span></span>. Other suggestions include extended evening hours for office workers and students, more donation sites on university campuses, and reminder messages prompting past donors to <span class=\"bw\">re-engage once eligible again<span class=\"tip\"><span class=\"tip-en\">return to take part in an activity again once they qualify to do so</span><span class=\"tip-zh\">待符合資格後重新參與</span></span></span>. Whether such incentives can meaningfully offset a <span class=\"bw\">structural, long-term decline<span class=\"tip\"><span class=\"tip-en\">a persistent downward trend caused by deep, underlying changes rather than a temporary dip</span><span class=\"tip-zh\">結構性的長期跌勢</span></span></span> in youth participation remains an open question for a system built on voluntary, unpaid donation, one that hospitals across the city depend on every single day without exception.</p>",
+      "summary_zh_html": "<p>香港紅十字會本週警告，本港血液儲備已跌至僅夠維持四天的水平，原因是<span class=\"bwz\">年輕捐血者人數大幅下跌</span>，令醫院日益依賴一批日漸年長的恆常捐血者。本港每日約需消耗550包血液，惟近期每日平均只收集到約500包，遠低於紅十字會訂下的每日650包目標，令踏入冬季的血液儲備<span class=\"bwz\">處於極度緊張的水平</span>。</p><p>有關數字反映出明顯的世代轉變。三十歲以下捐血者目前只佔整體捐血人數約百分之十七，較二零零九年約一半的比例大幅下跌。官員認為，跌幅部分源於中學學制由七年縮短至六年，此舉<span class=\"bwz\">減少了符合捐血資格的人數</span>，尤其是高中學生——他們過去一直是學校透過到校宣傳而吸納的穩定新捐血者來源。</p><p>立法會議員及衞生官員現正<span class=\"bwz\">審視多項可行措施</span>，以求扭轉有關趨勢。議員陳曉嵐建議派出流動捐血車前往人流密集地點及演唱會等大型活動，認為往往是地點不便而非意願不足，<span class=\"bwz\">令有意捐血的人卻步</span>。其他建議包括延長上班族及學生可使用的晚間開放時間、在大學校園增設更多捐血站，以及向曾捐血人士發出提示訊息，促請他們<span class=\"bwz\">待符合資格後重新參與</span>。這些誘因能否真正抵銷青年參與度的<span class=\"bwz\">結構性的長期跌勢</span>，對於一個建基於自願無償捐血、全港醫院每日毫無例外地依賴的制度而言，仍是未有定論的問題。</p>",
+      "image_scene": "A brightly lit Hong Kong Red Cross blood donation centre in a shopping mall atrium, early evening: several donor chairs with IV stands in a row, an anonymous young adult reclining in one chair with an arm being prepared by a uniformed nurse, empty chairs beside them, a wall clock, and shoppers passing by blurred in the background; no readable signage.",
       "slides": {
-        "topic_en": "Heritage Fiesta in the Northern Metropolis",
-        "background_en": "Heritage Fiesta 2026 runs free tours of 12 historic sites in the Northern Metropolis before major redevelopment begins.",
-        "background_zh": "「2026古蹟周遊樂」於北部都會區大規模重建展開前，為十二個歷史地點提供免費導賞團。",
-        "background_hl": "before major redevelopment begins",
-        "analysis_en": "Organisers hope the tours get young people invested in heritage before bulldozers reach these century-old village sites.",
-        "analysis_zh": "主辦方希望導賞團能令年輕人在推土機抵達這些百年鄉村古蹟前，開始關心文物保育。",
-        "analysis_hl": "before bulldozers reach these century-old village sites",
-        "support_en": "Framing heritage as a tourism asset gives officials a genuine incentive to protect these sites, not just promote them.",
-        "support_zh": "將文物定位為旅遊資產，令官員有真正誘因保護這些地點，而非只作宣傳。",
-        "support_hl": "genuine incentive to protect these sites",
-        "oppose_en": "A few weekends of bus tours cannot outweigh the pressure of railways and housing estates moving in regardless.",
-        "oppose_zh": "數個周末的巴士遊，難以抵銷鐵路及房屋發展無論如何持續迫近的壓力。",
-        "oppose_hl": "cannot outweigh the pressure of railways and housing estates",
+        "topic_en": "Hong Kong's Youth Blood Donor Crisis",
+        "background_en": "Hong Kong's blood reserves have fallen to just four days' supply amid a steep decline in young donors.",
+        "background_zh": "本港血液儲備已跌至僅夠維持四天，原因是年輕捐血者人數大幅下跌。",
+        "background_hl": "steep decline in young donors",
+        "analysis_en": "Donors under 30 now make up only 17 percent of the total, down from about half in 2009.",
+        "analysis_zh": "三十歲以下捐血者現時只佔整體捐血人數百分之十七，遠低於二零零九年約一半的比例。",
+        "analysis_hl": "17 percent of the total",
+        "support_en": "Mobile donation vehicles and longer evening hours could make giving blood far more convenient for busy young people.",
+        "support_zh": "流動捐血車及延長晚間開放時間，可讓繁忙的年輕人更方便捐血。",
+        "support_hl": "far more convenient",
+        "oppose_en": "Short-term incentives may not reverse a structural decline rooted in a shrinking pool of eligible secondary students.",
+        "oppose_zh": "短期誘因未必能夠扭轉源於合資格中學生人數萎縮的結構性跌勢。",
+        "oppose_hl": "structural decline",
         "vocab5": [
           {
-            "en": "declared monument",
-            "zh": "法定古蹟"
+            "en": "blood reserve",
+            "zh": "血液儲備"
           },
           {
-            "en": "graded historic building",
-            "zh": "評級歷史建築"
+            "en": "eligible donor",
+            "zh": "合資格捐血者"
           },
           {
-            "en": "heritage trail",
-            "zh": "文物徑"
+            "en": "mobile donation vehicle",
+            "zh": "流動捐血車"
           },
           {
-            "en": "village alliance",
-            "zh": "鄉村聯盟"
+            "en": "voluntary unpaid donation",
+            "zh": "自願無償捐血"
           },
           {
-            "en": "heritage-plus-tourism",
-            "zh": "文物加旅遊"
+            "en": "donor recruitment",
+            "zh": "捐血者招募"
           }
         ],
-        "question_en": "Can heritage tourism genuinely protect old villages, or does it just dress up their disappearance as a celebration?",
-        "question_zh": "文物旅遊是否真能保護鄉村古蹟，還是只是將它們的消失，包裝成一場慶典？",
-        "question_hl": "dress up their disappearance as a celebration"
+        "question_en": "Should Hong Kong introduce financial incentives to boost blood donation rates among young people?",
+        "question_zh": "香港應否引入經濟誘因，以提升年輕人的捐血比率？",
+        "question_hl": "financial incentives"
       },
       "cover_text": {
-        "zh_kicker": "北都古蹟",
+        "zh_kicker": "捐血告急",
         "zh_title": [
-          "12古蹟",
-          "周遊北都"
+          "血庫僅夠",
+          "撐4日"
         ],
-        "zh_hl": "12",
-        "zh_sub": "重建前夕的導賞活動",
-        "en": "Heritage Fiesta offers free tours of Northern Metropolis history"
+        "zh_hl": "4",
+        "zh_sub": "年輕捐血者銳減",
+        "en": "Hong Kong's blood reserves fall to just four days' supply"
       },
       "vocab": [
         {
-          "phrase": "walled village",
-          "zh": "圍村",
-          "sample": "A walled village in the Northern Metropolis can trace its clan lineage back centuries."
+          "phrase": "voluntary unpaid donation",
+          "zh": "自願無償捐血",
+          "sample": "The entire blood supply system depends on voluntary unpaid donation from ordinary citizens."
         },
         {
-          "phrase": "ancestral hall",
-          "zh": "祠堂",
-          "sample": "An ancestral hall remains the spiritual centre of many Yuen Long clan villages."
+          "phrase": "donor eligibility criteria",
+          "zh": "捐血資格條件",
+          "sample": "Donor eligibility criteria include a minimum age, weight and general health standard."
         },
         {
-          "phrase": "rural heritage trail",
-          "zh": "鄉郊文物徑",
-          "sample": "A rural heritage trail lets visitors walk between several historic sites in one afternoon."
+          "phrase": "blood reserve level",
+          "zh": "血液儲備水平",
+          "sample": "Hospitals closely monitor the blood reserve level to plan for emergency surgeries."
         },
         {
-          "phrase": "communal hall",
-          "zh": "公所",
-          "sample": "The communal hall once settled disputes and managed the local market on behalf of several villages."
+          "phrase": "first-time donor",
+          "zh": "首次捐血者",
+          "sample": "Campus drives traditionally recruited many first-time donors among senior secondary students."
         },
         {
-          "phrase": "open-top heritage tour",
-          "zh": "開篷古蹟遊",
-          "sample": "An open-top heritage tour gives passengers an unobstructed view of the old rooftops below."
+          "phrase": "donor retention",
+          "zh": "捐血者留存率",
+          "sample": "Donor retention remains a challenge once students leave school and lose easy access to drives."
         },
         {
-          "phrase": "roving exhibition",
-          "zh": "巡迴展覽",
-          "sample": "The roving exhibition travels between several public libraries over the course of the festival."
+          "phrase": "civic responsibility",
+          "zh": "公民責任",
+          "sample": "Regular blood donation is often framed as a basic form of civic responsibility."
         },
         {
-          "phrase": "redevelopment pressure",
-          "zh": "重建壓力",
-          "sample": "Redevelopment pressure on the Northern Metropolis has only intensified as new towns take shape."
+          "phrase": "ageing donor base",
+          "zh": "日趨年長的捐血者群",
+          "sample": "An ageing donor base raises concerns about the long-term stability of blood supply."
         },
         {
-          "phrase": "clan-based settlement",
-          "zh": "宗族聚居地",
-          "sample": "A clan-based settlement often shares a single surname across dozens of households."
+          "phrase": "mobile donation vehicle",
+          "zh": "流動捐血車",
+          "sample": "The Red Cross plans to send a mobile donation vehicle to this weekend's concert."
         },
         {
-          "phrase": "built heritage conservation",
-          "zh": "歷史建築保育",
-          "sample": "Built heritage conservation competes for funding against far larger infrastructure projects."
+          "phrase": "structural decline",
+          "zh": "結構性跌勢",
+          "sample": "Officials describe the drop in youth donors as a structural decline rather than a seasonal dip."
         },
         {
-          "phrase": "heritage discovery centre",
-          "zh": "文物探知中心",
-          "sample": "The heritage discovery centre hosts themed lectures tied to the fiesta's seasonal programme."
+          "phrase": "public health emergency",
+          "zh": "公共衞生危機",
+          "sample": "A prolonged shortage could tip the system into a public health emergency."
         },
         {
-          "phrase": "tourism-driven preservation",
-          "zh": "以旅遊帶動的保育",
-          "sample": "Tourism-driven preservation only works if visitors actually keep coming once the novelty fades."
+          "phrase": "donor recruitment drive",
+          "zh": "捐血招募活動",
+          "sample": "Universities are being asked to host more donor recruitment drives each term."
         },
         {
-          "phrase": "generational transmission of heritage",
-          "zh": "文物保育的世代傳承",
-          "sample": "Generational transmission of heritage depends on young people feeling some ownership over these sites."
+          "phrase": "seasonal supply shortfall",
+          "zh": "季節性供應短缺",
+          "sample": "Winter often brings a seasonal supply shortfall as fewer people turn out to donate."
         }
       ],
       "phrases": [
         {
-          "en": "a race against the bulldozer",
-          "zh": "與推土機競賽",
-          "sample": "Conservationists describe documenting these villages as a race against the bulldozer."
+          "en": "a collective responsibility",
+          "zh": "集體責任",
+          "sample": "Maintaining a stable blood supply is a collective responsibility shared by the whole community."
         },
         {
-          "en": "turn a liability into an attraction",
-          "zh": "將包袱變成賣點",
-          "sample": "The campaign tries to turn a liability into an attraction rather than an obstacle to progress."
+          "en": "fall short of a target",
+          "zh": "未能達到目標",
+          "sample": "Daily collection has repeatedly fallen short of the Red Cross's target in recent months."
         },
         {
-          "en": "preservation dressed up as celebration",
-          "zh": "以慶典包裝的保育",
-          "sample": "Sceptics call the fiesta preservation dressed up as celebration rather than a real policy shift."
+          "en": "an ageing support base",
+          "zh": "日趨年長的支持群",
+          "sample": "Relying on an ageing support base is not a sustainable long-term strategy."
         },
         {
-          "en": "ownership of one's own history",
-          "zh": "對自身歷史的歸屬感",
-          "sample": "Organisers hope the tours instil a sense of ownership of one's own history in young visitors."
+          "en": "bridge a generational gap",
+          "zh": "彌合世代差距",
+          "sample": "New outreach campaigns are needed to bridge the generational gap in civic participation."
         },
         {
-          "en": "a symbolic gesture ahead of irreversible change",
-          "zh": "不可逆轉改變前的象徵性姿態",
-          "sample": "Critics dismiss the fiesta as a symbolic gesture ahead of irreversible change."
+          "en": "remove practical barriers",
+          "zh": "消除實際障礙",
+          "sample": "Mobile donation vehicles aim to remove practical barriers rather than persuade the unwilling."
         },
         {
-          "en": "heritage as a selling point, not an afterthought",
-          "zh": "文物是賣點而非事後補救",
-          "sample": "Officials now frame heritage as a selling point, not an afterthought, in large-scale planning."
+          "en": "sustain a vital public service",
+          "zh": "維持重要公共服務的運作",
+          "sample": "Steady donations are essential to sustain a vital public service relied on by hospitals."
         },
         {
-          "en": "a narrow window to make an impression",
-          "zh": "留下印象的短暫機會",
-          "sample": "A single weekend bus tour offers only a narrow window to make an impression on teenagers."
+          "en": "a wake-up call",
+          "zh": "一記警號",
+          "sample": "The four-day reserve level should serve as a wake-up call for policymakers."
         },
         {
-          "en": "conservation without genuine public buy-in",
-          "zh": "缺乏公眾真正支持的保育",
-          "sample": "Conservation without genuine public buy-in rarely survives the next wave of development pressure."
+          "en": "shift the burden onto",
+          "zh": "將負擔轉嫁至",
+          "sample": "Declining youth participation shifts the burden onto a smaller group of loyal donors."
         },
         {
-          "en": "development and heritage need not be at odds",
-          "zh": "發展與文物保育未必互相對立",
-          "sample": "Officials insist development and heritage need not be at odds if planned carefully enough."
+          "en": "incentivise participation",
+          "zh": "鼓勵參與",
+          "sample": "Officials are exploring ways to incentivise participation without undermining the voluntary principle."
         },
         {
-          "en": "a fading way of life on display",
-          "zh": "展示中逐漸消逝的生活方式",
-          "sample": "The exhibition presents a fading way of life on display for a largely urban audience."
+          "en": "a quick fix rather than a cure",
+          "zh": "治標不治本的辦法",
+          "sample": "Mobile donation vehicles may be a quick fix rather than a cure unless deeper habits change."
         },
         {
-          "en": "too little engagement, offered too late",
-          "zh": "參與太少，來得太遲",
-          "sample": "Some residents feel the outreach amounts to too little engagement, offered too late in the planning process."
+          "en": "safeguard public health infrastructure",
+          "zh": "保障公共衞生系統",
+          "sample": "Stable blood supplies safeguard public health infrastructure during emergencies and routine surgeries."
         },
         {
-          "en": "history reduced to a weekend attraction",
-          "zh": "歷史被淪為週末景點",
-          "sample": "Critics worry that history reduced to a weekend attraction loses its deeper meaning."
+          "en": "erode long-standing habits",
+          "zh": "侵蝕行之已久的習慣",
+          "sample": "Shorter secondary schooling may have eroded long-standing habits of school-based donation."
+        }
+      ]
+    },
+    {
+      "source_name": "HKFP",
+      "source_url": "https://hongkongfp.com/2026/12/16/primary-school-students-should-avoid-social-media-use-health-dept-advisors-say-in-updated-screen-time-guidelines/",
+      "published_date": "16 December 2026",
+      "headline": "Health Advisers Urge Hong Kong Families to Set Screen-Time Agreements, Stop Short of a Legal Ban",
+      "category": "family",
+      "summary_html": "<p>A Health Department advisory group has told Hong Kong parents that preschool and primary school children should not use social media at all, as part of <span class=\"bw\">newly updated screen-time guidelines<span class=\"tip\"><span class=\"tip-en\">official recommendations on how much time, especially for children, should be spent using phones, tablets and computers, now revised and reissued</span><span class=\"tip-zh\">最新修訂的屏幕使用時間指引</span></span></span> released this week. The group recommends that families draw up <span class=\"bw\">household screen-time agreements<span class=\"tip\"><span class=\"tip-en\">rules that a family discusses and agrees on together about when and how much screen use is allowed</span><span class=\"tip-zh\">家庭屏幕使用協議</span></span></span> rather than leaving limits to chance, and that children under two avoid screens altogether, with those aged two to five restricted to one hour of supervised use a day.</p><p>For older children, the advice is less strict but still firm: recreational screen time for those aged six to eighteen should stay under two hours a day. The guidance comes against a backdrop of <span class=\"bw\">rapidly worsening habits<span class=\"tip\"><span class=\"tip-en\">patterns of behaviour that are getting noticeably worse at an increasing speed</span><span class=\"tip-zh\">急速惡化的習慣</span></span></span>: in the 2024-25 school year, 60.6 percent of primary and secondary students spent two hours or more a day on recreational screen activities, up sharply from 44.1 percent a decade earlier.</p><p>Notably, the advisory group stopped short of recommending a <span class=\"bw\">legally enforceable age limit<span class=\"tip\"><span class=\"tip-en\">a minimum age written into law that people must meet before they are legally allowed to do something</span><span class=\"tip-zh\">具法律約束力的年齡限制</span></span></span> on social media use, citing evidence it called \"mixed and inconclusive.\" Instead, a Department of Justice-led task force will examine the <span class=\"bw\">legal complexities<span class=\"tip\"><span class=\"tip-en\">the difficult practical and legal problems involved in making and enforcing a rule</span><span class=\"tip-zh\">法律上的複雜問題</span></span></span> of any future restriction. Child advocates such as Robert Broad of Look Up Hong Kong want lawmakers to go further and set a firm minimum age, while education-sector legislator Lawrence Tang warned that an outright ban could <span class=\"bw\">unintentionally disadvantage<span class=\"tip\"><span class=\"tip-en\">accidentally put someone at a disadvantage without that being the original goal</span><span class=\"tip-zh\">在無意中令人處於不利位置</span></span></span> students who rely on social platforms for digital learning. A separate survey found just under half of respondents in favour of legal age restrictions, leaving the debate over whether this is fundamentally a <span class=\"bw\">parenting issue or a legislative one<span class=\"tip\"><span class=\"tip-en\">a question of whether responsibility for solving a problem belongs mainly to families or mainly to lawmakers</span><span class=\"tip-zh\">屬家庭教養問題抑或立法問題</span></span></span> unresolved.</p>",
+      "summary_zh_html": "<p>衞生署一個顧問小組在本週發表的<span class=\"bwz\">最新修訂的屏幕使用時間指引</span>中，告訴本港家長幼稚園及小學階段的子女不應使用社交媒體。小組建議家庭訂立<span class=\"bwz\">家庭屏幕使用協議</span>，而非任由屏幕使用時間隨意發展，並建議兩歲以下幼兒應完全避免接觸屏幕，二至五歲幼童則應限於每日一小時有家長陪同的使用時間。</p><p>至於年齡較大的兒童，指引雖然較寬鬆，但立場依然明確：六至十八歲人士的消閒屏幕使用時間應維持在每日少於兩小時。這項指引的背景，是本港青少年<span class=\"bwz\">急速惡化的習慣</span>——二零二四至二五學年，有百分之六十點六的中小學生每日花兩小時或以上於消閒屏幕活動，較十年前百分之四十四點一大幅上升。</p><p>值得留意的是，顧問小組並未建議就社交媒體使用訂立<span class=\"bwz\">具法律約束力的年齡限制</span>，理由是現有證據「好壞參半、未有定論」。取而代之，律政司將牽頭成立專責小組，研究任何未來限制所涉及的<span class=\"bwz\">法律上的複雜問題</span>。部分兒童權益倡議者，例如「Look Up Hong Kong」的Robert Broad，希望立法會進一步訂立明確的最低年齡；惟教育界立法會議員鄧飛則警告，全面禁令可能會<span class=\"bwz\">在無意中令人處於不利位置</span>，令依賴社交平台進行數碼學習的學生受到影響。另一項調查顯示，僅略低於一半受訪者支持設立法定年齡限制，令這究竟<span class=\"bwz\">屬家庭教養問題抑或立法問題</span>的爭論仍未有結論。</p>",
+      "image_scene": "A Hong Kong living room in the evening: an anonymous father and his primary-school-aged child sit together on a sofa, a tablet resting face-down on the coffee table between them while they talk, a simple paper chart with a drawn clock pinned to the wall nearby, soft lamp light, no readable text or logos visible.",
+      "slides": {
+        "topic_en": "Hong Kong's New Screen-Time Guidelines",
+        "background_en": "Health advisers say young children should avoid social media and families should set screen-time agreements.",
+        "background_zh": "衞生顧問建議幼童應避免使用社交媒體，並由家庭訂立屏幕使用協議。",
+        "background_hl": "screen-time agreements",
+        "analysis_en": "The guidelines stop short of a legal age limit, leaving a justice-department task force to study the issue.",
+        "analysis_zh": "指引未有訂立法定年齡限制，留待律政司專責小組進一步研究有關議題。",
+        "analysis_hl": "legal age limit",
+        "support_en": "Clear family agreements respect parental responsibility while still protecting young children from excessive screen use.",
+        "support_zh": "清晰的家庭協議既尊重家長的管教責任，亦能保護幼童免受過度使用屏幕影響。",
+        "support_hl": "parental responsibility",
+        "oppose_en": "Without a legal minimum age, enforcement depends entirely on parents who may lack time or awareness.",
+        "oppose_zh": "若無法定最低年齡，執行便完全依賴未必有足夠時間或意識的家長。",
+        "oppose_hl": "legal minimum age",
+        "vocab5": [
+          {
+            "en": "screen-time agreement",
+            "zh": "屏幕使用協議"
+          },
+          {
+            "en": "recreational screen time",
+            "zh": "消閒屏幕時間"
+          },
+          {
+            "en": "legal age limit",
+            "zh": "法定年齡限制"
+          },
+          {
+            "en": "parental responsibility",
+            "zh": "家長管教責任"
+          },
+          {
+            "en": "digital learning",
+            "zh": "數碼學習"
+          }
+        ],
+        "question_en": "Should the government set a legal minimum age for social media, or leave it to parents?",
+        "question_zh": "政府應否為社交媒體設立法定最低年齡，抑或應交由家長自行決定？",
+        "question_hl": "legal minimum age for social media"
+      },
+      "cover_text": {
+        "zh_kicker": "屏幕管教",
+        "zh_title": [
+          "幼童應",
+          "戒社交媒體"
+        ],
+        "zh_hl": "社交媒體",
+        "zh_sub": "機構倡家庭協議非立法",
+        "en": "Health advisers urge screen-time rules, not a legal ban"
+      },
+      "vocab": [
+        {
+          "phrase": "screen-time agreement",
+          "zh": "屏幕使用協議",
+          "sample": "The family drew up a screen-time agreement after their son's grades began slipping."
+        },
+        {
+          "phrase": "recreational screen time",
+          "zh": "消閒屏幕時間",
+          "sample": "Doctors recommend keeping recreational screen time under two hours on school days."
+        },
+        {
+          "phrase": "digital wellbeing",
+          "zh": "數碼健康",
+          "sample": "Schools are starting to include digital wellbeing as part of personal development lessons."
+        },
+        {
+          "phrase": "supervised screen use",
+          "zh": "有家長陪同的屏幕使用",
+          "sample": "Supervised screen use allows parents to guide young children through what they watch."
+        },
+        {
+          "phrase": "age-appropriate content",
+          "zh": "合乎年齡的內容",
+          "sample": "Parents are encouraged to check that apps show only age-appropriate content."
+        },
+        {
+          "phrase": "screen addiction",
+          "zh": "屏幕成癮",
+          "sample": "Counsellors report a rise in cases resembling screen addiction among teenagers."
+        },
+        {
+          "phrase": "digital parenting",
+          "zh": "數碼育兒",
+          "sample": "Digital parenting requires constant adjustment as children grow and technology changes."
+        },
+        {
+          "phrase": "statutory age restriction",
+          "zh": "法定年齡限制",
+          "sample": "Some advocates want a statutory age restriction written directly into law."
+        },
+        {
+          "phrase": "household technology rules",
+          "zh": "家庭電子產品使用規則",
+          "sample": "Clear household technology rules reduce daily arguments over devices at the dinner table."
+        },
+        {
+          "phrase": "myopia rate",
+          "zh": "近視比率",
+          "sample": "Rising myopia rates among schoolchildren have been linked partly to excessive screen time."
+        },
+        {
+          "phrase": "digital detox",
+          "zh": "數碼排毒",
+          "sample": "Some families now schedule a weekly digital detox with no screens at all."
+        },
+        {
+          "phrase": "screen-free bedtime routine",
+          "zh": "無屏幕睡前習慣",
+          "sample": "A screen-free bedtime routine is said to improve children's sleep quality."
+        }
+      ],
+      "phrases": [
+        {
+          "en": "strike the right balance",
+          "zh": "取得恰當平衡",
+          "sample": "Parents must strike the right balance between restriction and trust."
+        },
+        {
+          "en": "place the onus on parents",
+          "zh": "將責任放在家長身上",
+          "sample": "Critics argue the guidelines place the onus on parents rather than on platforms."
+        },
+        {
+          "en": "fall behind in digital skills",
+          "zh": "在數碼技能上落後",
+          "sample": "Some worry an outright ban could leave students falling behind in digital skills."
+        },
+        {
+          "en": "set a firm boundary",
+          "zh": "設下明確界線",
+          "sample": "Experts recommend parents set a firm boundary rather than negotiate daily."
+        },
+        {
+          "en": "a one-size-fits-all rule",
+          "zh": "一刀切規則",
+          "sample": "A one-size-fits-all rule may not suit every family's circumstances."
+        },
+        {
+          "en": "weigh the pros and cons",
+          "zh": "衡量利弊",
+          "sample": "Lawmakers must weigh the pros and cons before drafting any legislation."
+        },
+        {
+          "en": "a slippery slope toward overuse",
+          "zh": "逐步滑向過度使用的危機",
+          "sample": "Unlimited access can become a slippery slope toward overuse."
+        },
+        {
+          "en": "cultivate healthy habits early",
+          "zh": "及早培養健康習慣",
+          "sample": "Guidelines aim to cultivate healthy habits early, before problems take root."
+        },
+        {
+          "en": "leave enforcement to chance",
+          "zh": "讓執行變得無章可循",
+          "sample": "Without clear rules, families risk leaving enforcement to chance."
+        },
+        {
+          "en": "a contentious policy question",
+          "zh": "具爭議的政策問題",
+          "sample": "Whether to legislate remains a contentious policy question among lawmakers."
+        },
+        {
+          "en": "shield young children from harm",
+          "zh": "保護幼童免受傷害",
+          "sample": "The rules are designed primarily to shield young children from harm."
+        },
+        {
+          "en": "practical obstacles to enforcement",
+          "zh": "執行上的實際障礙",
+          "sample": "Officials admit there are practical obstacles to enforcement within any household."
+        }
+      ]
+    },
+    {
+      "source_name": "The Standard",
+      "source_url": "https://www.thestandard.com.hk/finance/article/351434/HKMA-and-ICC-sign-agreement-to-set-up-global-trade-finance-hub-in-Hong-Kong",
+      "published_date": "15 December 2026",
+      "headline": "HKMA and ICC Sign Deal to Build Hong Kong's First Global Trade Finance Hub",
+      "category": "global",
+      "summary_html": "<p>The Hong Kong Monetary Authority and the International Chamber of Commerce signed an agreement this week to establish an ICC Global Trade Finance Hub in the city, marking the first time the Paris-headquartered organisation has placed such a facility <span class=\"bw\">outside its home base<span class=\"tip\"><span class=\"tip-en\">away from the city or country where an organisation was originally founded and is still centred</span><span class=\"tip-zh\">總部以外的地方</span></span></span>. Founded in 1919 and describing itself as the world's largest business organisation, the ICC represents companies and associations across some 170 countries, giving the new hub considerable international reach from its first day of operation.</p><p>The hub is intended to strengthen the ICC's capacity to write and <span class=\"bw\">administer trade finance rules<span class=\"tip\"><span class=\"tip-en\">manage and oversee the official standards that govern how international trade is financed</span><span class=\"tip-zh\">管理貿易融資規則</span></span></span>, while deepening cooperation with policymakers, banks and technology providers on the <span class=\"bw\">digitalisation of trade finance<span class=\"tip\"><span class=\"tip-en\">the process of converting paper-based trade financing procedures into digital, computer-based systems</span><span class=\"tip-zh\">貿易融資數碼化</span></span></span>. Planned initiatives include helping local firms adopt ICC standards, a Future of Global Trade Summit to be held in the city next year, and a multi-year research programme run jointly with the University of Hong Kong's Asia Global Institute. The ICC Global Banking Commission's annual meeting will also rotate through Hong Kong in future years, <span class=\"bw\">cementing the city's role<span class=\"tip\"><span class=\"tip-en\">firmly establishing someone's or something's position or function, making it difficult to change</span><span class=\"tip-zh\">鞏固本港的角色</span></span></span> within the organisation's global network.</p><p>HKMA chief executive Eddie Yue called the agreement a strong <span class=\"bw\">vote of confidence<span class=\"tip\"><span class=\"tip-en\">a clear sign that others trust and believe in someone's or something's ability or value</span><span class=\"tip-zh\">信心的表現</span></span></span> in Hong Kong's status as an international financial centre and a leading trade finance and digital trade hub. ICC Secretary General John Denton went further, describing Hong Kong as a <span class=\"bw\">\"superconnector\"<span class=\"tip\"><span class=\"tip-en\">a place or institution that links many different regions, markets or systems together, going beyond an ordinary connecting role</span><span class=\"tip-zh\">「超級聯繫人」</span></span></span> between Asia and the rest of the world. The announcement arrives as Hong Kong seeks to <span class=\"bw\">reaffirm its relevance<span class=\"tip\"><span class=\"tip-en\">to prove again that something still matters and has an important role to play</span><span class=\"tip-zh\">重申其重要性</span></span></span> amid intensifying regional competition for trade and financial services business, with officials hoping the partnership will translate prestige into tangible flows of business for local banks and exporters.</p>",
+      "summary_zh_html": "<p>香港金融管理局與國際商會本週簽署協議，將於本港設立國際商會全球貿易融資中心，是這個總部設於巴黎的組織首次在<span class=\"bwz\">總部以外的地方</span>設立同類設施。國際商會成立於一九一九年，自稱為全球最大的商業組織，其會員遍及約一百七十個國家及地區的企業與商會，令新成立的中心從運作首日起已具備相當廣泛的國際影響力。</p><p>新中心旨在加強國際商會制訂及<span class=\"bwz\">管理貿易融資規則</span>的能力，同時深化與政策制定者、銀行及科技供應商在<span class=\"bwz\">貿易融資數碼化</span>方面的合作。計劃中的項目包括協助本地企業採納國際商會標準、明年在港舉辦「全球貿易未來峰會」，以及與香港大學亞洲環球研究所合作推行一項長期研究計劃。國際商會全球銀行委員會的周年會議，未來數年亦將輪流在香港舉行，有助<span class=\"bwz\">鞏固本港的角色</span>，令其在該組織全球網絡中地位更形穩固。</p><p>金管局總裁余偉文形容，是次協議是對香港作為國際金融中心、以及貿易融資與數碼貿易樞紐地位的<span class=\"bwz\">信心的表現</span>。國際商會秘書長約翰·鄧頓（John Denton）則進一步形容香港為連接亞洲與世界其他地區的<span class=\"bwz\">「超級聯繫人」</span>。這項合作消息公布之際，正值香港在區域貿易及金融服務競爭日益激烈下，力圖<span class=\"bwz\">重申其重要性</span>，官員希望這份聲望能夠轉化為本地銀行及出口商實質的業務增長。</p>",
+      "image_scene": "A modern high-rise office tower in Hong Kong's Central financial district at dusk, floor-to-ceiling windows lit up, with two anonymous business delegates in suits shaking hands in a glass-walled meeting room overlooking Victoria Harbour, a large world map projected faintly on a screen behind them, no readable text or logos.",
+      "slides": {
+        "topic_en": "Hong Kong's New Global Trade Finance Hub",
+        "background_en": "The HKMA and the ICC signed an agreement to open Hong Kong's first ICC trade finance hub outside Paris.",
+        "background_zh": "金管局與國際商會簽署協議，在香港設立國際商會首個巴黎總部以外的貿易融資中心。",
+        "background_hl": "first ICC trade finance hub outside Paris",
+        "analysis_en": "The hub aims to modernise trade finance and position Hong Kong as a superconnector between Asia and the world.",
+        "analysis_zh": "中心旨在推動貿易融資現代化，並將香港定位為連接亞洲與世界的超級聯繫人。",
+        "analysis_hl": "superconnector",
+        "support_en": "Hosting a major ICC facility could bring new business, research funding and prestige to Hong Kong's financial sector.",
+        "support_zh": "設立這間國際商會重要機構，可為香港金融業帶來新業務、研究資金及聲望。",
+        "support_hl": "new business, research funding and prestige",
+        "oppose_en": "Prestige alone cannot guarantee tangible benefits unless the hub translates into real trade flows for local firms.",
+        "oppose_zh": "若中心未能轉化為本地企業的實質貿易往來，單憑聲望並不能保證帶來實質利益。",
+        "oppose_hl": "tangible benefits",
+        "vocab5": [
+          {
+            "en": "trade finance hub",
+            "zh": "貿易融資中心"
+          },
+          {
+            "en": "international financial centre",
+            "zh": "國際金融中心"
+          },
+          {
+            "en": "digitalisation of trade",
+            "zh": "貿易數碼化"
+          },
+          {
+            "en": "vote of confidence",
+            "zh": "信心的表現"
+          },
+          {
+            "en": "regional competition",
+            "zh": "區域競爭"
+          }
+        ],
+        "question_en": "Can hosting international institutions alone secure Hong Kong's future as a leading financial hub?",
+        "question_zh": "單靠吸引國際機構進駐，能否確保香港作為主要金融中心的未來地位？",
+        "question_hl": "hosting international institutions alone"
+      },
+      "cover_text": {
+        "zh_kicker": "貿易樞紐",
+        "zh_title": [
+          "國際商會",
+          "落戶香港"
+        ],
+        "zh_hl": "國際商會",
+        "zh_sub": "設全球貿易融資中心",
+        "en": "ICC chooses Hong Kong for new global trade finance hub"
+      },
+      "vocab": [
+        {
+          "phrase": "trade finance hub",
+          "zh": "貿易融資中心",
+          "sample": "The new trade finance hub is expected to attract international banking talent to Hong Kong."
+        },
+        {
+          "phrase": "international financial centre",
+          "zh": "國際金融中心",
+          "sample": "Officials repeatedly describe Hong Kong as Asia's leading international financial centre."
+        },
+        {
+          "phrase": "cross-border trade flow",
+          "zh": "跨境貿易往來",
+          "sample": "Smoother documentation could significantly increase cross-border trade flow through the city."
+        },
+        {
+          "phrase": "regulatory standard-setting",
+          "zh": "監管標準制訂",
+          "sample": "The ICC plays a leading role in global regulatory standard-setting for trade finance."
+        },
+        {
+          "phrase": "digital trade infrastructure",
+          "zh": "數碼貿易基建",
+          "sample": "Hong Kong has invested heavily in digital trade infrastructure over the past five years."
+        },
+        {
+          "phrase": "supply chain financing",
+          "zh": "供應鏈融資",
+          "sample": "Small exporters often struggle to access affordable supply chain financing."
+        },
+        {
+          "phrase": "bridging function between markets",
+          "zh": "連接不同市場的橋樑功能",
+          "sample": "Analysts say the deal reinforces Hong Kong's bridging function between markets in the East and West."
+        },
+        {
+          "phrase": "regional competition for capital",
+          "zh": "區域資本競爭",
+          "sample": "Regional competition for capital has intensified as neighbouring cities expand their financial sectors."
+        },
+        {
+          "phrase": "institutional credibility",
+          "zh": "機構公信力",
+          "sample": "Hosting a respected global body can boost a city's institutional credibility overnight."
+        },
+        {
+          "phrase": "bilateral agreement",
+          "zh": "雙邊協議",
+          "sample": "The bilateral agreement sets out specific goals for the next five years."
+        },
+        {
+          "phrase": "trade documentation standard",
+          "zh": "貿易文件標準",
+          "sample": "Harmonised trade documentation standards reduce delays at customs and ports."
+        },
+        {
+          "phrase": "financial ecosystem",
+          "zh": "金融生態系統",
+          "sample": "A strong financial ecosystem depends on more than just hosting prestigious institutions."
+        }
+      ],
+      "phrases": [
+        {
+          "en": "translate prestige into tangible gains",
+          "zh": "將聲望轉化為實質收穫",
+          "sample": "The real test is whether Hong Kong can translate prestige into tangible economic gains."
+        },
+        {
+          "en": "deepen regional integration",
+          "zh": "深化區域融合",
+          "sample": "The partnership is expected to deepen regional integration across Asian trade networks."
+        },
+        {
+          "en": "attract high-value business",
+          "zh": "吸引高增值業務",
+          "sample": "Officials hope the hub will attract high-value business rather than symbolic prestige alone."
+        },
+        {
+          "en": "bolster international standing",
+          "zh": "提升國際地位",
+          "sample": "Hosting global institutions can bolster a city's international standing significantly."
+        },
+        {
+          "en": "navigate geopolitical headwinds",
+          "zh": "應對地緣政治逆風",
+          "sample": "Hong Kong must navigate geopolitical headwinds while courting new international partners."
+        },
+        {
+          "en": "a long-term strategic bet",
+          "zh": "長遠的策略性賭注",
+          "sample": "Analysts view the agreement as a long-term strategic bet rather than a quick win."
+        },
+        {
+          "en": "reinforce a city's relevance",
+          "zh": "鞏固城市的重要性",
+          "sample": "Such partnerships help reinforce a city's relevance in a fast-changing global economy."
+        },
+        {
+          "en": "diversify the local economy",
+          "zh": "使本地經濟多元化",
+          "sample": "New financial facilities could help diversify the local economy beyond traditional banking."
+        },
+        {
+          "en": "generate spillover benefits",
+          "zh": "產生外溢效益",
+          "sample": "A well-run hub could generate spillover benefits for universities and smaller firms alike."
+        },
+        {
+          "en": "a symbolic milestone",
+          "zh": "象徵性的里程碑",
+          "sample": "For some commentators, the agreement is more of a symbolic milestone than an economic turning point."
+        },
+        {
+          "en": "consolidate a competitive edge",
+          "zh": "鞏固競爭優勢",
+          "sample": "Hong Kong is racing to consolidate a competitive edge before rivals catch up."
+        },
+        {
+          "en": "underpin investor confidence",
+          "zh": "支撐投資者信心",
+          "sample": "Stable institutions help underpin investor confidence during uncertain economic periods."
         }
       ]
     }
@@ -751,140 +741,139 @@
   "trends": [
     {
       "platforms": [
-        "xhs",
         "threads"
       ],
-      "headline": "🦐💰 HK$8,755 Dai Pai Dong Bill for 10 Reignites a Cost-of-Living Debate",
-      "summary_html": "<p>A receipt for HK$8,755, covering a ten-person feast at a San Po Kong dai pai dong, has gone <span class=\"bw\">viral all over again<span class=\"tip\"><span class=\"tip-en\">suddenly become widely shared and discussed online once more, after already having circulated before</span><span class=\"tip-zh\">再度在網上瘋傳</span></span></span> this week, months after it was first posted. The diner, a Fu Tip Estate resident, shared the bill on Xiaohongshu, joking that the tab had left him unable to afford a trip home for Lunar New Year. The biggest items were ten orders of <span class=\"bw\">typhoon-shelter-style<span class=\"tip\"><span class=\"tip-en\">a Cantonese cooking method using deep-fried garlic, chilli and black beans, strongly associated with Hong Kong seafood dishes</span><span class=\"tip-zh\">避風塘做法</span></span></span> mantis shrimp at HK$1,780 and a plate of cold crab at HK$888, with a 10 percent <span class=\"bw\">service charge<span class=\"tip\"><span class=\"tip-en\">an additional fee a restaurant adds automatically to cover service, on top of the food prices</span><span class=\"tip-zh\">服務費</span></span></span> on top. Some mainland commenters called the bill proof that Hongkongers are better off <span class=\"bw\">dining across the border<span class=\"tip\"><span class=\"tip-en\">travelling to a neighbouring area, in this case mainland China, to eat instead of eating locally</span><span class=\"tip-zh\">過境用膳</span></span></span>, while local defenders insisted the roughly HK$875-per-head price represented <span class=\"bw\">fair value<span class=\"tip\"><span class=\"tip-en\">a price that genuinely matches the quality or quantity of what is received, neither too high nor too low</span><span class=\"tip-zh\">物有所值</span></span></span>, no different from any <span class=\"bw\">sit-down seafood restaurant<span class=\"tip\"><span class=\"tip-en\">a restaurant where diners order from a menu and are served at a table, as opposed to a cheap street stall</span><span class=\"tip-zh\">坐堂式海鮮酒樓</span></span></span>.</p>",
-      "summary_zh_html": "<p>一張金額達8,755港元、記錄十人在新蒲崗大牌檔聚餐的賬單，在首次於網上流傳數月後，本週<span class=\"bwz\">再度在網上瘋傳</span>。這位富德邨居民當初在小紅書分享賬單時，打趣指這頓飯令他「冇錢返鄉下過年」。賬單中最貴的項目，包括十份合共1,780港元的<span class=\"bwz\">避風塘做法</span>瀨尿蝦，以及一碟售價888港元的凍蟹，另加一成<span class=\"bwz\">服務費</span>。部分內地網民認為，這張賬單正好證明港人<span class=\"bwz\">過境用膳</span>更為划算；惟本地網民則反駁，認為人均約875港元的價錢對新鮮海鮮而言屬<span class=\"bwz\">物有所值</span>，與<span class=\"bwz\">坐堂式海鮮酒樓</span>的收費並無分別。</p>",
+      "headline": "💼📱 'To Quit or Not to Quit?' A HK$13,000 Job Post Ignites a Threads Career Debate",
+      "summary_html": "<p>A Threads post by a 22-year-old clerical worker has triggered a lively debate this week after she asked strangers online whether she should <span class=\"bw\">quit without another job lined up<span class=\"tip\"><span class=\"tip-en\">to resign from a position before securing a new one, leaving a gap with no guaranteed income</span><span class=\"tip-zh\">在未有下一份工作的情況下辭職</span></span></span>. Earning HK$13,000 a month after moving into office work from food service and retail, she said the role offered little <span class=\"bw\">sense of achievement<span class=\"tip\"><span class=\"tip-en\">a feeling of satisfaction that comes from accomplishing something meaningful</span><span class=\"tip-zh\">成就感</span></span></span> and sometimes demanded unpaid overtime. What pushed her over the edge was learning that her own supervisor, after a decade in the role, still earns only around HK$20,000 — evidence, she felt, of a <span class=\"bw\">dead-end pay structure<span class=\"tip\"><span class=\"tip-en\">a salary system offering almost no realistic prospect of significant future increase</span><span class=\"tip-zh\">毫無上升空間的薪酬結構</span></span></span>.</p><p>Responses split roughly three ways: some urged her to <span class=\"bw\">cut her losses immediately<span class=\"tip\"><span class=\"tip-en\">to stop a bad situation at once rather than let it continue and cause more harm</span><span class=\"tip-zh\">立即止蝕離場</span></span></span>, noting even waitstaff earn more; others suggested staying a year or two to <span class=\"bw\">build up experience<span class=\"tip\"><span class=\"tip-en\">to gradually gain practical skills and a track record useful for future jobs</span><span class=\"tip-zh\">累積經驗</span></span></span>; and a more cautious group warned that her <span class=\"bw\">limited specialised skills<span class=\"tip\"><span class=\"tip-en\">a narrow range of advanced or technical abilities that employers specifically look for</span><span class=\"tip-zh\">有限的專門技能</span></span></span>, combined with AI-driven cuts to junior clerical roles, made resigning risky.</p>",
+      "summary_zh_html": "<p>一名二十二歲文職女子在Threads發帖，詢問網民應否<span class=\"bwz\">在未有下一份工作的情況下辭職</span>，引發本週熱烈討論。她由飲食及零售業轉投文職工作，月薪一萬三千港元，形容工作缺乏<span class=\"bwz\">成就感</span>，有時更需無償超時工作。促使她萌生去意的導火線，是發現自己的上司任職十年後，月薪依然只得約兩萬港元——在她看來，這正好證明該崗位屬於<span class=\"bwz\">毫無上升空間的薪酬結構</span>。</p><p>網民回應大致分成三派：部分人力勸她<span class=\"bwz\">立即止蝕離場</span>，指出就連侍應月薪亦較她高；另一部分人則建議她留任一兩年以<span class=\"bwz\">累積經驗</span>；而較審慎的一派則警告，她<span class=\"bwz\">有限的專門技能</span>，加上人工智能正削減初級文職職位，令貿然辭職存在一定風險。</p>",
       "causes": [
         {
-          "label": "Cross-border dining comparisons reignited by a viral receipt",
-          "label_zh": "網紅賬單再次引發跨境飲食比較",
-          "text": "Mainland commenters treated the bill as fresh evidence that Hong Kong dining has become too expensive relative to Shenzhen, feeding into a years-long pattern of weekend cross-border shopping and eating trips that worries local restaurateurs about where spending power is actually going.",
-          "text_zh": "內地網民將這張賬單視為香港飲食較深圳昂貴的最新證據，呼應多年來港人週末北上消費及用膳的現象，令本地餐飲業者擔心消費力正逐漸外流。"
+          "label": "Gen Z's quicker exit from underpaid entry-level jobs",
+          "label_zh": "Z世代更快離開薪酬偏低的入職崗位",
+          "text": "Many young commenters urged immediate resignation, reflecting a generational shift away from the older expectation of loyalty regardless of pay. Where previous generations often endured years in a role to prove commitment, younger workers increasingly treat low wages as a clear signal to leave rather than a hurdle worth enduring quietly.",
+          "text_zh": "不少年輕網民力勸事主立即辭職，反映年輕一代逐漸脫離上一輩「不論薪酬高低都應效忠僱主」的傳統期望。相比上一代往往願意在同一崗位苦捱多年以證明忠誠，年輕僱員愈來愈傾向將偏低的薪酬視為應該離開的明確信號，而非默默忍受的考驗。"
         },
         {
-          "label": "Cost-of-living anxiety behind a single viral receipt",
-          "label_zh": "單一瘋傳賬單背後的生活成本焦慮",
-          "text": "For many local viewers, the shock was less about the dish itself than about what nearly nine thousand dollars represents against a backdrop of stagnant wages and rising rents, turning an ordinary family dinner into an unwitting symbol of how unaffordable an evening out in Hong Kong can feel.",
-          "text_zh": "對不少本地網民而言，震撼之處不在菜式本身，而是近九千元這個數字，在工資停滯、租金持續上升的背景下所代表的意義，令一頓普通的家庭聚餐，無意中成為港人感嘆外出用膳日益難以負擔的象徵。"
+          "label": "Narrower bargaining power for associate-degree holders",
+          "label_zh": "副學士學歷持有者議價能力較弱",
+          "text": "The poster's associate degree, rather than a full bachelor's qualification, limits her negotiating power in a saturated clerical job market. Commentators who urged caution pointed out that without specialised skills, she risks trading a stable, if underpaid, position for unemployment in an economy where entry-level vacancies are shrinking.",
+          "text_zh": "事主持有的是副學士學位，而非學士學位，令她在飽和的文職市場中議價能力有限。部分呼籲她三思的網民指出，在欠缺專門技能的情況下，她貿然辭職隨時由一份雖然薪酬偏低但穩定的工作，變成失業，尤其在入門職位空缺持續萎縮的經濟環境下風險更高。"
         },
         {
-          "label": "An old receipt recirculated without its original date",
-          "label_zh": "一張舊賬單在未附上原有日期下再度流傳",
-          "text": "The receipt actually dates back to a February meal, yet it resurfaced in mid-December stripped of that context, letting a months-old photo be read by new audiences as current news about today's prices, a pattern of decontextualised reposting that makes online food controversies difficult to verify at a glance.",
-          "text_zh": "這張賬單其實源自二月的一頓飯，卻在十二月中旬被重新流傳，並失去原有的時間脈絡，令一張相隔數月的舊照片，被新一批網民誤讀為反映當下物價的最新消息，反映網上飲食爭議因欠缺脈絡的轉載而難以一眼核實的現象。"
+          "label": "The case for mandatory pay-scale transparency",
+          "label_zh": "強制薪酬級別透明化的理據",
+          "text": "The revelation that a supervisor of a decade still earns only about HK$20,000 a month raises a policy question beyond one worker's dilemma: whether employers should be required to disclose pay scales and progression timelines upfront, so young recruits can judge a role's true long-term prospects before accepting it.",
+          "text_zh": "事件揭示一名任職十年的主管月薪仍僅約二萬港元，這反映的已不止是一人的抉擇難題，更牽涉政策層面的問題：僱主應否被要求預先公開薪酬級別及晉升時間表，讓年輕求職者在接受職位前，能夠判斷該崗位真正的長遠發展前景。"
         },
         {
-          "label": "A counter-argument: dai pai dong seafood pricing defended as fair value",
-          "label_zh": "反方觀點：大牌檔海鮮定價被指物有所值",
-          "text": "Local defenders pushed back hard, arguing that an established dai pai dong sourcing fresh mantis shrimp and crab from wholesale markets carries costs comparable to any sit-down seafood restaurant, and that roughly HK$875 a head for a ten-person seafood spread is, by Hong Kong standards, entirely unremarkable rather than scandalous.",
-          "text_zh": "本地網民強烈反駁，指出老字號大牌檔的新鮮瀨尿蝦及蟹均取自批發市場，成本與任何坐堂式海鮮酒樓相若，而十人份海鮮大餐人均約875港元，以香港標準而言實屬平常，絕非誇張。"
+          "label": "The limits of crowdsourcing a career decision from strangers",
+          "label_zh": "由陌生網民集體代答人生決定的局限",
+          "text": "Relying on anonymous Threads commenters for major life decisions has clear drawbacks: respondents cannot verify her finances, local job market or personal circumstances, and tend to project their own experiences onto her situation. Treating viral online sympathy as sound career advice risks encouraging impulsive choices dressed up as collective wisdom.",
+          "text_zh": "依賴Threads上匿名網民為重大人生決定提供意見，本身存在明顯局限：回應者無法核實事主的財務狀況、本地就業市場實況或個人處境，往往只是將自身經歷投射到她身上。將網上一時的同情聲音當成可靠的事業建議，隨時令人將衝動的決定誤當成集體智慧的結論。"
         }
       ],
       "vocab": [
         {
-          "phrase": "viral receipt",
-          "zh": "瘋傳賬單",
-          "sample": "The viral receipt reignited an old argument about dining prices within hours of being reposted."
+          "phrase": "dead-end job",
+          "zh": "死胡同式工作",
+          "sample": "She described the role as a dead-end job with no real promotion path."
         },
         {
-          "phrase": "typhoon-shelter seafood",
-          "zh": "避風塘海鮮",
-          "sample": "Typhoon-shelter seafood dishes are known for their generous use of fried garlic and chilli."
+          "phrase": "cut one's losses",
+          "zh": "止蝕離場",
+          "sample": "Sometimes the wisest move is to cut your losses early rather than wait."
         },
         {
-          "phrase": "cross-border dining trip",
-          "zh": "跨境用膳",
-          "sample": "A cross-border dining trip to Shenzhen has become a routine weekend habit for many local families."
+          "phrase": "pay stagnation",
+          "zh": "薪酬停滯",
+          "sample": "A decade of pay stagnation for her supervisor alarmed many younger commenters."
         },
         {
-          "phrase": "per-head cost",
-          "zh": "人均消費",
-          "sample": "Diners often calculate the per-head cost before deciding whether a meal was worth the price."
+          "phrase": "junior clerical post",
+          "zh": "初級文職職位",
+          "sample": "Junior clerical posts have grown scarcer as firms adopt automation."
         },
         {
-          "phrase": "wholesale seafood market",
-          "zh": "海鮮批發市場",
-          "sample": "Restaurants that source directly from a wholesale seafood market can usually guarantee fresher produce."
+          "phrase": "career stepping stone",
+          "zh": "事業踏腳石",
+          "sample": "She now views the job purely as a temporary career stepping stone."
         },
         {
-          "phrase": "decontextualised repost",
-          "zh": "脫離脈絡的轉載",
-          "sample": "A decontextualised repost can make months-old news look like it happened yesterday."
+          "phrase": "crowdsourced advice",
+          "zh": "集體眾籌意見",
+          "sample": "Crowdsourced advice from strangers online carries real risks for serious decisions."
         },
         {
-          "phrase": "cost-of-living grievance",
-          "zh": "生活成本怨氣",
-          "sample": "The receipt tapped into a wider cost-of-living grievance shared by many young Hongkongers."
+          "phrase": "job security",
+          "zh": "工作保障",
+          "sample": "Many weighed short-term dissatisfaction against the value of job security."
         },
         {
-          "phrase": "price shock",
-          "zh": "價格衝擊",
-          "sample": "The price shock of the bill was enough to make it spread across several platforms within a day."
+          "phrase": "excessive workload",
+          "zh": "工作量過大",
+          "sample": "Excessive workload was one of her biggest complaints about the role."
         },
         {
-          "phrase": "service charge markup",
-          "zh": "服務費加成",
-          "sample": "A ten percent service charge markup is standard practice at most dai pai dong and restaurants alike."
+          "phrase": "wage transparency",
+          "zh": "薪酬透明度",
+          "sample": "Greater wage transparency could help young workers negotiate more confidently."
         },
         {
-          "phrase": "online food controversy",
-          "zh": "網上飲食爭議",
-          "sample": "This is far from the first online food controversy to divide opinion along cross-border lines."
+          "phrase": "burn bridges",
+          "zh": "斷絕關係",
+          "sample": "Quitting abruptly without notice can burn bridges with a future reference."
         }
       ],
       "phrases": [
         {
-          "en": "spark a debate that refuses to die down",
-          "zh": "引發一場久久未能平息的爭論",
-          "sample": "The old receipt managed to spark a debate that refuses to die down even months later."
+          "en": "weigh short-term relief against long-term risk",
+          "zh": "衡量短期舒緩與長遠風險",
+          "sample": "Any resignation decision requires weighing short-term relief against long-term risk."
         },
         {
-          "en": "a single photo taken wildly out of context",
-          "zh": "一張被嚴重斷章取義的照片",
-          "sample": "Critics argue the bill is a single photo taken wildly out of context."
+          "en": "a flashpoint for debate",
+          "zh": "爭論的導火線",
+          "sample": "Her post quickly became a flashpoint for debate about unclear career progression."
         },
         {
-          "en": "fuel a narrative of an unaffordable city",
-          "zh": "助長城市生活難以負擔的論述",
-          "sample": "The receipt seemed to fuel a narrative of an unaffordable city that many residents already believe."
+          "en": "read between the lines",
+          "zh": "看穿言外之意",
+          "sample": "Jobseekers are advised to read between the lines of vague promotion promises."
         },
         {
-          "en": "defend a local institution against outside criticism",
-          "zh": "為本地老店抵禦外來批評",
-          "sample": "Regulars rushed online to defend a local institution against outside criticism."
+          "en": "hold out for something better",
+          "zh": "堅持等待更佳機會",
+          "sample": "Some argued it is worth holding out for something better before resigning."
         },
         {
-          "en": "price is relative to what is actually served",
-          "zh": "價錢應視乎實際提供的食物而定",
-          "sample": "Supporters insist price is relative to what is actually served, not just a headline number."
+          "en": "settle for less than one deserves",
+          "zh": "屈就於不應接受的待遇",
+          "sample": "No one should feel pressured to settle for less than they deserve."
         },
         {
-          "en": "a small eatery thrust into an unwanted spotlight",
-          "zh": "一間小店被迫置身於不情願的鎂光燈下",
-          "sample": "The dai pai dong became a small eatery thrust into an unwanted spotlight overnight."
+          "en": "a calculated gamble",
+          "zh": "經過計算的賭注",
+          "sample": "Quitting without a backup plan is still a calculated gamble, not recklessness."
         },
         {
-          "en": "nostalgia for a bill that never actually changed",
-          "zh": "對一張其實從未改變的賬單懷緬",
-          "sample": "Much of the outrage amounted to nostalgia for a bill that never actually changed."
+          "en": "test the job market",
+          "zh": "試探就業市場",
+          "sample": "She could quietly test the job market before formally resigning."
         },
         {
-          "en": "a flashpoint in the wider cross-border spending debate",
-          "zh": "更廣泛跨境消費爭論中的一個觸發點",
-          "sample": "The receipt became a flashpoint in the wider cross-border spending debate once again."
+          "en": "reassess one's career path",
+          "zh": "重新評估事業路向",
+          "sample": "The episode prompted her to reassess her career path entirely."
         },
         {
-          "en": "separate genuine overcharging from ordinary market pricing",
-          "zh": "區分真正濫收費用與正常市場定價",
-          "sample": "Consumer groups urged the public to separate genuine overcharging from ordinary market pricing."
+          "en": "amplify a private dilemma",
+          "zh": "放大個人困境",
+          "sample": "Viral attention can amplify a private dilemma far beyond its original scale."
         },
         {
-          "en": "a story that resurfaces every few months",
-          "zh": "每隔數月便重新浮現的話題",
-          "sample": "This has become a story that resurfaces every few months whenever someone reposts the receipt."
+          "en": "crowdsource a life decision",
+          "zh": "向網民眾籌人生決定",
+          "sample": "Choosing to crowdsource a life decision invites both support and unreliable opinions."
         }
       ]
     }

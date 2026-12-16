@@ -553,7 +553,7 @@ def _study_notes_html(article: dict, uid: str) -> str:
               onclick="saveVocab('{en_esc}','{zh_esc}','{sm_esc}',this)">💾</button>
           </td>
           <td class="zh-col">{zh}</td>
-          <td class="sample-col"><em>{sample}</em></td>
+          <td class="sample-col">{sample}</td>
         </tr>"""
 
     # Writing angles
@@ -2059,7 +2059,7 @@ CSS = """
                  border: 1px solid rgba(255,255,255,0.18); border-radius: 12px; padding: 0.6rem 0.8rem; color: #fff;
                  font: 600 0.88rem/1.3 var(--f-ui); cursor: pointer; backdrop-filter: blur(6px); }
     .hero-next:hover { background: rgba(255,255,255,0.2); }
-    .hero-next span:last-child { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+    .hero-next span:last-child { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
     .hero-next-num { flex: 0 0 auto; width: 30px; height: 30px; border-radius: 50%; border: 1.5px solid rgba(255,255,255,0.6);
                      display: grid; place-items: center; font-size: 0.85rem; }
 
@@ -2184,7 +2184,7 @@ CSS = """
       .mag-card-title { font-size: 1.15rem; }
 
       /* article view: cover on top, text on a rounded sheet, large type */
-      .full-overlay { top: 0 !important; z-index: 95; }
+      .full-overlay { z-index: 80; }   /* sits under the sticky top bar + topic line (top set in JS) */
       .full-overlay-inner { padding: 0 0 7rem !important; }
       .full-overlay-topbar { position: sticky; top: 0; z-index: 3; padding: 0.6rem 1rem; margin: 0;
                              background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(10px); }
@@ -2331,9 +2331,9 @@ CSS = """
     .s2-cover { display: grid; grid-template-columns: minmax(0, 210px) minmax(0, 1fr); gap: 1.6rem; align-items: center; }
     .s2-cover-img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 12px; box-shadow: 0 6px 18px rgba(0,0,0,0.18); }
     .s2-meta { font: 600 0.9rem var(--f-ui); color: #5A606B; margin: 0.4rem 0 0; }
-    .s2-foot { display: flex; gap: 1rem; align-items: center; background: var(--s-foot); padding: 0.7rem 2rem; overflow: hidden; white-space: nowrap; }
+    .s2-foot { display: flex; gap: 1rem; align-items: center; background: var(--s-foot); padding: 0.7rem 2rem; flex-wrap: wrap; row-gap: 0.15rem; }
     .s2-foot-zh { font-family: 'Noto Sans HK', var(--f-zh); font-weight: 700; color: #fff; font-size: 0.98rem; letter-spacing: 0.06em; }
-    .s2-foot-en { font: 600 0.98rem 'Oswald', var(--f-ui); color: var(--s-ft); overflow: hidden; text-overflow: ellipsis; }
+    .s2-foot-en { font: 600 0.98rem 'Oswald', var(--f-ui); color: var(--s-ft); line-height: 1.3; }
     .slides-v2 .sl-count { top: 0.9rem; right: auto; left: 50%; transform: translateX(-50%); }
     @media (max-width: 700px) {
       .s2-band { min-height: 70px; padding: 0.8rem 1.1rem; }
@@ -2355,6 +2355,83 @@ CSS = """
     @media (max-width: 700px) {
       .s2-band.has-photo { min-height: 130px; }
       .full-cover.is-banner { aspect-ratio: 16 / 8; }
+    }
+
+    /* cover slide without a poster: a clickable guide to the other slides */
+    .s2-guide { margin-top: 1.3rem; }
+    .s2-guide-h { display: block; font: 700 0.8rem var(--f-ui); letter-spacing: 0.08em; text-transform: uppercase; color: #5A606B; margin-bottom: 0.55rem; }
+    .s2-guide-row { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .s2-chip { border: 1.5px solid var(--s-c1, #2F6B45); background: #fff; color: #121417; border-radius: 999px;
+               padding: 0.5rem 0.9rem; min-height: 40px; font: 500 0.95rem var(--f-ui); cursor: pointer; }
+    .s2-chip b { color: var(--s-c1, #2F6B45); }
+    .s2-chip:hover, .s2-chip:focus-visible { background: color-mix(in srgb, var(--s-c1, #2F6B45) 10%, #fff); }
+
+    /* ══ READABILITY (dyslexia-friendly) + PHONE/TABLET PASS ════════════════ */
+    /* Atkinson Hyperlegible Next: clear b/d, I/l/1 shapes; sans-serif Chinese; no italics in running text */
+    :root {
+      --f-read: 'Atkinson Hyperlegible Next', 'Atkinson Hyperlegible', 'Noto Sans HK', system-ui, sans-serif;
+      --f-zh: 'Noto Sans HK', 'PingFang HK', 'Microsoft JhengHei', sans-serif;
+    }
+    .full-body .news-body, .full-body .trend-body, .full-body .bi-en, .mag-excerpt,
+    .vocab-sample, .sample-col, .angle-text, .writing-angle-text, .s2-en { font-family: var(--f-read); }
+    .full-body .bi-en, .full-body .news-body, .full-body .trend-body { letter-spacing: 0.01em; word-spacing: 0.04em; text-align: left; }
+    .vocab-sample, .sample-col, .sample-col em, .saved-vocab-sample, .tip-en, .note-login-hint { font-style: normal; }
+    .bi-zh, .vocab-zh, .zh-col, .angle-zh, .angle-zh-label, .s2-zh, .s2-zh-big { font-family: var(--f-zh); }
+
+    /* Study notes, vocabulary and collocations: bigger and roomier on every screen */
+    .vocab-section-label { font-size: 1.15rem; letter-spacing: 0.02em; margin-bottom: 0.7rem; }
+    .vocab-item { padding: 0.95rem 1rem; }
+    .vocab-phrase { font-size: 1.22rem; line-height: 1.4; }
+    .vocab-num { font-size: 0.85rem; }
+    .vocab-zh { font-size: 1.12rem; line-height: 1.7; margin-top: 0.25rem; }
+    .vocab-sample { font-size: 1.1rem; line-height: 1.7; color: var(--sub); margin-top: 0.35rem; }
+    .phrase-table { font-size: 1.1rem; }
+    .phrase-table td { padding: 0.75rem 0.9rem; line-height: 1.6; }
+    .phrase-table th { font-size: 0.85rem; }
+    .en-col { font-size: 1.12rem; }
+    .zh-col { font-size: 1.08rem; }
+    .sample-col { font-size: 1.05rem; color: var(--sub); line-height: 1.65; }
+    .angle-head { font-size: 1.2rem; }
+    .angle-zh-label { font-size: 1.08rem; }
+    .angle-text { font-size: 1.15rem; line-height: 1.75; }
+    .angle-zh { font-size: 1.1rem; line-height: 1.9; }
+    .writing-angle-label { font-size: 1.15rem; }
+    .writing-angle-text { font-size: 1.1rem; line-height: 1.75; }
+    .note-textarea { font-size: 1.08rem; line-height: 1.7; }
+    /* easier tap targets for 🔊 and 💾 */
+    .speak-btn, .save-vocab-btn { font-size: 0.95rem; min-width: 34px; min-height: 34px; }
+    .speak-btn-sm, .save-vocab-btn-sm { font-size: 0.85rem; min-width: 30px; min-height: 30px; padding: 0.1rem 0.4rem; }
+    .logo { cursor: pointer; }
+
+    /* Tablets and iPads (portrait and landscape) */
+    @media (min-width: 641px) and (max-width: 1180px) {
+      .topbar-inner, .topic-inner { padding-left: 1.4rem; padding-right: 1.4rem; }
+      .mag { padding-left: 1.4rem; padding-right: 1.4rem; }
+      .mag-rail { grid-auto-columns: calc((100% - 2rem) / 3); }
+      .mag-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .full-overlay-inner { padding: 1rem 1.4rem 4rem; }
+      .full-body .news-body, .full-body .trend-body, .full-body .bi-en { font-size: 1.18rem; }
+      .full-body .bi-zh { font-size: 1.14rem; }
+      .line-stop { min-height: 40px; }
+    }
+    @media (min-width: 641px) and (max-width: 860px) {
+      .mag-rail { grid-auto-columns: calc((100% - 1rem) / 2); }
+      .full-body .bi-grid { grid-template-columns: 1fr !important; }
+      .full-body .bi-zh { border-left: 0 !important; border-top: 1px solid var(--border) !important; padding-top: 1rem !important; }
+    }
+
+    /* Phones: keep the top banner + topic line visible while reading */
+    @media (max-width: 640px) {
+      .full-overlay { z-index: 80; }
+      .full-overlay-topbar { top: 0; }
+      .full-body .news-body, .full-body .trend-body, .full-body .bi-en { font-size: 1.16rem; line-height: 1.8; }
+      .vocab-phrase { font-size: 1.2rem; }
+      .vocab-zh, .vocab-sample, .phrase-table td, .sample-col { font-size: 1.08rem; }
+      .phrase-table .en-col { font-size: 1.14rem; }
+      .angle-text, .writing-angle-text { font-size: 1.12rem; }
+      .angle-zh { font-size: 1.08rem; }
+      .speak-btn, .save-vocab-btn, .speak-btn-sm, .save-vocab-btn-sm { min-width: 40px; min-height: 40px; }
+      .topic-nav .line-stop { min-height: 40px; }
     }
 """
 
@@ -2421,6 +2498,11 @@ JS = """
     var c = box.querySelector('.sl-count'); if (c) c.textContent = (i + 1) + '/' + n;
     box.querySelectorAll('.sl-dot').forEach(function(d, k) { d.classList.toggle('on', k === i); });
   }
+  function slideTo(el, i) {
+    var t = el.closest('.slides').querySelector('.sl-track');
+    if (t) t.scrollTo({ left: i * t.clientWidth, behavior: 'smooth' });
+  }
+
   function slideGo(btn, dir) {
     var t = btn.parentNode.querySelector('.sl-track');
     if (t) t.scrollBy({ left: dir * t.clientWidth, behavior: 'smooth' });
@@ -2556,14 +2638,14 @@ JS = """
   // instead of printing the whole website.
   var PRINT_CSS = [
     '@page { size: A4; margin: 16mm 14mm; }',
-    'body { font-family: "Source Serif 4", Georgia, "Noto Serif HK", serif; color: #111; margin: 0; font-size: 11.5pt; line-height: 1.6; }',
+    'body { font-family: "Atkinson Hyperlegible Next", Arial, "Noto Sans HK", sans-serif; color: #111; margin: 0; font-size: 11.5pt; line-height: 1.6; }',
     'h1 { font-family: Archivo, Arial, sans-serif; font-size: 20pt; line-height: 1.15; margin: 0 0 4pt; }',
     '.brand { font-family: Archivo, Arial, sans-serif; font-size: 9pt; color: #555; border-bottom: 2px solid #111; padding-bottom: 4pt; margin-bottom: 10pt; display: flex; justify-content: space-between; }',
     '.meta { font-family: Archivo, Arial, sans-serif; font-size: 9.5pt; color: #555; margin: 0 0 12pt; }',
     'table.bi { width: 100%; border-collapse: collapse; table-layout: fixed; }',
     'table.bi td { vertical-align: top; padding: 0 8pt; }',
     'table.bi td.en { border-right: 1px solid #bbb; padding-left: 0; }',
-    'table.bi td.zh { font-family: "Noto Serif HK", "Noto Sans HK", serif; font-size: 11pt; line-height: 1.85; padding-right: 0; }',
+    'table.bi td.zh { font-family: "Noto Sans HK", sans-serif; font-size: 11pt; line-height: 1.85; padding-right: 0; }',
     '.colhead { font-family: Archivo, Arial, sans-serif; font-size: 8.5pt; color: #666; margin-bottom: 4pt; }',
     'p { margin: 0 0 8pt; orphans: 3; widows: 3; }',
     '.bw, .bwz { font-weight: 700; background: #fff3a8; -webkit-print-color-adjust: exact; print-color-adjust: exact; }',
@@ -2573,20 +2655,20 @@ JS = """
     '.vocab-item { break-inside: avoid; border: 1px solid #ccc; padding: 5pt 7pt; }',
     '.vocab-phrase { font-weight: 700; }',
     '.vocab-num { display: none; }',
-    '.vocab-zh { font-family: "Noto Serif HK", serif; color: #333; }',
-    '.vocab-sample { font-style: italic; color: #333; font-size: 10pt; }',
+    '.vocab-zh { font-family: "Noto Sans HK", sans-serif; color: #333; }',
+    '.vocab-sample { color: #333; font-size: 11pt; }',
     'table.phrase-table, table.vlist { width: 100%; border-collapse: collapse; font-size: 10pt; }',
     'table.phrase-table th, table.phrase-table td, table.vlist th, table.vlist td { border: 1px solid #bbb; padding: 4pt 6pt; text-align: left; vertical-align: top; }',
     'table.phrase-table tr, table.vlist tr { break-inside: avoid; }',
     '.vocab-section-label, .causes-title, h2 { font-family: Archivo, Arial, sans-serif; font-weight: 700; margin: 10pt 0 4pt; break-after: avoid; page-break-after: avoid; }',
-    '.angle-zh, .angle-zh-label { font-family: "Noto Serif HK", serif; color: #333; }',
+    '.angle-zh, .angle-zh-label { font-family: "Noto Sans HK", sans-serif; color: #333; }',
     '.angle { margin-bottom: 6pt; break-inside: avoid; }',
     '.causes-list li { margin-bottom: 5pt; }',
     '.footer { margin-top: 18pt; font-family: Archivo, Arial, sans-serif; font-size: 8.5pt; color: #777; border-top: 1px solid #ccc; padding-top: 4pt; }',
     '.hint { font-family: Arial, sans-serif; background: #fffbe6; border: 1px solid #e5d27a; padding: 8pt 10pt; margin-bottom: 12pt; font-size: 10pt; }',
     '@media print { .hint { display: none; } }'
   ].join(' ');
-  var PRINT_FONTS = 'https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Source+Serif+4:wght@400;700&family=Noto+Serif+HK:wght@400;700&display=swap';
+  var PRINT_FONTS = 'https://fonts.googleapis.com/css2?family=Archivo:wght@600;800&family=Atkinson+Hyperlegible+Next:wght@400;700&family=Noto+Sans+HK:wght@400;700&display=swap';
 
   function _esc(t) {
     return String(t || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;');
@@ -2887,6 +2969,13 @@ JS = """
     document.body.style.overflow = 'hidden';
   }
 
+  // keep the article view tucked under the top bar + topic line when the screen size changes (rotate, resize)
+  window.addEventListener('resize', function() {
+    var overlay = document.getElementById('full-overlay'), strip = document.querySelector('.site-header');
+    if (overlay && strip && overlay.classList.contains('open'))
+      overlay.style.top = Math.round(strip.getBoundingClientRect().bottom) + 'px';
+  });
+
   function closeFull() {
     var overlay = document.getElementById('full-overlay');
     var wasOpen = overlay && overlay.classList.contains('open');
@@ -3109,6 +3198,7 @@ HTML_TEMPLATE = """\
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700&family=Oswald:wght@600;700&family=Archivo:wdth,wght@100..125,400..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400&family=Noto+Serif+HK:wght@400;600&family=Noto+Sans+HK:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700&display=swap" rel="stylesheet" />
   <style>{css}</style>
 </head>
 <body>
@@ -3117,9 +3207,9 @@ HTML_TEMPLATE = """\
 <!-- TOP BAR -->
 <header class="topbar">
   <div class="topbar-inner">
-    <div class="logo">
+    <div class="logo" role="link" tabindex="0" aria-label="Home" onclick="filterCards('all')" onkeydown="if(event.key==='Enter')filterCards('all')">
       <div class="logo-mark">📰</div>
-      <span class="logo-name" onclick="closeFull()" style="cursor:pointer">HKDSE Daily</span><span class="logo-zh">每日英語</span>
+      <span class="logo-name">HKDSE Daily</span><span class="logo-zh">每日英語</span>
     </div>
     <div class="topbar-right">
       <div class="topbar-date"><strong id="today-date">Loading…</strong></div>
@@ -3439,7 +3529,11 @@ def _slides_v2(a: dict, uid: str, scheme: dict | None = None) -> str:
     foot = (f'<div class="s2-foot"><span class="s2-foot-zh">DSE英文時事議題</span>'
             f'<span class="s2-foot-en">{_h_esc(s.get("topic_en", ""))}</span></div>')
 
+    titles = []
+
     def frame(title: str, inner: str, extra: str = "") -> str:
+        if title != "TODAY'S STORY":
+            titles.append(title)
         return f"""
         <div class="s2 {extra}">
           <div class="s2-band{' has-photo' if photo else ''}" style="{band_img}"><div class="s2-title">{title}</div><span class="s2-brand">HKDSE DAILY 每日英語</span></div>
@@ -3454,17 +3548,6 @@ def _slides_v2(a: dict, uid: str, scheme: dict | None = None) -> str:
                 + (f'<p class="s2-zh" style="border-color:var({bar})">{_h_esc(zh)}</p>' if zh else ""))
 
     slides = []
-    # 1 · cover: image + bilingual headline side by side
-    ct = a.get("cover_text") or {}
-    cover_img = f'<img class="s2-cover-img" src="{a["cover"]}" alt="">' if a.get("cover") else ""
-    slides.append(frame("TODAY'S STORY", f"""
-        <div class="s2-cover{'' if cover_img else ' no-img'}">{cover_img}
-          <div class="s2-cover-text">
-            <div class="s2-hz">{_h_esc(' '.join(ct.get('zh_title', [])) or _cat_label(a))}</div>
-            <p class="s2-en s2-big">{_h_esc(a.get('headline', ''))}</p>
-            <p class="s2-meta">{_h_esc(a.get('source_name', ''))} · {_nice_date(a.get('date', ''))} · {_cat_label(a)}</p>
-          </div>
-        </div>""", "s2-first"))
     # 2 · background + analysis (two columns on wide screens)
     if s.get("background_en"):
         cols = f'<div class="s2-col"><div class="s2-hz">事件背景</div>{pair("background_en", "s2-c1", "--s-c1")}</div>'
@@ -3494,6 +3577,25 @@ def _slides_v2(a: dict, uid: str, scheme: dict | None = None) -> str:
           <p class="s2-en s2-big">{_mark(s['question_en'], s.get('question_hl', ''), 's2-c2')}</p>
           <p class="s2-zh-big">{_h_esc(s.get('question_zh', ''))}</p>
           <div class="s2-q" aria-hidden="true">?</div>"""))
+
+    # 1 · cover: image + bilingual headline side by side (added first, built last so it can list the slides)
+    ct = a.get("cover_text") or {}
+    cover_img = f'<img class="s2-cover-img" src="{a["cover"]}" alt="">' if a.get("cover") else ""
+    zh_names = {"BACKGROUND": "事件背景", "BOTH SIDES": "支持及反對", "VOCABULARY": "必學詞彙", "FURTHER THOUGHT": "延伸思考"}
+    guide = "" if cover_img else (
+        '<div class="s2-guide"><span class="s2-guide-h">In this post 本篇內容</span><div class="s2-guide-row">'
+        + "".join(f'<button class="s2-chip" onclick="slideTo(this,{i})"><b>{t.title()}</b> {zh_names.get(t, "")} →</button>'
+                  for i, t in enumerate(titles, 1))
+        + '</div></div>')
+    slides.insert(0, frame("TODAY'S STORY", f"""
+        <div class="s2-cover{'' if cover_img else ' no-img'}">{cover_img}
+          <div class="s2-cover-text">
+            <div class="s2-hz">{_h_esc(' '.join(ct.get('zh_title', [])) or _cat_label(a))}</div>
+            <p class="s2-en s2-big">{_h_esc(a.get('headline', ''))}</p>
+            <p class="s2-meta">{_h_esc(a.get('source_name', ''))} · {_nice_date(a.get('date', ''))} · {_cat_label(a)}</p>
+            {guide}
+          </div>
+        </div>""", "s2-first"))
 
     n = len(slides)
     dots = "".join(f'<span class="sl-dot{" on" if i == 0 else ""}"></span>' for i in range(n))

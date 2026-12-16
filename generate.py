@@ -2390,7 +2390,17 @@ CSS = """
     .phrase-table th { font-size: 0.85rem; }
     .en-col { font-size: 1.12rem; }
     .zh-col { font-size: 1.08rem; }
-    .sample-col { font-size: 1.05rem; color: var(--sub); line-height: 1.65; }
+    .sample-col { font-size: 1.18rem; color: var(--ink); line-height: 1.7; }
+    /* collocations as cards on every screen: phrase + 釋義 on top, the DSE sample sentence full width below */
+    .phrase-table thead { display: none; }
+    .phrase-table, .phrase-table tbody { display: block; width: 100%; }
+    .phrase-table tr { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 1rem; row-gap: 0.35rem;
+                       border: 1px solid var(--border); border-radius: 12px; padding: 0.85rem 1rem; margin-bottom: 0.75rem; background: var(--surface); }
+    .phrase-table td { display: block; border: 0 !important; padding: 0 !important; background: none !important; min-width: 0; }
+    .phrase-table td.sample-col { grid-column: 1 / -1; padding-top: 0.5rem !important; border-top: 1px dashed var(--border) !important; }
+    .phrase-table td.sample-col::before { content: "DSE sample sentence"; display: block; font: 700 0.8rem var(--f-ui);
+                                          letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); margin-bottom: 0.2rem; }
+    .phrase-table tr:nth-child(even) td, .phrase-table tr:hover td { background: none !important; }
     .angle-head { font-size: 1.2rem; }
     .angle-zh-label { font-size: 1.08rem; }
     .angle-text { font-size: 1.15rem; line-height: 1.75; }
@@ -2426,7 +2436,9 @@ CSS = """
       .full-overlay-topbar { top: 0; }
       .full-body .news-body, .full-body .trend-body, .full-body .bi-en { font-size: 1.16rem; line-height: 1.8; }
       .vocab-phrase { font-size: 1.2rem; }
-      .vocab-zh, .vocab-sample, .phrase-table td, .sample-col { font-size: 1.08rem; }
+      .vocab-zh, .vocab-sample, .phrase-table td { font-size: 1.08rem; }
+      .phrase-table td.sample-col { font-size: 1.15rem; }
+      .phrase-table tr { grid-template-columns: 1fr; }
       .phrase-table .en-col { font-size: 1.14rem; }
       .angle-text, .writing-angle-text { font-size: 1.12rem; }
       .angle-zh { font-size: 1.08rem; }

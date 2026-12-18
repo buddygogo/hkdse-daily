@@ -1,882 +1,887 @@
 {
-  "exam_date": null,
-  "articles": [
+ "exam_date": null,
+ "articles": [
+  {
+   "source_name": "SCMP",
+   "source_url": "https://www.scmp.com/lifestyle/arts/article/3378114/hong-kong-palace-museum-set-name-mainland-chinese-veteran-new-director",
+   "published_date": "16 December 2026",
+   "headline": "Hong Kong Palace Museum Names Mainland Veteran as Its Second Director",
+   "category": "arts",
+   "summary_html": "<p>The Hong Kong Palace Museum has <span class=\"bw\">appointed<span class=\"tip\"><span class=\"tip-en\">formally chosen someone for a position</span><span class=\"tip-zh\">委任</span></span></span> Li Zhongmou, a veteran of mainland China's museum sector, as its second director, the West Kowloon Cultural District Authority confirmed this week. Li will take over from founding director Louis Ng Chi-wa on 5 January, once Dr Ng completes his seven-year contract and steps down as planned. The change marks the museum's first leadership <span class=\"bw\">transition<span class=\"tip\"><span class=\"tip-en\">a change from one state or stage to another</span><span class=\"tip-zh\">過渡；轉變</span></span></span> since it opened in 2022, and officials hope it will preserve continuity while giving the institution's growing international profile fresh direction.</p><p>Li joined the museum only this year as deputy director of collection and learning, but he arrives with decades of <span class=\"bw\">seasoned<span class=\"tip\"><span class=\"tip-en\">having a lot of experience in a particular job</span><span class=\"tip-zh\">資深的；經驗豐富的</span></span></span> experience on the mainland, having previously held senior posts at the Shanghai Museum and other major institutions, including overseeing the <span class=\"bw\">acquisition<span class=\"tip\"><span class=\"tip-en\">the process of gaining ownership of something</span><span class=\"tip-zh\">收藏；購藏</span></span></span> and care of valuable artefact collections. In his new role, he will shape the museum's strategic vision, curate exhibitions and programmes, and lead fundraising, audience development and financial management.</p><p>For Hong Kong, the appointment carries weight beyond one institution. The Palace Museum has positioned itself as a <span class=\"bw\">bridge<span class=\"tip\"><span class=\"tip-en\">something that connects two different things or groups</span><span class=\"tip-zh\">橋樑</span></span></span> between mainland Chinese heritage and international audiences, and commentators say appointing a mainland-trained specialist reflects deepening cultural <span class=\"bw\">integration<span class=\"tip\"><span class=\"tip-en\">the process of combining things to form a connected whole</span><span class=\"tip-zh\">融合；一體化</span></span></span> between Hong Kong and the mainland. Some worry that leaning on mainland appointees could overshadow homegrown curatorial talent, while supporters argue that drawing on proven national <span class=\"bw\">expertise<span class=\"tip\"><span class=\"tip-en\">specialist knowledge or skill in a field</span><span class=\"tip-zh\">專業知識；專長</span></span></span> strengthens the museum's long-term credibility as a world-class institution. Either way, the succession gives HKDSE students a timely case study in how leadership change, cultural diplomacy and institutional reputation intersect in a global city.</p>",
+   "summary_zh_html": "<p>香港故宮文化博物館本周證實,已<span class=\"bwz\">委任</span>內地博物館界資深人士李仲謀出任該館第二任館長,由西九文化區管理局確認有關任命。李仲謀將於明年1月5日接替創館館長吳志華博士,吳博士屆時將完成七年任期,按計劃卸任。這次領導層<span class=\"bwz\">過渡</span>是博物館自2022年開館以來首次更換館長,官方希望在維持延續性的同時,為這所日益具國際知名度的機構注入新方向。</p><p>李仲謀今年才加入博物館,出任收藏及學習部副總監,但他在內地累積了數十年<span class=\"bwz\">資深</span>經驗,曾在上海博物館及其他主要機構擔任高級職務,包括統籌珍貴文物的<span class=\"bwz\">收藏</span>與保養工作。在新崗位上,他將負責塑造博物館的策略方向、策劃展覽與項目,並領導籌款、觀眾拓展及財務管理工作。</p><p>對香港而言,這次任命的意義不止於一所博物館。故宮文化博物館一直自視為連接內地中華文化遺產與國際觀眾的<span class=\"bwz\">橋樑</span>,有評論指出,委任一位接受內地訓練的專家,反映香港與內地文化<span class=\"bwz\">融合</span>日深。有人擔心過於倚重內地委任人選,或會掩蓋本地策展人才的發展空間;但支持者認為,借助久經考驗的國家級<span class=\"bwz\">專長</span>,有助鞏固博物館作為世界級機構的長遠公信力。無論如何,這次領導層交接為香港中學文憑考試學生提供了一個切合時宜的案例,讓他們思考在一個國際都會中,領導層更替、文化外交與機構聲譽三者如何互相牽連。</p>",
+   "image_scene": "Inside a grand museum atrium with sweeping staircases and tall glass windows overlooking Victoria Harbour, two museum professionals in formal attire shake hands beside a glass display case holding an antique porcelain vase, while a small group of visitors admires traditional artefacts in the background under warm gallery lighting.",
+   "slides": {
+    "topic_en": "Palace Museum's New Director",
+    "background_en": "The Hong Kong Palace Museum named mainland museum veteran Li Zhongmou as its second director, replacing founding director Louis Ng.",
+    "background_zh": "香港故宮文化博物館委任內地資深人士李仲謀為第二任館長,接替創館館長吳志華。",
+    "background_hl": "named mainland museum veteran",
+    "analysis_en": "The appointment raises questions about whether Hong Kong's cultural institutions rely too heavily on mainland-trained leadership.",
+    "analysis_zh": "這次任命引發香港文化機構是否過度依賴內地培訓領導層的疑問。",
+    "analysis_hl": "rely too heavily on mainland-trained leadership",
+    "support_en": "Supporters say drawing on proven mainland expertise strengthens the museum's long-term global credibility.",
+    "support_zh": "支持者認為,借助久經考驗的內地專長,有助鞏固博物館的長遠國際公信力。",
+    "support_hl": "proven mainland expertise",
+    "oppose_en": "Critics worry the reliance overshadows the development of homegrown curatorial talent in Hong Kong.",
+    "oppose_zh": "批評者擔心過度倚賴內地人才,會掩蓋香港本地策展人才的發展空間。",
+    "oppose_hl": "overshadows the development of homegrown curatorial talent",
+    "vocab5": [
+     {
+      "en": "a seamless leadership transition",
+      "zh": "順暢的領導層交接"
+     },
+     {
+      "en": "preserve institutional continuity",
+      "zh": "維持機構的延續性"
+     },
+     {
+      "en": "deepen cross-border cultural ties",
+      "zh": "加深跨境文化聯繫"
+     },
+     {
+      "en": "cultivate homegrown talent",
+      "zh": "培育本地人才"
+     },
+     {
+      "en": "bolster institutional credibility",
+      "zh": "鞏固機構公信力"
+     }
+    ],
+    "question_en": "Should Hong Kong's cultural institutions prioritise local or mainland talent for top leadership roles?",
+    "question_zh": "香港的文化機構應優先考慮本地人才,還是內地人才出任最高領導層?",
+    "question_hl": "local or mainland talent"
+   },
+   "cover_text": {
+    "zh_kicker": "故宮換帥",
+    "zh_title": [
+     "內地專家",
+     "接掌故宮"
+    ],
+    "zh_hl": "專家",
+    "zh_sub": "明年一月接替吳志華",
+    "en": "Palace Museum picks mainland veteran as new director"
+   },
+   "vocab": [
     {
-      "source_name": "The Standard",
-      "source_url": "https://www.thestandard.com.hk/news/article/351379/Leisure-chief-takes-responsibility-for-sports-ground-toilet-death",
-      "published_date": "16 December 2026",
-      "headline": "Jogger's Body Found in Locked Toilet After 65 Hours Sparks Outcry Over Sports Ground Safety",
-      "category": "sports",
-      "summary_html": "<p>A 45-year-old jogger was found dead inside a locked toilet cubicle at Sham Shui Po Sports Ground last week, his body left undiscovered for almost 65 hours in a case that has triggered public <span class=\"bw\">outrage<span class=\"tip\"><span class=\"tip-en\">anger expressed openly by many people</span><span class=\"tip-zh\">公眾憤慨</span></span></span> across Hong Kong. Police say cleaning staff at the venue had repeatedly assumed the cubicle was occupied and had padlocked the restroom gates every night without checking inside, a <span class=\"bw\">lapse<span class=\"tip\"><span class=\"tip-en\">a brief, careless failure to do something properly</span><span class=\"tip-zh\">一時的疏忽</span></span></span> that let the tragedy go unnoticed for nearly three days. The victim's grieving parents visited the sports ground this week to lay flowers, a gesture that deepened public sympathy and intensified scrutiny of how such a basic safety check could have been missed for so long.</p><p>The Leisure and Cultural Services Department (LCSD) has since ordered its <span class=\"bw\">outsourced<span class=\"tip\"><span class=\"tip-en\">contracted out to an external company rather than handled in-house</span><span class=\"tip-zh\">外判的</span></span></span> cleaning contractor to replace the staff involved and has tightened management rules, requiring supervisors at every leisure venue to confirm that all visitors have left before locking up. Officials insisted the department had never <span class=\"bw\">relinquished<span class=\"tip\"><span class=\"tip-en\">given up or handed over</span><span class=\"tip-zh\">放棄；交出</span></span></span> its own duty of care, even as it opened a formal investigation into possible negligence. Lawmaker Vincent Cheng Wing-shun, however, argued that pinning the blame solely on a single cleaner would be an <span class=\"bw\">oversimplification<span class=\"tip\"><span class=\"tip-en\">treating a complicated problem as if it were simpler than it really is</span><span class=\"tip-zh\">過分簡化</span></span></span>, since on-site managers, not outsourced staff alone, bear a duty to inspect premises before closing.</p><p>A labour unionist echoed the lawmaker's call, warning that scapegoating low-paid contract workers lets senior management avoid genuine <span class=\"bw\">accountability<span class=\"tip\"><span class=\"tip-en\">the obligation to accept responsibility for one's actions or decisions</span><span class=\"tip-zh\">問責；當責</span></span></span>. For HKDSE students, the episode offers a case study in how outsourcing can blur lines of <span class=\"bw\">liability<span class=\"tip\"><span class=\"tip-en\">legal or moral responsibility for a fault or failure</span><span class=\"tip-zh\">法律責任</span></span></span> in public services, and how one administrative failure can <span class=\"bw\">snowball<span class=\"tip\"><span class=\"tip-en\">grow rapidly in size or seriousness, like a rolling snowball</span><span class=\"tip-zh\">像滾雪球般迅速擴大</span></span></span> into a city-wide debate over government oversight. Whether the LCSD's new checks genuinely restore public confidence, or whether deeper reform of venue management is still required, remains a question the department's own inquiry has yet to answer <span class=\"bw\">conclusively<span class=\"tip\"><span class=\"tip-en\">in a way that settles an issue with certainty</span><span class=\"tip-zh\">確定地；一錘定音地</span></span></span>.</p>",
-      "summary_zh_html": "<p>一名45歲男跑步人士上星期被發現陳屍深水埗運動場一個上鎖的廁格內,遺體在無人發現的情況下擱置近65小時,事件在全港引發公眾<span class=\"bwz\">憤慨</span>。警方表示,場內清潔工多次假設廁格「有人使用」,每晚未經查看便把洗手間閘門上鎖,這一<span class=\"bwz\">疏忽</span>令慘劇近三日無人發覺。死者傷心欲絕的父母本週前往運動場獻花,此舉加深了公眾的同情,亦令外界更加關注為何連如此基本的安全檢查也會被疏忽這麼久。</p><p>康樂及文化事務署(康文署)其後下令其<span class=\"bwz\">外判</span>清潔承辦商撤換涉事員工,並收緊場館管理規則,要求所有康樂場地的主管在關閉前必須確認所有使用者已經離開。官員強調,康文署從未<span class=\"bwz\">放棄</span>自身的照顧責任,同時展開正式調查,了解事件是否涉及疏忽失職。不過,立法會議員鄭永舜指出,把責任全部歸咎於一名清潔工屬於<span class=\"bwz\">過分簡化</span>,因為場地主管而非外判員工本身,同樣肩負在關閉前巡查場地的責任。</p><p>一名工會代表呼應議員的說法,警告把責任推給薪酬偏低的外判工人,只會讓高層管理人員逃避真正的<span class=\"bwz\">問責</span>。對香港中學文憑考生而言,事件正好說明外判制度如何模糊公共服務中的<span class=\"bwz\">法律責任</span>界線,亦顯示一次行政疏忽如何<span class=\"bwz\">像滾雪球般迅速擴大</span>成全城關注政府監管的爭議。康文署的新措施能否真正重建公眾信心,抑或場館管理仍需更深層次的改革,至今仍是署方自身調查尚未能夠<span class=\"bwz\">確定地</span>回答的問題。</p>",
-      "image_scene": "A quiet public sports ground in Sham Shui Po at dusk, with empty running tracks and a row of outdoor toilet blocks visible in the background. Two anonymous middle-aged parents stand solemnly near the entrance gate, placing a small bouquet of white flowers on the ground. A council maintenance worker in uniform checks a padlock on a nearby gate. Overcast grey sky, quiet atmosphere, no crowds, no signage or text visible anywhere.",
-      "slides": {
-        "topic_en": "Sports Venue Safety and Accountability",
-        "background_en": "A jogger's body lay undiscovered in a locked sports ground toilet for 65 hours before cleaners found him.",
-        "background_zh": "一名跑步人士的遺體在運動場上鎖的廁格內擱置65小時後才被清潔工發現。",
-        "background_hl": "65 hours",
-        "analysis_en": "The case exposes how outsourced management can blur who is really responsible for public safety.",
-        "analysis_zh": "事件揭示外判管理模式如何模糊公共安全的真正責任誰屬。",
-        "analysis_hl": "who is really responsible",
-        "support_en": "Frontline cleaners should not be singled out when managers failed to set clear inspection duties.",
-        "support_zh": "前線清潔工不應被獨力究責,因為管理層未能訂立清晰的巡查職責。",
-        "support_hl": "should not be singled out",
-        "oppose_en": "Clear negligence by on-duty cleaning staff still deserves individual accountability under any management system.",
-        "oppose_zh": "即使在任何管理制度下,當值清潔工明顯的疏忽仍然應該承擔個人問責。",
-        "oppose_hl": "individual accountability",
-        "vocab5": [
-          {
-            "en": "duty of care",
-            "zh": "照顧責任"
-          },
-          {
-            "en": "outsourced contractor",
-            "zh": "外判承辦商"
-          },
-          {
-            "en": "venue management",
-            "zh": "場館管理"
-          },
-          {
-            "en": "negligence",
-            "zh": "疏忽"
-          },
-          {
-            "en": "public accountability",
-            "zh": "公共問責"
-          }
-        ],
-        "question_en": "Who should bear the greatest responsibility when outsourced public services fail?",
-        "question_zh": "當外判的公共服務出現失誤時,誰應該承擔最大的責任?",
-        "question_hl": "greatest responsibility"
-      },
-      "cover_text": {
-        "zh_kicker": "運動場廁死",
-        "zh_title": [
-          "廁格藏屍",
-          "65小時無人知"
-        ],
-        "zh_hl": "65小時",
-        "zh_sub": "康文署:從未卸責",
-        "en": "Jogger found dead in locked toilet after 65 hours"
-      },
-      "vocab": [
-        {
-          "phrase": "basic duty to supervise",
-          "zh": "基本的監督責任",
-          "sample": "Venue managers must meet a basic duty to supervise, ensuring no visitor is left behind before locking up."
-        },
-        {
-          "phrase": "outsourced contractor",
-          "zh": "外判承辦商",
-          "sample": "The government department blamed its outsourced contractor after cleaning staff failed to check the toilet cubicle properly."
-        },
-        {
-          "phrase": "dereliction of duty",
-          "zh": "失職",
-          "sample": "An internal investigation will determine whether dereliction of duty on the part of venue staff contributed to the tragedy."
-        },
-        {
-          "phrase": "scapegoat",
-          "zh": "替罪羊",
-          "sample": "Critics warned that making a single cleaner the scapegoat would let senior management escape scrutiny."
-        },
-        {
-          "phrase": "venue management rules",
-          "zh": "場館管理規則",
-          "sample": "The department tightened its venue management rules so that supervisors must confirm every visitor has left."
-        },
-        {
-          "phrase": "intense public backlash",
-          "zh": "公眾強烈反彈",
-          "sample": "The case triggered an intense public backlash after the victim's parents spoke to reporters."
-        },
-        {
-          "phrase": "administrative failure",
-          "zh": "行政失誤",
-          "sample": "A single administrative failure at a public facility can escalate into a city-wide controversy over oversight."
-        },
-        {
-          "phrase": "duty to inspect",
-          "zh": "巡查責任",
-          "sample": "Lawmakers argued that on-site managers, not just cleaners, carry a duty to inspect premises before closing."
-        },
-        {
-          "phrase": "blur the lines of responsibility",
-          "zh": "模糊責任界線",
-          "sample": "Outsourcing public services can blur the lines of responsibility between government departments and private contractors."
-        },
-        {
-          "phrase": "restore public confidence",
-          "zh": "重建公眾信心",
-          "sample": "New safety checks alone may not be enough to restore public confidence in how leisure venues are run."
-        },
-        {
-          "phrase": "formal inquiry",
-          "zh": "正式調查",
-          "sample": "The department launched a formal inquiry into possible misconduct shortly after the body was discovered."
-        },
-        {
-          "phrase": "frontline worker",
-          "zh": "前線員工",
-          "sample": "Unions say frontline workers are too often blamed for failures that stem from poor management systems."
-        }
-      ],
-      "phrases": [
-        {
-          "en": "cast a harsh light on",
-          "zh": "狠狠揭露",
-          "sample": "The incident cast a harsh light on how leisure venues monitor public safety overnight."
-        },
-        {
-          "en": "expose a systemic gap in",
-          "zh": "揭露⋯的系統性缺口",
-          "sample": "The case appears to expose a systemic gap in how outsourced staff are supervised."
-        },
-        {
-          "en": "hold someone to account",
-          "zh": "要求某人問責",
-          "sample": "The public is demanding that officials, not only contract workers, be held to account."
-        },
-        {
-          "en": "a jolt to complacency at",
-          "zh": "狠狠打破⋯的鬆懈心態",
-          "sample": "The tragedy should serve as a jolt to complacency at every government department that relies on outsourcing."
-        },
-        {
-          "en": "slip past unnoticed",
-          "zh": "在不知不覺間被忽略",
-          "sample": "Basic safety checks slipped past unnoticed because no single party felt fully responsible."
-        },
-        {
-          "en": "shift the burden of blame onto",
-          "zh": "將責任轉嫁給",
-          "sample": "Officials were accused of trying to shift the burden of blame onto a single low-paid worker."
-        },
-        {
-          "en": "clamp down on lapses in",
-          "zh": "嚴厲打擊⋯的疏漏",
-          "sample": "The government has promised to clamp down on lapses in all outsourced cleaning contracts at public venues."
-        },
-        {
-          "en": "a sobering illustration that",
-          "zh": "一個發人深省的example,說明",
-          "sample": "The case is a sobering illustration that outsourcing does not remove a department's own responsibility."
-        },
-        {
-          "en": "undermine public trust in",
-          "zh": "削弱公眾對⋯的信任",
-          "sample": "Repeated safety lapses could undermine public trust in how the government manages its facilities."
-        },
-        {
-          "en": "call into question",
-          "zh": "令人質疑",
-          "sample": "The delay in discovering the body calls into question the venue's daily inspection routine."
-        },
-        {
-          "en": "bear ultimate responsibility for",
-          "zh": "須承擔最終責任",
-          "sample": "Many argue that senior management, not frontline cleaners, should bear ultimate responsibility for the failure."
-        },
-        {
-          "en": "plug the procedural gap",
-          "zh": "堵塞程序上的缺口",
-          "sample": "New rules aim to plug the procedural gap that allowed a locked cubicle to go unchecked for days."
-        }
-      ]
+     "phrase": "succession planning",
+     "zh": "接班／傳承規劃",
+     "sample": "Smooth succession planning can help an organisation maintain stability and continuity through leadership change."
     },
     {
-      "source_name": "The Standard",
-      "source_url": "https://www.thestandard.com.hk/news/article/351464/Nearly-60pc-of-Hong-Kong-workers-dissatisfied-with-salary-adjustments-survey-finds",
-      "published_date": "16 December 2026",
-      "headline": "Nearly 60% of Hong Kong Workers Say This Year's Pay Rise Wasn't Enough, Survey Finds",
-      "category": "career",
-      "summary_html": "<p>An annual survey released this week by the Federation of Hong Kong and Kowloon Labour Unions has found that close to 60 per cent of local employees feel <span class=\"bw\">dissatisfied<span class=\"tip\"><span class=\"tip-en\">not pleased or content with something</span><span class=\"tip-zh\">感到不滿</span></span></span> with this year's pay adjustments, while more than 30 per cent had their salaries <span class=\"bw\">frozen<span class=\"tip\"><span class=\"tip-en\">kept at the same level, with no increase</span><span class=\"tip-zh\">凍結；維持不變</span></span></span> entirely. Based on 1,080 valid responses collected between June and September, the poll found that once pay freezes and cuts were counted, the average increase across all respondents came to just 1.74 per cent, far below what most workers had hoped for.</p><p>Union chairman Lam Chun-sing pointed out that Hong Kong's economy expanded by 5.1 per cent in the first three quarters of the year, its fastest pace of growth in five years, arguing that ordinary employees have not shared fairly in this <span class=\"bw\">windfall<span class=\"tip\"><span class=\"tip-en\">an unexpected and welcome gain, often financial</span><span class=\"tip-zh\">意外之財；額外收益</span></span></span>. He warned that such a wide <span class=\"bw\">disconnect<span class=\"tip\"><span class=\"tip-en\">a lack of logical connection between two things</span><span class=\"tip-zh\">脫節；不相符</span></span></span> between corporate profits and worker pay could <span class=\"bw\">erode<span class=\"tip\"><span class=\"tip-en\">gradually wear away or weaken something over time</span><span class=\"tip-zh\">逐漸削弱；侵蝕</span></span></span> morale and loyalty across multiple industries, particularly among frontline and junior staff who already feel squeezed by Hong Kong's high cost of living.</p><p>The findings add to growing concern that wage growth in Hong Kong has become increasingly <span class=\"bw\">detached<span class=\"tip\"><span class=\"tip-en\">separated or disconnected from something</span><span class=\"tip-zh\">脫離；分離</span></span></span> from broader economic performance, a pattern economists say could discourage younger workers from staying in traditional career paths. For HKDSE students, the survey offers a timely <span class=\"bw\">case in point<span class=\"tip\"><span class=\"tip-en\">a specific example that illustrates a general point</span><span class=\"tip-zh\">實例；例證</span></span></span> when discussing income inequality, labour rights, and the balance of power between employers and employees. Whether employers respond with more generous increases next year, or whether dissatisfaction continues to <span class=\"bw\">simmer<span class=\"tip\"><span class=\"tip-en\">exist in a suppressed state, likely to become more intense later</span><span class=\"tip-zh\">醞釀；暗中滋長</span></span></span> beneath the surface, will likely shape industrial relations well into 2027.</p>",
-      "summary_zh_html": "<p>香港九龍工會聯合會本週公布的一項年度調查發現,接近六成本地僱員對今年的加薪安排感到<span class=\"bwz\">不滿</span>,另有超過三成僱員的薪酬被完全<span class=\"bwz\">凍結</span>。調查於六月至九月期間收集了1,080份有效回應,結果顯示,若將凍薪及減薪個案一併計算,全體受訪者的平均加薪幅度僅得1.74%,遠低於大多數打工仔的期望。</p><p>工聯會主席林振昇指出,香港經濟今年首三季增長5.1%,是五年來最快的增速,但他認為普通僱員未能公平分享這筆<span class=\"bwz\">意外之財</span>。他警告,企業盈利與員工薪酬之間如此明顯的<span class=\"bwz\">脫節</span>,可能<span class=\"bwz\">逐漸削弱</span>各行各業員工的士氣和歸屬感,尤其是本已被高昂生活成本壓得喘不過氣的前線及初級員工。</p><p>這項調查結果,令人更加擔心香港的薪酬增長日益<span class=\"bwz\">脫離</span>整體經濟表現,經濟學者指出,這種趨勢可能打消年輕僱員繼續走傳統職業道路的意欲。對香港中學文憑考生而言,這項調查是討論收入不均、勞工權益,以及僱主與僱員之間權力平衡的一個合適<span class=\"bwz\">實例</span>。僱主明年會否作出更慷慨的加薪,抑或不滿情緒將繼續在表面之下<span class=\"bwz\">醞釀</span>,勢將影響2027年的勞資關係走向。</p>",
-      "image_scene": "An ordinary open-plan office in Hong Kong in the evening, rows of empty desks with computer monitors switched off, a single anonymous office worker in a plain shirt sitting alone checking a payslip at their desk, looking tired. Soft fluorescent lighting, city skyline faintly visible through large windows at dusk, no faces clearly shown, no text, signs or logos anywhere in the scene.",
-      "slides": {
-        "topic_en": "Pay Rises and Economic Growth",
-        "background_en": "A labour union survey found most Hong Kong workers got barely any pay rise despite strong economic growth.",
-        "background_zh": "一項工會調查發現,儘管經濟強勁增長,大部分香港僱員的加薪幅度卻微乎其微。",
-        "background_hl": "barely any pay rise",
-        "analysis_en": "The gap between a 5.1% economic expansion and a 1.74% average pay rise has fuelled debate over fairness.",
-        "analysis_zh": "經濟增長5.1%與平均加薪僅1.74%之間的差距,引發了有關公平性的爭議。",
-        "analysis_hl": "5.1% economic expansion and a 1.74% average pay rise",
-        "support_en": "Workers deserve a fairer share of record economic growth after years of rising living costs.",
-        "support_zh": "在生活成本持續上升多年後,僱員應該更公平地分享破紀錄的經濟增長成果。",
-        "support_hl": "a fairer share of record economic growth",
-        "oppose_en": "Employers argue uncertain global conditions justify cautious pay rises despite a strong local economy.",
-        "oppose_zh": "僱主則認為,儘管本地經濟暢旺,但全球局勢不明朗,加薪取態審慎實屬合理。",
-        "oppose_hl": "cautious pay rises",
-        "vocab5": [
-          {
-            "en": "wage stagnation",
-            "zh": "薪酬停滯"
-          },
-          {
-            "en": "cost of living",
-            "zh": "生活成本"
-          },
-          {
-            "en": "pay freeze",
-            "zh": "凍薪"
-          },
-          {
-            "en": "economic expansion",
-            "zh": "經濟擴張"
-          },
-          {
-            "en": "fair share",
-            "zh": "公平份額"
-          }
-        ],
-        "question_en": "Should pay rises be tied more closely to a company's or the economy's overall performance?",
-        "question_zh": "加薪幅度應否與公司或整體經濟表現更緊密掛鈎?",
-        "question_hl": "tied more closely to"
-      },
-      "cover_text": {
-        "zh_kicker": "加薪告急",
-        "zh_title": [
-          "六成打工仔",
-          "嫌人工加得少"
-        ],
-        "zh_hl": "六成",
-        "zh_sub": "增長5%人工僅加1.7%",
-        "en": "Nearly 60% of workers unhappy with this year's pay rise"
-      },
-      "vocab": [
-        {
-          "phrase": "flatlining pay",
-          "zh": "薪酬停滯不前",
-          "sample": "Economists warn that flatlining pay could push skilled workers to look for jobs overseas."
-        },
-        {
-          "phrase": "everyday cost pressures",
-          "zh": "日常開支壓力",
-          "sample": "Many employees say their pay has not kept pace with Hong Kong's rising everyday cost pressures."
-        },
-        {
-          "phrase": "pay freeze",
-          "zh": "凍薪",
-          "sample": "More than three in ten respondents reported a pay freeze despite the company posting higher profits."
-        },
-        {
-          "phrase": "economic expansion",
-          "zh": "經濟擴張",
-          "sample": "The city's economic expansion of 5.1 per cent was its fastest pace in five years."
-        },
-        {
-          "phrase": "real wage growth",
-          "zh": "實質工資增長",
-          "sample": "Once inflation is taken into account, real wage growth for many workers was almost flat."
-        },
-        {
-          "phrase": "rank-and-file employees",
-          "zh": "基層僱員",
-          "sample": "Rank-and-file employees in retail and catering reported some of the smallest pay increases this year."
-        },
-        {
-          "phrase": "corporate profits",
-          "zh": "企業盈利",
-          "sample": "Union leaders argue that corporate profits have grown far faster than average worker pay."
-        },
-        {
-          "phrase": "annual pay survey",
-          "zh": "年度薪酬調查",
-          "sample": "The union's annual pay survey is widely cited when discussing wage trends in Hong Kong."
-        },
-        {
-          "phrase": "income inequality",
-          "zh": "收入不平等",
-          "sample": "Critics say stagnant wages alongside strong GDP growth is deepening income inequality in the city."
-        },
-        {
-          "phrase": "negotiating leverage",
-          "zh": "談判籌碼",
-          "sample": "Workers in less unionised sectors often have weaker negotiating leverage when discussing annual pay rises."
-        },
-        {
-          "phrase": "strain on family finances",
-          "zh": "家庭財政緊絀",
-          "sample": "A near-frozen salary alongside rising rents has put a growing strain on family finances."
-        },
-        {
-          "phrase": "share the gains",
-          "zh": "分享成果",
-          "sample": "Unions are calling on employers to share the gains of economic growth more evenly with staff."
-        }
-      ],
-      "phrases": [
-        {
-          "en": "lag well behind",
-          "zh": "遠遠落後於",
-          "sample": "Wage increases this year lagged well behind the pace of Hong Kong's economic growth."
-        },
-        {
-          "en": "widen the gap between",
-          "zh": "擴大⋯之間的差距",
-          "sample": "Weak pay rises risk widening the gap between company profits and worker income."
-        },
-        {
-          "en": "undershoot workers' hopes",
-          "zh": "低於打工仔的期望",
-          "sample": "This year's average pay rise clearly undershot most workers' hopes."
-        },
-        {
-          "en": "a growing source of frustration",
-          "zh": "日益成為不滿的根源",
-          "sample": "Stagnant pay has become a growing source of frustration among junior employees."
-        },
-        {
-          "en": "enjoy a proportionate slice of",
-          "zh": "按比例分享⋯的成果",
-          "sample": "Workers argue they should also enjoy a proportionate slice of a fast-growing economy."
-        },
-        {
-          "en": "put pressure on household finances",
-          "zh": "為家庭財政帶來壓力",
-          "sample": "A near-flat pay rise, combined with inflation, continues to put pressure on household finances."
-        },
-        {
-          "en": "weigh competing pressures between",
-          "zh": "權衡⋯之間互相抗衡的壓力",
-          "sample": "Employers say they must weigh competing pressures between rewarding staff and managing business risk."
-        },
-        {
-          "en": "erode staff morale",
-          "zh": "削弱員工士氣",
-          "sample": "Repeated pay freezes risk eroding staff morale even when a company is performing well."
-        },
-        {
-          "en": "a sign of deeper structural problems",
-          "zh": "深層結構性問題的徵兆",
-          "sample": "Economists see the pay-growth gap as a sign of deeper structural problems in the labour market."
-        },
-        {
-          "en": "press employers to reconsider",
-          "zh": "促使僱主重新考慮",
-          "sample": "The union hopes the survey will press employers to reconsider next year's pay policy."
-        },
-        {
-          "en": "leave workers feeling undervalued",
-          "zh": "令僱員感到不被重視",
-          "sample": "A below-inflation pay rise can leave workers feeling undervalued despite their contribution."
-        },
-        {
-          "en": "translate growth into higher pay",
-          "zh": "將增長轉化為加薪",
-          "sample": "The real test is whether companies translate economic growth into higher pay for staff."
-        }
-      ]
+     "phrase": "founding director",
+     "zh": "創館館長",
+     "sample": "The founding director's departure marked the end of an era for the young museum."
     },
     {
-      "source_name": "South China Morning Post",
-      "source_url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378111/woman-63-arrested-over-alleged-meat-cleaver-attack-husband-hong-kong",
-      "published_date": "16 December 2026",
-      "headline": "Elderly Woman Held After Alleged Meat Cleaver Attack on Husband at Tsz Wan Shan Flat",
-      "category": "family",
-      "summary_html": "<p>A 63-year-old woman was arrested in the early hours of the morning on suspicion of attacking her 66-year-old husband with a meat cleaver inside their public housing flat in Tsz Wan Shan, leaving him with a <span class=\"bw\">neck injury<span class=\"tip\"><span class=\"tip-en\">physical harm to the area between the head and shoulders</span><span class=\"tip-zh\">頸部受傷</span></span></span>. According to police, the couple's own daughter alerted officers at around 1:26am after hearing a <span class=\"bw\">disturbance<span class=\"tip\"><span class=\"tip-en\">a disruption of peace or quiet, often involving noise or violence</span><span class=\"tip-zh\">騷動；滋擾事件</span></span></span> inside the family's home at Ching Tak House, Tsz Ching Estate. Paramedics took the injured husband to hospital, while his wife was taken into custody for questioning as investigations into the incident continue.</p><p>The case has drawn attention to the pressures facing elderly couples living in close quarters, often with limited outside support, and the role grown-up children can play as unexpected <span class=\"bw\">intermediaries<span class=\"tip\"><span class=\"tip-en\">people who act as a link between two parties in a dispute</span><span class=\"tip-zh\">中間人；調停者</span></span></span> during a family crisis. Social workers note that long-term marital tension, financial strain or untreated mental health issues can <span class=\"bw\">fester<span class=\"tip\"><span class=\"tip-en\">to grow worse gradually, like an untreated wound</span><span class=\"tip-zh\">惡化；潛伏滋長</span></span></span> quietly for years in older households before erupting into a visible <span class=\"bw\">flashpoint<span class=\"tip\"><span class=\"tip-en\">a moment or situation where conflict suddenly becomes serious</span><span class=\"tip-zh\">爆發點；衝突焦點</span></span></span>.</p><p>Support groups argue that Hong Kong's ageing population makes such domestic emergencies increasingly <span class=\"bw\">commonplace<span class=\"tip\"><span class=\"tip-en\">happening often enough to be considered normal or unremarkable</span><span class=\"tip-zh\">司空見慣；常見</span></span></span>, yet community resources for elderly couples in distress remain thin on the ground. For HKDSE students, the incident offers a sober <span class=\"bw\">entry point<span class=\"tip\"><span class=\"tip-en\">a starting place for discussing or exploring a wider topic</span><span class=\"tip-zh\">切入點</span></span></span> into discussions of family conflict, caregiver stress and whether Hong Kong's social services can keep pace with an ageing society. It also raises the uncomfortable question of how families might better recognise and <span class=\"bw\">de-escalate<span class=\"tip\"><span class=\"tip-en\">to reduce the intensity of a conflict before it becomes dangerous</span><span class=\"tip-zh\">緩和；降低衝突程度</span></span></span> tension long before it turns violent.</p>",
-      "summary_zh_html": "<p>一名63歲女子懷疑於凌晨時分在慈雲山慈正邨正德樓的公屋單位內,用菜刀襲擊她66歲的丈夫,令其<span class=\"bwz\">頸部受傷</span>,其後被警方拘捕。警方表示,該對夫婦的女兒在凌晨約1時26分,因聽到家中傳出<span class=\"bwz\">騷動</span>而報警求助。救護人員其後將受傷的丈夫送院治理,其妻子則被帶返警署問話,調查仍在進行中。</p><p>事件令人關注年長夫婦在狹小居住空間下所承受的壓力,他們往往缺乏外界支援,而成年子女在家庭危機中,有時會意外地擔當<span class=\"bwz\">中間人</span>的角色。社工指出,長期的婚姻張力、經濟壓力或未獲正視的精神健康問題,可能在年長家庭中默默<span class=\"bwz\">惡化</span>多年,最終演變成明顯的<span class=\"bwz\">爆發點</span>。</p><p>支援團體認為,隨着香港人口持續老化,這類家庭危機事件正變得越來越<span class=\"bwz\">常見</span>,然而社區資源卻未能追上步伐,未必足以支援陷入困境的長者夫婦。對香港中學文憑考生而言,這宗事件是探討家庭衝突、照顧者壓力,以及香港社會服務能否配合高齡化社會的一個沉重<span class=\"bwz\">切入點</span>。事件亦令人反思,家庭成員應如何及早察覺並<span class=\"bwz\">緩和</span>緊張關係,避免矛盾最終演變成暴力。</p>",
-      "image_scene": "A quiet public housing estate corridor in Tsz Wan Shan at night, rows of closed flat doors lit by dim fluorescent lights, a police patrol car with its light bar glowing parked below near the estate entrance. Two anonymous uniformed officers stand calmly near the building's ground floor lobby. No faces are shown clearly, no struggle or injury depicted, no text or signage visible anywhere in the frame.",
-      "slides": {
-        "topic_en": "Family Conflict in Later Life",
-        "background_en": "Police arrested a 63-year-old woman after her husband was injured during a domestic incident at their flat.",
-        "background_zh": "警方拘捕一名63歲女子,其丈夫在家中一宗家庭事故中受傷。",
-        "background_hl": "domestic incident",
-        "analysis_en": "The case highlights how unresolved tension in elderly households can erupt suddenly into violence.",
-        "analysis_zh": "事件突顯年長家庭中未解決的張力,如何可能突然演變成暴力。",
-        "analysis_hl": "erupt suddenly into violence",
-        "support_en": "Hong Kong needs more outreach support for elderly couples showing early signs of serious strain.",
-        "support_zh": "香港需要為出現早期明顯壓力跡象的長者夫婦,提供更多外展支援服務。",
-        "support_hl": "more outreach support for elderly couples",
-        "oppose_en": "Family disputes are private matters best resolved within the family, not through state intervention.",
-        "oppose_zh": "也有意見認為,家庭糾紛屬於私人事務,最好由家庭內部解決,而非依靠政府介入。",
-        "oppose_hl": "private matters",
-        "vocab5": [
-          {
-            "en": "domestic dispute",
-            "zh": "家庭糾紛"
-          },
-          {
-            "en": "elderly couple",
-            "zh": "長者夫婦"
-          },
-          {
-            "en": "caregiver stress",
-            "zh": "照顧者壓力"
-          },
-          {
-            "en": "outreach support",
-            "zh": "外展支援"
-          },
-          {
-            "en": "warning sign",
-            "zh": "警號"
-          }
-        ],
-        "question_en": "How can families and communities better notice warning signs before a conflict turns violent?",
-        "question_zh": "家庭與社區應如何在衝突演變成暴力之前,及早察覺警號?",
-        "question_hl": "warning signs"
-      },
-      "cover_text": {
-        "zh_kicker": "家庭風暴",
-        "zh_title": [
-          "慈雲山婆婆",
-          "疑斬傷老伴"
-        ],
-        "zh_hl": "疑斬傷",
-        "zh_sub": "女兒凌晨報警",
-        "en": "63-year-old woman held after alleged attack on husband"
-      },
-      "vocab": [
-        {
-          "phrase": "domestic dispute",
-          "zh": "家庭糾紛",
-          "sample": "Neighbours called police after hearing what sounded like a serious domestic dispute late at night."
-        },
-        {
-          "phrase": "elderly couple",
-          "zh": "長者夫婦",
-          "sample": "Social workers say many elderly couples cope with daily stress largely on their own."
-        },
-        {
-          "phrase": "caregiver stress",
-          "zh": "照顧者壓力",
-          "sample": "Years of unaddressed caregiver stress can quietly damage a marriage long before any visible crisis."
-        },
-        {
-          "phrase": "outreach support",
-          "zh": "外展支援",
-          "sample": "Charities are calling for more outreach support aimed specifically at isolated elderly households."
-        },
-        {
-          "phrase": "marital tension",
-          "zh": "婚姻張力",
-          "sample": "Long-standing marital tension, left unaddressed, can eventually spill over into a dangerous confrontation."
-        },
-        {
-          "phrase": "take into custody",
-          "zh": "扣留問話",
-          "sample": "The woman was taken into custody while officers continued to investigate the circumstances of the attack."
-        },
-        {
-          "phrase": "timely intervention service",
-          "zh": "及時介入服務",
-          "sample": "Experts argue a timely intervention service could prevent many domestic disputes from escalating further."
-        },
-        {
-          "phrase": "greying population",
-          "zh": "人口高齡化",
-          "sample": "Hong Kong's rapidly greying population means more households will face the strains seen in this case."
-        },
-        {
-          "phrase": "mental health support",
-          "zh": "精神健康支援",
-          "sample": "Better mental health support for older residents could help defuse tension before it becomes violent."
-        },
-        {
-          "phrase": "family mediation",
-          "zh": "家庭調解",
-          "sample": "Family mediation services can sometimes resolve long-running disputes without involving the police at all."
-        },
-        {
-          "phrase": "social disconnection",
-          "zh": "社交脫節",
-          "sample": "Social disconnection among elderly residents can make ordinary disagreements feel far more overwhelming."
-        },
-        {
-          "phrase": "community resources",
-          "zh": "社區資源",
-          "sample": "Advocacy groups warn that community resources for distressed elderly couples remain seriously limited."
-        }
-      ],
-      "phrases": [
-        {
-          "en": "erupt into violence",
-          "zh": "演變成暴力",
-          "sample": "Years of quiet resentment can suddenly erupt into violence without any obvious warning."
-        },
-        {
-          "en": "a cry for intervention",
-          "zh": "求助的呼聲",
-          "sample": "The daughter's late-night call to police was ultimately a cry for intervention on her parents' behalf."
-        },
-        {
-          "en": "strain family relationships",
-          "zh": "為家庭關係帶來壓力",
-          "sample": "Financial pressure can strain family relationships long before any dramatic incident occurs."
-        },
-        {
-          "en": "go unnoticed for years",
-          "zh": "多年來不被察覺",
-          "sample": "Underlying tension in a marriage can go unnoticed for years before finally boiling over."
-        },
-        {
-          "en": "a wider pattern of",
-          "zh": "更廣泛的⋯模式",
-          "sample": "Advocates say the case reflects a wider pattern of unsupported elderly households across the city."
-        },
-        {
-          "en": "fall through society's safety net",
-          "zh": "跌出社會安全網之外",
-          "sample": "Isolated elderly couples sometimes fall through society's safety net until a crisis forces attention."
-        },
-        {
-          "en": "intervene before it is too late",
-          "zh": "在為時已晚前介入",
-          "sample": "Social workers hope better outreach can help families intervene before it is too late."
-        },
-        {
-          "en": "shed light on",
-          "zh": "揭示；使人了解",
-          "sample": "The incident sheds light on the hidden pressures many elderly couples quietly endure."
-        },
-        {
-          "en": "a breaking point",
-          "zh": "崩潰點",
-          "sample": "Years of unspoken frustration appear to have reached a breaking point inside the family home."
-        },
-        {
-          "en": "prompt calls for reform",
-          "zh": "促使要求改革",
-          "sample": "Cases like this often prompt calls for reform of elderly support services."
-        },
-        {
-          "en": "steer a family through crisis",
-          "zh": "帶領家庭渡過危機",
-          "sample": "The daughter had to steer a family through crisis alone in the middle of the night."
-        },
-        {
-          "en": "a deeply personal tragedy",
-          "zh": "極為個人的悲劇",
-          "sample": "Beyond the headlines, this remains a deeply personal tragedy for everyone in the family."
-        }
-      ]
+     "phrase": "curatorial talent",
+     "zh": "策展人才",
+     "sample": "Investing in curatorial talent is essential if a museum hopes to mount ambitious, original exhibitions."
     },
     {
-      "source_name": "The Standard",
-      "source_url": "https://www.thestandard.com.hk/news/article/351496/MTR-rolls-out-Airport-Express-winter-deals-cuts-AsiaWorld-Expo-return-fares",
-      "published_date": "16 December 2026",
-      "headline": "MTR to Cut AsiaWorld-Expo Return Fares From January as Hong Kong Chases Bigger Crowds",
-      "category": "urban",
-      "summary_html": "<p>MTR Corporation has announced that from 1 January it will roll out new <span class=\"bw\">discounted<span class=\"tip\"><span class=\"tip-en\">reduced in price</span><span class=\"tip-zh\">有折扣的</span></span></span> same-day return fares to AsiaWorld-Expo Station, part of a wider package of winter promotions that also includes cheaper Airport Express tickets. Under the new scheme, adult same-day return trips will cost as little as HK$53 from Tsing Yi, HK$65 from Kowloon Station and HK$70 from Hong Kong Station, provided travellers use the same Octopus card, contactless card or e-wallet QR code for both legs of the journey and remain at AsiaWorld-Expo for at least an hour.</p><p>The move comes as AsiaWorld-Expo, a major <span class=\"bw\">venue<span class=\"tip\"><span class=\"tip-en\">a place where an event is held</span><span class=\"tip-zh\">場地；會場</span></span></span> on Lantau for exhibitions, concerts and sporting events, continues to draw large crowds following high-profile gatherings such as this month's ANOC Awards. With Hong Kong having already welcomed over 50 million visitors in the first eleven months of the year, officials hope cheaper transport links will further <span class=\"bw\">consolidate<span class=\"tip\"><span class=\"tip-en\">strengthen or make more secure</span><span class=\"tip-zh\">鞏固</span></span></span> the city's standing as a regional hub for large-scale events, encouraging both tourists and residents to make the trip to Lantau more often.</p><p>Transport commentators note that such targeted fare cuts reflect a broader <span class=\"bw\">strategic<span class=\"tip\"><span class=\"tip-en\">carefully planned to achieve a long-term goal</span><span class=\"tip-zh\">具策略性的</span></span></span> shift in how MTR prices its network, using temporary promotions to <span class=\"bw\">stimulate<span class=\"tip\"><span class=\"tip-en\">encourage activity or growth in something</span><span class=\"tip-zh\">刺激；促進</span></span></span> demand for specific routes rather than applying blanket discounts everywhere. Yet some residents argue that ordinary commuters on <span class=\"bw\">unglamorous<span class=\"tip\"><span class=\"tip-en\">not exciting or attractive; plain and everyday</span><span class=\"tip-zh\">平平無奇的；不起眼的</span></span></span> daily routes rarely see similar relief, raising questions of <span class=\"bw\">equity<span class=\"tip\"><span class=\"tip-en\">fairness in how benefits or resources are distributed</span><span class=\"tip-zh\">公平性</span></span></span> in how transport subsidies are allocated. For HKDSE students, the episode is a useful case study in weighing tourism-driven economic benefits against the everyday needs of local passengers.</p>",
-      "summary_zh_html": "<p>港鐵公司宣布,由明年一月一日起推出全新<span class=\"bwz\">有折扣的</span>來往亞洲國際博覽館即日來回車費,屬於一系列冬季推廣優惠的一部分,同時亦包括機場快綫車票減價。根據新安排,成人即日來回車費低至:青衣站HK$53、九龍站HK$65、香港站HK$70,惟乘客須於來回兩程使用同一張八達通、感應式信用卡或電子錢包二維碼,並須於亞洲國際博覽館逗留至少一小時。</p><p>是次措施適逢亞洲國際博覽館這個位於大嶼山、專門舉辦展覽、演唱會及體育賽事的大型<span class=\"bwz\">場地</span>,在本月舉行奧林匹克委員會聯合會頒獎禮等矚目活動後,繼續吸引大批人流。鑑於本港今年首十一個月已接待超過五千萬人次訪客,官員期望更廉宜的交通接駁能夠進一步<span class=\"bwz\">鞏固</span>香港作為區內大型活動樞紐的地位,鼓勵遊客與本地居民更頻密地前往大嶼山。</p><p>交通評論員指出,這種針對性的車費優惠,反映港鐵定價策略出現更廣泛的<span class=\"bwz\">具策略性</span>轉變,即利用短期推廣來<span class=\"bwz\">刺激</span>個別路線的需求,而非全面劃一減價。不過,部分居民認為,日常乘搭較<span class=\"bwz\">不起眼</span>路線的普通通勤者,卻甚少享有類似優惠,因而引發有關交通補貼分配是否<span class=\"bwz\">公平</span>的質疑。對香港中學文憑考生而言,這宗事件正好是衡量旅遊帶來的經濟效益,與本地乘客日常需要之間取捨的實用案例。</p>",
-      "image_scene": "A bright, modern railway station platform at AsiaWorld-Expo on Lantau Island, with a sleek silver MTR train arriving. A handful of anonymous travellers with suitcases and tote bags wait on the platform, one checking a phone. Large glass windows show an exhibition hall building in the background under a clear blue sky. No text, signage or logos visible anywhere in the scene.",
-      "slides": {
-        "topic_en": "Transport Fares and Tourism Strategy",
-        "background_en": "MTR will cut same-day return fares to AsiaWorld-Expo from January, part of wider winter travel promotions.",
-        "background_zh": "港鐵將由一月起削減來往亞洲國際博覽館的即日來回車費,屬冬季旅遊推廣措施的一部分。",
-        "background_hl": "cut same-day return fares",
-        "analysis_en": "The discount aims to drive more visits to Lantau's major exhibition and events hub.",
-        "analysis_zh": "是次減價旨在吸引更多人流前往大嶼山這個主要展覽及活動樞紐。",
-        "analysis_hl": "drive more visits to Lantau",
-        "support_en": "Cheaper fares can boost tourism revenue and strengthen Hong Kong's status as an events hub.",
-        "support_zh": "車費減價有助帶動旅遊收益,並鞏固香港作為大型活動樞紐的地位。",
-        "support_hl": "boost tourism revenue",
-        "oppose_en": "Targeted discounts for tourist routes do little for residents facing high fares on daily commutes.",
-        "oppose_zh": "針對旅遊路線的優惠,對每日承受高昂車費的普通居民而言幫助不大。",
-        "oppose_hl": "do little for residents",
-        "vocab5": [
-          {
-            "en": "fare subsidy",
-            "zh": "車費補貼"
-          },
-          {
-            "en": "tourism hub",
-            "zh": "旅遊樞紐"
-          },
-          {
-            "en": "same-day return",
-            "zh": "即日來回"
-          },
-          {
-            "en": "footfall",
-            "zh": "人流量"
-          },
-          {
-            "en": "transport equity",
-            "zh": "交通公平性"
-          }
-        ],
-        "question_en": "Should public transport subsidies prioritise tourism promotion or everyday commuters' needs?",
-        "question_zh": "公共交通補貼應優先照顧旅遊推廣,還是日常通勤者的需要?",
-        "question_hl": "tourism promotion or everyday commuters' needs"
-      },
-      "cover_text": {
-        "zh_kicker": "機場博覽館",
-        "zh_title": [
-          "來回博覽館",
-          "車費減至$53"
-        ],
-        "zh_hl": "$53",
-        "zh_sub": "元旦起新優惠登場",
-        "en": "MTR cuts AsiaWorld-Expo return fares starting January 1"
-      },
-      "vocab": [
-        {
-          "phrase": "fare subsidy",
-          "zh": "車費補貼",
-          "sample": "The new fare subsidy is designed to make trips to AsiaWorld-Expo more attractive to day visitors."
-        },
-        {
-          "phrase": "tourism hub",
-          "zh": "旅遊樞紐",
-          "sample": "Officials want Hong Kong to remain a leading tourism hub for large exhibitions and concerts."
-        },
-        {
-          "phrase": "same-day return",
-          "zh": "即日來回",
-          "sample": "The discounted same-day return ticket only applies if both trips happen on the same calendar day."
-        },
-        {
-          "phrase": "passenger traffic",
-          "zh": "客流量",
-          "sample": "Organisers hope the fare cut will increase passenger traffic at future events held on Lantau."
-        },
-        {
-          "phrase": "transport equity",
-          "zh": "交通公平性",
-          "sample": "Critics say the promotion raises broader questions about transport equity across different MTR lines."
-        },
-        {
-          "phrase": "targeted discount",
-          "zh": "針對性優惠",
-          "sample": "Unlike a blanket fare cut, this is a targeted discount aimed at a single destination."
-        },
-        {
-          "phrase": "regional connectivity",
-          "zh": "區域連繫",
-          "sample": "Better regional connectivity to Lantau is seen as key to supporting its growing events industry."
-        },
-        {
-          "phrase": "exhibition and events industry",
-          "zh": "展覽及活動產業",
-          "sample": "Hong Kong's exhibition and events industry relies heavily on efficient transport links to major venues."
-        },
-        {
-          "phrase": "daily commuter",
-          "zh": "日常通勤者",
-          "sample": "Some daily commuters feel overlooked whenever promotions focus mainly on tourist-heavy routes."
-        },
-        {
-          "phrase": "inbound tourist numbers",
-          "zh": "入境旅客數字",
-          "sample": "Inbound tourist numbers have already topped 50 million this year, boosting demand for transport to major venues."
-        },
-        {
-          "phrase": "smart ticketing",
-          "zh": "智能票務",
-          "sample": "The scheme relies on smart ticketing technology to verify that both legs of a journey match."
-        },
-        {
-          "phrase": "promotional fare scheme",
-          "zh": "優惠車費計劃",
-          "sample": "MTR regularly rolls out a promotional fare scheme during quieter travel seasons to boost ridership."
-        }
-      ],
-      "phrases": [
-        {
-          "en": "drive footfall to",
-          "zh": "帶動⋯的人流",
-          "sample": "The discount is designed to drive footfall to AsiaWorld-Expo throughout the quieter winter months."
-        },
-        {
-          "en": "strengthen its position as",
-          "zh": "鞏固其⋯的地位",
-          "sample": "Hong Kong is keen to strengthen its position as a regional hub for major events."
-        },
-        {
-          "en": "trade off against",
-          "zh": "以⋯作交換代價",
-          "sample": "Some fear tourist-focused discounts trade off against fairness for regular commuters."
-        },
-        {
-          "en": "skew the playing field toward",
-          "zh": "令競爭環境傾斜向",
-          "sample": "Fare policy increasingly seems to skew the playing field toward visitor-heavy routes."
-        },
-        {
-          "en": "reflect a broader shift in",
-          "zh": "反映⋯方面更廣泛的轉變",
-          "sample": "The move appears to reflect a broader shift in how transport operators price their networks."
-        },
-        {
-          "en": "fail to benefit ordinary residents",
-          "zh": "未能惠及普通市民",
-          "sample": "Critics argue niche promotions often fail to benefit ordinary residents on daily routes."
-        },
-        {
-          "en": "capitalise on growing demand",
-          "zh": "把握日益增長的需求",
-          "sample": "MTR hopes to capitalise on growing demand for travel to large-scale exhibitions and concerts."
-        },
-        {
-          "en": "raise questions of fairness",
-          "zh": "引發公平性的疑問",
-          "sample": "Targeted fare cuts inevitably raise questions of fairness among passengers on other lines."
-        },
-        {
-          "en": "support the wider visitor economy",
-          "zh": "支持更廣泛的旅遊經濟",
-          "sample": "Cheaper transport links are intended to support the wider visitor economy around major venues."
-        },
-        {
-          "en": "a calculated move to",
-          "zh": "一項經過計算的舉措,旨在",
-          "sample": "The fare cut looks like a calculated move to lock in visitor numbers ahead of 2027."
-        },
-        {
-          "en": "compete for international events",
-          "zh": "爭奪國際活動主辦權",
-          "sample": "Cities across the region compete for international events, making transport convenience a competitive edge."
-        },
-        {
-          "en": "leave daily commuters out of the equation",
-          "zh": "未有把日常通勤者計算在內",
-          "sample": "Opponents say such schemes leave daily commuters out of the equation entirely."
-        }
-      ]
+     "phrase": "soft-power asset",
+     "zh": "軟實力資產",
+     "sample": "A world-class museum can become a valuable soft-power asset for a city seeking global recognition."
+    },
+    {
+     "phrase": "institutional reputation",
+     "zh": "機構聲譽",
+     "sample": "A single controversial appointment can either bolster or damage an institution's reputation for years."
+    },
+    {
+     "phrase": "artefact collection",
+     "zh": "文物收藏",
+     "sample": "Caring for a fragile artefact collection requires specialised conservation skills and significant funding."
+    },
+    {
+     "phrase": "audience development",
+     "zh": "觀眾拓展",
+     "sample": "Audience development programmes aim to attract visitors who might not otherwise consider visiting a museum."
+    },
+    {
+     "phrase": "cross-border talent flow",
+     "zh": "跨境人才流動",
+     "sample": "Cross-border talent flow between Hong Kong and the mainland has reshaped many of the city's cultural institutions."
+    },
+    {
+     "phrase": "homegrown expertise",
+     "zh": "本地培育的專業人才",
+     "sample": "Critics argue that homegrown expertise deserves greater recognition alongside imported talent."
+    },
+    {
+     "phrase": "strategic vision",
+     "zh": "策略方向／願景",
+     "sample": "A clear strategic vision helps a museum decide which exhibitions and partnerships to pursue."
+    },
+    {
+     "phrase": "long-term credibility",
+     "zh": "長遠公信力",
+     "sample": "Transparent decision-making is one of the surest ways to build an institution's long-term credibility."
+    },
+    {
+     "phrase": "fundraising responsibilities",
+     "zh": "籌款職責",
+     "sample": "The new director will take on significant fundraising responsibilities to support future exhibitions."
     }
-  ],
-  "trends": [
+   ],
+   "phrases": [
     {
-      "platforms": [
-        "threads",
-        "ig"
-      ],
-      "headline": "🔥 「燒鵝都Dope」點解全城都講呢句潮語?",
-      "summary_html": "<p>A Cantonese-English catchphrase, \"<span class=\"bw\">燒鵝都dope<span class=\"tip\"><span class=\"tip-en\">literally “even roast goose is dope” — used to praise anything as excellent</span><span class=\"tip-zh\">字面意思是「連燒鵝都好正」,用來誇讚任何事物出色</span></span></span>\", has been crowned Hong Kong's top trending slang of the year in Google's 2026 year-in-search rankings. The phrase can be traced to a webcast appearance by Brian, a member of local hip-hop and skateboard collective 廿四味, who used the word \"dope\" — hip-hop slang <span class=\"bw\">borrowed<span class=\"tip\"><span class=\"tip-en\">taken and used from another language or culture</span><span class=\"tip-zh\">借用</span></span></span> from American rap culture meaning excellent or impressive — while raving about char siu at a Causeway Bay roast goose shop.</p><p>His accompanying catchphrases, including \"要着兩條裤\" (\"you'll need two pairs of trousers\") and \"Hermès版叉燒\" (\"Hermès-edition char siu\"), quickly spread across Threads, where users began applying the exaggerated food-review style to everything from bubble tea to skincare. Brands eager to <span class=\"bw\">ride the wave<span class=\"tip\"><span class=\"tip-en\">take advantage of a trend while it is popular</span><span class=\"tip-zh\">乘勢而起</span></span></span> of its popularity soon adopted the slang in their own marketing. For HKDSE students, the phrase is a vivid example of how niche subcultural <span class=\"bw\">vernacular<span class=\"tip\"><span class=\"tip-en\">the informal, everyday language of a particular group</span><span class=\"tip-zh\">俚語；日常用語</span></span></span> can become <span class=\"bw\">mainstream<span class=\"tip\"><span class=\"tip-en\">accepted as normal by the majority of people</span><span class=\"tip-zh\">主流</span></span></span> almost overnight through social media.</p>",
-      "summary_zh_html": "<p>一句中英夾雜的潮語「<span class=\"bwz\">燒鵝都dope</span>」,在Google 2026年度搜尋榜中,被選為全年最熱門潮語。這句話源於本地Hip hop及滑板文化組合「廿四味」成員Brian在一個網台節目中的發言,他在銅鑼灣一間燒鵝店大讚叉燒時,<span class=\"bwz\">借用</span>了源自美式說唱文化、意指「出色、型爆」的英文俚語「dope」。</p><p>他同時說出的金句,包括「要着兩條褲」以及「Hermès版叉燒」,迅速在Threads上傳播開去,網民紛紛以這種誇張的食評風格,去形容由珍珠奶茶到護膚品的各種事物。各大品牌亦爭相<span class=\"bwz\">乘勢而起</span>,將這句潮語加入自己的宣傳之中。對香港中學文憑考生而言,這句潮語正好具體展示小眾<span class=\"bwz\">俚語</span>如何透過社交媒體,幾乎在一夜之間變成<span class=\"bwz\">主流</span>用語。</p>",
-      "causes": [
-        {
-          "label": "Skateboard and Hip-Hop Slang Breaking Into the Mainstream",
-          "label_zh": "滑板與Hip hop俚語打入主流",
-          "text": "The phrase's journey from a niche skateboard-and-rap webcast to a citywide catchphrase shows how subcultural communities, once confined to small online circles, can now shape the language of the broader public within days once a clip resonates widely enough on Threads.",
-          "text_zh": "這句潮語由一個小眾滑板與說唱網台節目,發展成全城熱話,說明次文化圈子一旦有片段在Threads上引起廣泛共鳴,其語言便能在短時間內影響大眾的日常用語。"
-        },
-        {
-          "label": "Code-Mixing as Everyday Hong Kong Identity",
-          "label_zh": "中英夾雜作為香港日常身份認同",
-          "text": "Effortlessly blending Cantonese grammar with an English loanword like \"dope\" reflects a distinctly Hong Kong way of speaking, one that students can cite when discussing how the city's bilingual environment continues to shape a flexible, locally rooted identity rather than a purely Western or Chinese one.",
-          "text_zh": "將廣東話語法與「dope」這類英文借詞輕鬆結合,反映出香港獨特的說話方式,考生在討論香港雙語環境如何持續塑造一種靈活、植根本土的身份認同時,可引用這一點,而非簡單視之為純西方或純中式。"
-        },
-        {
-          "label": "Food Vlogger Slang Turned Into Free Brand Advertising",
-          "label_zh": "食評網紅潮語變成品牌免費宣傳",
-          "text": "Brands that quietly adopted the catchphrase in their own posts effectively received free, organic promotion without paying the original creator anything, raising fair questions about who truly benefits when a grassroots joke is repackaged for commercial marketing purposes months later.",
-          "text_zh": "悄悄在宣傳帖文中採用這句潮語的品牌,等同獲得免費的自然推廣,卻完全沒有向原創者支付任何報酬,這合理地引發疑問:當一個草根玩笑在數月後被重新包裝作商業宣傳用途時,究竟誰才是真正的得益者。"
-        },
-        {
-          "label": "Overuse Risks Flattening 'Dope' Into a Meaningless Filler Word",
-          "label_zh": "過度使用恐令「dope」淪為無意義口頭禪",
-          "text": "A counter-argument worth considering is that once a slang term is applied to literally everything, from bubble tea to skincare, it stops carrying any real descriptive weight at all, becoming an empty filler rather than genuine praise, which undercuts the very creativity that made it funny in the first place.",
-          "text_zh": "值得留意的反面論點是,一旦潮語被套用在幾乎所有事物上,由珍珠奶茶到護膚品都適用,它便不再帶有任何實質描述意義,淪為空洞的口頭禪而非真誠讚美,反而削弱了當初令人會心一笑的創意本身。"
-        }
-      ],
-      "vocab": [
-        {
-          "phrase": "code-mixing",
-          "zh": "中英夾雜",
-          "sample": "Code-mixing Cantonese and English has long been a feature of informal speech among young Hongkongers."
-        },
-        {
-          "phrase": "viral tagline",
-          "zh": "爆紅標語",
-          "sample": "The viral tagline spread so quickly that even unrelated brands began using it in their adverts."
-        },
-        {
-          "phrase": "take off overnight",
-          "zh": "一夜爆紅",
-          "sample": "A single offhand remark on a webcast show can take off overnight on Threads."
-        },
-        {
-          "phrase": "subculture",
-          "zh": "次文化",
-          "sample": "Hip-hop and skateboard subculture rarely reaches the mainstream as quickly as this phrase did."
-        },
-        {
-          "phrase": "internet slang",
-          "zh": "網絡潮語",
-          "sample": "New internet slang terms are often borrowed from English and reshaped to fit local speech."
-        },
-        {
-          "phrase": "trend-jacking",
-          "zh": "借勢營銷",
-          "sample": "Several food brands were accused of trend-jacking once the phrase became popular."
-        },
-        {
-          "phrase": "exaggerated praise",
-          "zh": "誇張讚美",
-          "sample": "The exaggerated praise style used in the original clip became the whole point of the joke."
-        },
-        {
-          "phrase": "cultural crossover",
-          "zh": "文化跨界",
-          "sample": "The phrase is a small example of cultural crossover between American hip-hop slang and Cantonese speech."
-        },
-        {
-          "phrase": "meme culture",
-          "zh": "迷因文化",
-          "sample": "Meme culture on Threads allowed the phrase to spread far beyond its original hip-hop audience."
-        },
-        {
-          "phrase": "jump on a trend",
-          "zh": "蹭熱度",
-          "sample": "Not every brand that tries to jump on a trend manages to do so without seeming forced."
-        }
-      ],
-      "phrases": [
-        {
-          "en": "take on a life of its own",
-          "zh": "自行發展；脫離原意演變",
-          "sample": "Once shared widely enough, a joke like this can take on a life of its own."
-        },
-        {
-          "en": "enter everyday speech",
-          "zh": "融入日常用語",
-          "sample": "Within weeks, the phrase had entered everyday speech among teenagers across the city."
-        },
-        {
-          "en": "lose its original meaning",
-          "zh": "失去原有意思",
-          "sample": "Overused slang can quickly lose its original meaning once everyone applies it to everything."
-        },
-        {
-          "en": "blur the line between niche and mainstream",
-          "zh": "模糊小眾與主流之間的界線",
-          "sample": "Viral phrases like this blur the line between niche subculture and mainstream pop culture."
-        },
-        {
-          "en": "capitalise on a viral moment",
-          "zh": "把握爆紅時機",
-          "sample": "Marketers rushed to capitalise on a viral moment before public interest faded."
-        },
-        {
-          "en": "a shared cultural shorthand",
-          "zh": "共同的文化速記語",
-          "sample": "The phrase became a shared cultural shorthand that needed no further explanation among young users."
-        },
-        {
-          "en": "risk feeling contrived",
-          "zh": "有流於造作之嫌",
-          "sample": "A brand repeating the slang too often can risk feeling contrived rather than genuinely playful."
-        },
-        {
-          "en": "spread organically",
-          "zh": "自然地傳播",
-          "sample": "Unlike a paid campaign, the phrase spread organically through ordinary users' posts."
-        },
-        {
-          "en": "a fleeting cultural moment",
-          "zh": "短暫的文化現象",
-          "sample": "Linguists note that most viral slang remains a fleeting cultural moment rather than a lasting addition to the language."
-        },
-        {
-          "en": "dilute its comic effect",
-          "zh": "沖淡其幽默效果",
-          "sample": "Constant repetition of the phrase may eventually dilute its comic effect."
-        }
-      ]
+     "en": "mark a turning point for",
+     "zh": "標誌著...的轉捩點",
+     "sample": "The appointment could mark a turning point for how the museum engages with international audiences."
+    },
+    {
+     "en": "signal a shift towards",
+     "zh": "預示著邁向...的轉變",
+     "sample": "The decision may signal a shift towards closer integration between Hong Kong's and the mainland's cultural sectors."
+    },
+    {
+     "en": "raises legitimate concerns about",
+     "zh": "引發對...的合理關注",
+     "sample": "Relying so heavily on outside appointees raises legitimate concerns about opportunities for local professionals."
+    },
+    {
+     "en": "find common ground between",
+     "zh": "在...之間尋求共識",
+     "sample": "Museum boards must find common ground between importing proven expertise and nurturing homegrown talent."
+    },
+    {
+     "en": "drive home the importance of",
+     "zh": "突顯...的重要性",
+     "sample": "The transition drives home the importance of careful succession planning in any major institution."
+    },
+    {
+     "en": "set a precedent for",
+     "zh": "為...訂立先例",
+     "sample": "How the museum handles this transition could set a precedent for other cultural bodies in the city."
+    },
+    {
+     "en": "bring a wealth of experience to",
+     "zh": "為...帶來豐富經驗",
+     "sample": "The incoming director brings a wealth of experience to a museum still finding its footing."
+    },
+    {
+     "en": "cast doubt on",
+     "zh": "令人質疑",
+     "sample": "Repeated mainland appointments might cast doubt on the sector's commitment to developing local leaders."
+    },
+    {
+     "en": "reinforce Hong Kong's role as",
+     "zh": "強化香港作為...的角色",
+     "sample": "The museum's growing profile helps reinforce Hong Kong's role as a bridge between cultures."
+    },
+    {
+     "en": "come at a cost to",
+     "zh": "是以...為代價",
+     "sample": "Some argue that the convenience of hiring proven mainland leaders may come at a cost to local career progression."
+    },
+    {
+     "en": "merit public debate",
+     "zh": "值得公眾討論",
+     "sample": "Appointment decisions at publicly funded institutions merit public debate."
+    },
+    {
+     "en": "lay the groundwork for",
+     "zh": "為...奠定基礎",
+     "sample": "The new leadership is expected to lay the groundwork for the museum's next phase of growth."
+    },
+    {
+     "en": "lend legitimacy to",
+     "zh": "為...賦予認受性",
+     "sample": "The board's decision can be read as lending legitimacy to the museum's current direction."
     }
-  ]
+   ]
+  },
+  {
+   "source_name": "SCMP",
+   "source_url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3378262/hong-kong-proposes-48-hour-data-breach-notification-rule-fines-hk8m",
+   "published_date": "17 December 2026",
+   "headline": "Hong Kong to Require 48-Hour Data Breach Alerts, With Fines of Up to $8 Million",
+   "category": "law",
+   "summary_html": "<p>Hong Kong is moving to make data breach reporting <span class=\"bw\">mandatory<span class=\"tip\"><span class=\"tip-en\">required by law or rules</span><span class=\"tip-zh\">強制性的</span></span></span> for the first time, under a government proposal that would require organisations to notify the Privacy Commissioner and affected individuals within 48 hours of discovering a leak of personal data. Companies that fail to comply could face fines of up to HK$8 million, officials confirmed this week, as authorities try to close a long-standing gap in the city's privacy regime.</p><p>The proposal comes after a sharp <span class=\"bw\">surge<span class=\"tip\"><span class=\"tip-en\">a sudden large increase</span><span class=\"tip-zh\">激增</span></span></span> in reported breaches, with cases across the first eleven months of 2026 up more than 50 per cent on the same period last year, according to figures cited by officials. The wider package would also <span class=\"bw\">revive<span class=\"tip\"><span class=\"tip-en\">to bring back into use or existence</span><span class=\"tip-zh\">重新推行；復興</span></span></span> long-shelved plans to give the Privacy Commissioner's office direct <span class=\"bw\">enforcement<span class=\"tip\"><span class=\"tip-en\">the act of making sure a law or rule is obeyed</span><span class=\"tip-zh\">執法；強制執行</span></span></span> powers, regulate how third-party data processors handle information, and limit how long firms may retain customer data, while also offering free cybersecurity support to smaller businesses.</p><p>Not everyone is convinced the timing is right. Trade groups representing small and medium enterprises have warned that the new <span class=\"bw\">compliance<span class=\"tip\"><span class=\"tip-en\">the act of obeying a rule or law</span><span class=\"tip-zh\">合規；遵從</span></span></span> requirements could impose a heavy financial burden on firms already struggling with thin margins, particularly those lacking dedicated IT departments. Privacy advocates counter that Hong Kong has fallen behind international standards — the European Union's GDPR, for comparison, already demands breach notification within 72 hours — and argue that without clear <span class=\"bw\">accountability<span class=\"tip\"><span class=\"tip-en\">being responsible for one's actions and answering for them</span><span class=\"tip-zh\">問責性</span></span></span> mechanisms, companies have little incentive to <span class=\"bw\">safeguard<span class=\"tip\"><span class=\"tip-en\">to protect something from harm or loss</span><span class=\"tip-zh\">保障；保護</span></span></span> customer data. The Legislative Council is due to examine the proposals later this month, giving HKDSE students a fresh, concrete example for essays on balancing business costs against the public's right to data protection.</p>",
+   "summary_zh_html": "<p>香港政府首次建議將資料外洩通報列為<span class=\"bwz\">強制性</span>規定,擬要求機構在發現個人資料外洩事件後48小時內,通知私隱專員公署及受影響人士。官員本周證實,未能遵守規定的公司最高可被罰款800萬港元,當局希望藉此堵塞本港私隱保障制度長期存在的漏洞。</p><p>這項建議是在資料外洩個案<span class=\"bwz\">激增</span>之後提出:據官員引述的數字,2026年首十一個月的個案數字,較去年同期上升超過五成。整套建議亦會<span class=\"bwz\">重新推行</span>多年來擱置的計劃,包括賦予私隱專員公署直接的<span class=\"bwz\">執法</span>權力、規管第三方資料處理者處理資料的方式,以及限制企業保留客戶資料的期限,同時為中小企提供免費的網絡安全支援。</p><p>並非人人認同現時是推行的合適時機。多個代表中小企的商會警告,新的<span class=\"bwz\">合規</span>要求可能為盈利微薄、特別是缺乏專責資訊科技部門的企業,帶來沉重的財政負擔。私隱倡導人士則反駁指,香港在國際標準上已經落後——相比之下,歐盟《通用數據保障條例》早已要求在72小時內通報外洩事件——並認為若缺乏明確的<span class=\"bwz\">問責</span>機制,企業將缺乏誘因去<span class=\"bwz\">保障</span>客戶的資料。立法會將於本月稍後審議有關建議,為香港中學文憑考試學生提供一個切合時事、具體的例子,思考企業成本與公眾資料保障權利之間應如何取得平衡。</p>",
+   "image_scene": "In a modern open-plan office at night, a lone IT worker in a plain polo shirt stares at a wall of computer monitors glowing red with alert icons and streams of scrolling data, phone in hand as if about to make an urgent call, a clock on the wall and a half-empty coffee cup on the desk.",
+   "slides": {
+    "topic_en": "Hong Kong's New Data Breach Law",
+    "background_en": "Hong Kong proposed requiring firms to report data breaches within 48 hours or face fines of up to $8 million.",
+    "background_zh": "香港建議規定企業須在48小時內通報資料外洩,否則最高罰款800萬元。",
+    "background_hl": "report data breaches within 48 hours",
+    "analysis_en": "The rule aims to close a long-standing gap, but small businesses fear the compliance costs involved.",
+    "analysis_zh": "新規定旨在堵塞長期存在的漏洞,但中小企擔心合規成本過高。",
+    "analysis_hl": "small businesses fear the compliance costs",
+    "support_en": "Supporters argue clear accountability finally gives firms real incentive to protect customer data.",
+    "support_zh": "支持者認為,明確的問責機制終於讓企業有真正誘因去保障客戶資料。",
+    "support_hl": "gives firms real incentive to protect customer data",
+    "oppose_en": "Critics say the rule piles costly new burdens onto firms already struggling with thin margins.",
+    "oppose_zh": "批評者認為,新規定為原已利潤微薄的企業,增添昂貴的新負擔。",
+    "oppose_hl": "piles costly new burdens onto firms",
+    "vocab5": [
+     {
+      "en": "mandatory disclosure requirement",
+      "zh": "強制披露規定"
+     },
+     {
+      "en": "impose a heavy financial burden",
+      "zh": "施加沉重財政負擔"
+     },
+     {
+      "en": "close a regulatory gap",
+      "zh": "堵塞監管漏洞"
+     },
+     {
+      "en": "strengthen data protection",
+      "zh": "加強資料保障"
+     },
+     {
+      "en": "weigh costs against public interest",
+      "zh": "衡量成本與公眾利益"
+     }
+    ],
+    "question_en": "Should small businesses be exempt from strict data breach reporting rules?",
+    "question_zh": "中小企是否應獲豁免遵守嚴格的資料外洩通報規定?",
+    "question_hl": "exempt from strict data breach reporting rules"
+   },
+   "cover_text": {
+    "zh_kicker": "私隱新規",
+    "zh_title": [
+     "外洩罰款",
+     "高達800萬"
+    ],
+    "zh_hl": "800萬",
+    "zh_sub": "48小時內須通報",
+    "en": "Hong Kong to fine data breach silence up to $8m"
+   },
+   "vocab": [
+    {
+     "phrase": "mandatory reporting requirement",
+     "zh": "強制通報規定",
+     "sample": "The new mandatory reporting requirement forces companies to disclose breaches almost immediately."
+    },
+    {
+     "phrase": "legislative blind spot",
+     "zh": "立法上的盲點",
+     "sample": "Lawmakers hope the bill will close a long-standing legislative blind spot in data protection."
+    },
+    {
+     "phrase": "personal data leak",
+     "zh": "個人資料外洩",
+     "sample": "A personal data leak at a major retailer exposed thousands of customers' phone numbers."
+    },
+    {
+     "phrase": "enforcement powers",
+     "zh": "執法權力",
+     "sample": "Giving the watchdog direct enforcement powers would let it fine offenders without going to court."
+    },
+    {
+     "phrase": "data retention period",
+     "zh": "資料保留期限",
+     "sample": "Limiting the data retention period reduces how long a leaked database remains useful to criminals."
+    },
+    {
+     "phrase": "compliance costs",
+     "zh": "合規成本",
+     "sample": "Smaller firms often find compliance costs disproportionately harder to absorb than large corporations."
+    },
+    {
+     "phrase": "cybersecurity support",
+     "zh": "網絡安全支援",
+     "sample": "Free cybersecurity support could help small businesses that cannot afford their own IT security teams."
+    },
+    {
+     "phrase": "breach notification",
+     "zh": "外洩通報",
+     "sample": "Prompt breach notification gives victims a chance to change passwords before criminals can exploit stolen data."
+    },
+    {
+     "phrase": "global best practice",
+     "zh": "全球最佳做法",
+     "sample": "Privacy advocates argue Hong Kong's rules have fallen behind global best practice set by the GDPR."
+    },
+    {
+     "phrase": "third-party data processor",
+     "zh": "第三方資料處理者",
+     "sample": "Many companies outsource sensitive information to a third-party data processor without fully vetting its security."
+    },
+    {
+     "phrase": "financial penalty",
+     "zh": "罰款",
+     "sample": "A financial penalty of several million dollars is meant to deter companies from treating data security casually."
+    },
+    {
+     "phrase": "thin profit margin",
+     "zh": "微薄利潤",
+     "sample": "Businesses operating on a thin profit margin say every new compliance rule adds real strain."
+    }
+   ],
+   "phrases": [
+    {
+     "en": "close a long-standing gap in",
+     "zh": "堵塞...長期存在的漏洞",
+     "sample": "The bill aims to close a long-standing gap in how Hong Kong protects personal data."
+    },
+    {
+     "en": "fall behind international standards",
+     "zh": "落後於國際標準",
+     "sample": "Critics say Hong Kong's privacy law has fallen behind international standards for years."
+    },
+    {
+     "en": "impose a disproportionate burden on",
+     "zh": "對...造成不成比例的負擔",
+     "sample": "Opponents argue the rule would impose a disproportionate burden on smaller firms."
+    },
+    {
+     "en": "give little incentive to",
+     "zh": "使...缺乏誘因",
+     "sample": "Without penalties, loose regulation gives little incentive to invest in better security."
+    },
+    {
+     "en": "strike the right balance between",
+     "zh": "在...之間取得合適平衡",
+     "sample": "Lawmakers must strike the right balance between protecting consumers and easing business costs."
+    },
+    {
+     "en": "come under growing pressure to",
+     "zh": "面臨日增的壓力要...",
+     "sample": "Regulators have come under growing pressure to toughen Hong Kong's outdated privacy rules."
+    },
+    {
+     "en": "leave consumers exposed to",
+     "zh": "令消費者暴露於...風險",
+     "sample": "Weak reporting rules can leave consumers exposed to fraud for months before they learn of a leak."
+    },
+    {
+     "en": "a step in the right direction",
+     "zh": "朝正確方向邁出的一步",
+     "sample": "Even skeptics admit the proposal is a step in the right direction for data protection."
+    },
+    {
+     "en": "hold companies to account",
+     "zh": "要求企業問責",
+     "sample": "Direct fining powers would finally let the watchdog hold companies to account."
+    },
+    {
+     "en": "chip away at public confidence in",
+     "zh": "削弱公眾對...的信心",
+     "sample": "Repeated data leaks can chip away at public confidence in how institutions handle personal information."
+    },
+    {
+     "en": "swing opinion towards",
+     "zh": "令意見傾向於...",
+     "sample": "Free cybersecurity support may swing opinion towards small firms accepting the new rule."
+    },
+    {
+     "en": "add urgency to calls for",
+     "zh": "為...的呼聲增添迫切性",
+     "sample": "The sharp rise in breaches adds urgency to calls for tightening Hong Kong's privacy law."
+    }
+   ]
+  },
+  {
+   "source_name": "SCMP",
+   "source_url": "https://www.scmp.com/business/china-business/article/3378091/hong-kong-stocks-near-3-week-low-ai-investment-angst-and-slow-china-economy",
+   "published_date": "17 December 2026",
+   "headline": "Hong Kong Stocks Slide Near Three-Week Low as AI Spending Doubts Resurface",
+   "category": "econ",
+   "summary_html": "<p>Hong Kong's stock market slipped to its lowest level in nearly three weeks, as renewed doubts over the sustainability of global artificial intelligence spending combined with <span class=\"bw\">sluggish<span class=\"tip\"><span class=\"tip-en\">moving or growing slowly; lacking energy</span><span class=\"tip-zh\">遲緩的；疲弱的</span></span></span> mainland Chinese economic data to dampen investor sentiment. The benchmark Hang Seng Index closed down 0.9 per cent, its weakest finish since late November, while the tech-heavy sub-index fell by a full percentage point as technology shares bore the brunt of the sell-off.</p><p>The latest wobble follows a now-familiar pattern this year: whenever a major technology firm's earnings <span class=\"bw\">cast doubt<span class=\"tip\"><span class=\"tip-en\">to make people less certain about something</span><span class=\"tip-zh\">引起懷疑</span></span></span> on whether massive AI infrastructure spending will eventually pay off, Hong Kong-listed tech stocks tend to <span class=\"bw\">retreat<span class=\"tip\"><span class=\"tip-en\">to move back or withdraw from a position</span><span class=\"tip-zh\">回落；撤退</span></span></span> sharply, given how heavily the index now leans on a handful of technology giants. Adding to the gloom, one economist noted there was no sign of meaningful fiscal stimulus from Beijing on the horizon, leaving markets to absorb weak growth figures largely on their own.</p><p>For ordinary investors, the episode is a reminder that a market so <span class=\"bw\">concentrated<span class=\"tip\"><span class=\"tip-en\">focused heavily on a small number of things</span><span class=\"tip-zh\">集中的</span></span></span> in a single sector can swing sharply on sentiment alone, even without any fundamentally new bad news. Analysts remain divided over whether the AI investment boom that has <span class=\"bw\">propelled<span class=\"tip\"><span class=\"tip-en\">to drive or push forward with force</span><span class=\"tip-zh\">推動；推進</span></span></span> Hong Kong equities for much of 2026 still has room to run, or whether today's high valuations leave little <span class=\"bw\">cushion<span class=\"tip\"><span class=\"tip-en\">something that provides protection against a shock or loss</span><span class=\"tip-zh\">緩衝</span></span></span> against further disappointment. For HKDSE students, the swings offer a vivid illustration of how global technology trends, domestic policy decisions and investor psychology interact to move markets that affect ordinary Hongkongers' pensions and savings.</p>",
+   "summary_zh_html": "<p>香港股市跌至近三星期以來的低位,原因是市場再度對全球人工智能支出能否持續產生懷疑,加上內地經濟數據<span class=\"bwz\">疲弱</span>,打擊了投資者情緒。恒生指數收市下跌0.9%,創下自11月底以來最差收市表現,而以科技股為主的分類指數更下跌一個百分點,科技股成為這次拋售的重災區。</p><p>今次波動延續了今年以來一個頗為熟悉的模式:每當有大型科技企業的業績<span class=\"bwz\">引起懷疑</span>,令市場質疑龐大的人工智能基建支出能否最終帶來回報,香港上市的科技股往往會大幅<span class=\"bwz\">回落</span>,原因是指數目前相當依賴少數幾間科技巨企。令市況更添愁雲的是,有經濟師指出,目前未見北京有推出實質財政刺激措施的跡象,令市場幾乎要獨力消化疲弱的增長數據。</p><p>對一般投資者而言,這次波動提醒大家,一個高度<span class=\"bwz\">集中</span>於單一板塊的市場,即使沒有任何根本性的壞消息,也可能單憑市場情緒而大幅波動。分析師對於今年大部分時間<span class=\"bwz\">推動</span>香港股市上揚的人工智能投資熱潮,是否仍有上升空間,還是目前偏高的估值已令市場缺乏抵禦進一步失望的<span class=\"bwz\">緩衝</span>,意見仍然分歧。對香港中學文憑考試學生而言,這次波動生動說明了全球科技趨勢、本地政策決定與投資者心理三者,如何共同左右影響普通港人退休金與儲蓄的市場。</p>",
+   "image_scene": "Inside a busy stock brokerage viewing hall in Central, rows of anonymous office workers in business attire stare up at a huge wall-mounted display board filled with red falling arrows and ticking numbers, some sitting with phones in hand, others standing with arms crossed looking concerned, floor-to-ceiling windows showing a grey Hong Kong skyline behind them.",
+   "slides": {
+    "topic_en": "Hong Kong Stocks and AI Doubts",
+    "background_en": "The Hang Seng Index fell 0.9 per cent to a near three-week low amid fresh doubts about AI spending.",
+    "background_zh": "恒生指數下跌0.9%,創近三周新低,因市場再對人工智能支出產生疑慮。",
+    "background_hl": "fresh doubts about AI spending",
+    "analysis_en": "The sell-off shows how heavily Hong Kong's market now depends on a handful of technology giants.",
+    "analysis_zh": "這次拋售反映香港股市目前高度依賴少數科技巨企。",
+    "analysis_hl": "depends on a handful of technology giants",
+    "support_en": "Some analysts argue the AI investment boom still has considerable room left to run.",
+    "support_zh": "部分分析師認為,人工智能投資熱潮仍有相當大的上升空間。",
+    "support_hl": "still has considerable room left to run",
+    "oppose_en": "Others warn today's high valuations leave markets little cushion against further disappointment.",
+    "oppose_zh": "另一些人則警告,目前偏高的估值令市場幾乎沒有抵禦進一步失望的緩衝。",
+    "oppose_hl": "leave markets little cushion against further disappointment",
+    "vocab5": [
+     {
+      "en": "a market correction",
+      "zh": "市場調整／回調"
+     },
+     {
+      "en": "investor sentiment sours",
+      "zh": "投資者情緒轉差"
+     },
+     {
+      "en": "heavily concentrated index",
+      "zh": "高度集中的指數"
+     },
+     {
+      "en": "fiscal stimulus measures",
+      "zh": "財政刺激措施"
+     },
+     {
+      "en": "overheated valuations",
+      "zh": "估值過高"
+     }
+    ],
+    "question_en": "Is Hong Kong's stock market too dependent on a few technology giants?",
+    "question_zh": "香港股市是否過度依賴少數幾間科技巨企?",
+    "question_hl": "too dependent on a few technology giants"
+   },
+   "cover_text": {
+    "zh_kicker": "港股下挫",
+    "zh_title": [
+     "AI憂慮",
+     "拖累恒指"
+    ],
+    "zh_hl": "AI憂慮",
+    "zh_sub": "創近三周新低",
+    "en": "Hong Kong stocks hit near three-week low on AI doubts"
+   },
+   "vocab": [
+    {
+     "phrase": "benchmark index",
+     "zh": "基準指數",
+     "sample": "The benchmark index tracks the overall performance of the city's biggest listed companies."
+    },
+    {
+     "phrase": "investor sentiment",
+     "zh": "投資者情緒",
+     "sample": "Weak investor sentiment can push share prices down even when a company's fundamentals remain solid."
+    },
+    {
+     "phrase": "fiscal stimulus",
+     "zh": "財政刺激",
+     "sample": "Without fresh fiscal stimulus from Beijing, mainland growth may continue to disappoint investors."
+    },
+    {
+     "phrase": "market valuation",
+     "zh": "市場估值",
+     "sample": "Some analysts believe the current market valuation of tech shares has become unsustainably high."
+    },
+    {
+     "phrase": "share price slump",
+     "zh": "股價急挫",
+     "sample": "A sharp share price slump wiped billions off the value of Hong Kong-listed technology companies in a single session."
+    },
+    {
+     "phrase": "earnings report",
+     "zh": "業績報告",
+     "sample": "A disappointing earnings report from a major tech firm can trigger a global wave of selling."
+    },
+    {
+     "phrase": "economic slowdown",
+     "zh": "經濟放緩",
+     "sample": "A prolonged economic slowdown on the mainland tends to weigh heavily on Hong Kong-listed stocks."
+    },
+    {
+     "phrase": "growth outlook",
+     "zh": "增長前景",
+     "sample": "A weaker growth outlook across the region often triggers broad declines in share prices."
+    },
+    {
+     "phrase": "infrastructure spending",
+     "zh": "基建支出",
+     "sample": "Questions over the payoff from massive AI infrastructure spending have rattled markets worldwide."
+    },
+    {
+     "phrase": "technology-heavy index",
+     "zh": "科技股主導的指數",
+     "sample": "A technology-heavy index tends to be far more volatile than a broadly diversified one."
+    },
+    {
+     "phrase": "price swings",
+     "zh": "價格波動",
+     "sample": "Sharp price swings make it harder for ordinary savers to plan for retirement."
+    },
+    {
+     "phrase": "potential pitfalls",
+     "zh": "潛在風險／陷阱",
+     "sample": "Analysts flagged significant potential pitfalls if AI spending fails to deliver the promised returns."
+    }
+   ],
+   "phrases": [
+    {
+     "en": "weigh on investor sentiment",
+     "zh": "打擊投資者情緒",
+     "sample": "Weak mainland data continues to weigh on investor sentiment across the region."
+    },
+    {
+     "en": "bear the brunt of the sell-off",
+     "zh": "首當其衝承受拋售壓力",
+     "sample": "Technology shares bore the brunt of the sell-off as doubts over AI spending resurfaced."
+    },
+    {
+     "en": "follow a familiar pattern",
+     "zh": "延續一貫的模式",
+     "sample": "The market's reaction followed a familiar pattern seen repeatedly throughout the year."
+    },
+    {
+     "en": "leave little room for error",
+     "zh": "幾乎沒有犯錯空間",
+     "sample": "Sky-high valuations leave little room for error if earnings disappoint even slightly."
+    },
+    {
+     "en": "show no sign of",
+     "zh": "未見任何跡象",
+     "sample": "Beijing has shown no sign of rolling out the large-scale stimulus some investors were hoping for."
+    },
+    {
+     "en": "remain divided over whether",
+     "zh": "對於是否...意見仍然分歧",
+     "sample": "Economists remain divided over whether the AI investment boom can be sustained into next year."
+    },
+    {
+     "en": "swing sharply on sentiment alone",
+     "zh": "單憑情緒已大幅波動",
+     "sample": "A thinly traded market can swing sharply on sentiment alone, without any real change in fundamentals."
+    },
+    {
+     "en": "leave markets exposed to",
+     "zh": "令市場容易受到...衝擊",
+     "sample": "Heavy reliance on a few sectors leaves markets exposed to sudden shocks."
+    },
+    {
+     "en": "fail to live up to expectations",
+     "zh": "未能達到預期",
+     "sample": "If AI spending fails to live up to expectations, related stocks could fall sharply."
+    },
+    {
+     "en": "ripple through the wider market",
+     "zh": "波及更廣泛的市場",
+     "sample": "Doubts about one company's earnings can quickly ripple through the wider market."
+    },
+    {
+     "en": "offer a cautionary tale about",
+     "zh": "提供...的警示",
+     "sample": "The sell-off offers a cautionary tale about markets that depend too heavily on a single narrative."
+    },
+    {
+     "en": "hinge on whether",
+     "zh": "取決於是否...",
+     "sample": "Future gains may hinge on whether global AI spending continues at its current pace."
+    },
+    {
+     "en": "temper investor expectations",
+     "zh": "為投資者的期望降溫",
+     "sample": "Policymakers may need to temper investor expectations about further stimulus."
+    }
+   ]
+  },
+  {
+   "source_name": "SCMP",
+   "source_url": "https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378201/hong-kong-ends-dubais-streak-win-worlds-leading-airport-2026-travel-awards",
+   "published_date": "16 December 2026",
+   "headline": "Hong Kong International Airport Ends Dubai's Six-Year Reign as World's Leading Airport",
+   "category": "urban",
+   "summary_html": "<p>Hong Kong International Airport has been crowned \"World's Leading Airport\" at the 2026 World Travel Awards, ending Dubai International Airport's six-year <span class=\"bw\">reign<span class=\"tip\"><span class=\"tip-en\">a long period of holding a title or being dominant</span><span class=\"tip-zh\">稱霸時期</span></span></span> at the top. The result, announced at a gala ceremony in Tanzania, saw Hong Kong beat 20 other <span class=\"bw\">contenders<span class=\"tip\"><span class=\"tip-en\">a person or thing competing for a prize or title</span><span class=\"tip-zh\">競爭者</span></span></span> from around the globe, including several of Asia's and the Middle East's busiest hubs.</p><p>The airport also picked up \"World's Leading Airport for Customer Experience,\" its second time winning that specific <span class=\"bw\">accolade<span class=\"tip\"><span class=\"tip-en\">an award or expression of praise</span><span class=\"tip-zh\">榮譽；讚譽</span></span></span>. Airport Authority Hong Kong's chief executive said the recognition was deeply <span class=\"bw\">gratifying<span class=\"tip\"><span class=\"tip-en\">giving a feeling of pleasure and satisfaction</span><span class=\"tip-zh\">令人欣慰的</span></span></span>, crediting years of investment in facilities, staff training and passenger services for the turnaround. The win comes as the airport continues to expand, with a third runway and a growing roster of destinations aimed at keeping Hong Kong competitive as a regional aviation hub.</p><p>For a city whose economy depends heavily on trade, tourism and its role as a connecting point between mainland China and the rest of the world, the award is more than symbolic. Analysts note that an airport's reputation can directly <span class=\"bw\">influence<span class=\"tip\"><span class=\"tip-en\">to have an effect on how something develops</span><span class=\"tip-zh\">影響</span></span></span> where airlines add routes and where global firms choose to locate regional offices. Yet some travellers argue that awards voted on by frequent flyers do not always reflect everyday realities like immigration queues or luggage delays, raising the question of how much such <span class=\"bw\">rankings<span class=\"tip\"><span class=\"tip-en\">positions in a list based on comparative quality</span><span class=\"tip-zh\">排名</span></span></span> truly capture. For HKDSE students, the story offers a chance to weigh branding and reputation against lived, everyday experience in a global city competing fiercely for visitors and investment.</p>",
+   "summary_zh_html": "<p>香港國際機場在2026年度世界旅遊大獎中,獲選為「世界領先機場」,終結杜拜國際機場長達六年的<span class=\"bwz\">稱霸</span>紀錄。結果在坦桑尼亞一個頒獎典禮上公布,香港擊敗來自全球、包括多個亞洲及中東最繁忙機場在內的二十個<span class=\"bwz\">競爭對手</span>。</p><p>機場同時奪得「全球旅客體驗最佳機場」獎項,是第二次贏得這項<span class=\"bwz\">殊榮</span>。機場管理局行政總裁表示,獲得這項肯定令人十分<span class=\"bwz\">欣慰</span>,並將這次轉變歸功於多年來在設施、員工培訓及旅客服務方面的投資。這次得獎正值機場持續擴建之際,包括興建第三條跑道及增加航點,務求保持香港作為區域航空樞紐的競爭力。</p><p>對於一個經濟高度依賴貿易、旅遊業,以及作為連接內地與世界各地橋樑角色的城市而言,這個獎項的意義不止於象徵。分析人士指出,機場的聲譽可以直接<span class=\"bwz\">影響</span>航空公司增加航線的決定,以及跨國企業選擇區域辦事處地點的考慮。不過,有旅客認為,由常客投票產生的獎項,未必能反映入境檢查輪候時間或行李延誤等日常實況,令人質疑這類<span class=\"bwz\">排名</span>究竟能在多大程度上反映真實情況。對香港中學文憑考試學生而言,這篇報道提供了一個機會,思考品牌形象及聲譽,與一個在全球競逐旅客及投資的城市中,市民實際的日常體驗之間應如何衡量。</p>",
+   "image_scene": "Inside a vast, gleaming airport departure hall with soaring ceilings and huge glass walls, a diverse crowd of anonymous travellers pulls wheeled suitcases past a giant model aeroplane display, while ground staff in uniform assist an elderly couple at a check-in counter, golden evening light streaming in from outside.",
+   "slides": {
+    "topic_en": "HKIA Named World's Leading Airport",
+    "background_en": "Hong Kong International Airport won 'World's Leading Airport' at the 2026 World Travel Awards, ending Dubai's six-year streak.",
+    "background_zh": "香港國際機場於2026年世界旅遊大獎奪得「世界領先機場」,終結杜拜六年稱霸。",
+    "background_hl": "ending Dubai's six-year streak",
+    "analysis_en": "The win reflects years of investment and could help attract more airlines and global businesses.",
+    "analysis_zh": "這次得獎反映多年投資成果,有助吸引更多航空公司及跨國企業。",
+    "analysis_hl": "attract more airlines and global businesses",
+    "support_en": "Officials say the award proves years of investment in facilities and service have paid off.",
+    "support_zh": "官員表示,獎項證明多年來在設施及服務上的投資終見成果。",
+    "support_hl": "years of investment in facilities and service",
+    "oppose_en": "Some travellers argue such awards ignore everyday problems like long immigration queues.",
+    "oppose_zh": "部分旅客認為,這類獎項忽略了入境輪候時間過長等日常問題。",
+    "oppose_hl": "ignore everyday problems like long immigration queues",
+    "vocab5": [
+     {
+      "en": "a regional aviation hub",
+      "zh": "區域航空樞紐"
+     },
+     {
+      "en": "boost the city's global profile",
+      "zh": "提升城市的國際形象"
+     },
+     {
+      "en": "years of sustained investment",
+      "zh": "多年來持續的投資"
+     },
+     {
+      "en": "everyday traveller experience",
+      "zh": "旅客日常體驗"
+     },
+     {
+      "en": "fierce international competition",
+      "zh": "激烈的國際競爭"
+     }
+    ],
+    "question_en": "Do international awards really reflect what ordinary travellers experience?",
+    "question_zh": "國際獎項是否真正反映普通旅客的實際體驗?",
+    "question_hl": "really reflect what ordinary travellers experience"
+   },
+   "cover_text": {
+    "zh_kicker": "香港機場",
+    "zh_title": [
+     "擊敗杜拜",
+     "奪全球第一"
+    ],
+    "zh_hl": "全球第一",
+    "zh_sub": "終結六年稱霸紀錄",
+    "en": "Hong Kong Airport named world's best, ending Dubai's reign"
+   },
+   "vocab": [
+    {
+     "phrase": "aviation hub",
+     "zh": "航空樞紐",
+     "sample": "Hong Kong has long marketed itself as a leading aviation hub connecting East and West."
+    },
+    {
+     "phrase": "passenger experience",
+     "zh": "旅客體驗",
+     "sample": "Smooth passenger experience, from check-in to boarding, is now a key battleground among major airports."
+    },
+    {
+     "phrase": "third runway",
+     "zh": "第三條跑道",
+     "sample": "The new third runway was built to handle growing numbers of flights and passengers."
+    },
+    {
+     "phrase": "regional competitiveness",
+     "zh": "區域競爭力",
+     "sample": "Winning global awards helps the city maintain its regional competitiveness against rival hubs."
+    },
+    {
+     "phrase": "immigration queue",
+     "zh": "入境輪候",
+     "sample": "A long immigration queue can leave a poor first impression on arriving visitors."
+    },
+    {
+     "phrase": "service turnaround",
+     "zh": "服務上的轉變",
+     "sample": "The award was credited to years of service turnaround following earlier passenger complaints."
+    },
+    {
+     "phrase": "frequent flyer",
+     "zh": "常客",
+     "sample": "Many travel awards are decided by votes from frequent flyers rather than casual tourists."
+    },
+    {
+     "phrase": "city branding",
+     "zh": "城市品牌形象",
+     "sample": "Winning a global award can become a powerful tool for city branding and tourism promotion."
+    },
+    {
+     "phrase": "connecting hub",
+     "zh": "轉機樞紐",
+     "sample": "Hong Kong's position as a connecting hub between China and the world underpins much of its economy."
+    },
+    {
+     "phrase": "infrastructure expansion",
+     "zh": "基建擴建",
+     "sample": "The airport's infrastructure expansion is designed to keep pace with rising passenger numbers."
+    },
+    {
+     "phrase": "global ranking",
+     "zh": "全球排名",
+     "sample": "A high global ranking can influence where airlines decide to add new routes."
+    },
+    {
+     "phrase": "luggage delay",
+     "zh": "行李延誤",
+     "sample": "Frequent luggage delays can quietly undermine an airport's otherwise glowing reputation."
+    }
+   ],
+   "phrases": [
+    {
+     "en": "burnish its reputation as",
+     "zh": "提升其...的聲譽",
+     "sample": "The award helps burnish its reputation as one of the world's most admired airports."
+    },
+    {
+     "en": "pay dividends in the long run",
+     "zh": "長遠而言帶來回報",
+     "sample": "Years of investment in staff training appear to be paying dividends in the long run."
+    },
+    {
+     "en": "tell only part of the story",
+     "zh": "只道出部分事實",
+     "sample": "Glowing awards can tell only part of the story if ordinary travellers still face delays."
+    },
+    {
+     "en": "translate into tangible benefits",
+     "zh": "轉化為實質裨益",
+     "sample": "It remains to be seen whether the award will translate into tangible benefits like new flight routes."
+    },
+    {
+     "en": "leave something to be desired",
+     "zh": "仍有未盡完善之處",
+     "sample": "Despite the award, some travellers feel day-to-day service still leaves something to be desired."
+    },
+    {
+     "en": "give the city an edge over",
+     "zh": "令城市較...佔優",
+     "sample": "A reputation for excellent service gives the city an edge over rival aviation hubs."
+    },
+    {
+     "en": "underpin the local economy",
+     "zh": "支撐本地經濟",
+     "sample": "Tourism and trade flowing through the airport continue to underpin the local economy."
+    },
+    {
+     "en": "be achieved at the cost of",
+     "zh": "是以...為代價換取",
+     "sample": "Critics ask whether polished award campaigns are achieved at the cost of fixing basic complaints."
+    },
+    {
+     "en": "serve as a powerful advertisement for",
+     "zh": "成為...有力的宣傳",
+     "sample": "The title serves as a powerful advertisement for the city's tourism and aviation sectors."
+    },
+    {
+     "en": "mask underlying problems",
+     "zh": "掩蓋潛在問題",
+     "sample": "Some fear that headline-grabbing awards mask underlying problems like understaffing."
+    },
+    {
+     "en": "reinforce a positive image of",
+     "zh": "強化...的正面形象",
+     "sample": "The win is likely to reinforce a positive image of Hong Kong among international business travellers."
+    },
+    {
+     "en": "hinge on sustained investment",
+     "zh": "取決於持續的投資",
+     "sample": "Maintaining such a title will hinge on sustained investment rather than a single good year."
+    },
+    {
+     "en": "gloss over everyday frustrations",
+     "zh": "掩飾日常的不便",
+     "sample": "Award ceremonies can sometimes gloss over everyday frustrations that regular passengers still face."
+    }
+   ]
+  }
+ ],
+ "trends": [
+  {
+   "platforms": [
+    "ig",
+    "fb"
+   ],
+   "headline": "🎄✨ Hong Kong's WinterFest Light Shows Turn the City Into a Giant Instagram Backdrop",
+   "summary_html": "<p>Hong Kong's annual WinterFest has expanded to three districts for the first time this year, and the results are flooding social media feeds. In Central, a towering, colour-changing Christmas tree now <span class=\"bw\">dominates<span class=\"tip\"><span class=\"tip-en\">to be the most noticeable or important feature</span><span class=\"tip-zh\">主導；佔據主要位置</span></span></span> Statue Square, while the Hong Kong Space Museum's dome has been transformed into a giant \"snow globe\" with thousands of glowing orbs. Causeway Bay, lighting up for the first time, has become an <span class=\"bw\">immersive<span class=\"tip\"><span class=\"tip-en\">making you feel completely surrounded by something</span><span class=\"tip-zh\">沉浸式的</span></span></span> \"elf village\" projected onto building façades.</p><p>Instagram and Facebook feeds across the city are now filled with near-identical shots of these <span class=\"bw\">illuminated<span class=\"tip\"><span class=\"tip-en\">lit up with light</span><span class=\"tip-zh\">被照亮的</span></span></span> landmarks, with some locations drawing crowds large enough to cause minor jams at prime photo <span class=\"bw\">vantage points<span class=\"tip\"><span class=\"tip-en\">positions offering a good view of something</span><span class=\"tip-zh\">觀景位置</span></span></span>. Tourism officials are <span class=\"bw\">thrilled<span class=\"tip\"><span class=\"tip-en\">extremely pleased or excited</span><span class=\"tip-zh\">非常興奮的</span></span></span>, framing the <span class=\"bw\">spectacle<span class=\"tip\"><span class=\"tip-en\">a visually striking performance or display</span><span class=\"tip-zh\">奇觀；盛況</span></span></span> as proof that Hong Kong can compete with Tokyo or Seoul for festive tourist dollars. But as families queue for the \"perfect\" shot, some locals wonder whether the displays celebrate genuine community spirit — or simply give visitors another picture-perfect backdrop to post before moving on.</p>",
+   "summary_zh_html": "<p>香港一年一度的WinterFest今年首次擴展至三個地區舉行,成果已經洗版社交媒體版面。在中環,一棵會變色的巨型聖誕樹現時<span class=\"bwz\">主導</span>著遮打花園的景觀,而香港太空館的圓頂則化身成巨型「雪球」,綴滿數以千計發光球體。首次參與點燈的銅鑼灣,則變成一條投射於大廈外牆的<span class=\"bwz\">沉浸式</span>「精靈村」。</p><p>全城的Instagram及Facebook動態現時都塞滿了幾乎一模一樣、拍攝這些<span class=\"bwz\">亮燈</span>地標的照片,部分地點甚至因為人群聚集在最佳拍攝<span class=\"bwz\">觀景位置</span>而造成輕微擠塞。旅遊官員對此感到十分<span class=\"bwz\">興奮</span>,並將這場<span class=\"bwz\">盛況</span>形容為香港足以媲美東京或首爾、爭奪節日旅客消費的證明。不過,當一家大小排隊只為拍下「完美」一張照片時,也有本地人質疑,這些燈飾裝置究竟是在慶祝真正的社區精神,還是只是為旅客提供另一個拍完即走的「打卡」背景。</p>",
+   "causes": [
+    {
+     "label": "Festive lights as a retail lifeline",
+     "label_zh": "燈飾裝置成零售業救生圈",
+     "text": "The light displays draw huge foot traffic into Central, Causeway Bay and Tsim Sha Tsui, giving nearby restaurants, cafes and shops a welcome boost during what is traditionally a slower season for retail. For businesses still recovering from years of weak consumer spending, visitors lingering for photos can translate directly into extra sales.",
+     "text_zh": "這些燈飾裝置為中環、銅鑼灣及尖沙咀帶來龐大人流,令附近的餐廳、咖啡店及商店在傳統零售淡季中獲得一個難得的助力。對於仍在從多年疲弱消費中復元的商戶而言,旅客為拍照而逗留,往往能直接轉化為額外生意。"
+    },
+    {
+     "label": "The energy price of a mega light show",
+     "label_zh": "大型燈飾背後的能源代價",
+     "text": "Powering thousands of LED orbs, projection mapping and a towering illuminated tree across three districts for over a month consumes significant electricity, even with efficient bulbs. Environmental groups argue that as Hong Kong promotes itself as a green city, such energy-intensive spectacles deserve closer scrutiny of their carbon footprint and resource use.",
+     "text_zh": "要在三個地區、長達一個多月的時間內,為數以千計的LED燈球、投影燈效及一棵巨型亮燈聖誕樹供電,即使採用省電燈泡,耗電量仍然相當可觀。環保團體認為,當香港致力標榜自己是綠色城市之際,這類高耗能的盛大燈飾活動,其碳足印及資源消耗更應受到仔細檢視。"
+    },
+    {
+     "label": "Free spectacle, unequal footing",
+     "label_zh": "免費盛景下的不平等起點",
+     "text": "Unlike ticketed attractions, WinterFest's outdoor displays cost nothing to view, making them one of the few large-scale festive experiences accessible to lower-income families. Yet critics note that the best photo spots are often crowded fastest by those with time and mobility to arrive early, leaving shift workers and residents in outer districts with a thinner slice of the experience.",
+     "text_zh": "與需要購票的景點不同,WinterFest的戶外燈飾裝置免費開放參觀,成為少數基層家庭也能負擔的大型節日體驗之一。不過,評論指出,最佳拍攝位置往往最快被有時間及行動方便、能及早到場的人佔據,令輪班工作人士及居於偏遠地區的居民,所能分享到的體驗相對較少。"
+    },
+    {
+     "label": "Manufactured backdrops over real community",
+     "label_zh": "刻意營造的背景取代真實社區",
+     "text": "Some commentators push back against treating the lights as genuine festive culture at all, arguing the displays are essentially tourism marketing dressed up as community celebration. In their view, a city's festive spirit should grow organically from shared traditions, not be engineered primarily to produce shareable images for visitors who vanish once the photo is taken.",
+     "text_zh": "有評論者反對將這些燈飾完全視為真正的節日文化,認為這些裝置本質上是以社區慶典包裝的旅遊推廣手段。他們認為,一個城市的節日氣氛應該從共同傳統中自然孕育,而非主要為了製造可供分享的照片而刻意設計,吸引拍完照片便離去的旅客。"
+    }
+   ],
+   "vocab": [
+    {
+     "phrase": "foot traffic",
+     "zh": "人流",
+     "sample": "The light display generated enormous foot traffic for shops that had struggled during quieter months."
+    },
+    {
+     "phrase": "Instagram-worthy scene",
+     "zh": "值得打卡的場景",
+     "sample": "Families queued patiently just to pose in front of the Instagram-worthy scene."
+    },
+    {
+     "phrase": "carbon footprint",
+     "zh": "碳足印",
+     "sample": "Running thousands of lights for weeks inevitably increases an event's overall carbon footprint."
+    },
+    {
+     "phrase": "projection mapping",
+     "zh": "投影映射",
+     "sample": "Projection mapping turned an ordinary building façade into a glowing winter scene."
+    },
+    {
+     "phrase": "outdoor installation",
+     "zh": "戶外裝置",
+     "sample": "The free outdoor installation attracted visitors who could never afford a ticketed theme park visit."
+    },
+    {
+     "phrase": "seasonal tourism campaign",
+     "zh": "季節性旅遊推廣活動",
+     "sample": "Critics see the light show as part of a wider seasonal tourism campaign rather than pure festive spirit."
+    },
+    {
+     "phrase": "crowd congestion",
+     "zh": "人群擠塞",
+     "sample": "Crowd congestion at the most popular photo spot forced organisers to add extra barriers."
+    },
+    {
+     "phrase": "organic tradition",
+     "zh": "自然形成的傳統",
+     "sample": "Some argue that an organic tradition carries more meaning than one designed mainly for cameras."
+    },
+    {
+     "phrase": "shareable image",
+     "zh": "可供分享的影像",
+     "sample": "Every corner of the display seemed designed to produce one more shareable image for social media."
+    }
+   ],
+   "phrases": [
+    {
+     "en": "flood social media feeds",
+     "zh": "洗版社交媒體動態",
+     "sample": "Photos of the glowing tree quickly flooded social media feeds across the city."
+    },
+    {
+     "en": "draw crowds large enough to",
+     "zh": "吸引大批人群足以...",
+     "sample": "The display drew crowds large enough to cause minor congestion on the pavement."
+    },
+    {
+     "en": "deserve closer scrutiny",
+     "zh": "值得更仔細審視",
+     "sample": "The event's energy use deserves closer scrutiny given the city's climate commitments."
+    },
+    {
+     "en": "give a welcome boost to",
+     "zh": "為...帶來可喜的助力",
+     "sample": "The extra visitors gave a welcome boost to nearby restaurants during a traditionally quiet month."
+    },
+    {
+     "en": "leave some residents with a thinner slice of",
+     "zh": "令部分居民所得的份額較少",
+     "sample": "Uneven access to prime viewing spots leaves some residents with a thinner slice of the experience."
+    },
+    {
+     "en": "dress up as",
+     "zh": "包裝成",
+     "sample": "Critics argue the campaign is tourism marketing dressed up as genuine community celebration."
+    },
+    {
+     "en": "grow organically from",
+     "zh": "從...自然孕育",
+     "sample": "A city's festive spirit should ideally grow organically from shared local traditions."
+    },
+    {
+     "en": "vanish once the photo is taken",
+     "zh": "拍完照片便隨即離去",
+     "sample": "Some visitors seem to vanish once the photo is taken, spending little elsewhere in the district."
+    },
+    {
+     "en": "compete for festive tourist dollars",
+     "zh": "爭奪節日旅客消費",
+     "sample": "Hong Kong is increasingly competing for festive tourist dollars against Tokyo and Seoul."
+    }
+   ]
+  }
+ ]
 }

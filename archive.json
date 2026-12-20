@@ -52182,6 +52182,750 @@
    ],
    "date": "2026-12-19",
    "id": "a0701ad65"
+  },
+  {
+   "source_name": "SCMP",
+   "source_url": "https://www.scmp.com/news/hong-kong/society/article/3378661/eye-exam-smart-glasses-banned-dse-violators-disqualified",
+   "published_date": "18 December 2026",
+   "headline": "HKEAA Bans Smart Glasses and Wearables From 2027 DSE Exams",
+   "category": "school",
+   "summary_html": "<p>The Hong Kong Examinations and Assessment Authority (HKEAA) announced on Thursday that <span class=\"bw\">smart glasses<span class=\"tip\"><span class=\"tip-en\">wearable eyewear with built-in cameras, displays or AI assistants</span><span class=\"tip-zh\">內置鏡頭、屏幕或人工智能助理的穿戴式眼鏡</span></span></span> and other smart wearable devices will be <span class=\"bw\">strictly prohibited<span class=\"tip\"><span class=\"tip-en\">completely forbidden, with no exceptions</span><span class=\"tip-zh\">嚴格禁止，不設例外</span></span></span> inside Diploma of Secondary Education (DSE) examination centres from the 2027 sitting onward. The move follows reports that the City University of Hong Kong had received a handful of complaints of candidates suspected of using such devices to cheat during this year's examinations.</p><p>Under the revised rules, any candidate found carrying a smart wearable — whether worn, left on the desk, tucked in a drawer or kept in a pocket — will be <span class=\"bw\">disqualified<span class=\"tip\"><span class=\"tip-en\">barred from continuing and stripped of results</span><span class=\"tip-zh\">被取消資格，不得繼續應考</span></span></span> from the entire examination and have the whole set of results <span class=\"bw\">annulled<span class=\"tip\"><span class=\"tip-en\">officially cancelled, as if it never existed</span><span class=\"tip-zh\">正式撤銷，視作從未發生</span></span></span>, regardless of whether the device was switched on. The penalty applies uniformly across local and mainland Chinese examination centres. Candidates caught making unauthorised use of mobile phones will also face stiffer sanctions, ranging from a <span class=\"bw\">downgraded<span class=\"tip\"><span class=\"tip-en\">lowered to a worse grade</span><span class=\"tip-zh\">被調低等級</span></span></span> subject result to full disqualification, depending on the severity of the breach.</p><p>HKEAA Secretary-General Wei Xiangdong said tightened <span class=\"bw\">venue management<span class=\"tip\"><span class=\"tip-en\">the organisation and control of an examination site</span><span class=\"tip-zh\">場地管理</span></span></span> and tougher deterrents had become necessary as smart wearables grow more widespread and increasingly <span class=\"bw\">indistinguishable<span class=\"tip\"><span class=\"tip-en\">impossible to tell apart from ordinary items</span><span class=\"tip-zh\">難以分辨</span></span></span> from ordinary eyewear. Invigilators will also begin verifying candidates' identities and recording attendance only after an exam session has started, replacing the previous self-check-in app, to close a loophole that some feared could be exploited before supervision tightened. The authority's move echoes similar <span class=\"bw\">crackdowns<span class=\"tip\"><span class=\"tip-en\">forceful actions to stop illegal or rule-breaking activity</span><span class=\"tip-zh\">嚴厲打擊行動</span></span></span> in South Korea, where students caught with smart glasses in the national exam face a one-year ban, underlining a regional reckoning with how fast wearable artificial intelligence is outpacing traditional exam safeguards.</p>",
+   "summary_zh_html": "<p>香港考試及評核局（考評局）周四宣布，由2027年文憑試（DSE）起，<span class=\"bwz\">智能眼鏡</span>及其他智能穿戴裝置將在試場內被<span class=\"bwz\">嚴格禁止</span>使用。是次措施是在香港城市大學接獲數宗懷疑有考生利用有關裝置在今年考試中作弊的投訴後推出。</p><p>根據新規定，任何考生只要攜帶智能穿戴裝置——不論是佩戴在身、放在桌面、收於抽屜或藏在口袋——不論裝置是否開啟，均會被<span class=\"bwz\">取消資格</span>，整份試卷的成績亦會被<span class=\"bwz\">撤銷</span>。有關懲罰適用於本地及中國內地所有考場。考生若被發現未經授權使用手提電話，亦將面臨更嚴厲的處分，視乎違規的嚴重程度，由某一科被<span class=\"bwz\">調低等級</span>至全部科目被取消資格不等。</p><p>考評局秘書長魏向東表示，隨着智能穿戴裝置日趨普及，且外觀愈來愈與普通眼鏡<span class=\"bwz\">難以分辨</span>，加強<span class=\"bwz\">場地管理</span>及提高阻嚇力實屬必要。監考員亦將改為在考試開始後才核實考生身分及記錄出席情況，取代過往的自助登記應用程式，藉以堵塞部分人憂慮可能被利用的漏洞，待監管加強後才作核實。考評局是次行動呼應南韓的類似<span class=\"bwz\">嚴厲打擊</span>——南韓考生若被發現在全國考試中配戴智能眼鏡，將被禁考一年——反映區內正正視穿戴式人工智能發展速度已超越傳統考試防範措施的問題。</p>",
+   "image_scene": "A row of anonymous teenage students in plain school uniforms sitting at spaced-out desks inside a bright, bare-walled examination hall, pencils and answer sheets in front of them; a vigilant invigilator in business attire walking quietly along the aisle checking desks, while on a side table an ordinary-looking pair of glasses rests, hinting at hidden technology under scrutiny.",
+   "slides": {
+    "topic_en": "DSE Exam Cheating Crackdown",
+    "background_en": "The HKEAA has banned smart glasses and other wearables from DSE exam centres starting 2027.",
+    "background_zh": "考評局宣布由2027年起禁止考生在文憑試試場配戴智能眼鏡及其他智能穿戴裝置。",
+    "background_hl": "banned smart glasses",
+    "analysis_en": "The rule responds to suspected cheating cases and reflects growing concern as wearable AI becomes harder to detect.",
+    "analysis_zh": "新規定回應懷疑作弊個案，並反映隨着穿戴式人工智能裝置愈趨難以辨識，社會憂慮日增。",
+    "analysis_hl": "wearable AI",
+    "support_en": "Strict bans protect fairness for all candidates and preserve public trust in Hong Kong's examination system.",
+    "support_zh": "嚴格禁令保障所有考生的公平性，並維護公眾對香港考試制度的信任。",
+    "support_hl": "protect fairness",
+    "oppose_en": "Some worry that blanket bans on wearables unfairly punish honest students without tackling why candidates resort to cheating in the first place.",
+    "oppose_zh": "有人擔心一刀切禁止穿戴裝置會誤傷誠實的考生，卻未能解決考生作弊的根本原因。",
+    "oppose_hl": "blanket bans",
+    "vocab5": [
+     {
+      "en": "zero-tolerance policy",
+      "zh": "零容忍政策"
+     },
+     {
+      "en": "exam integrity",
+      "zh": "考試誠信"
+     },
+     {
+      "en": "wearable technology",
+      "zh": "穿戴式科技"
+     },
+     {
+      "en": "disciplinary deterrent",
+      "zh": "懲戒性阻嚇"
+     },
+     {
+      "en": "academic dishonesty",
+      "zh": "學術不誠實行為"
+     }
+    ],
+    "question_en": "Should schools rely on strict bans and surveillance, or focus on redesigning exams to make cheating with hidden technology pointless?",
+    "question_zh": "學校應依賴嚴格禁令及監察，還是應著手重新設計考試，令利用隱藏科技作弊變得毫無意義？",
+    "question_hl": "redesigning exams"
+   },
+   "cover_text": {
+    "zh_kicker": "DSE防作弊",
+    "zh_title": [
+     "智能眼鏡",
+     "入場即DQ"
+    ],
+    "zh_hl": "DQ",
+    "zh_sub": "違規即撤銷全部成績",
+    "en": "HKEAA bans smart glasses and wearables from 2027 DSE exams"
+   },
+   "vocab": [
+    {
+     "phrase": "invigilator",
+     "zh": "監考員",
+     "sample": "The invigilator confiscated a smartwatch from a candidate's desk before the papers were even handed out."
+    },
+    {
+     "phrase": "disqualification",
+     "zh": "取消資格",
+     "sample": "Disqualification remains the harshest penalty the examinations authority can impose on a candidate."
+    },
+    {
+     "phrase": "covert surveillance",
+     "zh": "秘密監察",
+     "sample": "Exam centres are stepping up covert surveillance to catch candidates hiding devices under their sleeves."
+    },
+    {
+     "phrase": "device confiscation",
+     "zh": "沒收裝置",
+     "sample": "Device confiscation at the door is now standard procedure for anyone suspected of carrying a smart wearable."
+    },
+    {
+     "phrase": "wearable device",
+     "zh": "穿戴式裝置",
+     "sample": "Any wearable device discovered on a candidate's person will now result in automatic disqualification."
+    },
+    {
+     "phrase": "academic integrity",
+     "zh": "學術誠信",
+     "sample": "Protecting academic integrity is the main justification officials gave for the new smart glasses ban."
+    },
+    {
+     "phrase": "zero-tolerance approach",
+     "zh": "零容忍態度",
+     "sample": "The authority's zero-tolerance approach means even a switched-off device is enough to end a candidate's exam."
+    },
+    {
+     "phrase": "identity verification",
+     "zh": "身分核實",
+     "sample": "Identity verification will now take place only after the exam session has already begun."
+    },
+    {
+     "phrase": "examination malpractice",
+     "zh": "考試舞弊行為",
+     "sample": "Cases of examination malpractice involving hidden technology have risen sharply across the region."
+    },
+    {
+     "phrase": "punitive measure",
+     "zh": "懲罰性措施",
+     "sample": "The punitive measure of full disqualification is designed to outweigh any temptation to cheat."
+    },
+    {
+     "phrase": "technological arms race",
+     "zh": "科技軍備競賽",
+     "sample": "Exam regulators are now locked in a technological arms race against ever-smaller cheating devices."
+    },
+    {
+     "phrase": "breach of regulations",
+     "zh": "違反規定",
+     "sample": "Even an unintentional breach of regulations, such as carrying a switched-off device, now carries the harshest penalty."
+    }
+   ],
+   "phrases": [
+    {
+     "en": "enforce a zero-tolerance policy",
+     "zh": "執行零容忍政策",
+     "sample": "Many argue that examination bodies must enforce a zero-tolerance policy to protect the credibility of public exams."
+    },
+    {
+     "en": "close a dangerous loophole",
+     "zh": "堵塞危險的漏洞",
+     "sample": "The new check-in procedure was designed to close a dangerous loophole in exam-hall security."
+    },
+    {
+     "en": "erode public confidence in exams",
+     "zh": "侵蝕公眾對考試的信心",
+     "sample": "Repeated cheating scandals risk eroding public confidence in the fairness of the examination system."
+    },
+    {
+     "en": "keep pace with emerging technology",
+     "zh": "跟上新興科技的步伐",
+     "sample": "Regulators admit it is difficult to keep pace with emerging technology that can be disguised as ordinary eyewear."
+    },
+    {
+     "en": "punish innocent candidates by mistake",
+     "zh": "誤將無辜考生一併懲處",
+     "sample": "Critics worry that a blanket ban could punish innocent candidates by mistake if a device is carried unknowingly."
+    },
+    {
+     "en": "safeguard the credibility of public exams",
+     "zh": "維護公開考試的公信力",
+     "sample": "Strict penalties are intended to safeguard the credibility of public exams like the DSE."
+    },
+    {
+     "en": "draw a clear line between convenience and cheating",
+     "zh": "在方便與作弊之間劃出明確界線",
+     "sample": "The new rule tries to draw a clear line between convenience and cheating when it comes to wearable gadgets."
+    },
+    {
+     "en": "tip the balance toward fairness",
+     "zh": "令天平傾向公平一方",
+     "sample": "Supporters say the ban tips the balance toward fairness for the vast majority of honest candidates."
+    },
+    {
+     "en": "set a troubling precedent for surveillance",
+     "zh": "為監控設下令人憂慮的先例",
+     "sample": "Some commentators worry that stricter exam-hall checks could set a troubling precedent for surveillance in other settings."
+    },
+    {
+     "en": "respond to a genuine threat to exam security",
+     "zh": "回應對考試安全的真實威脅",
+     "sample": "The authority insists the policy responds to a genuine threat to exam security, not an imagined one."
+    },
+    {
+     "en": "weigh deterrence against proportionality",
+     "zh": "衡量阻嚇作用與相稱性",
+     "sample": "Policymakers must weigh deterrence against proportionality when a single device can cancel an entire exam record."
+    },
+    {
+     "en": "adapt exam rules to a fast-changing world",
+     "zh": "因應瞬息萬變的世界調整考試規則",
+     "sample": "Education authorities worldwide are being forced to adapt exam rules to a fast-changing world of wearable technology."
+    }
+   ],
+   "date": "2026-12-20",
+   "id": "a871d4685"
+  },
+  {
+   "source_name": "The Standard",
+   "source_url": "https://www.thestandard.com.hk/news/article/351602/Govt-announces-first-batch-of-Hong-Kong-intangible-cultural-heritage-bearers",
+   "published_date": "16 December 2026",
+   "headline": "Hong Kong Names Its First Batch of Intangible Cultural Heritage Bearers",
+   "category": "hk",
+   "summary_html": "<p>The Leisure and Cultural Services Department's Intangible Cultural Heritage (ICH) Office announced on Wednesday the city's first group of officially recognised <span class=\"bw\">heritage bearers<span class=\"tip\"><span class=\"tip-en\">people or groups formally recognised as keepers of a cultural tradition</span><span class=\"tip-zh\">獲正式認可的傳承人或團體</span></span></span>, comprising 21 individuals and 15 groups across 18 items on Hong Kong's Representative List. It is the first time the city has formally identified such custodians under a dedicated mechanism, rather than simply listing the traditions themselves.</p><p>The recognised items span a wide range of local customs, including Cantonese opera, the Chiu Chow community's Yu Lan Festival, the Cheung Chau Jiao Festival and the Tai Hang Fire Dragon Dance performed during the Mid-Autumn Festival, as well as everyday practices such as milk tea making. To qualify, candidates needed more than two decades of <span class=\"bw\">hands-on<span class=\"tip\"><span class=\"tip-en\">practical, done through direct personal experience rather than theory</span><span class=\"tip-zh\">親身實踐的，並非紙上談兵</span></span></span> experience and had to demonstrate <span class=\"bw\">mastery<span class=\"tip\"><span class=\"tip-en\">a very high level of skill or knowledge</span><span class=\"tip-zh\">精湛的技藝或學識</span></span></span> of a tradition's core techniques. Crucially, bearers are also expected to actively <span class=\"bw\">groom successors<span class=\"tip\"><span class=\"tip-en\">train and prepare the next generation to take over</span><span class=\"tip-zh\">培訓接班人</span></span></span> and promote their craft publicly, rather than simply practising it in private.</p><p>Officials say the new system is designed to address growing anxiety that many traditional skills risk <span class=\"bw\">dying out<span class=\"tip\"><span class=\"tip-en\">gradually disappearing until nothing is left</span><span class=\"tip-zh\">逐漸消失殆盡</span></span></span> as older practitioners retire without apprentices to carry on their work. By formally honouring individual masters rather than treating heritage as an abstract list, the government hopes to give these traditions renewed <span class=\"bw\">visibility<span class=\"tip\"><span class=\"tip-en\">public attention and recognition</span><span class=\"tip-zh\">公眾關注度</span></span></span> and encourage younger Hongkongers to see cultural inheritance as a viable, respected pursuit rather than a <span class=\"bw\">fading<span class=\"tip\"><span class=\"tip-en\">gradually weakening or losing importance</span><span class=\"tip-zh\">逐漸式微的</span></span></span> relic of the past.</p>",
+   "summary_zh_html": "<p>康樂及文化事務署轄下非物質文化遺產（非遺）辦事處周三宣布，公布本港首批獲正式認可的<span class=\"bwz\">傳承人</span>，涵蓋21名個人及15個團體，合共涉及18個「代表性項目清單」上的項目。這是本港首次透過專設機制正式認可有關傳承人，而非單純為傳統項目列表。</p><p>獲認可的項目涵蓋多項本地傳統，包括粵劇、潮州社群的盂蘭勝會、長洲太平清醮，以及中秋節期間舉行的大坑舞火龍，亦包括奶茶製作等日常技藝。申請人須具備逾二十年<span class=\"bwz\">親身實踐</span>的經驗，並能展示對該項傳統核心技藝的<span class=\"bwz\">精湛造詣</span>。更重要的是，傳承人須積極<span class=\"bwz\">培訓接班人</span>，並公開推廣其技藝，而非僅僅私下修習。</p><p>官員表示，新制度旨在回應社會對許多傳統技藝可能因年邁師傅退休而後繼無人，最終<span class=\"bwz\">逐漸消失</span>的憂慮。政府期望透過正式表揚個別大師，而非僅將文化遺產視為抽象清單，能為這些傳統帶來新的<span class=\"bwz\">公眾關注</span>，並鼓勵年輕一代視文化傳承為值得尊重的出路，而非一項<span class=\"bwz\">日漸式微</span>的舊時遺風。</p>",
+   "image_scene": "An elderly artisan's weathered hands carefully stringing a traditional lion-dance drum backstage, surrounded by folded Cantonese opera costumes, a well-worn fire-dragon prop made of straw, and burning incense sticks in a dim community hall, with a few onlookers of mixed ages watching respectfully from a short distance.",
+   "slides": {
+    "topic_en": "Hong Kong's First Heritage Bearers",
+    "background_en": "The government has named its first batch of officially recognised intangible cultural heritage bearers across 18 local traditions.",
+    "background_zh": "政府公布本港首批獲正式認可的非物質文化遺產傳承人，涵蓋18項本地傳統。",
+    "background_hl": "officially recognised intangible cultural heritage bearers",
+    "analysis_en": "The scheme responds to fears that ageing masters may retire without training anyone to continue their craft.",
+    "analysis_zh": "計劃回應社會對年邁師傅退休後，技藝後繼無人的憂慮。",
+    "analysis_hl": "ageing masters",
+    "support_en": "Recognising individual bearers gives traditional skills real prestige and motivates young people to learn them.",
+    "support_zh": "正式認可個別傳承人為傳統技藝帶來真正地位，並激勵年輕人學習。",
+    "support_hl": "real prestige",
+    "oppose_en": "Sceptics note that formal titles alone cannot guarantee enough apprentices or funding to keep a dying craft alive.",
+    "oppose_zh": "質疑者指出，單憑正式頭銜不能保證有足夠學徒或資金讓式微技藝得以延續。",
+    "oppose_hl": "formal titles alone",
+    "vocab5": [
+     {
+      "en": "cultural inheritance",
+      "zh": "文化傳承"
+     },
+     {
+      "en": "intangible heritage",
+      "zh": "非物質文化遺產"
+     },
+     {
+      "en": "custodian of tradition",
+      "zh": "傳統的守護者"
+     },
+     {
+      "en": "apprenticeship",
+      "zh": "師徒制／學徒制"
+     },
+     {
+      "en": "dying craft",
+      "zh": "式微的技藝"
+     }
+    ],
+    "question_en": "How can Hong Kong ensure traditional crafts survive beyond ceremonial recognition and official titles?",
+    "question_zh": "香港應如何確保傳統技藝的傳承，不止於儀式性的表揚及官方頭銜？",
+    "question_hl": "ceremonial recognition"
+   },
+   "cover_text": {
+    "zh_kicker": "非遺傳承",
+    "zh_title": [
+     "首批傳承人",
+     "21人15組"
+    ],
+    "zh_hl": "21人15組",
+    "zh_sub": "涵蓋粵劇、舞火龍等18項目",
+    "en": "Hong Kong names first official heritage bearers for 18 traditions"
+   },
+   "vocab": [
+    {
+     "phrase": "heritage bearer",
+     "zh": "傳承人",
+     "sample": "Each heritage bearer must have more than twenty years of hands-on experience in their craft."
+    },
+    {
+     "phrase": "representative list",
+     "zh": "代表性項目清單",
+     "sample": "The Cheung Chau Jiao Festival appears on Hong Kong's Representative List of intangible traditions."
+    },
+    {
+     "phrase": "skill transmission",
+     "zh": "技藝傳承",
+     "sample": "Effective skill transmission depends on patient, one-to-one teaching over many years."
+    },
+    {
+     "phrase": "successor",
+     "zh": "接班人",
+     "sample": "Finding a committed successor is often harder than mastering the craft itself."
+    },
+    {
+     "phrase": "dying out",
+     "zh": "逐漸消失",
+     "sample": "Officials fear that several folk customs are dying out as elderly practitioners retire without successors."
+    },
+    {
+     "phrase": "community custom",
+     "zh": "社區習俗",
+     "sample": "The Yu Lan Festival remains a deeply rooted community custom within the Chiu Chow community."
+    },
+    {
+     "phrase": "cultural lineage",
+     "zh": "文化傳承脈絡",
+     "sample": "Each recognised bearer represents an unbroken cultural lineage stretching back generations."
+    },
+    {
+     "phrase": "cultural custodianship",
+     "zh": "文化守護責任",
+     "sample": "The new scheme formalises cultural custodianship by naming specific individuals responsible for each tradition."
+    },
+    {
+     "phrase": "generational handover",
+     "zh": "世代交接",
+     "sample": "A smooth generational handover is essential if century-old skills are to survive into the next decade."
+    },
+    {
+     "phrase": "communal ritual",
+     "zh": "社群儀式",
+     "sample": "The fire dragon dance is a communal ritual that draws neighbours together once a year."
+    },
+    {
+     "phrase": "ritual performance",
+     "zh": "儀式表演",
+     "sample": "The fire dragon dance is as much a ritual performance as it is a form of entertainment."
+    },
+    {
+     "phrase": "inherited skill",
+     "zh": "傳承技藝",
+     "sample": "Mastering an inherited skill like lion-dance drumming can take well over a decade of practice."
+    }
+   ],
+   "phrases": [
+    {
+     "en": "safeguard cultural heritage for future generations",
+     "zh": "為後代保存文化遺產",
+     "sample": "The new bearer system aims to safeguard cultural heritage for future generations rather than let it fade quietly."
+    },
+    {
+     "en": "stem the loss of traditional skills",
+     "zh": "遏止傳統技藝的流失",
+     "sample": "Officials hope the new bearer system can help stem the loss of traditional skills within a single generation."
+    },
+    {
+     "en": "keep a tradition alive",
+     "zh": "讓傳統承傳下去",
+     "sample": "Public recognition alone cannot keep a tradition alive without a genuine pipeline of new learners."
+    },
+    {
+     "en": "pass skills from master to apprentice",
+     "zh": "將技藝由師傅傳授予徒弟",
+     "sample": "For centuries, Cantonese opera skills have been passed from master to apprentice through years of rigorous training."
+    },
+    {
+     "en": "a fading way of life",
+     "zh": "日漸式微的生活方式",
+     "sample": "To many young Hongkongers, traditional craftsmanship now feels like a fading way of life rather than a career choice."
+    },
+    {
+     "en": "cultivate public appreciation of heritage",
+     "zh": "培養公眾對文化遺產的欣賞",
+     "sample": "School visits to heritage sites are one way to cultivate public appreciation of Hong Kong's cultural heritage."
+    },
+    {
+     "en": "carry symbolic as well as practical weight",
+     "zh": "兼具象徵與實際意義",
+     "sample": "The official title of heritage bearer carries symbolic as well as practical weight for those who receive it."
+    },
+    {
+     "en": "struggle to attract successors",
+     "zh": "難以吸引接班人",
+     "sample": "Many traditional trades struggle to attract successors willing to commit two decades to mastering a single skill."
+    },
+    {
+     "en": "integrate tradition into modern life",
+     "zh": "將傳統融入現代生活",
+     "sample": "Cafes that serve old-style milk tea help integrate tradition into the modern lives of busy office workers."
+    },
+    {
+     "en": "a sense of rootedness in one's own culture",
+     "zh": "對自身文化的歸屬感",
+     "sample": "Learning a traditional craft can give young people a genuine sense of rootedness in their own culture."
+    },
+    {
+     "en": "revive interest among the younger generation",
+     "zh": "喚起年輕一代的興趣",
+     "sample": "Short social media clips of fire-dragon dancing have helped revive interest among the younger generation."
+    },
+    {
+     "en": "preserve heritage through documentation and practice",
+     "zh": "透過紀錄與實踐保存文化遺產",
+     "sample": "Experts argue that Hong Kong should preserve heritage through documentation and practice, not naming ceremonies alone."
+    }
+   ],
+   "date": "2026-12-20",
+   "id": "a0bc88a10"
+  },
+  {
+   "source_name": "The Standard",
+   "source_url": "https://www.thestandard.com.hk/entertainment/article/351860/Andy-Laus-daughter-Hanna-14-draws-attention-at-his-concert",
+   "published_date": "19 December 2026",
+   "headline": "Andy Lau Opens 20-Show 'About Life' Concert Residency at Hong Kong Coliseum",
+   "category": "pop",
+   "summary_html": "<p>Cantopop veteran Andy Lau kicked off his 20-show \"About Life\" concert residency at the Hong Kong Coliseum on Thursday night, performing roughly 30 songs in a <span class=\"bw\">marathon<span class=\"tip\"><span class=\"tip-en\">an extremely long and demanding performance or effort</span><span class=\"tip-zh\">極為漫長而考驗體力的演出或過程</span></span></span> set that drew longtime fans and curious newcomers alike. The residency, running into January, marks one of the biggest ticketed concert events of the Hong Kong winter season and quickly triggered an online scramble for the remaining seats.</p><p>The opening night's most talked-about moment, however, had little to do with the setlist. Lau's wife and his 14-year-old daughter were spotted in the audience, prompting a wave of commentary on how the performer has balanced a gruelling touring schedule with family life largely kept out of the <span class=\"bw\">limelight<span class=\"tip\"><span class=\"tip-en\">the centre of public attention</span><span class=\"tip-zh\">公眾注目的焦點</span></span></span>. Fellow singer Sammi Cheng also made a <span class=\"bw\">surprise cameo<span class=\"tip\"><span class=\"tip-en\">an unexpected brief appearance by a well-known guest</span><span class=\"tip-zh\">知名嘉賓意外的短暫亮相</span></span></span>, joining Lau for a duet that sent social media into a frenzy within minutes.</p><p>For many commentators, the sold-out run is itself a story about <span class=\"bw\">longevity<span class=\"tip\"><span class=\"tip-en\">the quality of lasting or continuing for a long time</span><span class=\"tip-zh\">持久延續的特質</span></span></span> in an industry increasingly dominated by shorter-lived idols. Lau, now in his sixth decade of performing, continues to <span class=\"bw\">command<span class=\"tip\"><span class=\"tip-en\">to attract and hold, as if by authority</span><span class=\"tip-zh\">憑藉威信吸引並牢牢抓住</span></span></span> ticket demand that rivals performers a third his age, raising questions about what sustains a Cantopop career for so long and whether the city's concert economy depends too heavily on a handful of <span class=\"bw\">veteran<span class=\"tip\"><span class=\"tip-en\">having long experience in a particular field</span><span class=\"tip-zh\">在某範疇擁有豐富資歷的</span></span></span> stars rather than nurturing fresh talent capable of filling a 12,500-seat arena night after night.</p>",
+   "summary_zh_html": "<p>樂壇長青巨星劉德華於周四晚在紅磡香港體育館展開其「About Life」演唱會二十場駐場演出的首場，獻唱接近三十首歌曲，<span class=\"bwz\">馬拉松式</span>的演出吸引了一眾資深歌迷及好奇的新觀眾到場支持。是次駐場演出橫跨至明年一月，是今個冬季香港其中一個最大型的收費演唱會活動，門票一開售即引發網上搶飛熱潮。</p><p>然而，首演之夜最惹人談論的一刻，卻與選曲名單無甚關係。劉德華的妻子及其十四歲女兒現身觀眾席，令外界再度熱議這位藝人如何在密集的巡演行程與甚少曝光於<span class=\"bwz\">公眾視線</span>的家庭生活之間取得平衡。歌手鄭秀文亦作<span class=\"bwz\">驚喜嘉賓演出</span>，與劉德華合唱一曲，數分鐘內即在社交媒體上掀起熱潮。</p><p>在不少評論眼中，是次場場爆滿的演出本身亦反映出在偶像更替愈趨急速的行業裏，<span class=\"bwz\">持久力</span>的重要性。年屆從藝逾一甲子的劉德華，其門票需求依然能<span class=\"bwz\">牢牢抓住</span>比他年輕三分之二的演出者所望塵莫及的市場，令人思考究竟是什麼支撐着一個粵語歌手長達數十年的演藝生涯，以及本地演唱會經濟是否過度倚賴少數<span class=\"bwz\">資深</span>巨星，而未能培育有能力夜夜座無虛席填滿一萬二千五百個座位的新一代人才。</p>",
+   "image_scene": "A packed indoor arena at night with thousands of anonymous concertgoers raising glowing phone lights toward a brightly lit stage, colourful spotlights sweeping overhead, and a giant empty video screen above the stage; no performers' faces visible, just silhouettes and crowd energy.",
+   "slides": {
+    "topic_en": "Andy Lau's Record-Breaking Concert Run",
+    "background_en": "Cantopop veteran Andy Lau opened a sold-out 20-show concert residency at the Hong Kong Coliseum this week.",
+    "background_zh": "樂壇長青巨星劉德華本周於紅館展開一連二十場、場場爆滿的駐場演出。",
+    "background_hl": "sold-out 20-show concert residency",
+    "analysis_en": "His enduring popularity raises questions about Hong Kong's reliance on veteran stars rather than newer talent.",
+    "analysis_zh": "他歷久不衰的人氣，令人反思本地是否過度依賴資深巨星而非新晉人才。",
+    "analysis_hl": "reliance on veteran stars",
+    "support_en": "Seasoned performers like Lau prove that genuine talent and discipline can sustain a career for decades.",
+    "support_zh": "像劉德華這類資深藝人證明，真正的才華與自律可支撐數十年的演藝生涯。",
+    "support_hl": "sustain a career for decades",
+    "oppose_en": "Relying so heavily on ageing superstars may leave little room for younger artists to build their own fan base.",
+    "oppose_zh": "過度依賴年邁巨星，或令年輕藝人難以建立屬於自己的歌迷基礎。",
+    "oppose_hl": "ageing superstars",
+    "vocab5": [
+     {
+      "en": "box-office draw",
+      "zh": "票房號召力"
+     },
+     {
+      "en": "veteran performer",
+      "zh": "資深藝人"
+     },
+     {
+      "en": "sold-out residency",
+      "zh": "場場爆滿的駐場演出"
+     },
+     {
+      "en": "fan loyalty",
+      "zh": "歌迷忠誠度"
+     },
+     {
+      "en": "entertainment industry",
+      "zh": "娛樂行業"
+     }
+    ],
+    "question_en": "Should Hong Kong's concert industry invest more in developing new stars instead of depending on veteran performers?",
+    "question_zh": "香港演唱會行業應否投放更多資源培育新星，而非依賴資深藝人？",
+    "question_hl": "developing new stars"
+   },
+   "cover_text": {
+    "zh_kicker": "紅館開騷",
+    "zh_title": [
+     "劉德華駐館",
+     "廿場開跑"
+    ],
+    "zh_hl": "廿場",
+    "zh_sub": "女兒撐場惹熱議",
+    "en": "Andy Lau opens 20-show concert residency at Hong Kong Coliseum"
+   },
+   "vocab": [
+    {
+     "phrase": "concert residency",
+     "zh": "駐場演出",
+     "sample": "A twenty-show concert residency at the Coliseum is considered a major achievement for any Cantopop star."
+    },
+    {
+     "phrase": "near-instant sellout",
+     "zh": "幾乎即時售罄",
+     "sample": "The entire run became a near-instant sellout within minutes of tickets going on sale."
+    },
+    {
+     "phrase": "seasoned performer",
+     "zh": "資深表演者",
+     "sample": "As a seasoned performer, he moved effortlessly between ballads and up-tempo numbers without losing the crowd's attention."
+    },
+    {
+     "phrase": "repertoire",
+     "zh": "表演曲目",
+     "sample": "His repertoire blended decades-old hits with newer material to please fans of every age."
+    },
+    {
+     "phrase": "devoted following",
+     "zh": "忠實擁躉",
+     "sample": "He has built a devoted following that spans several generations of Cantopop fans."
+    },
+    {
+     "phrase": "ticket scramble",
+     "zh": "搶購門票熱潮",
+     "sample": "The online ticket scramble crashed the booking website within minutes of sales opening."
+    },
+    {
+     "phrase": "arena-filling star",
+     "zh": "能填滿體育館的巨星",
+     "sample": "Very few local acts today can still be called a genuinely arena-filling star."
+    },
+    {
+     "phrase": "curtain call",
+     "zh": "謝幕",
+     "sample": "The curtain call stretched on for nearly ten minutes as the crowd refused to let him leave."
+    },
+    {
+     "phrase": "showmanship",
+     "zh": "表演魅力",
+     "sample": "His showmanship, honed over six decades, still fills a 12,500-seat arena with ease."
+    },
+    {
+     "phrase": "nostalgia-driven demand",
+     "zh": "懷舊情意結帶動的需求",
+     "sample": "Analysts partly credit the sold-out run to nostalgia-driven demand among fans who grew up with his music."
+    },
+    {
+     "phrase": "idol turnover",
+     "zh": "偶像更替",
+     "sample": "Rapid idol turnover in recent years makes a veteran's continued popularity all the more striking."
+    },
+    {
+     "phrase": "live performance industry",
+     "zh": "現場表演行業",
+     "sample": "The live performance industry in Hong Kong still leans heavily on a small group of established stars."
+    }
+   ],
+   "phrases": [
+    {
+     "en": "a career built on decades of discipline",
+     "zh": "建基於數十載自律的演藝生涯",
+     "sample": "Commentators describe his success as a career built on decades of discipline rather than fleeting luck."
+    },
+    {
+     "en": "pack out a stadium night after night",
+     "zh": "夜夜座無虛席填滿體育館",
+     "sample": "Few artists today can pack out a stadium night after night the way he still manages to."
+    },
+    {
+     "en": "strike a balance between fame and family",
+     "zh": "在名氣與家庭之間取得平衡",
+     "sample": "He is often praised for managing to strike a balance between fame and family throughout his career."
+    },
+    {
+     "en": "an industry hungry for fresh faces",
+     "zh": "渴求新面孔的行業",
+     "sample": "Critics warn that relying on veteran stars ignores an industry hungry for fresh faces."
+    },
+    {
+     "en": "command ticket demand across generations",
+     "zh": "吸引跨世代觀眾的門票需求",
+     "sample": "It is rare for a single performer to command ticket demand across generations of fans."
+    },
+    {
+     "en": "a testament to lasting popularity",
+     "zh": "歷久不衰人氣的明證",
+     "sample": "The instantly sold-out residency is a testament to his lasting popularity decades into his career."
+    },
+    {
+     "en": "keep audiences coming back for more",
+     "zh": "令觀眾一再入場捧場",
+     "sample": "A mix of nostalgia and spectacle keeps audiences coming back for more, show after show."
+    },
+    {
+     "en": "a gruelling touring schedule",
+     "zh": "密集艱辛的巡演行程",
+     "sample": "Even performers in their sixties can struggle with a gruelling touring schedule of twenty consecutive shows."
+    },
+    {
+     "en": "nurture the next generation of talent",
+     "zh": "培育新一代人才",
+     "sample": "Industry insiders argue more resources should go toward nurturing the next generation of talent."
+    },
+    {
+     "en": "a nostalgia-fuelled box-office success",
+     "zh": "由懷舊情懷帶動的票房佳績",
+     "sample": "The concert run is widely seen as a nostalgia-fuelled box-office success rather than proof of a healthy industry."
+    },
+    {
+     "en": "sustain relevance in a fast-changing industry",
+     "zh": "在瞬息萬變的行業中保持影響力",
+     "sample": "Very few entertainers manage to sustain relevance in a fast-changing industry for as long as he has."
+    },
+    {
+     "en": "a sold-out run that defies expectations",
+     "zh": "場場爆滿、超乎預期的演出",
+     "sample": "Ticket agents called it a sold-out run that defies expectations for an artist decades into his career."
+    }
+   ],
+   "date": "2026-12-20",
+   "id": "a1b735ed6"
+  },
+  {
+   "source_name": "SCMP",
+   "source_url": "https://www.scmp.com/lifestyle/arts/article/3378019/10-stand-out-arts-performances-hong-kong-2026-ballet-opera-and-concerts",
+   "published_date": "19 December 2026",
+   "headline": "SCMP Names Ten Stand-Out Hong Kong Arts Performances of 2026",
+   "category": "arts",
+   "summary_html": "<p>The South China Morning Post has published its year-end list of ten <span class=\"bw\">stand-out<span class=\"tip\"><span class=\"tip-en\">clearly better or more impressive than others</span><span class=\"tip-zh\">明顯優於其他、特別突出的</span></span></span> arts performances in Hong Kong in 2026, spanning theatre, ballet, opera and classical music, and offering a snapshot of a cultural scene that critics say has grown markedly more <span class=\"bw\">ambitious<span class=\"tip\"><span class=\"tip-en\">showing a strong determination to achieve great or difficult things</span><span class=\"tip-zh\">展現出強烈決心去達成偉大或艱巨的目標</span></span></span> in recent years.</p><p>The selections range from Sebastian Kaiser's stage adaptation of Liu Yichang's 1962 novel \"The Drunkard\" at the Hong Kong Arts Festival, to Hong Kong Ballet's programme set to music by Beyond, Queen and Depeche Mode, and Opera Hong Kong's <span class=\"bw\">double bill<span class=\"tip\"><span class=\"tip-en\">two performances staged together in one programme</span><span class=\"tip-zh\">兩套節目合併於同一場次上演</span></span></span> of \"Cavalleria Rusticana\" and \"Pagliacci\". Also featured are Tarmo Peltokoski's reading of Mahler's monumental Symphony No. 8 and a <span class=\"bw\">recital<span class=\"tip\"><span class=\"tip-en\">a solo musical performance of a programme of pieces</span><span class=\"tip-zh\">個人獨奏或獨唱音樂會</span></span></span> by pianist Sir Stephen Hough blending Beethoven with music from \"Mary Poppins\".</p><p>Taken together, the list suggests Hong Kong's performing arts scene is increasingly willing to pair <span class=\"bw\">local works<span class=\"tip\"><span class=\"tip-en\">creative pieces made by artists from one's own city or region</span><span class=\"tip-zh\">本地藝術家創作的作品</span></span></span> rooted in the city's own literature and popular music with international <span class=\"bw\">heavyweight<span class=\"tip\"><span class=\"tip-en\">someone or something with great importance or influence</span><span class=\"tip-zh\">具重大影響力的人物或事物</span></span></span> productions, rather than treating the two as separate tracks. Supporters of West Kowloon Cultural District's continued investment argue that this <span class=\"bw\">juxtaposition<span class=\"tip\"><span class=\"tip-en\">the placing of two very different things close together for comparison or effect</span><span class=\"tip-zh\">將兩種截然不同的事物並置以作對比或產生效果</span></span></span> of homegrown and global talent is exactly what distinguishes Hong Kong from other regional arts hubs, even as the district continues to report a widening financial deficit that raises doubts about how sustainable such ambitious, star-studded programming really is in the long run.</p>",
+   "summary_zh_html": "<p>《南華早報》發表年度回顧名單，選出二零二六年十套<span class=\"bwz\">最為出色</span>的香港藝術表演，涵蓋舞台劇、芭蕾舞、歌劇及古典音樂，呈現出評論界認為近年日趨<span class=\"bwz\">雄心勃勃</span>的本地文化景觀。</p><p>入選作品包括德國導演凱沙（Sebastian Kaiser）將劉以鬯一九六二年小說改編而成、於香港藝術節上演的舞台劇《酒徒》，香港芭蕾舞團以Beyond、Queen及Depeche Mode音樂編排的舞碼，以及香港歌劇院將《鄉村騎士》與《丑角》合演的<span class=\"bwz\">雙劇</span>。名單亦包括指揮家佩爾托科斯基（Tarmo Peltokoski）演繹馬勒第八交響曲的巨製，以及鋼琴家霍夫（Stephen Hough）結合貝多芬與《歡樂滿人間》音樂的<span class=\"bwz\">獨奏會</span>。</p><p>綜觀整份名單，可見香港表演藝術界愈趨願意將植根本地文學及流行音樂的<span class=\"bwz\">本地作品</span>，與國際<span class=\"bwz\">重量級</span>製作並列呈獻，而非將兩者視為各自獨立的範疇。支持西九文化區持續投資的人士認為，這種本地與國際人才的<span class=\"bwz\">並置</span>，正正是香港有別於區內其他藝術樞紐之處；然而西九文化區的財政赤字持續擴大，亦令人質疑如此雄心勃勃、星光熠熠的節目安排長遠是否可持續。</p>",
+   "image_scene": "An ornate, empty theatre auditorium viewed from the stage, rows of red velvet seats rising into darkness, a grand piano and empty orchestra chairs under warm golden stage lighting, with a faint silhouette of a conductor's podium and music stands, evoking anticipation before a performance.",
+   "slides": {
+    "topic_en": "Hong Kong's Best Arts Performances of 2026",
+    "background_en": "SCMP's year-end list names ten stand-out Hong Kong arts performances, from a local stage classic to international ballet and opera.",
+    "background_zh": "《南華早報》年度回顧選出十套出色的香港藝術表演，由本地舞台經典到國際芭蕾舞及歌劇均有涵蓋。",
+    "background_hl": "ten stand-out Hong Kong arts performances",
+    "analysis_en": "The list shows growing ambition to stage homegrown works alongside major international productions, even as funding concerns persist.",
+    "analysis_zh": "名單反映本地愈趨有野心將本土作品與國際大型製作並列呈獻，惟資金問題依然揮之不去。",
+    "analysis_hl": "growing ambition",
+    "support_en": "Combining local stories with world-class productions raises Hong Kong's profile as a genuine international arts hub.",
+    "support_zh": "將本地故事與世界級製作結合，有助提升香港作為真正國際藝術樞紐的地位。",
+    "support_hl": "world-class productions",
+    "oppose_en": "Critics warn that star-studded, expensive programming may not be sustainable given West Kowloon's widening financial deficit.",
+    "oppose_zh": "評論者警告，隨着西九文化區財政赤字不斷擴大，星光熠熠、所費不菲的節目安排未必可持續。",
+    "oppose_hl": "widening financial deficit",
+    "vocab5": [
+     {
+      "en": "homegrown talent",
+      "zh": "本地培育的人才"
+     },
+     {
+      "en": "critical acclaim",
+      "zh": "評論界讚譽"
+     },
+     {
+      "en": "arts hub",
+      "zh": "藝術樞紐"
+     },
+     {
+      "en": "financial sustainability",
+      "zh": "財政可持續性"
+     },
+     {
+      "en": "world-class production",
+      "zh": "世界級製作"
+     }
+    ],
+    "question_en": "Can Hong Kong keep staging ambitious, world-class arts programming while its flagship cultural district runs at a growing loss?",
+    "question_zh": "在旗艦文化區虧損持續擴大之際，香港能否繼續舉辦具雄心的世界級藝術節目？",
+    "question_hl": "growing loss"
+   },
+   "cover_text": {
+    "zh_kicker": "年度藝評",
+    "zh_title": [
+     "十大演出",
+     "本地撞國際"
+    ],
+    "zh_hl": "本地撞國際",
+    "zh_sub": "西九財赤惹憂慮",
+    "en": "SCMP names Hong Kong's ten best arts performances of 2026"
+   },
+   "vocab": [
+    {
+     "phrase": "stand-out performance",
+     "zh": "出色的演出",
+     "sample": "Critics named the opera's double bill as one of the year's stand-out performances."
+    },
+    {
+     "phrase": "local creative talent",
+     "zh": "本地創作人才",
+     "sample": "The programme made space for local creative talent alongside internationally renowned productions."
+    },
+    {
+     "phrase": "widely praised",
+     "zh": "廣受好評的",
+     "sample": "The widely praised staging of 'The Drunkard' drew attention for its faithful adaptation of a local classic."
+    },
+    {
+     "phrase": "arts hub",
+     "zh": "藝術樞紐",
+     "sample": "Officials continue to promote Hong Kong as a regional arts hub for ambitious cultural programming."
+    },
+    {
+     "phrase": "financial deficit",
+     "zh": "財政赤字",
+     "sample": "The cultural district's growing financial deficit has raised questions about its long-term funding model."
+    },
+    {
+     "phrase": "star-studded programming",
+     "zh": "星光熠熠的節目安排",
+     "sample": "Star-studded programming helps draw bigger audiences, but it also comes with a far higher price tag."
+    },
+    {
+     "phrase": "cultural investment",
+     "zh": "文化投資",
+     "sample": "Supporters argue that sustained cultural investment is what allows ambitious productions to happen at all."
+    },
+    {
+     "phrase": "artistic ambition",
+     "zh": "藝術野心",
+     "sample": "The year's programme reflected real artistic ambition, pairing local literature with world-class orchestras."
+    },
+    {
+     "phrase": "international production",
+     "zh": "國際製作",
+     "sample": "Hosting a major international production alongside local works signals growing confidence in the local scene."
+    },
+    {
+     "phrase": "box-office appeal",
+     "zh": "票房吸引力",
+     "sample": "Pairing a familiar pop soundtrack with ballet gave the show unexpected box-office appeal."
+    },
+    {
+     "phrase": "arts precinct",
+     "zh": "藝術園區",
+     "sample": "The arts precinct in West Kowloon was designed to anchor Hong Kong's cultural ambitions."
+    },
+    {
+     "phrase": "programming strategy",
+     "zh": "節目策劃策略",
+     "sample": "A clear programming strategy linked each of the year's selected performances despite their very different styles."
+    }
+   ],
+   "phrases": [
+    {
+     "en": "elevate Hong Kong's status as a cultural hub",
+     "zh": "提升香港作為文化樞紐的地位",
+     "sample": "Ambitious programming is meant to elevate Hong Kong's status as a cultural hub within the region."
+    },
+    {
+     "en": "a sustainable model for arts funding",
+     "zh": "可持續的藝術資助模式",
+     "sample": "Critics say the district still lacks a sustainable model for arts funding beyond ticket sales."
+    },
+    {
+     "en": "showcase homegrown talent on an international stage",
+     "zh": "在國際舞台展示本地人才",
+     "sample": "The programme was praised for managing to showcase homegrown talent on an international stage."
+    },
+    {
+     "en": "strike a balance between ambition and affordability",
+     "zh": "在雄心與可負擔性之間取得平衡",
+     "sample": "Arts administrators must strike a balance between ambition and affordability when planning future seasons."
+    },
+    {
+     "en": "cultivate a thriving arts scene",
+     "zh": "培育蓬勃的藝術生態",
+     "sample": "Years of investment were meant to cultivate a thriving arts scene, not just a handful of headline shows."
+    },
+    {
+     "en": "widen access to the performing arts",
+     "zh": "擴闊大眾接觸表演藝術的機會",
+     "sample": "Discounted student tickets are one way the district hopes to widen access to the performing arts."
+    },
+    {
+     "en": "a flagship cultural investment under growing strain",
+     "zh": "承受日益沉重壓力的旗艦式文化投資",
+     "sample": "The district increasingly looks like a flagship cultural investment under growing financial strain."
+    },
+    {
+     "en": "justify public spending on the arts",
+     "zh": "證明公共藝術開支的合理性",
+     "sample": "Officials must justify public spending on the arts even as the district's deficit widens each year."
+    },
+    {
+     "en": "pair local stories with ambitious global productions",
+     "zh": "將本地故事與具野心的國際製作結合",
+     "sample": "This year's list shows a clear strategy to pair local stories with ambitious global productions."
+    },
+    {
+     "en": "secure long-term funding for culture",
+     "zh": "確保文化界的長遠資助",
+     "sample": "Without a plan to secure long-term funding for culture, even award-winning seasons may not be repeatable."
+    },
+    {
+     "en": "a testament to real artistic ambition",
+     "zh": "真正藝術野心的明證",
+     "sample": "The diversity of this year's list stands as a testament to real artistic ambition."
+    },
+    {
+     "en": "risk of an unsustainable spending spree",
+     "zh": "不可持續的瘋狂開支風險",
+     "sample": "Some commentators warn of the risk of an unsustainable spending spree behind each star-studded season."
+    }
+   ],
+   "date": "2026-12-20",
+   "id": "ad5d34809"
   }
  ],
  "trends": [
@@ -61613,6 +62357,147 @@
    ],
    "date": "2026-12-19",
    "id": "tda5d8924"
+  },
+  {
+   "platforms": [
+    "xhs",
+    "threads"
+   ],
+   "headline": "👊📱 Silent Bystanders on a Citybus Spark a Viral Debate Over HK Apathy",
+   "summary_html": "<p>A video circulating on Xiaohongshu this week shows a middle-aged woman repeatedly punching a seated <span class=\"bw\">fellow passenger<span class=\"tip\"><span class=\"tip-en\">another person travelling on the same vehicle</span><span class=\"tip-zh\">同車的乘客</span></span></span> on a Hong Kong Citybus while nearby riders remained <span class=\"bw\">conspicuously<span class=\"tip\"><span class=\"tip-en\">in a way that is very noticeable</span><span class=\"tip-zh\">顯眼地、惹人注目地</span></span></span> still. Footage shows the attacker swearing and throwing punches as the victim raises her arms to shield herself and calls for help, while an elderly woman seated in front stares ahead without intervening and several other passengers simply film the scene on their phones.</p><p>The uploader's caption asked whether the <span class=\"bw\">collective silence<span class=\"tip\"><span class=\"tip-en\">the shared act of many people not speaking or acting together</span><span class=\"tip-zh\">眾人共同的沉默不語</span></span></span> stemmed from genuine fear for personal safety or from sheer <span class=\"bw\">indifference<span class=\"tip\"><span class=\"tip-en\">a lack of interest or concern</span><span class=\"tip-zh\">漠不關心</span></span></span>, and the clip has since drawn sharply divided reactions, with some defending bystanders' caution and others calling the inaction a sign of wider social <span class=\"bw\">detachment<span class=\"tip\"><span class=\"tip-en\">a feeling of being separate from or uninvolved with others</span><span class=\"tip-zh\">與他人疏離、事不關己的心態</span></span></span>.</p>",
+   "summary_zh_html": "<p>一段本周在小紅書流傳的影片顯示，一名中年女子在香港城巴上多次毆打坐在旁邊的<span class=\"bwz\">同車乘客</span>，而附近的乘客卻<span class=\"bwz\">顯眼地</span>保持靜止。片段顯示施襲者一邊爆粗一邊連環出拳，受害人舉起雙臂自衛並呼叫求助，坐在前排的一名老婦人則目視前方、沒有介入，其餘幾名乘客只是用手機拍下事發經過。</p><p>上載者在文案中質疑，眾人的<span class=\"bwz\">集體沉默</span>究竟是源於對自身安全的真正恐懼，還是純粹的<span class=\"bwz\">冷漠</span>，片段其後引發截然不同的迴響，部分人為旁觀者的審慎辯護，亦有人批評這種不作為反映社會更廣泛的<span class=\"bwz\">疏離感</span>。</p>",
+   "causes": [
+    {
+     "label": "Bystander caution as rational risk avoidance",
+     "label_zh": "旁觀者的審慎實為理性的風險規避",
+     "text": "Many commuters who stayed still may have been making a rational calculation rather than showing indifference: intervening in a sudden physical attack on a moving bus risks personal injury, and Hong Kong's crowded public transport offers little room to retreat safely. A Paper 2 essay could argue that caution is not automatically a moral failing.",
+     "text_zh": "許多沒有行動的乘客，或許並非出於冷漠，而是作出理性的風險判斷：在行駛中的巴士上介入突發的肢體衝突，隨時可能令自己受傷，而香港擠迫的公共交通工具亦難以安全避開。卷二作文可以論證，審慎未必等同道德上的缺失。"
+    },
+    {
+     "label": "Phone recording over physical help erodes neighbourly trust",
+     "label_zh": "拍片多於出手相助　侵蝕鄰里互信",
+     "text": "When passengers choose to film rather than assist, it signals a shift from active neighbourliness toward passive spectatorship. Essays could explore how dense urban living, long commutes and constant screen use may be quietly weakening the informal social bonds that once encouraged strangers to step in for one another.",
+     "text_zh": "當乘客選擇拍片而非出手相助，反映出由主動守望相助轉向被動旁觀的傾向。文章可探討密集的城市生活、長時間通勤及不離手的電子屏幕，是否正悄悄削弱昔日鼓勵陌生人互相扶持的非正式社會聯繫。"
+    },
+    {
+     "label": "Filming strangers in crisis raises consent and exploitation concerns",
+     "label_zh": "未經同意拍下受害者　惹私隱及消費他人之憂",
+     "text": "The clip's wide circulation also raises questions about whether filming a vulnerable victim without consent, purely to generate online engagement, exploits her distress for attention. Students could weigh the tension between documenting wrongdoing as evidence and turning someone's worst moment into viral content without her agreement.",
+     "text_zh": "片段廣泛流傳亦引發關注：未經受害人同意拍攝她身處險境的畫面，單純為求網上流量，是否等同消費其痛苦。學生可權衡記錄不當行為作為證據，與未經當事人同意、將其最難堪一刻轉化為瘋傳內容之間的張力。"
+    },
+    {
+     "label": "The clip may exaggerate a rare incident into a false crisis of apathy",
+     "label_zh": "單一片段或誇大為香港「冷漠危機」的假象",
+     "text": "A counter-argument holds that one viral clip cannot fairly represent an entire city's character; most Hongkongers who witness distress do help, and algorithms reward dramatic, divisive footage over mundane kindness. Essays could caution against drawing sweeping conclusions about social apathy from a single sensational video.",
+     "text_zh": "反方論點認為，一段瘋傳片段不能公平代表整個城市的性格；大部分目睹他人受困的香港人其實樂於伸出援手，而演算法往往偏重於戲劇化、具爭議性的畫面，多於平凡的善舉。文章宜警惕，不應僅憑單一聳動片段，便對社會冷漠現象妄下定論。"
+    }
+   ],
+   "vocab": [
+    {
+     "phrase": "bystander apathy",
+     "zh": "旁觀者冷漠",
+     "sample": "The viral clip reignited an old debate about bystander apathy on Hong Kong's public transport."
+    },
+    {
+     "phrase": "spread rapidly online",
+     "zh": "在網上迅速擴散",
+     "sample": "The clip spread rapidly online after being reposted across several platforms within hours."
+    },
+    {
+     "phrase": "moral obligation",
+     "zh": "道德責任",
+     "sample": "Some commentators insisted that witnesses had a moral obligation to step in, regardless of personal risk."
+    },
+    {
+     "phrase": "personal safety",
+     "zh": "人身安全",
+     "sample": "Weighing personal safety against the urge to help is never an easy calculation in a sudden attack."
+    },
+    {
+     "phrase": "passive spectator",
+     "zh": "被動旁觀者",
+     "sample": "Several passengers became passive spectators, recording the incident instead of intervening."
+    },
+    {
+     "phrase": "collective responsibility",
+     "zh": "集體責任",
+     "sample": "The clip sparked debate over whether strangers on public transport share any collective responsibility for one another's safety."
+    },
+    {
+     "phrase": "online condemnation",
+     "zh": "網上譴責",
+     "sample": "The attacker now faces fierce online condemnation after the footage spread across social media."
+    },
+    {
+     "phrase": "social media backlash",
+     "zh": "社交媒體負面迴響",
+     "sample": "Passengers who merely filmed the scene faced significant social media backlash in the days that followed."
+    },
+    {
+     "phrase": "duty to intervene",
+     "zh": "介入的責任",
+     "sample": "Legal experts note that Hong Kong law imposes no general duty to intervene in a stranger's conflict."
+    },
+    {
+     "phrase": "online outrage",
+     "zh": "網絡公憤",
+     "sample": "Online outrage over the bystanders' inaction quickly overshadowed discussion of the attacker's own behaviour."
+    }
+   ],
+   "phrases": [
+    {
+     "en": "step in when others are in danger",
+     "zh": "在他人身陷險境時挺身而出",
+     "sample": "The video reopened debate over whether strangers should step in when others are in danger on public transport."
+    },
+    {
+     "en": "weigh personal risk against moral duty",
+     "zh": "衡量個人風險與道德責任",
+     "sample": "Bystanders often have only seconds to weigh personal risk against moral duty before a situation escalates."
+    },
+    {
+     "en": "a city divided over bystander inaction",
+     "zh": "因旁觀者不作為而意見分歧的城市",
+     "sample": "Comment sections revealed a city divided over bystander inaction, with no clear consensus emerging."
+    },
+    {
+     "en": "turn a victim's distress into online content",
+     "zh": "將受害人的痛苦轉化為網絡內容",
+     "sample": "Some critics accused onlookers of choosing to turn a victim's distress into online content instead of helping her."
+    },
+    {
+     "en": "erode trust between strangers",
+     "zh": "侵蝕陌生人之間的信任",
+     "sample": "Repeated viral clips of public inaction may slowly erode trust between strangers in a crowded city."
+    },
+    {
+     "en": "spark a wave of online outrage",
+     "zh": "掀起網絡公憤浪潮",
+     "sample": "The footage sparked a wave of online outrage directed at both the attacker and the silent onlookers."
+    },
+    {
+     "en": "question whether filming counts as helping",
+     "zh": "質疑拍攝是否等同於提供協助",
+     "sample": "The incident led many commentators to question whether filming counts as helping at all."
+    },
+    {
+     "en": "a wake-up call about urban indifference",
+     "zh": "對城市冷漠的警號",
+     "sample": "Some social workers called the video a wake-up call about urban indifference rather than an isolated incident."
+    },
+    {
+     "en": "draw sweeping conclusions from a single clip",
+     "zh": "從單一片段妄下籠統結論",
+     "sample": "Sociologists cautioned against drawing sweeping conclusions from a single clip about an entire city's character."
+    },
+    {
+     "en": "rebuild a sense of community responsibility",
+     "zh": "重建社區責任感",
+     "sample": "Community groups hope the controversy will help rebuild a sense of community responsibility among commuters."
+    }
+   ],
+   "date": "2026-12-20",
+   "id": "tab9f5cd1"
   }
  ]
 }

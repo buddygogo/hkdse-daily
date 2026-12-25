@@ -2,768 +2,738 @@
   "exam_date": null,
   "articles": [
     {
+      "source_name": "Hong Kong Free Press",
+      "source_url": "https://hongkongfp.com/2026/12/24/breaking-top-court-grants-permission-for-11-jailed-democrats-in-landmark-hong-kong-47-case-to-appeal-conviction/",
+      "published_date": "24 December 2026",
+      "headline": "Hong Kong's Top Court Grants 11 Jailed 'Hong Kong 47' Democrats Leave to Appeal",
+      "category": "law",
+      "summary_html": "<p>Hong Kong's top court has granted eleven jailed pro-democracy figures permission to challenge their subversion convictions, in a ruling that will keep the city's largest national security trial before the courts well into next year. On Thursday, the Court of Final Appeal's <span class=\"bw\">Appeal Committee<span class=\"tip\"><span class=\"tip-en\">a panel of senior judges who decide whether a case is important or arguable enough to be heard by the full court</span><span class=\"tip-zh\">由資深法官組成的小組，負責決定案件是否重要或具爭議性，值得由終審法院全體法官審理</span></span></span> granted <span class=\"bw\">leave to appeal<span class=\"tip\"><span class=\"tip-en\">official permission from a court allowing a case to proceed to a higher level of appeal</span><span class=\"tip-zh\">法院給予的正式許可，容許案件提交上一級法院再次審理</span></span></span> on four of the five legal questions the defendants had raised, while ruling that the fifth, concerning whether a long-standing <span class=\"bw\">principle of non-intervention<span class=\"tip\"><span class=\"tip-en\">a legal doctrine holding that courts should generally avoid ruling on matters that are essentially political rather than legal</span><span class=\"tip-zh\">一項法律原則，主張法院一般應避免就本質上屬於政治而非法律的事宜作出裁決</span></span></span> applied to their case, was not reasonably arguable.</p><p>The four points due to be heard concern how the courts should interpret \"other unlawful means\" under Article 22 of the <span class=\"bw\">national security law<span class=\"tip\"><span class=\"tip-en\">legislation introduced in 2020 that criminalises acts the government defines as secession, subversion, terrorism or collusion with foreign forces</span><span class=\"tip-zh\">於二零二零年訂立的法例，將政府定義為分裂國家、顛覆、恐怖活動或勾結外國勢力的行為列為刑事罪行</span></span></span>; whether the alleged <span class=\"bw\">scheme and course of conduct<span class=\"tip\"><span class=\"tip-en\">a planned, ongoing pattern of actions that prosecutors argue together amount to a single offence</span><span class=\"tip-zh\">檢方指稱的一連串有計劃、持續的行動，合起來構成單一罪行</span></span></span> among the defendants met the threshold for a joint enterprise; and whether intending to trigger a <span class=\"bw\">constitutional mechanism<span class=\"tip\"><span class=\"tip-en\">a formal procedure set out in a constitution or basic law through which political power can change hands or be checked</span><span class=\"tip-zh\">憲法或基本法所訂明的正式程序，透過該程序，政治權力得以轉移或受到制衡</span></span></span> under the Basic Law can itself amount to subversive intent. A substantive hearing on all four has been scheduled for 7 April next year, meaning the defendants, several of whom have already spent years in custody, now face several more months before the questions are finally resolved.</p><p>The case traces back to an unofficial <span class=\"bw\">primary election<span class=\"tip\"><span class=\"tip-en\">an unofficial vote held by a political camp to decide which candidates it will field in a later official election</span><span class=\"tip-zh\">由某一政治陣營自行舉辦的非官方投票，用以決定該陣營在其後正式選舉中派出哪些候選人</span></span></span> held in July 2020, through which the pro-democracy camp hoped to agree on a unified slate of candidates for that year's Legislative Council election. Afterwards, 47 figures were charged with conspiracy to commit subversion, in what became the single largest prosecution brought under the national security law since its introduction. In 2024, a trial court convicted 45 of them and acquitted two; twelve later appealed, but the Court of Appeal dismissed every ground in February this year. Eleven of those defendants pressed on to the Court of Final Appeal, and Thursday's decision means their fight over how Hong Kong's security law should be read is, for now, <span class=\"bw\">far from settled<span class=\"tip\"><span class=\"tip-en\">still undecided or unresolved, despite earlier stages of a process having been completed</span><span class=\"tip-zh\">儘管程序早段已經完結，事情仍然未有定案或解決</span></span></span>, even as the great majority of those originally charged have already served, or are still serving, lengthy prison terms.</p>",
+      "summary_zh_html": "<p>香港終審法院批准十一名已服刑的民主派人士，就其顛覆罪罪名提出上訴，意味着這宗本港規模最大的國家安全案件，明年仍將繼續纏繞法庭。終審法院<span class=\"bwz\">終審上訴委員會</span>周四就被告提出的五項法律問題，批出其中四項的<span class=\"bwz\">上訴許可</span>，但裁定第五項——即一項行之已久的<span class=\"bwz\">不干預原則</span>是否適用於本案——並非有合理可爭辯之處。</p><p>將予聆訊的四項議題，分別涉及法庭應如何詮釋<span class=\"bwz\">國家安全法</span>第二十二條所指的「其他非法手段」；各被告所涉的<span class=\"bwz\">共同計劃及持續行為</span>，是否符合「共同犯罪」的門檻；以及意圖觸發基本法下某項<span class=\"bwz\">憲制機制</span>，本身又是否足以構成顛覆意圖。四項議題的正式聆訊已排期於明年四月七日進行，意味着部分已經服刑多年的被告，仍須再等候數月，問題才會真正有定案。</p><p>案件源於二零二零年七月舉行的一場非官方<span class=\"bwz\">初選</span>，民主派陣營希望藉此就該年立法會選舉議定統一的候選人名單。其後四十七人被控串謀顛覆國家政權罪，成為國家安全法實施以來規模最大的單一檢控。二零二四年，原審法庭裁定當中四十五人罪名成立，兩人獲判無罪；十二人其後提出上訴，但遭上訴法庭於今年二月悉數駁回。當中十一人其後再向終審法院提出終極上訴，周四的裁決意味着，他們就香港國安法應如何詮釋的爭議，目前仍<span class=\"bwz\">遠未塵埃落定</span>，而當初大部分被控人士，其實早已服刑完畢或仍在獄中服刑。</p>",
+      "image_scene": "The grey stone exterior of Hong Kong's Court of Final Appeal building in Central, with its distinctive domed roof, beneath an overcast winter sky. A few anonymous people in dark suits, carrying briefcases and folders, climb the wide front steps past tall columns, while a line of empty press-photographer tripods stands waiting nearby. No signage or text visible.",
+      "slides": {
+        "topic_en": "The 'Hong Kong 47' Appeal Ruling",
+        "background_en": "Hong Kong's top court granted eleven jailed democracy activists permission to appeal four points of law in their subversion case.",
+        "background_zh": "香港終審法院批准十一名已服刑的民主派人士，就其顛覆案中四項法律論點提出上訴。",
+        "background_hl": "permission to appeal four points of law",
+        "analysis_en": "The ruling tests how far courts can scrutinise national-security cases while the law itself remains untested at the highest level.",
+        "analysis_zh": "是次裁決考驗法庭在國安法本身尚未經終極覆核下，可以在多大程度上審視國安案件。",
+        "analysis_hl": "scrutinise national-security cases",
+        "support_en": "Supporters say granting leave shows courts still hear genuine legal challenges rather than closing the door completely.",
+        "support_zh": "支持者認為，批出上訴許可顯示法庭仍然願意聆聽真正的法律爭議，而非將大門完全關上。",
+        "support_hl": "still hear genuine legal challenges",
+        "oppose_en": "Critics counter that even a full hearing cannot undo years already spent in custody before any verdict is reached.",
+        "oppose_zh": "批評者則反駁，即使完整聆訊亦無法彌補被告已經服刑的歲月，裁決結果恐怕早已注定。",
+        "oppose_hl": "cannot undo years already spent in custody",
+        "vocab5": [
+          {
+            "en": "leave to appeal",
+            "zh": "上訴許可"
+          },
+          {
+            "en": "points of law",
+            "zh": "法律論點"
+          },
+          {
+            "en": "subversion",
+            "zh": "顛覆罪"
+          },
+          {
+            "en": "judicial independence",
+            "zh": "司法獨立"
+          },
+          {
+            "en": "national security law",
+            "zh": "國家安全法"
+          }
+        ],
+        "question_en": "Does granting leave to appeal strengthen confidence in Hong Kong's legal system, or merely delay an outcome many see as already decided?",
+        "question_zh": "批出上訴許可，究竟是增強了外界對香港法律制度的信心，還是只是拖延一個許多人認為早有定論的結果？",
+        "question_hl": "strengthen confidence in Hong Kong's legal system"
+      },
+      "cover_text": {
+        "zh_kicker": "港47人案",
+        "zh_title": [
+          "終院批出",
+          "上訴許可"
+        ],
+        "zh_hl": "上訴許可",
+        "zh_sub": "明年4月開庭審理",
+        "en": "Top court grants 11 jailed activists leave to appeal"
+      },
+      "vocab": [
+        {
+          "phrase": "leave to appeal",
+          "zh": "上訴許可",
+          "sample": "The Appeal Committee granted leave to appeal on four of the five points of law raised by the defence."
+        },
+        {
+          "phrase": "points of law",
+          "zh": "法律論點",
+          "sample": "The hearing will focus narrowly on points of law rather than revisiting the facts of the case."
+        },
+        {
+          "phrase": "appellate process",
+          "zh": "上訴程序",
+          "sample": "The appellate process for this case has already taken more than a year to reach this stage."
+        },
+        {
+          "phrase": "subversion",
+          "zh": "顛覆罪",
+          "sample": "All eleven defendants were originally convicted of conspiracy to commit subversion."
+        },
+        {
+          "phrase": "joint enterprise",
+          "zh": "共同犯罪",
+          "sample": "Prosecutors argued the defendants' actions amounted to a joint enterprise rather than separate, unrelated acts."
+        },
+        {
+          "phrase": "constitutional mechanism",
+          "zh": "憲制機制",
+          "sample": "The court must decide whether triggering a constitutional mechanism can itself count as subversive intent."
+        },
+        {
+          "phrase": "judicial scrutiny",
+          "zh": "司法審查",
+          "sample": "The case will subject the national security law to its first serious judicial scrutiny at the highest level."
+        },
+        {
+          "phrase": "substantive hearing",
+          "zh": "實質聆訊",
+          "sample": "A substantive hearing on all four points has been fixed for next April."
+        },
+        {
+          "phrase": "unofficial primary",
+          "zh": "非官方初選",
+          "sample": "The charges stemmed from an unofficial primary held by the pro-democracy camp in 2020."
+        },
+        {
+          "phrase": "conviction",
+          "zh": "定罪",
+          "sample": "Forty-five of the forty-seven defendants received a conviction at the original trial."
+        },
+        {
+          "phrase": "custodial sentence",
+          "zh": "監禁刑期",
+          "sample": "Each defendant has already served part of a lengthy custodial sentence while the appeal proceeded."
+        },
+        {
+          "phrase": "legal threshold",
+          "zh": "法律門檻",
+          "sample": "The court ruled that one of the five grounds failed to clear the legal threshold for an appeal."
+        }
+      ],
+      "phrases": [
+        {
+          "en": "the ruling leaves open the question of whether...",
+          "zh": "這項裁決令...這個問題仍然懸而未決",
+          "sample": "The ruling leaves open the question of whether the appeal can realistically change the final outcome."
+        },
+        {
+          "en": "however the court ultimately decides, the case will have already...",
+          "zh": "無論法庭最終如何裁決，案件早已...",
+          "sample": "However the court ultimately decides, the case will have already shaped how the national security law is understood for years to come."
+        },
+        {
+          "en": "granting X is not the same as promising Y",
+          "zh": "批准...，不等於承諾...",
+          "sample": "Granting leave to appeal is not the same as promising that the convictions will be overturned."
+        },
+        {
+          "en": "the legal technicalities matter less to the public than...",
+          "zh": "法律上的技術性問題，對公眾而言，重要性遠不及...",
+          "sample": "The legal technicalities matter less to the public than the simple fact that the defendants remain behind bars."
+        },
+        {
+          "en": "a conviction upheld on appeal still leaves room for...",
+          "zh": "即使上訴維持原判，仍然留有...的空間",
+          "sample": "A conviction upheld on appeal still leaves room for further argument over how the law should be interpreted in future cases."
+        },
+        {
+          "en": "the outcome will likely hinge on how narrowly the court reads...",
+          "zh": "結果很可能取決於法庭對...的詮釋有多嚴格",
+          "sample": "The outcome will likely hinge on how narrowly the court reads the phrase \"other unlawful means\"."
+        },
+        {
+          "en": "years in custody cannot simply be undone by...",
+          "zh": "服刑的歲月，並非單憑...就能彌補",
+          "sample": "Years in custody cannot simply be undone by a favourable ruling handed down long after the fact."
+        },
+        {
+          "en": "the case tests the boundary between X and Y",
+          "zh": "這宗案件正正考驗...與...之間的界線",
+          "sample": "The case tests the boundary between legitimate political activity and criminal conspiracy."
+        },
+        {
+          "en": "whatever the verdict, the precedent it sets will...",
+          "zh": "無論裁決如何，案件所立下的案例將會...",
+          "sample": "Whatever the verdict, the precedent it sets will guide how future national security cases are argued."
+        },
+        {
+          "en": "due process demands that even unpopular defendants...",
+          "zh": "正當法律程序要求，即使不受歡迎的被告，亦應該...",
+          "sample": "Due process demands that even unpopular defendants be given a genuine chance to argue their case."
+        },
+        {
+          "en": "the courts, not politicians, are being asked to settle...",
+          "zh": "現在需要解決...的，是法庭，而非政治人物",
+          "sample": "The courts, not politicians, are being asked to settle exactly how far the national security law reaches."
+        },
+        {
+          "en": "a four-month wait for a hearing date underscores...",
+          "zh": "聆訊日期需等候四個月，正正突顯...",
+          "sample": "A four-month wait for a hearing date underscores just how complex these legal questions have become."
+        }
+      ]
+    },
+    {
       "source_name": "SCMP",
-      "source_url": "https://www.scmp.com/news/hong-kong/politics/article/3378861/xi-jinping-fully-affirms-hong-kong-leader-john-lees-work-final-duty-visit-term",
+      "source_url": "https://www.scmp.com/business/article/3379142/developer-seeks-turn-hong-kongs-largest-transitional-housing-site-talent-flats",
+      "published_date": "23 December 2026",
+      "headline": "Developer Seeks to Convert Hong Kong's Largest Transitional Housing Site Into 'Talent Flats'",
+      "category": "urban",
+      "summary_html": "<p>A major Hong Kong developer has applied to tear up plans for the city's largest <span class=\"bw\">transitional housing<span class=\"tip\"><span class=\"tip-en\">temporary, subsidised flats built to house households on the public housing waiting list while they wait for permanent accommodation</span><span class=\"tip-zh\">為輪候公屋人士提供的臨時資助房屋，讓他們在等候永久居所期間暫住</span></span></span> estate, seeking instead to <span class=\"bw\">rezone<span class=\"tip\"><span class=\"tip-en\">to officially change the permitted use of a piece of land from one category to another</span><span class=\"tip-zh\">正式更改一幅土地獲准作用途的類別</span></span></span> the site for roughly 3,163 private homes aimed squarely at professionals moving into the nearby Northern Metropolis.</p><p>Henderson Land's <span class=\"bw\">Section 12A application<span class=\"tip\"><span class=\"tip-en\">a formal request made to Hong Kong’s Town Planning Board to amend an existing zoning plan</span><span class=\"tip-zh\">向香港城市規劃委員會提出的正式申請，要求修訂現行的分區計劃大綱圖</span></span></span>, now before the Town Planning Board, would convert the 70,443 square-metre Kong Ha Wai site in Kam Tin from a mix of residential and agricultural use into fully private housing, marketed from the outset as <span class=\"bw\">\"talent flats\"<span class=\"tip\"><span class=\"tip-en\">private housing units explicitly restricted to buyers or tenants classified as skilled professionals moving to the area for work</span><span class=\"tip-zh\">明確限制只供被界定為因工作而遷居該區的專業人才購買或租住的私人住宅單位</span></span></span>. Planning documents describe 32 residential blocks of five to sixteen storeys, alongside eighteen lower-rise buildings, with completion targeted for 2035. Crucially, the developer has proposed <span class=\"bw\">user restrictions<span class=\"tip\"><span class=\"tip-en\">conditions attached to a piece of land or housing limiting who is allowed to occupy or buy it</span><span class=\"tip-zh\">附加於土地或房屋上的條件，限制誰人獲准居住或購買</span></span></span> barring local buyers and a ban on <span class=\"bw\">strata-title<span class=\"tip\"><span class=\"tip-en\">a form of property ownership that allows individual flats within a building to be separately owned and sold</span><span class=\"tip-zh\">一種物業產權形式，容許大廈內個別單位分開擁有及出售</span></span></span> sales, a combination expected to lower the <span class=\"bw\">land premium<span class=\"tip\"><span class=\"tip-en\">the payment a developer must make to the government for the right to change how a piece of land may be used</span><span class=\"tip-zh\">發展商因改變土地用途而須向政府繳付的費用</span></span></span> payable to the government, since fewer potential buyers generally means a lower valuation attached to the land itself.</p><p>The site currently hosts Pok Oi Kong Ha Wai Village, which Henderson lent to a charity for a nominal HK$1 over seven years from 2019, providing 1,998 transitional units housing roughly 6,000 low-income residents since 2023, many of them families who had spent years on the public housing waiting list before being offered a place there. The proposal <span class=\"bw\">leans heavily on<span class=\"tip\"><span class=\"tip-en\">relies significantly on something as a main source of support or justification</span><span class=\"tip-zh\">在很大程度上依賴某事物，作為主要的支持或理據</span></span></span> the government's Northern Metropolis talent strategy, which has repeatedly identified attracting skilled overseas and mainland professionals as central to the area's long-term development. Yet planning documents say remarkably little about what becomes of the existing transitional residents, or indeed the estate itself, once its current lease period comes to an end in the coming years.</p>",
+      "summary_zh_html": "<p>一間香港大型發展商已提出申請，擬推翻全港規模最大的<span class=\"bwz\">過渡性房屋</span>屋邨的現有規劃，改為<span class=\"bwz\">重新規劃</span>該地段，興建約3,163個私人單位，目標直指遷入鄰近北部都會區的專業人才。</p><p>恒基地產向城市規劃委員會提交的<span class=\"bwz\">第12A條申請</span>，擬將錦田南江夏圍佔地70,443平方米的用地，由現時混合住宅及農業用途，改劃為全私人住宅，並由一開始便定位為<span class=\"bwz\">「人才公寓」</span>。規劃文件顯示，項目將設有32座五至十六層高的住宅大廈，以及十八座較低層數的建築物，目標於2035年落成。值得留意的是，發展商建議設下<span class=\"bwz\">用途限制</span>，禁止本地買家購買，並禁止<span class=\"bwz\">分契式</span>銷售，兩者相結合，預料可降低須向政府繳付的<span class=\"bwz\">地價補價</span>，因為潛在買家愈少，土地本身估值一般亦愈低。</p><p>該地段現時設有博愛江夏圍村，恒基自2019年起以象徵式一元租予慈善機構七年，自2023年起提供1,998個過渡性單位，供約6,000名基層居民居住，當中不少家庭早已在公屋輪候名冊上等候多年，方獲編配入住。是次建議<span class=\"bwz\">大幅倚靠</span>政府的北部都會區人才策略——該策略一直強調吸引海內外專業人才，是本區長遠發展的關鍵。然而，規劃文件對於現有過渡性居民，以至屋邨本身在租期於未來數年屆滿後將何去何從，卻著墨甚少，仍然懸而未決。</p>",
+      "image_scene": "A cluster of low-rise transitional housing blocks in a rural New Territories village, surrounded by green hills and vegetable plots, with anonymous residents walking along a path between the buildings; in the near distance, a row of tall construction cranes and the steel frame of a new high-rise rising on an adjacent cleared plot, under a pale winter sky. No text or signage visible.",
+      "slides": {
+        "topic_en": "Transitional Homes Become 'Talent Flats'",
+        "background_en": "A developer wants to rezone Hong Kong's largest transitional housing estate into private flats reserved for Northern Metropolis professionals.",
+        "background_zh": "一間發展商建議，將全港規模最大的過渡性房屋屋邨重新規劃，改建為專供北部都會區專業人才入住的私人單位。",
+        "background_hl": "rezone Hong Kong's largest transitional housing estate",
+        "analysis_en": "The plan pits the government's talent-attraction strategy against uncertainty over housing for the low-income families living there now.",
+        "analysis_zh": "是項計劃令政府的人才策略，與現時居於該處的基層家庭房屋前景的不確定性，形成對立。",
+        "analysis_hl": "talent-attraction strategy against uncertainty",
+        "support_en": "Backers argue attracting skilled professionals strengthens the whole economy and ultimately funds more housing for everyone else.",
+        "support_zh": "支持者認為，吸引專業人才有助壯大整體經濟，長遠亦能為其他市民帶來更多房屋供應。",
+        "support_hl": "strengthens the whole economy",
+        "oppose_en": "Opponents warn the city keeps shrinking its stock of transitional homes exactly when low-income households still need them most.",
+        "oppose_zh": "反對者則警告，正值基層家庭最需要過渡性房屋之際，全港此類房屋存量卻不斷萎縮。",
+        "oppose_hl": "shrinking its stock of transitional homes",
+        "vocab5": [
+          {
+            "en": "transitional housing",
+            "zh": "過渡性房屋"
+          },
+          {
+            "en": "rezoning application",
+            "zh": "重新規劃申請"
+          },
+          {
+            "en": "land premium",
+            "zh": "地價補價"
+          },
+          {
+            "en": "talent flats",
+            "zh": "人才公寓"
+          },
+          {
+            "en": "Northern Metropolis",
+            "zh": "北部都會區"
+          }
+        ],
+        "question_en": "Should scarce land go first to attracting skilled talent, or to housing the low-income families who already live there?",
+        "question_zh": "稀缺的土地，應優先用於吸引專業人才，還是用於安置現時居於當地的基層家庭？",
+        "question_hl": "attracting skilled talent, or to housing the low-income families"
+      },
+      "cover_text": {
+        "zh_kicker": "人才公寓",
+        "zh_title": [
+          "過渡屋變",
+          "人才公寓"
+        ],
+        "zh_hl": "人才公寓",
+        "zh_sub": "恒地申請重新規劃",
+        "en": "Developer seeks to replace transitional flats with 'talent housing'"
+      },
+      "vocab": [
+        {
+          "phrase": "transitional housing",
+          "zh": "過渡性房屋",
+          "sample": "Thousands of low-income families currently live in transitional housing while waiting for a public rental flat."
+        },
+        {
+          "phrase": "rezoning application",
+          "zh": "重新規劃申請",
+          "sample": "The developer's rezoning application is still awaiting a decision from the Town Planning Board."
+        },
+        {
+          "phrase": "premium payable",
+          "zh": "須繳地價",
+          "sample": "The proposed user restrictions are expected to lower the premium payable to the government."
+        },
+        {
+          "phrase": "strata-title ownership",
+          "zh": "分契式業權",
+          "sample": "A ban on strata-title ownership means individual flats in the project could not be sold off separately."
+        },
+        {
+          "phrase": "user restriction",
+          "zh": "用途限制",
+          "sample": "The user restriction would limit occupancy to professionals classified as talent under government schemes."
+        },
+        {
+          "phrase": "outline zoning plan",
+          "zh": "分區計劃大綱圖",
+          "sample": "The site's outline zoning plan currently designates it for residential and agricultural use."
+        },
+        {
+          "phrase": "incoming professional",
+          "zh": "來港專業人士",
+          "sample": "The project is pitched almost entirely at incoming professionals rather than existing local residents."
+        },
+        {
+          "phrase": "nominal lease",
+          "zh": "象徵式租約",
+          "sample": "Henderson lent the site under a nominal lease charging just HK$1 for seven years."
+        },
+        {
+          "phrase": "storey height",
+          "zh": "樓層高度",
+          "sample": "Planning documents set a maximum storey height of sixteen floors for the tallest blocks."
+        },
+        {
+          "phrase": "resident household",
+          "zh": "居住家庭",
+          "sample": "Thousands of resident households currently depend on the site remaining transitional housing."
+        },
+        {
+          "phrase": "residential density",
+          "zh": "住宅密度",
+          "sample": "The new blocks would bring far greater residential density to what is now a quiet rural village."
+        },
+        {
+          "phrase": "land use conversion",
+          "zh": "土地用途轉換",
+          "sample": "The land use conversion would permanently end the site's role as transitional housing."
+        }
+      ],
+      "phrases": [
+        {
+          "en": "before the ink is even dry on X, developers are already...",
+          "zh": "...的墨水尚未乾透，發展商已經...",
+          "sample": "Before the ink is even dry on the transitional housing lease, developers are already planning its replacement."
+        },
+        {
+          "en": "converting X into Y risks trading short-term relief for...",
+          "zh": "將...轉為...，恐怕是以短期紓緩換取...",
+          "sample": "Converting the estate into talent flats risks trading short-term relief for long-term uncertainty among the families living there."
+        },
+        {
+          "en": "the figures look generous on paper, but...",
+          "zh": "數字在紙上看來慷慨，但...",
+          "sample": "The figures look generous on paper, but 3,163 new flats mean little to families who were never meant to qualify for them."
+        },
+        {
+          "en": "whoever drafted this restriction clearly intended to...",
+          "zh": "草擬這項限制的人，顯然是有意...",
+          "sample": "Whoever drafted this restriction clearly intended to keep the land premium as low as possible."
+        },
+        {
+          "en": "what counts as 'temporary' housing can quietly become permanent uncertainty for...",
+          "zh": "被稱為「臨時」的房屋，可以悄悄變成...的長期不確定",
+          "sample": "What counts as temporary housing can quietly become permanent uncertainty for the thousands still waiting for a flat."
+        },
+        {
+          "en": "the policy rewards mobility for some while leaving others to...",
+          "zh": "政策獎勵部分人的流動性，卻任由其他人...",
+          "sample": "The policy rewards mobility for incoming professionals while leaving existing residents to wonder where they will go next."
+        },
+        {
+          "en": "a rezoning on this scale rarely happens without a trade-off between...",
+          "zh": "如此規模的重新規劃，很少不涉及...之間的取捨",
+          "sample": "A rezoning on this scale rarely happens without a trade-off between attracting investment and protecting vulnerable tenants."
+        },
+        {
+          "en": "the real test of this scheme will come once...",
+          "zh": "這項計劃的真正考驗，將在...之後才會浮現",
+          "sample": "The real test of this scheme will come once the existing transitional lease actually expires."
+        },
+        {
+          "en": "land that was promised to one group is now earmarked for...",
+          "zh": "本已承諾予某一群體的土地，現在卻被劃作...",
+          "sample": "Land that was promised to one group of low-income tenants is now earmarked for an entirely different kind of resident."
+        },
+        {
+          "en": "there is a world of difference between attracting talent and...",
+          "zh": "吸引人才與...之間，存在天壤之別",
+          "sample": "There is a world of difference between attracting talent and simply displacing the people who were already there."
+        },
+        {
+          "en": "the government's own strategy is being used here to justify...",
+          "zh": "政府本身的策略，在此被用來合理化...",
+          "sample": "The government's own talent strategy is being used here to justify converting housing meant for a very different group."
+        },
+        {
+          "en": "once a lease like this expires, nobody can guarantee that...",
+          "zh": "一旦這類租約屆滿，沒有人能保證...",
+          "sample": "Once a lease like this expires, nobody can guarantee that an equivalent site will ever be found again."
+        }
+      ]
+    },
+    {
+      "source_name": "HK01",
+      "source_url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60418777/2026%E5%9B%9E%E9%A1%A7-%E5%BC%B7%E5%88%B6%E8%88%89%E5%A0%B1%E8%99%90%E5%85%92-savelily-%E5%AF%8C%E6%B3%B0%E9%82%A8%E6%A1%88-11%E6%AD%B2%E5%A5%B3%E6%B1%82%E6%95%91%E6%9C%80%E8%BD%9F%E5%8B%95",
       "published_date": "22 December 2026",
-      "headline": "Xi Jinping Fully Affirms John Lee's Work in Final Duty Visit of Term",
+      "headline": "Hong Kong's New Child Abuse Reporting Law: A First-Year Review",
+      "category": "family",
+      "summary_html": "<p>Almost a year after Hong Kong's <span class=\"bw\">Mandatory Reporting of Child Abuse Ordinance<span class=\"tip\"><span class=\"tip-en\">a law requiring certain professionals to report suspected child abuse to the authorities or face legal consequences</span><span class=\"tip-zh\">一項法例，規定若干專業人員必須向當局舉報懷疑虐待兒童個案，否則須承擔法律後果</span></span></span> came into force, government figures suggest the new <span class=\"bw\">reporting mechanism<span class=\"tip\"><span class=\"tip-en\">an official system or procedure set up to receive and process reports of a particular kind</span><span class=\"tip-zh\">為接收及處理某類舉報而設立的官方制度或程序</span></span></span> is catching cases that might once have gone unnoticed, even as deeper questions about the system remain unresolved.</p><p>The ordinance, which took effect in January, obliges <span class=\"bw\">designated professionals<span class=\"tip\"><span class=\"tip-en\">people in specific job roles who are legally required to carry out a particular duty, in this case reporting suspected abuse</span><span class=\"tip-zh\">指法律上須履行特定職責的特定職業人士，在此指須舉報懷疑虐待個案</span></span></span> across 25 categories in social welfare, education and healthcare to report any <span class=\"bw\">suspected abuse<span class=\"tip\"><span class=\"tip-en\">a situation in which there is reasonable cause to believe that mistreatment has occurred, even without full proof</span><span class=\"tip-zh\">有合理理由相信曾經發生虐待情況，即使未有完整證據</span></span></span> they encounter. By the end of September, the mechanism had received 233 reports covering 246 children, including 66 classified as serious cases in its first two months alone, a pace officials say shows the new duty is being taken seriously rather than quietly ignored. Yet newly registered child protection cases for the same nine-month period actually fell slightly compared with last year, a figure welfare advocates caution may reflect gaps in <span class=\"bw\">detection<span class=\"tip\"><span class=\"tip-en\">the process of noticing or discovering that something, such as abuse, is happening</span><span class=\"tip-zh\">發現或察覺某事正在發生的過程，此處指虐待情況</span></span></span> rather than a genuine fall in harm, since a case can only be registered once somebody, somewhere, first notices and flags it.</p><p>Public attention to the law has been driven largely by a string of disturbing cases this year, including an infant known as \"Lily\" whose family is still appealing against a <span class=\"bw\">protection order<span class=\"tip\"><span class=\"tip-en\">a legal order from a court placing a child under official care or supervision to keep them safe</span><span class=\"tip-zh\">法院發出的法律命令，將兒童交由官方照顧或監管，以保障其安全</span></span></span> in the <span class=\"bw\">Juvenile Court<span class=\"tip\"><span class=\"tip-en\">a court that deals specifically with legal cases involving children and young people</span><span class=\"tip-zh\">專門處理涉及兒童及青少年法律案件的法院</span></span></span>, a case at a Tuen Mun public estate, and an 11-year-old girl whose filmed plea for help spread widely online and was shared and reposted across local social media for days afterwards. Officials describe the ordinance as weaving a tighter <span class=\"bw\">safety net<span class=\"tip\"><span class=\"tip-en\">a system of support intended to catch and protect vulnerable people before serious harm occurs</span><span class=\"tip-zh\">一套旨在於嚴重傷害發生前，接住及保護弱勢人士的支援制度</span></span></span> around children who might otherwise slip through unnoticed, but whether its first year has genuinely closed old gaps, rather than simply made existing ones more visible to the public, remains an open question that only a longer track record can really answer.</p>",
+      "summary_zh_html": "<p>香港《<span class=\"bwz\">強制舉報虐待兒童條例</span>》生效接近一年，政府數字顯示，新設的<span class=\"bwz\">舉報機制</span>似乎正發揮作用，揪出一些以往可能被忽略的個案，惟制度背後更深層的問題，至今仍未有答案。</p><p>該條例於一月生效，規定社會福利、教育及醫療三個界別共25類<span class=\"bwz\">指明舉報人</span>，一旦遇上<span class=\"bwz\">懷疑虐待</span>個案，必須作出舉報。截至九月底，機制共接獲233宗舉報，涉及246名兒童，單計實施首兩個月已錄得66宗被列為嚴重的個案，官員指出，這個速度顯示新增的舉報責任正獲認真執行，而非被悄悄忽略。然而，同期新登記的保護兒童個案數字，卻較去年同期輕微下跌，福利機構提醒，這未必反映傷害個案真正減少，反而可能反映<span class=\"bwz\">發現機制</span>仍有不足——畢竟一宗個案要被登記在案，前提是必須先有人察覺並舉報。</p><p>公眾對條例的關注，主要源於今年一連串令人不安的個案，包括一名暱稱「Lily」的女嬰，其家人至今仍就<span class=\"bwz\">保護令</span>向<span class=\"bwz\">少年法庭</span>提出上訴；一宗發生於屯門公共屋邨的個案；以及一名11歲女童求救片段在網上廣泛流傳，其後數日持續被轉發分享。官員形容，條例為可能被忽略的兒童編織出一張更緊密的<span class=\"bwz\">保護網</span>，但這一年來，制度究竟是真正堵塞了舊有漏洞，抑或只是令漏洞在公眾眼中變得更顯眼，仍是一個懸而未決的問題，恐怕要待日後累積更長的往績紀錄，方能真正解答。</p>",
+      "image_scene": "A quiet counselling room in a Hong Kong family services centre, with a social worker shown only from behind in soft focus, sitting across a low table from an empty child-sized chair; a box of tissues and a stack of case folders rest on the table, with soft daylight coming through a frosted window. No children, faces or text are visible.",
+      "slides": {
+        "topic_en": "One Year of Mandatory Child Abuse Reporting",
+        "background_en": "A law requiring teachers, doctors and social workers to report suspected child abuse marks its first year with 233 reports filed.",
+        "background_zh": "一項規定教師、醫生及社工須舉報懷疑虐兒個案的法例，實施首年已接獲233宗舉報。",
+        "background_hl": "233 reports filed",
+        "analysis_en": "The figures raise a hard question: are more reports a sign the system is finally working, or that problems ran deeper than realised?",
+        "analysis_zh": "數字帶出一個尖銳問題：舉報增多，究竟是制度終於發揮作用，還是問題遠比外界想像嚴重？",
+        "analysis_hl": "the system is finally working",
+        "support_en": "Supporters say mandatory reporting finally forces professionals who once stayed silent to act when they suspect a child is at risk.",
+        "support_zh": "支持者認為，強制舉報終於迫使以往選擇沉默的專業人士，在懷疑兒童陷於危險時採取行動。",
+        "support_hl": "forces professionals who once stayed silent to act",
+        "oppose_en": "Critics worry that more reports without matching resources for follow-up investigation could leave urgent cases buried in backlog.",
+        "oppose_zh": "批評者則擔心，舉報數字上升卻缺乏相應的跟進調查資源，恐令真正緊急的個案被積壓埋沒。",
+        "oppose_hl": "leave urgent cases buried in backlog",
+        "vocab5": [
+          {
+            "en": "mandatory reporting",
+            "zh": "強制舉報"
+          },
+          {
+            "en": "designated professional",
+            "zh": "指明舉報人"
+          },
+          {
+            "en": "protection order",
+            "zh": "保護令"
+          },
+          {
+            "en": "child protection case",
+            "zh": "保護兒童個案"
+          },
+          {
+            "en": "safety net",
+            "zh": "保護網"
+          }
+        ],
+        "question_en": "Do 233 new reports in nine months prove the reporting law is working, or reveal a problem that was always larger than anyone knew?",
+        "question_zh": "九個月內新增233宗舉報，究竟證明舉報機制行之有效，抑或揭示問題一直比外界所知嚴重得多？",
+        "question_hl": "prove the reporting law is working"
+      },
+      "cover_text": {
+        "zh_kicker": "強制舉報",
+        "zh_title": [
+          "生效一年",
+          "舉報233宗"
+        ],
+        "zh_hl": "233",
+        "zh_sub": "惟漏洞未必堵塞",
+        "en": "Child abuse reporting law marks first year with 233 cases"
+      },
+      "vocab": [
+        {
+          "phrase": "statutory reporting duty",
+          "zh": "法定舉報責任",
+          "sample": "The statutory reporting duty means a teacher can no longer simply choose to stay quiet about suspected abuse."
+        },
+        {
+          "phrase": "designated professional",
+          "zh": "指明舉報人",
+          "sample": "The ordinance lists 25 categories of designated professionals who must report suspected cases."
+        },
+        {
+          "phrase": "suspected abuse",
+          "zh": "懷疑虐待",
+          "sample": "A doctor who notices signs of suspected abuse is now legally required to file a report."
+        },
+        {
+          "phrase": "protection order",
+          "zh": "保護令",
+          "sample": "The family is appealing against the protection order placing the infant under official care."
+        },
+        {
+          "phrase": "Juvenile Court",
+          "zh": "少年法庭",
+          "sample": "The case is now being heard before the Juvenile Court rather than an adult criminal court."
+        },
+        {
+          "phrase": "child protection case",
+          "zh": "保護兒童個案",
+          "sample": "New child protection case registrations fell slightly even as mandatory reports rose."
+        },
+        {
+          "phrase": "institutional safeguard",
+          "zh": "制度保障",
+          "sample": "Officials describe the new law as building a stronger institutional safeguard around vulnerable children."
+        },
+        {
+          "phrase": "frontline social worker",
+          "zh": "前線社工",
+          "sample": "Frontline social workers warn that falling case numbers may reflect under-detection rather than real progress."
+        },
+        {
+          "phrase": "serious case",
+          "zh": "嚴重個案",
+          "sample": "Sixty-six reports were classified as serious cases within the law's first two months alone."
+        },
+        {
+          "phrase": "case registration",
+          "zh": "個案登記",
+          "sample": "Case registration figures are compiled separately from the new mandatory reporting statistics."
+        },
+        {
+          "phrase": "follow-up investigation",
+          "zh": "跟進調查",
+          "sample": "Without enough staff for follow-up investigation, a rise in reports alone proves little."
+        },
+        {
+          "phrase": "vulnerable household",
+          "zh": "弱勢家庭",
+          "sample": "Support workers say vulnerable households often need far more than a single reported incident to get sustained help."
+        }
+      ],
+      "phrases": [
+        {
+          "en": "a rise in reported cases does not necessarily mean...",
+          "zh": "舉報個案上升，不一定代表...",
+          "sample": "A rise in reported cases does not necessarily mean abuse itself has become more common."
+        },
+        {
+          "en": "laws on paper mean little without the resources to...",
+          "zh": "法例寫在紙上，若缺乏...的資源，意義不大",
+          "sample": "Laws on paper mean little without the resources to investigate every report that comes in."
+        },
+        {
+          "en": "what looks like progress on the surface may simply be...",
+          "zh": "表面看似進步的現象，其實可能只是...",
+          "sample": "What looks like progress on the surface may simply be better detection of problems that were always there."
+        },
+        {
+          "en": "professionals who once looked away are now required to...",
+          "zh": "以往選擇視而不見的專業人士，現在必須...",
+          "sample": "Professionals who once looked away are now required to file a formal report the moment they suspect harm."
+        },
+        {
+          "en": "a single viral case can do more to shift policy than...",
+          "zh": "一宗爆紅的個案，推動政策改變的力量，往往多於...",
+          "sample": "A single viral case can do more to shift policy than years of quiet lobbying by welfare groups."
+        },
+        {
+          "en": "the real test of this law will not be how many reports it generates, but...",
+          "zh": "這項法例的真正考驗，不在於產生多少舉報，而在於...",
+          "sample": "The real test of this law will not be how many reports it generates, but how quickly each one is properly followed up."
+        },
+        {
+          "en": "closing one gap in the system risks opening another in...",
+          "zh": "堵塞制度上一個漏洞，可能同時在...開出另一個漏洞",
+          "sample": "Closing one gap in the system risks opening another in the already overstretched social work workforce."
+        },
+        {
+          "en": "it would be premature to call this a success when...",
+          "zh": "在...的情況下，現在斷言成功未免言之過早",
+          "sample": "It would be premature to call this a success when so many flagged cases have yet to be fully resolved."
+        },
+        {
+          "en": "numbers alone cannot tell us whether...",
+          "zh": "單憑數字，無法告訴我們...",
+          "sample": "Numbers alone cannot tell us whether children are actually safer than they were a year ago."
+        },
+        {
+          "en": "behind every statistic in this report sits a child who...",
+          "zh": "這份報告中的每一個數字背後，都坐着一個...的孩子",
+          "sample": "Behind every statistic in this report sits a child who is still waiting for a long-term solution, not just a filed form."
+        },
+        {
+          "en": "a safety net is only as strong as its weakest...",
+          "zh": "一張保護網的強度，取決於其最薄弱的...",
+          "sample": "A safety net is only as strong as its weakest link, and understaffed follow-up teams remain that weak link here."
+        },
+        {
+          "en": "early figures should be read with caution because...",
+          "zh": "初步數字應該審慎解讀，因為...",
+          "sample": "Early figures should be read with caution because a single year is too short to reveal a clear long-term trend."
+        }
+      ]
+    },
+    {
+      "source_name": "SCMP",
+      "source_url": "https://www.scmp.com/news/hong-kong/transport/article/3378954/hong-kong-braces-handle-peak-number-inbound-travellers-sunday",
+      "published_date": "23 December 2026",
+      "headline": "Hong Kong Braces for 10.38 Million Cross-Border Trips Over Christmas and New Year",
       "category": "global",
-      "summary_html": "<p>Chief Executive John Lee Ka-chiu travelled to Beijing this week for his annual duty visit &mdash; his fifth and, administration officials confirmed, his last before the 2027 chief executive election. Meeting President Xi Jinping on Monday, Lee received an unusually warm endorsement: Xi said the central government <span class=\"bw\">fully affirmed<span class=\"tip\"><span class=\"tip-en\">officially and strongly approved of something, leaving no doubt of support</span><span class=\"tip-zh\">正式而堅定地表示認同及支持，毫不含糊</span></span></span> the work of Lee's administration, praising the SAR government for comprehensively and accurately implementing the <span class=\"bw\">one country, two systems<span class=\"tip\"><span class=\"tip-en\">the constitutional principle under which Hong Kong keeps its own legal and economic system while remaining part of China</span><span class=\"tip-zh\">香港在保持本身法律及經濟制度的同時，仍然是中國一部分的憲制原則</span></span></span> principle. Given the timing, so close to a <span class=\"bw\">leadership transition<span class=\"tip\"><span class=\"tip-en\">the process of one leader's term ending and a successor taking over</span><span class=\"tip-zh\">一位領袖任期結束、由繼任人接手的過程</span></span></span>, the meeting carried considerable significance for how Beijing wishes Hong Kong's governance to be perceived both at home and abroad.</p><p>During the visit, Lee reported on Hong Kong's progress in aligning its newly unveiled <span class=\"bw\">Five-Year Plan<span class=\"tip\"><span class=\"tip-en\">an official document setting out a government's economic and social goals for the next five years</span><span class=\"tip-zh\">政府制定未來五年經濟及社會發展目標的官方文件</span></span></span> for economic and social development with the mainland's own 15th Five-Year Plan, which spans 2026 to 2030. Xi urged Hong Kong and Macau to strengthen <span class=\"bw\">cross-border coordination<span class=\"tip\"><span class=\"tip-en\">working together across the boundary between two places to achieve a shared goal</span><span class=\"tip-zh\">跨越兩地邊界，共同合作以達致共同目標</span></span></span> on both development and security, and to make fresh contributions to <span class=\"bw\">national rejuvenation<span class=\"tip\"><span class=\"tip-en\">the revival of a nation's strength, pride and influence after a period of difficulty</span><span class=\"tip-zh\">國家在經歷一段艱難時期後，恢復其實力、尊嚴及影響力</span></span></span> through what he termed Chinese modernisation. Observers noted that this framing situates the city's own priorities squarely within a broader national project, rather than treating Hong Kong's development as a matter decided solely within its own borders.</p><p>Lee, for his part, stressed that the economy and people's livelihoods remain the SAR government's core priorities, citing initiatives on housing supply, innovation and deeper integration with the <span class=\"bw\">Greater Bay Area<span class=\"tip\"><span class=\"tip-en\">the economic region linking Hong Kong, Macau and nine mainland cities in Guangdong province</span><span class=\"tip-zh\">連結香港、澳門及廣東九個內地城市的經濟區域</span></span></span>. Some commentators read the strength of Xi's endorsement, arriving after a year marked by a deadly fire and a contentious national security verdict, as a signal of continuity rather than change. Others caution that such a clear steer from the central government may narrow the <span class=\"bw\">room for manoeuvre<span class=\"tip\"><span class=\"tip-en\">the freedom or flexibility to act or make decisions without being restricted</span><span class=\"tip-zh\">不受限制地行動或作出決定的自由及彈性</span></span></span> available to whichever candidate succeeds Lee, raising questions about the balance between stability and autonomy going forward.</p>",
-      "summary_zh_html": "<p>行政長官李家超本周前往北京，進行其任內第五次、亦是2027年行政長官選舉前最後一次年度述職。李家超周一與國家主席習近平會面時，獲得罕有熱烈的肯定：習近平表示，中央政府對李家超領導的政府工作<span class=\"bwz\">充分肯定</span>，讚揚特區政府全面準確落實<span class=\"bwz\">一國兩制</span>原則。鑑於時機正值<span class=\"bwz\">換屆過渡</span>前夕，今次會面對北京希望香港管治在國內外呈現的形象，具有重要意義。</p><p>訪京期間，李家超匯報香港將新公布的<span class=\"bwz\">五年規劃</span>，與國家2026至2030年的五年規劃對接的進展。習近平促請香港及澳門加強<span class=\"bwz\">跨境協作</span>，在發展及安全方面同步推進，並以「中國式現代化」為兩地注入新動力，為<span class=\"bwz\">民族復興</span>作出新貢獻。有觀察者指出，這種論述把香港自身的發展優次，牢牢置於更宏大的國家工程之中，而非視之為純粹由香港自行決定的事務。</p><p>李家超則強調，經濟及民生仍是特區政府的核心工作重點，並提到房屋供應、創新科技及深化融入<span class=\"bwz\">大灣區</span>等舉措。部分評論認為，習近平在經歷了一場致命火災及一宗備受關注的國安案件裁決後，仍給予李家超如此有力的肯定，象徵的是延續而非改變。惟亦有意見提醒，中央如此明確的取態，或會收窄下任行政長官的<span class=\"bwz\">發展空間</span>，令社會不得不重新思考穩定與自主之間應如何平衡。</p>",
-      "image_scene": "Two anonymous senior officials in dark formal suits shaking hands inside a grand mainland reception hall, a red carpet underfoot and tall pillars behind them; Hong Kong and national flags stand side by side near a long conference table, aides holding folders waiting quietly near the doorway, soft overhead lighting giving the room a formal, ceremonial atmosphere.",
+      "summary_html": "<p>Hong Kong is braced for one of its busiest travel stretches of the year, with authorities projecting roughly 10.38 million <span class=\"bw\">cross-border trips<span class=\"tip\"><span class=\"tip-en\">journeys made by people crossing from one side of a border or boundary to the other</span><span class=\"tip-zh\">市民穿梭邊境兩側所完成的行程</span></span></span> through the city's <span class=\"bw\">land checkpoints<span class=\"tip\"><span class=\"tip-en\">official border crossing points reached by road or rail, rather than by air or sea</span><span class=\"tip-zh\">經陸路或鐵路前往的官方邊境過境點，有別於經航空或海路前往的過境點</span></span></span> during the Christmas and New Year holiday period.</p><p>Officials expect Christmas Day itself to be the busiest day for <span class=\"bw\">outbound departures<span class=\"tip\"><span class=\"tip-en\">journeys by people leaving a place or territory, as opposed to entering it</span><span class=\"tip-zh\">離開某地或某範圍的行程，與進入該地相對</span></span></span>, at roughly 769,000, with the <span class=\"bw\">peak<span class=\"tip\"><span class=\"tip-en\">the point at which an activity or measurement reaches its highest level</span><span class=\"tip-zh\">某項活動或數值達到最高水平的時刻</span></span></span> for inbound arrivals falling on Sunday afternoon and evening, when some 744,000 travellers are forecast to return. To cope, the MTR Corporation will add extra East Rail Line trains between Admiralty and the Lo Wu and Lok Ma Chau stations depending on demand, while the Transport Department is raising <span class=\"bw\">shuttle bus frequency<span class=\"tip\"><span class=\"tip-en\">how often a short-distance bus service running back and forth between two fixed points departs</span><span class=\"tip-zh\">來往兩個固定地點的短途接駁巴士服務的班次密度</span></span></span> across the Hong Kong-Zhuhai-Macao Bridge to roughly one departure a minute at busy times. An <span class=\"bw\">emergency coordination centre<span class=\"tip\"><span class=\"tip-en\">a control room set up to monitor a situation around the clock and respond quickly if problems arise</span><span class=\"tip-zh\">為全天候監察情況及在出現問題時迅速應變而設立的控制中心</span></span></span> will track checkpoint conditions around the clock throughout the holiday, ready to redirect buses or open extra counters the moment any single crossing point becomes overwhelmed.</p><p>Despite the extra capacity, police confirmed checkpoint opening hours will not be extended on Christmas Eve, with only Lok Ma Chau and the bridge crossing running 24 hours a day. Queues have already formed: outbound travellers at Shenzhen Bay Port faced waits of 50 minutes or more on Christmas morning, while vehicles heading toward Zhuhai backed up for more than 500 metres. Officials are urging travellers to check <span class=\"bw\">live wait times<span class=\"tip\"><span class=\"tip-en\">up-to-date information, updated continuously, showing how long people are currently waiting at a particular location</span><span class=\"tip-zh\">持續更新的最新資訊，顯示目前在某地點需要輪候的時間</span></span></span> on government apps before setting out, as the surge in <span class=\"bw\">cross-boundary mobility<span class=\"tip\"><span class=\"tip-en\">the ease and frequency with which people are able to move across a border between two places</span><span class=\"tip-zh\">市民跨越兩地邊界的方便程度及頻繁程度</span></span></span> shows little sign of easing before the new year, when a fresh wave of travellers is expected to repeat much of the same journey in reverse.</p>",
+      "summary_zh_html": "<p>香港即將迎來全年最繁忙的旅遊高峰期之一，當局預計，聖誕及新年假期期間，經本港<span class=\"bwz\">陸路過境口岸</span>的<span class=\"bwz\">跨境行程</span>將高達1,038萬人次。</p><p>當局預料聖誕節當日將是<span class=\"bwz\">出境</span>最繁忙的一日，料有約76.9萬人次出境；至於入境<span class=\"bwz\">高峰</span>則預計落在星期日下午及晚上，屆時料有約74.4萬名旅客返港。為應付人流，港鐵將視乎需求，加開來往金鐘至羅湖及落馬洲站的東鐵線列車班次；運輸署則將港珠澳大橋穿梭巴士於繁忙時段的<span class=\"bwz\">班次密度</span>提升至約每分鐘一班。<span class=\"bwz\">緊急協調中心</span>將於假期期間全日二十四小時監察口岸情況，一旦任何一個過境點出現擠塞，即可隨時調配巴士或加開櫃檯應對。</p><p>儘管增加了接待能力，警方證實聖誕夜不會延長口岸開放時間，只有落馬洲及港珠澳大橋口岸維持二十四小時運作。排隊人龍已經出現：聖誕節早上，經深圳灣口岸出境的旅客輪候超過50分鐘，駛往珠海方向的車輛車龍更長逾500米。當局呼籲旅客出發前先在政府應用程式查閱<span class=\"bwz\">即時輪候時間</span>，皆因<span class=\"bwz\">跨境流動</span>的升勢，在踏入新年前仍未見放緩跡象，預計新一輪旅客亦將於新年假期，再次踏上大致相同、方向相反的行程。</p>",
+      "image_scene": "A wide multi-lane cross-border vehicle checkpoint at dusk, with a long queue of cars and coaches backed up under bright overhead floodlights, anonymous travellers wheeling suitcases toward a pedestrian walkway beside a cable-stayed bridge, whose distant towers are visible against the evening sky. No readable signage or text.",
       "slides": {
-        "topic_en": "John Lee's Final Beijing Duty Visit",
-        "background_en": "Chief Executive John Lee met President Xi Jinping in Beijing this week on his last annual duty visit before the 2027 election.",
-        "background_zh": "行政長官李家超本周在北京與國家主席習近平會面，這是他在2027年換屆前最後一次年度述職。",
-        "background_hl": "last annual duty visit",
-        "analysis_en": "Xi's full endorsement signals policy continuity in Beijing's relationship with Hong Kong ahead of a leadership change.",
-        "analysis_zh": "習近平全面肯定的取態，顯示北京與香港政府的關係在換屆前依然維持政策延續性。",
-        "analysis_hl": "policy continuity",
-        "support_en": "Supporters say clear central backing gives the next chief executive a stable foundation for continuing existing policies.",
-        "support_zh": "支持者認為，中央明確的支持為下任行政長官延續現行政策提供穩定基礎。",
-        "support_hl": "a stable foundation",
-        "oppose_en": "Critics counter that such strong signals from Beijing could narrow the next leader's room for independent policymaking.",
-        "oppose_zh": "批評者則認為，北京如此強烈的取態，或會收窄下任領袖自主施政的空間。",
-        "oppose_hl": "room for independent policymaking",
+        "topic_en": "Christmas Border Crossing Surge",
+        "background_en": "Hong Kong expects about 10.38 million cross-border trips over the Christmas and New Year holidays, with Sunday the peak day for returning travellers.",
+        "background_zh": "香港預計聖誕及新年假期將錄得約1,038萬人次跨境行程，星期日為旅客返港的高峰日子。",
+        "background_hl": "10.38 million cross-border trips",
+        "analysis_en": "Record holiday mobility shows how deeply tied Hong Kong's daily life now is to the wider Greater Bay Area.",
+        "analysis_zh": "破紀錄的假期人流，顯示香港的日常生活已與整個大灣區緊密相連。",
+        "analysis_hl": "deeply tied Hong Kong's daily life",
+        "support_en": "Optimists see record cross-border travel as proof regional integration is finally paying off for ordinary families.",
+        "support_zh": "樂觀者視破紀錄的跨境人流為區域融合終見成效的證明，令普通家庭亦能受惠。",
+        "support_hl": "regional integration is finally paying off",
+        "oppose_en": "Sceptics note that extra buses and apps cannot erase hour-long queues when demand this far outstrips checkpoint capacity.",
+        "oppose_zh": "質疑者則指出，當需求遠超口岸負荷時，加開巴士及應用程式根本無法消除動輒逾一小時的輪候人龍。",
+        "oppose_hl": "hour-long queues when demand this far outstrips",
         "vocab5": [
           {
-            "en": "duty visit",
-            "zh": "述職"
+            "en": "cross-border trip",
+            "zh": "跨境行程"
           },
           {
-            "en": "fully affirm",
-            "zh": "充分肯定"
+            "en": "land checkpoint",
+            "zh": "陸路口岸"
           },
           {
-            "en": "Five-Year Plan",
-            "zh": "五年規劃"
+            "en": "peak period",
+            "zh": "高峰時段"
           },
           {
-            "en": "national rejuvenation",
-            "zh": "民族復興"
+            "en": "shuttle bus frequency",
+            "zh": "班次密度"
           },
           {
-            "en": "leadership transition",
-            "zh": "換屆過渡"
+            "en": "Greater Bay Area",
+            "zh": "大灣區"
           }
         ],
-        "question_en": "Should a departing leader's legacy be judged mainly by the praise of a higher authority?",
-        "question_zh": "一位卸任領袖的政績，應否主要由上級的讚賞來評定？",
-        "question_hl": "judged mainly by the praise of a higher authority"
+        "question_en": "Does record cross-border travel this Christmas prove Greater Bay Area integration is working, or just expose how little spare capacity the system has?",
+        "question_zh": "今個聖誕破紀錄的跨境人流，究竟證明大灣區融合行之有效，還是僅僅暴露出系統幾乎毫無備用容量？",
+        "question_hl": "prove Greater Bay Area integration is working"
       },
       "cover_text": {
-        "zh_kicker": "北京述職",
+        "zh_kicker": "跨境人潮",
         "zh_title": [
-          "李家超晉京述職",
-          "獲習近平充分肯定"
+          "聖誕新年",
+          "1038萬人次"
         ],
-        "zh_hl": "充分肯定",
-        "zh_sub": "任內最後一次晉京述職",
-        "en": "Xi gives John Lee full backing in final Beijing visit"
+        "zh_hl": "1038萬",
+        "zh_sub": "料聖誕日出境最繁忙",
+        "en": "Hong Kong braces for 10.38 million cross-border trips"
       },
       "vocab": [
         {
-          "phrase": "annual briefing",
-          "zh": "年度匯報",
-          "sample": "The annual briefing gives Beijing a formal channel to review Hong Kong's governance face to face."
+          "phrase": "cross-border trip",
+          "zh": "跨境行程",
+          "sample": "The government expects more than ten million cross-border trips over the holiday period alone."
         },
         {
-          "phrase": "fully affirm",
-          "zh": "充分肯定",
-          "sample": "When Beijing moves to fully affirm a leader's term, it typically signals strong backing for continuing the same policy direction."
+          "phrase": "land checkpoint",
+          "zh": "陸路口岸",
+          "sample": "Only two land checkpoints will stay open around the clock on Christmas Eve."
         },
         {
-          "phrase": "one country, two systems",
-          "zh": "一國兩制",
-          "sample": "Hong Kong's distinct legal system survives under one country, two systems, even as political and economic ties with the mainland deepen."
+          "phrase": "peak period",
+          "zh": "高峰時段",
+          "sample": "Shuttle buses will run roughly every minute across the bridge during the peak period."
         },
         {
-          "phrase": "term limit",
-          "zh": "任期屆滿",
-          "sample": "As Lee approaches his term limit, attention is turning to who might succeed him next year."
+          "phrase": "shuttle bus frequency",
+          "zh": "班次密度",
+          "sample": "Raising shuttle bus frequency is one of the few tools authorities have to ease a holiday surge."
         },
         {
-          "phrase": "development blueprint",
-          "zh": "發展藍圖",
-          "sample": "Hong Kong's new development blueprint lays out targets for housing, innovation and social policy through 2030."
+          "phrase": "boundary-crossing habit",
+          "zh": "跨境生活習慣",
+          "sample": "The surge in travel reflects just how deeply the boundary-crossing habit has reshaped everyday life in Hong Kong."
         },
         {
-          "phrase": "national rejuvenation",
-          "zh": "民族復興",
-          "sample": "Officials increasingly frame Hong Kong's local achievements as contributions to national rejuvenation rather than standalone successes."
+          "phrase": "emergency coordination centre",
+          "zh": "緊急協調中心",
+          "sample": "An emergency coordination centre will monitor checkpoint conditions around the clock throughout the holiday."
         },
         {
-          "phrase": "cross-border coordination",
-          "zh": "跨境協作",
-          "sample": "Cross-border coordination between Hong Kong and Shenzhen has accelerated as the two cities plan joint infrastructure projects."
+          "phrase": "outbound departure",
+          "zh": "出境",
+          "sample": "Christmas Day is forecast to see the highest number of outbound departures of the entire holiday."
         },
         {
-          "phrase": "Greater Bay Area integration",
-          "zh": "大灣區融合",
-          "sample": "Greater Bay Area integration aims to let goods, capital and talent move more freely between Hong Kong and its neighbouring cities."
+          "phrase": "inbound arrival",
+          "zh": "入境",
+          "sample": "The peak for inbound arrivals is expected on Sunday afternoon and evening."
         },
         {
-          "phrase": "policy continuity",
-          "zh": "政策延續性",
-          "sample": "Investors often value policy continuity above dramatic reform, since abrupt changes in direction can unsettle markets."
+          "phrase": "checkpoint capacity",
+          "zh": "口岸容量",
+          "sample": "Even extra transport services cannot fully make up for limited checkpoint capacity at busy times."
         },
         {
-          "phrase": "Beijing's endorsement",
-          "zh": "北京的認可",
-          "sample": "Beijing's endorsement of an outgoing leader can still shape how smoothly the handover to a successor proceeds."
+          "phrase": "live wait time",
+          "zh": "即時輪候時間",
+          "sample": "Travellers are being urged to check live wait times on a government app before setting out."
         },
         {
-          "phrase": "autonomy",
-          "zh": "自主權",
-          "sample": "Debate continues over how much autonomy Hong Kong retains in setting its own economic and social priorities."
+          "phrase": "holiday surge",
+          "zh": "假期人潮",
+          "sample": "This year's holiday surge is expected to be one of the largest since cross-border travel resumed."
         },
         {
-          "phrase": "governance model",
-          "zh": "管治模式",
-          "sample": "Supporters argue that Hong Kong's governance model combines mainland oversight with local administrative flexibility."
+          "phrase": "cross-boundary mobility",
+          "zh": "跨境流動",
+          "sample": "Rising cross-boundary mobility has become a normal, almost unremarkable part of life for many Hong Kong families."
         }
       ],
       "phrases": [
         {
-          "en": "this development carries considerable weight for...",
-          "zh": "這項發展對...具有相當分量",
-          "sample": "This development carries considerable weight for how the next administration will be perceived."
+          "en": "record numbers alone do not tell us whether...",
+          "zh": "破紀錄的數字本身，無法告訴我們...",
+          "sample": "Record numbers alone do not tell us whether the experience of crossing the border has actually improved."
         },
         {
-          "en": "commentators have been quick to note that...",
-          "zh": "評論員迅速指出...",
-          "sample": "Commentators have been quick to note that the timing of the visit was no coincidence."
+          "en": "infrastructure built for ordinary days inevitably strains when...",
+          "zh": "為日常需求而建的基建，一旦...，難免會不勝負荷",
+          "sample": "Infrastructure built for ordinary days inevitably strains when ten million trips are squeezed into a single holiday week."
         },
         {
-          "en": "in the run-up to a change of leadership...",
-          "zh": "在換屆之前...",
-          "sample": "In the run-up to a change of leadership, governments often emphasise continuity over reform."
+          "en": "closer integration between X and Y comes with a hidden cost of...",
+          "zh": "...與...之間更緊密的融合，往往附帶...這項隱藏代價",
+          "sample": "Closer integration between Hong Kong and the mainland comes with a hidden cost of overcrowded checkpoints at every holiday."
         },
         {
-          "en": "this sends an unmistakable signal that...",
-          "zh": "這釋出明確信號，顯示...",
-          "sample": "This sends an unmistakable signal that Beijing wants policy direction to remain unchanged."
+          "en": "a border that takes an hour to cross is, in practical terms, not much of a border at all when...",
+          "zh": "當...時，一個需時一小時才能穿越的邊境，實際上已經算不上甚麼邊境",
+          "sample": "A border that takes an hour to cross is, in practical terms, not much of a border at all when hundreds of thousands cross it every single day."
         },
         {
-          "en": "from a governance standpoint...",
-          "zh": "從管治角度而言...",
-          "sample": "From a governance standpoint, strong central backing can simplify decision-making for local officials."
+          "en": "the real measure of integration is not how many people cross, but...",
+          "zh": "衡量融合程度的真正標準，不在於有多少人跨境，而在於...",
+          "sample": "The real measure of integration is not how many people cross, but how smoothly they are able to do so."
         },
         {
-          "en": "a case in point is...",
-          "zh": "一個例子正是...",
-          "sample": "A case in point is the push to align Hong Kong's Five-Year Plan with national priorities."
+          "en": "technology can smooth a queue, but it cannot...",
+          "zh": "科技可以令人龍暢順一些，但卻無法...",
+          "sample": "Technology can smooth a queue by showing live wait times, but it cannot conjure up checkpoint space that simply does not exist."
         },
         {
-          "en": "this raises the broader question of whether...",
-          "zh": "這引伸出一個更大的問題，就是...",
-          "sample": "This raises the broader question of whether local autonomy can coexist with closer national integration."
+          "en": "what looks like seamless connectivity on a map can feel like...",
+          "zh": "在地圖上看似無縫銜接的連繫，親身體驗起來卻可能像...",
+          "sample": "What looks like seamless connectivity on a map can feel like an hour-long wait once you are actually standing in the queue."
         },
         {
-          "en": "viewed from another angle...",
-          "zh": "從另一角度看...",
-          "sample": "Viewed from another angle, firm guidance from above may simply reflect practical necessity in a small, trade-dependent economy."
+          "en": "holiday surges like this expose the gap between policy ambition and...",
+          "zh": "這類假期人潮，正正揭示出政策願景與...之間的落差",
+          "sample": "Holiday surges like this expose the gap between policy ambition for regional integration and the everyday reality of crossing a checkpoint."
         },
         {
-          "en": "this is not to understate the risk that...",
-          "zh": "這並非要低估...的風險",
-          "sample": "This is not to understate the risk that heavy-handed endorsement could stifle independent policymaking."
+          "en": "every extra shuttle bus is a tacit admission that...",
+          "zh": "每多加開一班穿梭巴士，都是默默承認...",
+          "sample": "Every extra shuttle bus laid on for the holiday is a tacit admission that existing capacity was never quite enough."
         },
         {
-          "en": "a more balanced reading would acknowledge that...",
-          "zh": "較持平的看法應承認...",
-          "sample": "A more balanced reading would acknowledge that both stability and flexibility have their place in governance."
+          "en": "families willing to queue for hours reveal just how much they value...",
+          "zh": "願意輪候數小時的家庭，正正反映他們有多重視...",
+          "sample": "Families willing to queue for hours at the border reveal just how much they value spending the holiday together across the boundary."
         },
         {
-          "en": "this underscores the extent to which...",
-          "zh": "這凸顯出...的程度",
-          "sample": "This underscores the extent to which Hong Kong's policy agenda is now shaped by national planning cycles."
+          "en": "capacity planners are now forced to design for the busiest day, not...",
+          "zh": "規劃容量的人現在被迫以最繁忙的一日作準，而非...",
+          "sample": "Capacity planners are now forced to design for the single busiest day of the year, not an ordinary Tuesday afternoon."
         },
         {
-          "en": "one cannot ignore the fact that...",
-          "zh": "不能忽略的事實是...",
-          "sample": "One cannot ignore the fact that economic headwinds make close coordination with the mainland increasingly attractive."
-        },
-        {
-          "en": "taken together, these remarks suggest...",
-          "zh": "綜合而言，這些言論顯示...",
-          "sample": "Taken together, these remarks suggest Beijing intends the next leader to follow a similar path."
-        },
-        {
-          "en": "it remains an open question whether...",
-          "zh": "這仍是一個未有定論的問題...",
-          "sample": "It remains an open question whether greater integration will ultimately strengthen or erode Hong Kong's distinctiveness."
-        }
-      ]
-    },
-    {
-      "source_name": "HK01",
-      "source_url": "https://hk01.com/%E5%8D%B3%E6%99%82%E5%A8%9B%E6%A8%82/60425292/twins%E5%B0%BE%E5%A0%B4%E6%BC%94%E5%94%B1%E6%9C%83%E5%8B%81%E5%AF%B5%E7%B2%89%E4%BA%8C%E5%BA%A6encore-%E5%BE%87%E7%9C%BE%E8%A6%81%E6%B1%82%E5%8D%B3%E6%99%82%E5%8A%A0%E7%A2%BC%E5%94%B1%E5%A4%9A4%E9%A6%96%E9%81%BA%E7%8F%A0",
-      "published_date": "23 December 2026",
-      "headline": "Twins Wrap Six-Night 'Sidetrack' Run With Surprise Double Encore",
-      "category": "pop",
-      "summary_html": "<p>Cantopop duo Twins, comprising Charlene Choi and Gillian Chung, brought their six-night \"Sidetrack\" concert series at the Hong Kong Convention and Exhibition Centre to a close on Tuesday, marking 25 years since their debut. Unlike a conventional greatest-hits show, the set list leaned heavily on <span class=\"bw\">deep cuts<span class=\"tip\"><span class=\"tip-en\">lesser-known songs by an artist that are not their famous hits</span><span class=\"tip-zh\">歌手較少為人熟悉、並非主打金曲的歌曲</span></span></span> and album tracks that rarely made it into previous tours, a deliberate attempt to give long-time fans a <span class=\"bw\">sense of nostalgia<span class=\"tip\"><span class=\"tip-en\">a wistful, affectionate feeling of looking back on the past</span><span class=\"tip-zh\">對過去懷有眷戀、感觸的情懷</span></span></span> rarely offered by mainstream pop concerts.</p><p>The finale drew an especially enthusiastic crowd, and after the scheduled set ended, repeated calls from the audience persuaded the pair to return to the stage for a <span class=\"bw\">second encore<span class=\"tip\"><span class=\"tip-en\">an additional performance given after a show has already been extended once, usually by popular demand</span><span class=\"tip-zh\">在演出已經加演一次後，應觀眾要求再度加演</span></span></span>, changing outfits once more to perform four additional rarities. At one emotional point in the night, the duo dedicated a song to a pair of longtime fans, one of whom had recently passed away, prompting <span class=\"bw\">visible emotion<span class=\"tip\"><span class=\"tip-en\">feelings that can clearly be seen on someone's face or in their behaviour</span><span class=\"tip-zh\">明顯流露於表情或行為上的情感</span></span></span> throughout the venue. Such spontaneous gestures, entirely <span class=\"bw\">unscripted<span class=\"tip\"><span class=\"tip-en\">not planned or written in advance; spontaneous</span><span class=\"tip-zh\">事先未經安排或撰寫，即興而為</span></span></span>, have become something of a signature for the duo's live shows over the years.</p><p>The run also highlighted the show's considerable <span class=\"bw\">production values<span class=\"tip\"><span class=\"tip-en\">the quality of the technical and artistic elements of a show, such as lighting, sound and staging</span><span class=\"tip-zh\">演出在燈光、音響、舞台設計等技術及藝術層面所呈現的質素</span></span></span>, from an extensive LED backdrop to a wardrobe budget reportedly running into seven figures across the week. Beyond the spectacle, commentators have pointed to the concert's <span class=\"bw\">multigenerational appeal<span class=\"tip\"><span class=\"tip-en\">the quality of attracting interest and enjoyment from people of several different age groups at once</span><span class=\"tip-zh\">同時吸引不同年齡層興趣及喜愛的特質</span></span></span>: reports described family members spanning three generations, including elderly relatives, attending various nights together. For a genre sometimes dismissed as <span class=\"bw\">disposable entertainment<span class=\"tip\"><span class=\"tip-en\">entertainment regarded as having little lasting value, meant to be enjoyed briefly and then forgotten</span><span class=\"tip-zh\">被視為缺乏持久價值、只供短暫消遣的娛樂</span></span></span>, the sustained demand for extra shows, which grew from an initial three nights to six, suggests Cantopop nostalgia still commands a loyal following across age groups in Hong Kong, one that organisers clearly underestimated when the run was first announced.</p>",
-      "summary_zh_html": "<p>組合Twins（蔡卓妍與鍾欣潼）在香港會議展覽中心一連六場的「Sidetrack」演唱會，於周二晚畫上句號，適逢二人出道二十五周年。有別於一般主打金曲的演唱會，是次曲目大量選用從未在以往巡演中演出過的<span class=\"bwz\">冷門歌曲</span>，刻意為一眾老歌迷帶來主流流行演唱會甚少提供的<span class=\"bwz\">懷舊情懷</span>。</p><p>尾場氣氛格外熱烈，正場結束後，觀眾一再要求下，二人再度登台上演<span class=\"bwz\">二度加演</span>，並再次更換服裝演唱四首罕有歌曲。其中一個感觸時刻，二人將一首歌送給一對相識已久的歌迷，其中一人最近離世，令全場<span class=\"bwz\">流露感觸</span>。這種<span class=\"bwz\">即興而為</span>、事前並無安排的舉動，多年來已成為二人演唱會的一大特色。</p><p>是次演出亦展現出相當高的<span class=\"bwz\">製作水準</span>，由大型LED背景屏幕到整周合共達七位數字的服裝預算，皆見一斑。除了場面壯觀，評論亦留意到演出具有<span class=\"bwz\">跨代吸引力</span>：報道指有家庭祖孫三代，包括年長親屬，一同出席不同場次。對於一個有時被視為<span class=\"bwz\">速食娛樂</span>的流行音樂類型而言，持續加場的需求顯示，廣東歌的懷舊魅力，在香港仍然跨越年齡層，擁有一班忠實擁躉。</p>",
-      "image_scene": "A large concert hall stage with a dazzling LED backdrop lighting up a dark arena, two anonymous female singers mid-performance in sparkling stage outfits, spotlights sweeping over a packed crowd waving glow sticks and phone lights, confetti drifting down from above, no readable text or branding visible anywhere in the shot.",
-      "slides": {
-        "topic_en": "Twins' 25th Anniversary Concert Finale",
-        "background_en": "Cantopop duo Twins ended their six-night 25th anniversary concert series at HKCEC with a surprise second encore.",
-        "background_zh": "廣東歌組合Twins在香港會展中心一連六場的二十五周年演唱會畫上句號，尾場更意外加開二度安歌。",
-        "background_hl": "surprise second encore",
-        "analysis_en": "The sold-out run shows Cantopop nostalgia still draws multigenerational audiences in Hong Kong today.",
-        "analysis_zh": "全場爆滿的演出反映廣東歌懷舊魅力，至今仍能吸引跨代觀眾。",
-        "analysis_hl": "multigenerational audiences",
-        "support_en": "Fans argue that such heartfelt, unscripted moments are exactly what keeps live Cantopop concerts special.",
-        "support_zh": "歌迷認為，正是這些真摯而即興的時刻，令廣東歌演唱會依然獨一無二。",
-        "support_hl": "heartfelt, unscripted moments",
-        "oppose_en": "Sceptics counter that lavish production budgets reveal how commercialised grassroots nostalgia acts have become.",
-        "oppose_zh": "質疑者則認為，奢華的製作預算正好反映懷舊歌手演出已變得如何商業化。",
-        "oppose_hl": "commercialised grassroots nostalgia acts",
-        "vocab5": [
-          {
-            "en": "sold-out run",
-            "zh": "全院滿座"
-          },
-          {
-            "en": "second encore",
-            "zh": "二度加演"
-          },
-          {
-            "en": "deep cuts",
-            "zh": "冷門歌曲"
-          },
-          {
-            "en": "multigenerational appeal",
-            "zh": "跨代吸引力"
-          },
-          {
-            "en": "production values",
-            "zh": "製作水準"
-          }
-        ],
-        "question_en": "Does a concert's emotional sincerity matter more than its production budget?",
-        "question_zh": "演唱會的真摯情感，是否比製作預算更重要？",
-        "question_hl": "emotional sincerity"
-      },
-      "cover_text": {
-        "zh_kicker": "Twins尾場",
-        "zh_title": [
-          "六場尾聲感動收",
-          "二度加演謝粉絲"
-        ],
-        "zh_hl": "二度加演",
-        "zh_sub": "25周年六場完美落幕",
-        "en": "Twins close sold-out six-night 25th anniversary concert run"
-      },
-      "vocab": [
-        {
-          "phrase": "sold-out run",
-          "zh": "全院滿座",
-          "sample": "The sold-out run at HKCEC confirmed that demand for the duo's anniversary shows far exceeded the venue's original schedule."
-        },
-        {
-          "phrase": "crowd rapport",
-          "zh": "與觀眾互動默契",
-          "sample": "Decades of crowd rapport let the duo keep a packed arena engaged even during slower, more reflective songs."
-        },
-        {
-          "phrase": "fan-voted setlist",
-          "zh": "歌迷投票曲目",
-          "sample": "A fan-voted setlist segment let the audience choose which forgotten album track to hear live."
-        },
-        {
-          "phrase": "live rendition",
-          "zh": "現場演繹",
-          "sample": "Critics praised the live rendition of several early-career songs as more emotionally resonant than the studio originals."
-        },
-        {
-          "phrase": "costume change",
-          "zh": "換裝環節",
-          "sample": "Each costume change signalled a shift in mood, from upbeat opening numbers to quieter ballads later in the night."
-        },
-        {
-          "phrase": "wardrobe budget",
-          "zh": "服裝預算",
-          "sample": "Reports suggested the wardrobe budget alone ran into seven figures across the six-night run."
-        },
-        {
-          "phrase": "longtime fanbase",
-          "zh": "長期歌迷",
-          "sample": "Their longtime fanbase has followed the duo through highs and lows for a quarter of a century."
-        },
-        {
-          "phrase": "spontaneous gesture",
-          "zh": "即興舉動",
-          "sample": "The spontaneous gesture of dedicating a song to a grieving fan moved much of the audience to tears."
-        },
-        {
-          "phrase": "arena spectacle",
-          "zh": "場館視聽盛宴",
-          "sample": "An arena spectacle of lights and screens framed what was otherwise an intimate, nostalgic set list."
-        },
-        {
-          "phrase": "milestone anniversary",
-          "zh": "里程碑周年",
-          "sample": "Marking a milestone anniversary gave the duo a reason to revisit songs long absent from their live shows."
-        },
-        {
-          "phrase": "crowd demanded",
-          "zh": "觀眾要求",
-          "sample": "The crowd demanded more until the duo relented and returned for an unplanned second encore."
-        },
-        {
-          "phrase": "silver jubilee",
-          "zh": "銀禧紀念",
-          "sample": "The run doubled as a silver jubilee celebration, marking exactly 25 years since the duo's debut."
-        }
-      ],
-      "phrases": [
-        {
-          "en": "this performance speaks to a wider trend of...",
-          "zh": "這場演出正好反映...的更廣泛趨勢",
-          "sample": "This performance speaks to a wider trend of veteran acts finding new audiences through nostalgia."
-        },
-        {
-          "en": "it would be a mistake to dismiss this as merely...",
-          "zh": "若僅將此視為...未免以偏概全",
-          "sample": "It would be a mistake to dismiss this as merely a marketing exercise."
-        },
-        {
-          "en": "beneath the surface of the spectacle lies...",
-          "zh": "在華麗場面背後，其實隱藏著...",
-          "sample": "Beneath the surface of the spectacle lies a genuine, long-standing bond between artist and fan."
-        },
-        {
-          "en": "this phenomenon invites us to consider...",
-          "zh": "這現象值得我們思考...",
-          "sample": "This phenomenon invites us to consider why certain acts endure while others fade quickly."
-        },
-        {
-          "en": "on one level... on another level...",
-          "zh": "從一個層面看...從另一層面看...",
-          "sample": "On one level, the concert is pure entertainment; on another level, it is a study in brand loyalty."
-        },
-        {
-          "en": "far from being a mere...",
-          "zh": "絕非僅僅是...",
-          "sample": "Far from being a mere nostalgia trip, the show revealed a genuinely evolving artistic identity."
-        },
-        {
-          "en": "what sets this apart from typical...",
-          "zh": "令此有別於一般...的地方在於",
-          "sample": "What sets this apart from typical farewell tours is the deliberate avoidance of obvious hits."
-        },
-        {
-          "en": "this raises an interesting tension between...",
-          "zh": "這帶出...之間有趣的張力",
-          "sample": "This raises an interesting tension between commercial pressure and artistic authenticity."
-        },
-        {
-          "en": "it is tempting to read this simply as..., yet...",
-          "zh": "容易將此簡單解讀為...，然而...",
-          "sample": "It is tempting to read this simply as fan service, yet the emotional stakes felt genuine."
-        },
-        {
-          "en": "this episode illustrates how...",
-          "zh": "這件事說明了...",
-          "sample": "This episode illustrates how a single gesture can define an entire night's atmosphere."
-        },
-        {
-          "en": "arguably, the true draw lies not in... but in...",
-          "zh": "可以說，真正吸引力並非在於...而在於...",
-          "sample": "Arguably, the true draw lies not in spectacle but in shared memory."
-        },
-        {
-          "en": "such moments rarely translate well outside...",
-          "zh": "這些時刻甚少能在...以外同樣奏效",
-          "sample": "Such moments rarely translate well outside the room where they happened."
-        },
-        {
-          "en": "this says as much about the audience as about...",
-          "zh": "這既反映觀眾，也反映...",
-          "sample": "This says as much about the audience as about the performers themselves."
-        },
-        {
-          "en": "whatever one's view of the genre, it is hard to deny that...",
-          "zh": "無論對此曲風有何看法，都難以否認...",
-          "sample": "Whatever one's view of the genre, it is hard to deny the emotional pull of a well-timed encore."
-        }
-      ]
-    },
-    {
-      "source_name": "HK01",
-      "source_url": "https://www.hk01.com/%E7%AA%81%E7%99%BC/60424443/%E6%9C%89%E7%89%87-%E5%B1%AF%E9%96%80%E5%AF%8C%E6%B3%B0%E5%95%86%E5%A0%B4%E9%85%92%E6%A8%93%E7%88%86%E7%88%AD%E5%9F%B7-%E7%B6%93%E7%90%86%E6%80%92%E8%BF%BD%E5%87%BA%E5%BA%97%E7%88%86%E7%B2%97-%E5%90%8C%E4%BA%8B%E6%8B%89%E4%BD%8F%E5%8B%B8%E9%98%BB",
-      "published_date": "22 December 2026",
-      "headline": "Restaurant Manager Filmed Cursing at Diners in Tuen Mun Mall Dispute",
-      "category": "social",
-      "summary_html": "<p>A video circulating widely online this week shows a restaurant manager at a Chinese restaurant in Tuen Mun's Fu Tai Shopping Centre chasing a group of diners through the mall while shouting profanities, before a colleague <span class=\"bw\">physically restrained<span class=\"tip\"><span class=\"tip-en\">stopped from moving or acting by someone holding onto you with force</span><span class=\"tip-zh\">被人以身體力量按住或拉住，阻止其行動</span></span></span> him. According to accounts shared alongside the footage, the confrontation began after diners complained about a cashier's attitude while settling their bill, a grievance that <span class=\"bw\">escalated<span class=\"tip\"><span class=\"tip-en\">became more serious or intense very quickly</span><span class=\"tip-zh\">事態迅速變得更嚴重或激烈</span></span></span> far beyond what the original complaint seemed to warrant.</p><p>Police confirmed they were called to the scene after reports from both sides, but found no injuries and classified the matter as a civil dispute rather than a criminal one. Even so, the footage spread rapidly once uploaded, drawing a wave of <span class=\"bw\">public scrutiny<span class=\"tip\"><span class=\"tip-en\">close and critical examination of someone's actions by the general public</span><span class=\"tip-zh\">公眾對某人行為所作的仔細及批判性審視</span></span></span> and prompting many commenters to weigh in on who, if anyone, was most at fault. Some viewers criticised the manager's <span class=\"bw\">loss of composure<span class=\"tip\"><span class=\"tip-en\">the act of becoming visibly upset, angry or flustered after losing one's calm</span><span class=\"tip-zh\">失去冷靜，情緒明顯變得激動或慌亂</span></span></span> as unacceptable for frontline staff, while others argued that mounting pressure in Hong Kong's competitive catering trade makes such outbursts from <span class=\"bw\">frontline staff<span class=\"tip\"><span class=\"tip-en\">employees who deal directly with customers, rather than working behind the scenes</span><span class=\"tip-zh\">直接與顧客接觸的員工，有別於幕後工作人員</span></span></span>, while regrettable, unsurprising.</p><p>The episode has reignited a familiar debate about <span class=\"bw\">customer service standards<span class=\"tip\"><span class=\"tip-en\">the expected level of politeness, helpfulness and professionalism shown to customers</span><span class=\"tip-zh\">對待顧客時應有的禮貌、樂於助人及專業程度</span></span></span> in Hong Kong and the toll that confrontational customers can take on <span class=\"bw\">staff morale<span class=\"tip\"><span class=\"tip-en\">the overall level of confidence, satisfaction and enthusiasm felt by employees</span><span class=\"tip-zh\">員工整體的士氣、滿足感及工作熱誠</span></span></span>. Industry figures have long argued that service workers are rarely trained to <span class=\"bw\">de-escalate<span class=\"tip\"><span class=\"tip-en\">to make a tense or hostile situation calmer and less likely to turn into conflict</span><span class=\"tip-zh\">使緊張或敵對的局面緩和，減低演變成衝突的機會</span></span></span> conflict, leaving many to react instinctively rather than diplomatically when provoked. At the same time, the speed with which ordinary disputes are now recorded and uploaded raises separate questions about whether the <span class=\"bw\">court of public opinion<span class=\"tip\"><span class=\"tip-en\">a situation in which the public, rather than a formal legal process, judges whether someone's behaviour was right or wrong</span><span class=\"tip-zh\">並非透過正式法律程序，而是由公眾輿論來判斷某人行為是非對錯的情況</span></span></span>, rather than any formal process, has effectively become the first place such incidents are judged.</p>",
-      "summary_zh_html": "<p>一段在網上廣泛流傳的片段顯示，屯門富泰商場一間中式酒樓的經理，怒追一班顧客穿過商場，並高聲爆粗，其後被同事<span class=\"bwz\">強行按住</span>。根據片段流出後的相關說法，事件源於顧客結賬時投訴收銀員態度欠佳，其後事態<span class=\"bwz\">急速升級</span>，遠超最初投訴本身的嚴重程度。</p><p>警方確認接獲雙方報案到場，惟未發現有人受傷，並將事件列為民事糾紛而非刑事案件處理。儘管如此，片段上載後迅速傳開，引來大量<span class=\"bwz\">公眾審視</span>，不少網民紛紛評論誰人才是過錯一方。部分網民批評該名經理<span class=\"bwz\">情緒失控</span>，對一線員工而言並不恰當；亦有人認為，香港飲食業競爭激烈、壓力沉重，令<span class=\"bwz\">前線員工</span>偶爾情緒失控雖然遺憾，卻不足為奇。</p><p>事件再度引發本港對<span class=\"bwz\">顧客服務水平</span>的常見爭論，以及顧客衝突對<span class=\"bwz\">員工士氣</span>所造成的打擊。業界人士一直指出，前線員工甚少接受<span class=\"bwz\">化解衝突</span>的訓練，令許多人在受到挑釁時，往往只能憑本能反應，而非理性應對。與此同時，日常糾紛如今被迅速拍下並上載的速度，亦帶出另一問題：究竟是正式程序，抑或是<span class=\"bwz\">公眾輿論審判</span>，已事實上成為此類事件最先被評斷的場所。</p>",
-      "image_scene": "A brightly lit shopping mall corridor outside a Chinese restaurant, anonymous diners glancing back as a uniformed restaurant staff member is held back by a colleague near the entrance, onlookers with shopping bags pausing to watch, a phone visibly raised nearby recording the scene, no readable signage in view.",
-      "slides": {
-        "topic_en": "Tuen Mun Restaurant Manager Dispute",
-        "background_en": "A video shows a Tuen Mun restaurant manager chasing diners through a mall while swearing, after a billing complaint escalated.",
-        "background_zh": "一段片段顯示，屯門一名酒樓經理因結賬投訴事件升溫，怒追顧客穿過商場並爆粗。",
-        "background_hl": "escalated",
-        "analysis_en": "The viral clip has reopened debate about customer service pressure and public shaming through social media.",
-        "analysis_zh": "這段瘋傳片段再度引發有關顧客服務壓力，以及社交媒體公審的討論。",
-        "analysis_hl": "public shaming",
-        "support_en": "Some argue the video rightly exposes unacceptable behaviour that customers should never have to tolerate.",
-        "support_zh": "有人認為，片段正好揭露顧客不應容忍的不當行為，值得公開曝光。",
-        "support_hl": "unacceptable behaviour",
-        "oppose_en": "Others warn that filming and posting disputes online can unfairly ruin a worker's reputation before any formal investigation.",
-        "oppose_zh": "亦有人警告，將糾紛拍下並上載網絡，或會在正式調查前，不公平地毀掉一名員工的聲譽。",
-        "oppose_hl": "unfairly ruin a worker's reputation",
-        "vocab5": [
-          {
-            "en": "viral clip",
-            "zh": "瘋傳片段"
-          },
-          {
-            "en": "loss of composure",
-            "zh": "情緒失控"
-          },
-          {
-            "en": "civil dispute",
-            "zh": "民事糾紛"
-          },
-          {
-            "en": "public shaming",
-            "zh": "網絡公審"
-          },
-          {
-            "en": "de-escalate",
-            "zh": "化解衝突"
-          }
-        ],
-        "question_en": "Should people think twice before filming and posting a stranger's angry outburst online?",
-        "question_zh": "在網上拍攝並上載陌生人發怒的片段前，大家是否應該三思？",
-        "question_hl": "think twice before filming"
-      },
-      "cover_text": {
-        "zh_kicker": "屯門酒樓",
-        "zh_title": [
-          "經理怒追爆粗",
-          "同事死命拉住"
-        ],
-        "zh_hl": "怒追爆粗",
-        "zh_sub": "警方列作民事糾紛",
-        "en": "Tuen Mun restaurant manager filmed swearing at diners"
-      },
-      "vocab": [
-        {
-          "phrase": "civil dispute",
-          "zh": "民事糾紛",
-          "sample": "Police classified the confrontation as a civil dispute rather than pursuing criminal charges."
-        },
-        {
-          "phrase": "footage firestorm",
-          "zh": "片段引發的輿論風暴",
-          "sample": "The footage firestorm forced the restaurant to issue a statement within a day of the clip surfacing."
-        },
-        {
-          "phrase": "service employee",
-          "zh": "服務業員工",
-          "sample": "Service employees in Hong Kong rarely receive formal guidance on handling an irate customer."
-        },
-        {
-          "phrase": "verbal confrontation",
-          "zh": "口角衝突",
-          "sample": "The verbal confrontation drew a small crowd of onlookers before mall security intervened."
-        },
-        {
-          "phrase": "online pile-on",
-          "zh": "網民圍攻",
-          "sample": "An online pile-on can spiral within hours, long before any official account of events emerges."
-        },
-        {
-          "phrase": "service-sector pressure",
-          "zh": "服務業壓力",
-          "sample": "Long hours and low pay contribute to service-sector pressure that occasionally boils over into public outbursts."
-        },
-        {
-          "phrase": "mall security",
-          "zh": "商場保安",
-          "sample": "Mall security was reportedly called in to calm the situation before police arrived."
-        },
-        {
-          "phrase": "workplace stress",
-          "zh": "工作壓力",
-          "sample": "Unchecked workplace stress can erode an employee's ability to stay calm under pressure."
-        },
-        {
-          "phrase": "onlooker's recording",
-          "zh": "途人錄影",
-          "sample": "The onlooker's recording became the only evidence either side could point to once police got involved."
-        },
-        {
-          "phrase": "lasting stigma",
-          "zh": "揮之不去的污名",
-          "sample": "A single lapse in temper, once filmed, can leave a lasting stigma that outweighs years of otherwise ordinary service."
-        },
-        {
-          "phrase": "conflict resolution training",
-          "zh": "衝突化解訓練",
-          "sample": "Few retail or catering staff receive proper conflict resolution training before facing the public."
-        },
-        {
-          "phrase": "disproportionate reaction",
-          "zh": "反應過激",
-          "sample": "Many viewers felt the manager's disproportionate reaction far outweighed the original complaint."
-        }
-      ],
-      "phrases": [
-        {
-          "en": "incidents like this lay bare...",
-          "zh": "類似事件正好揭示...",
-          "sample": "Incidents like this lay bare the pressures facing frontline service workers."
-        },
-        {
-          "en": "it is easy to rush to judgement when...",
-          "zh": "當...時，人們容易妄下判斷",
-          "sample": "It is easy to rush to judgement when only a few seconds of footage are available."
-        },
-        {
-          "en": "context is too often missing from...",
-          "zh": "...往往缺乏來龍去脈",
-          "sample": "Context is too often missing from clips that circulate without the full story."
-        },
-        {
-          "en": "this is symptomatic of a broader problem with...",
-          "zh": "這正反映...更廣泛的問題",
-          "sample": "This is symptomatic of a broader problem with how service industries manage conflict."
-        },
-        {
-          "en": "however justified the initial complaint, it does not follow that...",
-          "zh": "無論最初的投訴有多合理，也不代表...",
-          "sample": "However justified the initial complaint, it does not follow that any response is acceptable."
-        },
-        {
-          "en": "what often goes unexamined is...",
-          "zh": "往往被忽略的是...",
-          "sample": "What often goes unexamined is the chronic understaffing behind many customer-facing roles."
-        },
-        {
-          "en": "there is a fine line between... and...",
-          "zh": "...與...之間其實只有一線之差",
-          "sample": "There is a fine line between holding someone accountable and subjecting them to mob justice."
-        },
-        {
-          "en": "the rush to share such footage overlooks...",
-          "zh": "急於分享此類片段，卻忽略了...",
-          "sample": "The rush to share such footage overlooks the harm it can do before any facts are verified."
-        },
-        {
-          "en": "this incident did not occur in isolation...",
-          "zh": "這宗事件並非個別事件...",
-          "sample": "This incident did not occur in isolation; similar flashpoints recur across the catering trade."
-        },
-        {
-          "en": "however understandable the frustration, one must ask whether...",
-          "zh": "無論這份不滿有多可以理解，也必須問...",
-          "sample": "However understandable the frustration, one must ask whether cursing at customers was ever justifiable."
-        },
-        {
-          "en": "the online response says less about the individual than about...",
-          "zh": "網上反應與其說是針對該人，不如說反映...",
-          "sample": "The online response says less about the individual than about wider anxieties over service standards."
-        },
-        {
-          "en": "proportionality matters when...",
-          "zh": "當...時，相稱性十分重要",
-          "sample": "Proportionality matters when the public decides how harshly to judge a single lapse in temper."
-        },
-        {
-          "en": "left unaddressed, such pressures tend to...",
-          "zh": "若不正視，這些壓力往往會...",
-          "sample": "Left unaddressed, such pressures tend to resurface in other, similarly public ways."
-        }
-      ]
-    },
-    {
-      "source_name": "The Standard",
-      "source_url": "https://www.thestandard.com.hk/news/article/352031/HK-hiring-outlook-positive-for-Q1-2027",
-      "published_date": "23 December 2026",
-      "headline": "Hong Kong's Hiring Outlook Stays Positive but Cools for Q1 2027",
-      "category": "career",
-      "summary_html": "<p>Hong Kong employers remain cautiously willing to hire heading into the new year, according to ManpowerGroup's latest quarterly survey of 501 local firms, even as sentiment has softened from the previous quarter. The seasonally adjusted <span class=\"bw\">net employment outlook<span class=\"tip\"><span class=\"tip-en\">a survey measure showing the balance between employers planning to hire and those planning to cut jobs</span><span class=\"tip-zh\">調查指標，反映計劃增聘與計劃裁員的僱主比例之間的差額</span></span></span> for the first quarter of 2027 came in at 5 percent, down nine percentage points from the fourth quarter, and well below the wider Asia-Pacific average of 38 percent, underscoring just how far Hong Kong's recovery still <span class=\"bw\">lags behind<span class=\"tip\"><span class=\"tip-en\">develops or progresses more slowly than something else being compared to it</span><span class=\"tip-zh\">發展或進度比用作比較的對象緩慢</span></span></span> many of its regional peers.</p><p>Roughly 23 percent of employers surveyed plan to add staff over the next three months, while 18 percent expect to cut <span class=\"bw\">headcount<span class=\"tip\"><span class=\"tip-en\">the total number of people employed by a company or organisation</span><span class=\"tip-zh\">機構或公司僱用的總人數</span></span></span>, leaving a modest net gain once the two figures are weighed against each other. The outlook varies sharply by sector: services firms reported the strongest intentions to hire, at plus 25 percent, followed by finance and insurance at plus 17 percent and manufacturing at plus 16 percent. Healthcare and social services, by contrast, posted a <span class=\"bw\">deeply negative reading<span class=\"tip\"><span class=\"tip-en\">a survey result showing a strongly unfavourable or pessimistic outcome</span><span class=\"tip-zh\">調查結果顯示出強烈負面或悲觀的情況</span></span></span> of minus 18 percent, with construction and real estate not far behind at minus 9 percent, reflecting how unevenly the slowdown has spread across industries.</p><p>Separately, government projections suggest vacancies suitable for university graduates have fallen by roughly 60 percent since 2022, a decline analysts attribute partly to rising <span class=\"bw\">automation<span class=\"tip\"><span class=\"tip-en\">the use of machines or technology to perform tasks that were previously done by people</span><span class=\"tip-zh\">利用機器或科技執行以往由人手處理的工作</span></span></span> and the growing adoption of artificial intelligence in <span class=\"bw\">entry-level roles<span class=\"tip\"><span class=\"tip-en\">jobs suitable for people with little or no previous work experience, often the first step in a career</span><span class=\"tip-zh\">適合缺乏或只有少量工作經驗人士擔任的職位，通常是事業的第一步</span></span></span>. Even so, officials still expect an overall <span class=\"bw\">manpower shortfall<span class=\"tip\"><span class=\"tip-en\">a situation in which there are not enough workers available to meet demand</span><span class=\"tip-zh\">可用勞動力不足以應付需求的情況</span></span></span> of about 130,000 workers by 2028, down from an earlier estimate of 180,000, as an ageing workforce continues to retire faster than younger workers can replace it. ManpowerGroup's own researchers point to persistent <span class=\"bw\">skills mismatches<span class=\"tip\"><span class=\"tip-en\">a situation where the abilities workers have do not match the abilities employers actually need</span><span class=\"tip-zh\">勞工所具備的技能，與僱主實際所需技能不相符的情況</span></span></span> as the underlying reason many vacancies remain unfilled even as unemployment holds steady, suggesting the city's labour market problem is increasingly one of mismatch rather than simple shortage.</p>",
-      "summary_zh_html": "<p>根據人力資源機構萬寶盛華最新一份訪問五百零一間本地企業的季度調查，香港僱主對新一年的招聘意欲維持審慎樂觀，惟情緒已較上季轉弱。經季節性調整後，2027年第一季的<span class=\"bwz\">淨就業展望指數</span>為百分之五，較第四季下跌九個百分點，亦遠低於亞太區整體百分之三十八的平均水平，反映本港的復甦步伐仍大幅<span class=\"bwz\">落後於</span>區內不少經濟體。</p><p>受訪僱主中，約百分之二十三計劃於未來三個月增聘人手，百分之十八則預期會削減<span class=\"bwz\">僱員人數</span>，兩者相抵後僅錄得輕微淨增長。各行業表現差異顯著：服務業招聘意欲最強，淨值為正百分之二十五，其次是金融及保險業的正百分之十七，以及製造業的正百分之十六。相反，醫療及社會服務業則錄得<span class=\"bwz\">嚴重負面數值</span>，低見負百分之十八，建築及地產業亦不遑多讓，為負百分之九，反映是次放緩對各行業的影響並不平均。</p><p>另外，政府推算顯示，適合大學畢業生的職位空缺自2022年以來已大減約六成，分析指部分原因是<span class=\"bwz\">自動化</span>程度上升，以及人工智能在<span class=\"bwz\">入門職位</span>中日漸普及所致。即使如此，官方仍預期到2028年，本港整體<span class=\"bwz\">人力短缺</span>約為十三萬人，較早前十八萬人的估算有所下調，原因是人口老化下，勞動人口退休速度持續快過年輕一代可以填補的速度。萬寶盛華的研究人員指出，持續存在的<span class=\"bwz\">技能錯配</span>，才是即使失業率維持穩定，許多職位空缺依然無人填補的根本原因，顯示本港勞工市場的問題，已逐漸由單純的人力短缺，轉為更複雜的錯配問題。</p>",
-      "image_scene": "A modern Hong Kong office floor with rows of empty desks and a few anonymous employees working at computers, a large window showing the city's skyline of office towers at dusk, a noticeboard with job vacancy slips pinned up, a calculator and papers scattered on a nearby desk, no readable text visible.",
-      "slides": {
-        "topic_en": "Hong Kong's Cooling Q1 2027 Hiring Outlook",
-        "background_en": "A ManpowerGroup survey found Hong Kong's net employment outlook for Q1 2027 fell to just 5 percent, far below the regional average.",
-        "background_zh": "萬寶盛華調查發現，香港2027年第一季淨就業展望指數跌至僅百分之五，遠低於區內平均水平。",
-        "background_hl": "fell to just 5 percent",
-        "analysis_en": "The figures reveal sharp differences between booming service-sector hiring and shrinking healthcare and construction jobs.",
-        "analysis_zh": "數字顯示，蓬勃的服務業招聘與萎縮的醫療及建造業職位之間存在明顯差距。",
-        "analysis_hl": "sharp differences",
-        "support_en": "Optimists note the outlook remains positive overall, and most employers still plan no layoffs at all.",
-        "support_zh": "樂觀者指出，整體展望仍然維持正數，而且大部分僱主根本無意裁員。",
-        "support_hl": "remains positive overall",
-        "oppose_en": "Sceptics counter that persistent skills mismatches, not a lack of jobs, are what truly hold graduates back.",
-        "oppose_zh": "質疑者則認為，持續存在的技能錯配，而非職位不足，才是真正拖累畢業生的原因。",
-        "oppose_hl": "persistent skills mismatches",
-        "vocab5": [
-          {
-            "en": "net employment outlook",
-            "zh": "淨就業展望指數"
-          },
-          {
-            "en": "headcount",
-            "zh": "僱員人數"
-          },
-          {
-            "en": "skills mismatch",
-            "zh": "技能錯配"
-          },
-          {
-            "en": "manpower shortfall",
-            "zh": "人力短缺"
-          },
-          {
-            "en": "entry-level role",
-            "zh": "入門職位"
-          }
-        ],
-        "question_en": "Is Hong Kong's job market problem really a shortage of workers or a mismatch of skills?",
-        "question_zh": "香港就業市場的真正問題，究竟是人手短缺，還是技能錯配？",
-        "question_hl": "shortage of workers or a mismatch of skills"
-      },
-      "cover_text": {
-        "zh_kicker": "就業展望",
-        "zh_title": [
-          "明年首季指數",
-          "僅得5%遜預期"
-        ],
-        "zh_hl": "5%",
-        "zh_sub": "遠遜亞太區均值38%",
-        "en": "Hong Kong Q1 2027 hiring outlook slips to 5 percent"
-      },
-      "vocab": [
-        {
-          "phrase": "net employment outlook",
-          "zh": "淨就業展望指數",
-          "sample": "The net employment outlook fell for the second straight quarter, reflecting growing caution among employers."
-        },
-        {
-          "phrase": "quarter-on-quarter change",
-          "zh": "按季變化",
-          "sample": "The quarter-on-quarter change showed sentiment cooling even though the outlook stayed technically positive."
-        },
-        {
-          "phrase": "labour market slack",
-          "zh": "勞動市場寬鬆度",
-          "sample": "Rising labour market slack in some sectors coexists uneasily with chronic shortages in others."
-        },
-        {
-          "phrase": "recruitment slowdown",
-          "zh": "招聘放緩",
-          "sample": "A recruitment slowdown in healthcare contrasted sharply with continued expansion in financial services."
-        },
-        {
-          "phrase": "wage growth forecast",
-          "zh": "工資增長預測",
-          "sample": "Despite the softer outlook, the wage growth forecast for next year remains modestly positive."
-        },
-        {
-          "phrase": "fresh-graduate opening",
-          "zh": "新畢業生職位",
-          "sample": "Fresh-graduate openings have become scarcer as firms automate many of the tasks junior staff once handled."
-        },
-        {
-          "phrase": "ageing workforce",
-          "zh": "人口老化勞動力",
-          "sample": "An ageing workforce means retirements are outpacing the number of young workers entering the market."
-        },
-        {
-          "phrase": "entry-level automation",
-          "zh": "入門職位自動化",
-          "sample": "Entry-level automation has made it harder for fresh graduates to gain a first foothold in some industries."
-        },
-        {
-          "phrase": "sector-specific downturn",
-          "zh": "個別行業衰退",
-          "sample": "The sector-specific downturn in construction stands in sharp contrast to resilient demand in financial services."
-        },
-        {
-          "phrase": "junior-role scarcity",
-          "zh": "初級職位稀缺",
-          "sample": "Junior-role scarcity is pushing some graduates to accept positions well below their qualifications."
-        },
-        {
-          "phrase": "upskilling programme",
-          "zh": "技能提升課程",
-          "sample": "Several firms have launched upskilling programmes to bridge the city's persistent skills mismatch."
-        },
-        {
-          "phrase": "layoff risk",
-          "zh": "裁員風險",
-          "sample": "Workers in construction and healthcare now face a noticeably higher layoff risk than those in services."
-        }
-      ],
-      "phrases": [
-        {
-          "en": "the headline figure masks a more complicated picture of...",
-          "zh": "這個整體數字背後，其實隱藏著更複雜的...情況",
-          "sample": "The headline figure masks a more complicated picture of winners and losers across sectors."
-        },
-        {
-          "en": "drilling down into the data reveals...",
-          "zh": "深入分析數據可見...",
-          "sample": "Drilling down into the data reveals just how uneven the slowdown has been."
-        },
-        {
-          "en": "this divergence between sectors points to...",
-          "zh": "行業之間的這種分歧，正好反映...",
-          "sample": "This divergence between sectors points to deeper structural shifts in the economy."
-        },
-        {
-          "en": "the figures should be read with some caution, given that...",
-          "zh": "鑑於...，這些數字應該審慎解讀",
-          "sample": "The figures should be read with some caution, given how quickly sentiment can shift quarter to quarter."
-        },
-        {
-          "en": "what the statistics do not capture is...",
-          "zh": "統計數字未能反映的是...",
-          "sample": "What the statistics do not capture is the personal anxiety felt by workers in shrinking industries."
-        },
-        {
-          "en": "a shortage in one sector can coexist with a surplus in another when...",
-          "zh": "當...時，某行業的短缺也可與另一行業的過剩並存",
-          "sample": "A shortage in one sector can coexist with a surplus in another when skills do not transfer easily."
-        },
-        {
-          "en": "this trend shows no sign of reversing anytime soon...",
-          "zh": "此趨勢短期內未見逆轉跡象",
-          "sample": "This trend shows no sign of reversing anytime soon as automation spreads further."
-        },
-        {
-          "en": "the real test will come when...",
-          "zh": "真正的考驗將在...時才會出現",
-          "sample": "The real test will come when the next downturn forces firms to choose between retraining and layoffs."
-        },
-        {
-          "en": "structurally speaking, the problem lies less in... and more in...",
-          "zh": "從結構上看，問題與其說在於...不如說在於...",
-          "sample": "Structurally speaking, the problem lies less in overall demand and more in mismatched skills."
-        },
-        {
-          "en": "policymakers face a difficult balancing act between...",
-          "zh": "政策制定者面對...之間的艱難平衡",
-          "sample": "Policymakers face a difficult balancing act between protecting jobs and encouraging productivity-boosting automation."
-        },
-        {
-          "en": "left unaddressed, this imbalance risks...",
-          "zh": "若不正視，這種失衡恐怕會...",
-          "sample": "Left unaddressed, this imbalance risks leaving an entire generation of graduates underemployed."
-        },
-        {
-          "en": "it would be premature to conclude that...",
-          "zh": "現在便斷言...未免言之過早",
-          "sample": "It would be premature to conclude that the labour market has turned a corner."
-        },
-        {
-          "en": "the data invites a broader reckoning with...",
-          "zh": "這些數字促使我們更廣泛地正視...",
-          "sample": "The data invites a broader reckoning with how automation is reshaping entry-level work."
+          "en": "integration works both ways, and so do its inconveniences, since...",
+          "zh": "融合是雙向的，其帶來的不便亦然，因為...",
+          "sample": "Integration works both ways, and so do its inconveniences, since a surge on one side of the border always means a surge on the other."
         }
       ]
     }
@@ -771,135 +741,140 @@
   "trends": [
     {
       "platforms": [
-        "threads",
+        "tiktok",
         "ig"
       ],
-      "headline": "👵🎤 Twins Fans Go Viral Over 100-Year-Old Grandma's Six-Night Marathon",
-      "summary_html": "<p>Clips from Twins' sold-out \"Sidetrack\" finale have been circulating widely on Threads and Instagram this week, but the moment drawing the most attention has little to do with the setlist itself. Several posts highlight a 100-year-old grandmother who reportedly attended all six nights of the run, seated in the front rows each time with relatives close by, sparking a wave of affectionate comments about <span class=\"bw\">intergenerational fandom<span class=\"tip\"><span class=\"tip-en\">devoted enthusiasm for a celebrity or group that is shared across different age groups within the same family or community</span><span class=\"tip-zh\">家庭或社群中不同年齡層人士，對同一個藝人或組合所共同抱有的熱烈支持</span></span></span> rarely seen directed at a Cantopop act.</p><p>Alongside the grandmother clips, footage of the night's unplanned second encore has <span class=\"bw\">racked up<span class=\"tip\"><span class=\"tip-en\">accumulated or built up a large number of something, such as views or likes</span><span class=\"tip-zh\">累積或建立起大量的數量，例如觀看次數或讚好</span></span></span> hundreds of thousands of views, with commenters praising the duo's willingness to deviate from a tightly scheduled show. The combination of raw, <span class=\"bw\">unedited footage<span class=\"tip\"><span class=\"tip-en\">video recordings that have not been cut, altered or polished before being shared</span><span class=\"tip-zh\">未經剪接、修改或美化而直接分享的影片片段</span></span></span> and heartfelt captions has turned an already sentimental concert into a broader online moment about nostalgia, <span class=\"bw\">family bonding<span class=\"tip\"><span class=\"tip-en\">the process of building closer emotional ties between family members through shared experiences</span><span class=\"tip-zh\">透過共同經歷，加深家庭成員之間情感聯繫的過程</span></span></span> and what some users describe as a rare, unscripted <span class=\"bw\">authenticity<span class=\"tip\"><span class=\"tip-en\">the quality of being genuine, real and not staged or artificial</span><span class=\"tip-zh\">真實、沒有造作或虛假的特質</span></span></span> increasingly absent from <span class=\"bw\">manufactured pop moments<span class=\"tip\"><span class=\"tip-en\">scenes or events in popular entertainment that are deliberately planned and staged to look spontaneous</span><span class=\"tip-zh\">流行娛樂中刻意安排、設計成看似自然發生的場面或情節</span></span></span> elsewhere. Several fan accounts have since begun compiling every clip of the grandmother into a single highlight reel, turning a brief, unplanned moment into an ongoing thread of its own across both platforms.</p>",
-      "summary_zh_html": "<p>Twins「Sidetrack」尾場售罄演出的片段，本周在Threads及Instagram上廣泛流傳，然而最受矚目的一幕，卻與曲目本身關係不大。多個帖文聚焦於一位傳聞一連六晚均有到場的一百歲嫲嫲，掀起一片關於<span class=\"bwz\">跨代追星</span>的溫馨留言，而這種現象在廣東歌組合身上實屬罕見。</p><p>除了嫲嫲的片段，當晚意外安排的二度加演片段亦<span class=\"bwz\">累積</span>數十萬觀看次數，不少網民讚賞二人願意打破緊湊的演出時間表。這些原汁原味的<span class=\"bwz\">未經剪輯片段</span>，配上真摯的文字說明，令一場本已感性的演唱會，演變成一場關於懷舊、<span class=\"bwz\">家庭維繫</span>及<span class=\"bwz\">真實感</span>的網絡熱話，部分網民更形容，這種情感在其他經過<span class=\"bwz\">刻意設計的流行文化場面</span>中已日漸罕見。</p>",
+      "headline": "🖐️6️⃣7️⃣ Why Teens Everywhere — Hong Kong Included — Keep Shouting '67' for No Reason",
+      "summary_html": "<p>Few internet trends baffle Hong Kong parents quite like \"67\". The two digits carry no <span class=\"bw\">fixed meaning<span class=\"tip\"><span class=\"tip-en\">a single, settled definition that everyone agrees on and that does not change depending on context</span><span class=\"tip-zh\">單一、固定並獲普遍認同的定義，不會隨語境而改變</span></span></span> at all; teenagers now shout the number while tilting one hand up and the other down, using it as pure hype, mild mockery, or simply filler noise. The <span class=\"bw\">gesture<span class=\"tip\"><span class=\"tip-en\">a movement of the hand or body used to express an idea or feeling instead of, or alongside, words</span><span class=\"tip-zh\">用手部或身體動作，代替或配合言語，表達想法或情緒的方式</span></span></span> and chant spread worldwide through short clips of NBA players, tracing back to a 2024 track by American rapper Skrilla called \"Doot Doot (6 7)\".</p><p>The phrase has now reached Hong Kong's own year-end rankings, finishing runner-up in this year's top-slang chart after reigning as last year's champion, and Google even built a small <span class=\"bw\">search easter egg<span class=\"tip\"><span class=\"tip-en\">a hidden, playful feature built into a website or app that only appears when a user does something specific, such as searching for a particular word</span><span class=\"tip-zh\">網站或應用程式內暗藏的趣味功能，只在用戶執行特定操作時才會出現，例如搜尋某個字詞</span></span></span> that makes its results page gently rock from side to side whenever someone types the number in. Dictionary.com separately named it last year's word of the year, turning a <span class=\"bw\">meaningless chant<span class=\"tip\"><span class=\"tip-en\">a phrase or sound repeated by a group that carries no real semantic content of its own</span><span class=\"tip-zh\">一班人重複使用、本身並無實質語義內容的詞句或聲音</span></span></span> into a small, genuinely global <span class=\"bw\">linguistic phenomenon<span class=\"tip\"><span class=\"tip-en\">a notable and widely observed pattern or development in how language is used</span><span class=\"tip-zh\">語言使用上一種顯著並被廣泛觀察到的現象或趨勢</span></span></span>.</p>",
+      "summary_zh_html": "<p>「67」這類網絡潮流，大概是最令香港父母摸不着頭腦的一種。這兩個數字根本沒有<span class=\"bwz\">固定意思</span>；青少年現時會一邊喊出這個數字，一邊一隻手向上、一隻手向下擺動，純粹用來起鬨、輕微揶揄，或單純當作填充聲效。這個<span class=\"bwz\">手勢</span>連同口號，透過NBA球星的短片在全球爆紅，源頭可追溯至美國說唱歌手Skrilla於2024年推出的歌曲《Doot Doot (6 7)》。</p><p>這句潮語現時已登上香港自己的年度排行榜，在今年的潮語榜中屈居亞軍，僅次於去年同期的冠軍寶座。Google更特意加設一個小小的<span class=\"bwz\">搜尋彩蛋</span>，只要用戶輸入這個數字，搜尋結果頁面便會輕輕左右搖晃。網上辭典Dictionary.com去年亦將它選為年度代表字，令一句本身<span class=\"bwz\">毫無意義的口號</span>，變成一個貨真價實的全球<span class=\"bwz\">語言現象</span>。</p>",
       "causes": [
         {
-          "label": "A Centenarian Fan Bridging Three Generations of Twins' Fandom",
-          "label_zh": "百歲歌迷跨越三代的Twins情懷",
-          "text": "The image of a 100-year-old fan attending every night challenges assumptions that Cantopop fandom belongs chiefly to one generation. For a Paper 2 essay, this invites discussion of how shared musical memory can draw grandparents and grandchildren closer, offering a rare point of common ground in households where generational tastes often diverge sharply.",
-          "text_zh": "一位百歲歌迷連續六晚到場的畫面，挑戰了廣東歌歌迷主要屬於單一世代的既定印象。在卷二文章中，這可以引伸討論共同的音樂記憶，如何拉近祖孫兩代的距離，在世代口味往往南轅北轍的家庭中，提供罕有的共通話題。"
+          "label": "Parents Can't Keep Up With a Number That Means Nothing",
+          "label_zh": "家長追唔上一個根本冇意思嘅數字",
+          "text": "Many parents first encounter '67' through a confused child shouting it at the dinner table, with no context and no obvious meaning attached. For a Paper 2 essay, this offers a clear example of how youth slang can now spread and mutate faster than any single household, school or even national border, leaving even attentive parents several steps behind.",
+          "text_zh": "不少家長第一次接觸「67」，都是在飯桌上聽到子女莫名其妙地大叫一聲，完全摸不着頭腦，亦看不出有任何意思。對卷二文章而言，這是一個清晰例子，說明青年潮語現時的傳播及演變速度，已經快得連一個家庭、一間學校，甚至一個國家的界線都追不上，令即使用心留意的家長亦落後好幾步。"
         },
         {
-          "label": "Turning a Private Family Moment Into Concert Marketing Material",
-          "label_zh": "將私人家庭時刻變成演唱會宣傳素材",
-          "text": "Once clips of the grandmother went viral, promoters and fan pages quickly reshared them as evidence of the show's emotional pull. A sharper angle for students is to question whether circulating a stranger's personal moment for publicity, even affectionately, blurs the line between organic fan reaction and deliberate marketing strategy.",
-          "text_zh": "嫲嫲的片段爆紅後，宣傳方及歌迷專頁迅速將其轉發，視為演出感動人心的證據。對學生而言，更尖銳的角度是質疑：即使出於善意，將陌生人的私人時刻轉化為宣傳素材，是否模糊了自發歌迷反應與刻意行銷策略之間的界線。"
+          "label": "American Rap Slang Outguns Hong Kong's Own Homegrown Catchphrase",
+          "label_zh": "美式說唱潮語壓倒香港本土原創金句",
+          "text": "That an American rap lyric and NBA highlight clips could eclipse homegrown Hong Kong slang on the city's own annual chart says something about where youth culture increasingly draws its material from. A sharper essay might ask whether a genuinely borderless internet is quietly crowding out space for slang rooted in local experience, rather than imported wholesale from elsewhere.",
+          "text_zh": "一句美國說唱歌詞連同NBA精華片段，竟能在香港自家的年度榜單上壓倒本土原創潮語，這本身就說明了青年文化如今愈來愈多取材自何處。較尖銳的文章可以追問：一個真正無國界的互聯網，是否正悄悄擠壓扎根本地生活經驗的潮語生存空間，使其漸漸被外地整套輸入的潮語所取代。"
         },
         {
-          "label": "Filming an Elderly Fan Without Clear Consent",
-          "label_zh": "未經明確同意拍攝長者歌迷",
-          "text": "Little is known about whether the grandmother or her family consented to being filmed and shared so widely. This raises a genuine privacy concern: elderly concertgoers, who may be less familiar with how quickly online content spreads, can become unwitting subjects of viral attention without any real say in the matter.",
-          "text_zh": "外界對於嫲嫲本人或其家人是否同意被拍攝並廣泛流傳，所知甚少。這帶出一個實在的私隱問題：年長觀眾未必熟悉網絡內容傳播的速度，卻可能在毫無發言權的情況下，意外成為網絡熱話的主角。"
+          "label": "When '67' Becomes a Classroom Distraction, Not Just a Joke",
+          "label_zh": "當「67」由玩笑變成課堂滋擾",
+          "text": "Teachers report pupils interrupting lessons simply to shout the number and perform its accompanying hand gesture, treating a phrase with no real content as an in-joke worth repeating endlessly. Essays could explore whether such moments are harmless classroom fun that teachers should simply tolerate, or a small but telling sign of shrinking attention spans that deserves a firmer response.",
+          "text_zh": "有老師反映，學生會在課堂上突然大叫這個數字並做出相應手勢，純粹為搗蛋，將一句毫無實質內容的說話，當成值得不斷重複的內部笑話。文章可以探討，這類情況究竟是老師應該容忍的無傷大雅課堂小插曲，抑或是專注力日漸萎縮、值得警惕的微小徵兆。"
         },
         {
-          "label": "Why a Feel-Good Clip Says Little About the Concert's Actual Quality",
-          "label_zh": "一段窩心片段其實說明不了演出質素",
-          "text": "Sceptics point out that viral warmth says little about artistic merit: a touching clip of a devoted grandmother can spread regardless of whether the music itself broke new ground. For a more critical essay, students might argue that online virality rewards emotional packaging over substance, and that judging a concert by its most shareable moment risks overlooking everything else on stage.",
-          "text_zh": "質疑者指出，片段帶來的溫馨感動，其實與演出本身的藝術水平關係不大：無論音樂有否突破，一段感人嫲嫲片段同樣可以瘋傳。較具批判性的寫作角度，可以指出網絡爆紅往往獎勵情感包裝多於內容本身，單憑最易被分享的一幕評價整場演出，恐怕會忽略舞台上其餘的一切。"
+          "label": "Why a Meaningless Chant Says Nothing About Declining Language Skills",
+          "label_zh": "一句無意義口號，說明不了語言能力正在衰退",
+          "text": "Defenders argue that a chant carrying no fixed meaning is precisely the point, and reading deep anxiety about declining language skills into a silly hand gesture badly misunderstands how slang has always worked. A more sympathetic essay might argue that nonsense phrases like '67' are simply today's version of playground rhymes, forgotten within a year and ultimately harmless.",
+          "text_zh": "支持者認為，一句根本沒有固定意思的口號，正正就是它的重點所在，若因此過度解讀，將一個搞笑手勢上升至語言能力衰退的深層憂慮，其實是誤解了潮語一直以來的運作方式。較包容的文章可以論證，像「67」這類無意義潮語，不過是今天版本的操場童謠，一年後便會被遺忘，終究無傷大雅。"
         }
       ],
       "vocab": [
         {
-          "phrase": "trending clip",
-          "zh": "熱門短片",
-          "sample": "The trending clip of the grandmother drew far more shares than most promotional videos for the tour."
+          "phrase": "nonsense slang",
+          "zh": "無意義潮語",
+          "sample": "Linguists describe '67' as nonsense slang that carries no stable meaning of its own."
         },
         {
-          "phrase": "reply thread",
-          "zh": "回覆串",
-          "sample": "The reply thread quickly filled with users sharing their own memories of attending concerts with grandparents."
+          "phrase": "viral gesture",
+          "zh": "爆紅手勢",
+          "sample": "The viral gesture that accompanies the chant has become almost as recognisable as the number itself."
         },
         {
-          "phrase": "watch count",
-          "zh": "觀看次數",
-          "sample": "The watch count climbed past half a million within a single day of posting."
+          "phrase": "year-end slang ranking",
+          "zh": "年度潮語榜",
+          "sample": "The phrase finished second in this year's year-end slang ranking after topping it the year before."
         },
         {
-          "phrase": "fan-made edit",
-          "zh": "歌迷自製剪輯",
-          "sample": "Several fan-made edits spliced together every appearance of the grandmother across the six nights."
+          "phrase": "search easter egg",
+          "zh": "搜尋彩蛋",
+          "sample": "Google built a playful search easter egg that makes its results page wobble whenever the number is typed in."
         },
         {
-          "phrase": "heartwarming post",
-          "zh": "窩心帖文",
-          "sample": "A heartwarming post describing the grandmother's reaction to the encore was shared thousands of times."
+          "phrase": "meaningless chant",
+          "zh": "無意義口號",
+          "sample": "A meaningless chant like this one can still spread across continents within days."
         },
         {
-          "phrase": "algorithmic boost",
-          "zh": "演算法推送",
-          "sample": "An algorithmic boost likely helped the clip reach users who had never followed the duo before."
+          "phrase": "linguistic phenomenon",
+          "zh": "語言現象",
+          "sample": "Researchers increasingly treat such number memes as a genuine linguistic phenomenon worth studying."
         },
         {
-          "phrase": "emotional resonance",
-          "zh": "情感共鳴",
-          "sample": "The clip's emotional resonance owed as much to its simplicity as to the concert itself."
+          "phrase": "cross-border meme",
+          "zh": "跨境迷因",
+          "sample": "As a cross-border meme, it reached Hong Kong classrooms within weeks of its American origin."
         },
         {
-          "phrase": "cross-generational reach",
-          "zh": "跨代觸及率",
-          "sample": "Marketers noted the unusual cross-generational reach of a clip that appealed equally to teenagers and grandparents."
+          "phrase": "short-form clip",
+          "zh": "短影音",
+          "sample": "The gesture first spread through short-form clips of basketball players rather than any deliberate marketing push."
         },
         {
-          "phrase": "candid moment",
-          "zh": "真情流露時刻",
-          "sample": "The candid moment stood out precisely because it was never part of the official programme."
+          "phrase": "slang comprehension gap",
+          "zh": "潮語理解落差",
+          "sample": "The confusion it causes at home highlights a growing slang comprehension gap between parents and children."
         },
         {
-          "phrase": "informal consent",
-          "zh": "非正式同意",
-          "sample": "Questions lingered over whether informal consent was enough before sharing an elderly bystander's image so widely."
+          "phrase": "annual word of the year",
+          "zh": "年度代表字",
+          "sample": "Dictionary.com named it an annual word of the year, cementing its place in internet history."
         }
       ],
       "phrases": [
         {
-          "en": "what makes this clip travel so far is...",
-          "zh": "這段片段之所以傳播得如此廣泛，原因在於...",
-          "sample": "What makes this clip travel so far is its simplicity rather than any clever editing."
+          "en": "a phrase can go viral precisely because it means...",
+          "zh": "一句說話之所以能夠爆紅，正正因為它的意思...",
+          "sample": "A phrase can go viral precisely because it means nothing at all, leaving everyone free to use it however they like."
         },
         {
-          "en": "beneath the warm reaction lies an uncomfortable question about...",
-          "zh": "在溫馨反應背後，其實隱藏著一個令人不安的問題，關於...",
-          "sample": "Beneath the warm reaction lies an uncomfortable question about consent and online visibility."
+          "en": "borrowing a gesture from elsewhere says as much about X as about Y",
+          "zh": "從外地借用一個手勢，反映的既是...亦是...",
+          "sample": "Borrowing a gesture from American basketball culture says as much about global internet connectivity as about the gesture itself."
         },
         {
-          "en": "virality here says more about... than about...",
-          "zh": "這次爆紅，與其說反映...不如說反映...",
-          "sample": "Virality here says more about collective nostalgia than about the concert's musical merit."
+          "en": "nonsense, repeated often enough, starts to feel like...",
+          "zh": "無意義的說話，一旦重複得夠多次，便開始令人覺得像...",
+          "sample": "Nonsense, repeated often enough, starts to feel like a genuine shared language among teenagers."
         },
         {
-          "en": "it is worth pausing to ask who actually benefits when...",
-          "zh": "值得停下來想想，當...時，究竟誰人真正得益",
-          "sample": "It is worth pausing to ask who actually benefits when a private family moment turns into online content."
+          "en": "what spreads fastest online is rarely what carries the most...",
+          "zh": "網上傳播得最快的事物，往往並非承載最多...的事物",
+          "sample": "What spreads fastest online is rarely what carries the most meaning, and this trend proves the point neatly."
         },
         {
-          "en": "this is less a story about... and more a story about...",
-          "zh": "這與其說是一個關於...的故事，不如說是一個關於...的故事",
-          "sample": "This is less a story about Cantopop and more a story about how families connect across generations."
+          "en": "a meme without meaning can still carry real consequences for...",
+          "zh": "一個沒有意義的迷因，仍然可能對...帶來實質影響",
+          "sample": "A meme without meaning can still carry real consequences for classroom discipline and attention spans."
         },
         {
-          "en": "the speed of the spread outpaced...",
-          "zh": "傳播的速度遠遠超過了...",
-          "sample": "The speed of the spread outpaced any attempt to check whether those filmed had agreed to it."
+          "en": "every generation has its own version of a phrase that means nothing, yet...",
+          "zh": "每一代人都有屬於自己、本身毫無意義的潮語，但...",
+          "sample": "Every generation has its own version of a phrase that means nothing, yet each one still manages to provoke the same adult anxiety."
         },
         {
-          "en": "online affection, however genuine, does not excuse...",
-          "zh": "網絡上的喜愛無論多真誠，也不能成為...的藉口",
-          "sample": "Online affection, however genuine, does not excuse skipping basic questions about consent."
+          "en": "the speed at which this crossed borders says more about the internet than about...",
+          "zh": "這股潮流跨境傳播的速度，說明的是互聯網本身，多於...",
+          "sample": "The speed at which this crossed borders says more about the internet's reach than about the phrase's actual wit."
         },
         {
-          "en": "such moments tend to flatten a more complicated reality into...",
-          "zh": "這些時刻往往把更複雜的現實，簡化成...",
-          "sample": "Such moments tend to flatten a more complicated reality into a single shareable image."
+          "en": "dismissing this as silly ignores how it actually shapes...",
+          "zh": "將這視為無聊小事，其實忽略了它實際上如何影響...",
+          "sample": "Dismissing this as silly ignores how it actually shapes the way teachers now manage classroom attention."
         },
         {
-          "en": "it is tempting to celebrate this uncritically, but...",
-          "zh": "人們很容易毫不批判地為此歡呼，但...",
-          "sample": "It is tempting to celebrate this uncritically, but the ethics of filming bystanders deserve scrutiny."
+          "en": "a search engine building a feature around a meme shows just how far...",
+          "zh": "搜尋引擎特意為一個迷因加設功能，正正顯示...已經去到甚麼程度",
+          "sample": "A search engine building a feature around a meme shows just how far internet culture now shapes mainstream technology."
+        },
+        {
+          "en": "not every viral trend deserves this much serious analysis, since...",
+          "zh": "並非每個爆紅潮流都值得如此認真分析，因為...",
+          "sample": "Not every viral trend deserves this much serious analysis, since some, like this one, are designed to mean absolutely nothing."
         }
       ]
     }

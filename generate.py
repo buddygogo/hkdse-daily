@@ -32,14 +32,10 @@ import anthropic
 OUTPUT_FILE = "index.html"
 MODEL       = "claude-opus-4-6"
 
-# HKDSE English Language Paper 2 dates.
-# Update yearly from: https://www.hkeaa.edu.hk/en/HKDSE/exam_schedule/
-# The script will also search for the current/next year's date automatically.
+# HKDSE English Language, Papers 1 and 2 (same day). Paper 3 is the next day, Saturday 10 April 2027.
+# Official: https://www.hkeaa.edu.hk/doclibrary/hkdse/exam_timetable/2027_dse_timetable.pdf
 KNOWN_EXAM_DATES: dict[int, date] = {
-    2024: date(2024, 4, 24),
-    2025: date(2025, 4, 24),
-    2026: date(2026, 4, 23),
-    2027: date(2027, 4, 22),  # estimated — update when HKEAA publishes
+    2027: date(2027, 4, 9),
 }
 
 # ── EXAM DATE HELPERS ─────────────────────────────────────────────────────────
@@ -345,15 +341,15 @@ _TAG_META = {
     "hk":     ("tag-hk",    "HK Culture"),
     "pop":    ("tag-pop",    "Pop Culture"),
     "social": ("tag-social", "Social Trends"),
-    "econ":   ("tag-econ",  "Economy"),
+    "econ":   ("tag-econ",  "Money & Shopping"),
     "health": ("tag-health", "Health"),
-    "global": ("tag-global", "Global Affairs"),
-    "urban":  ("tag-urban",  "Urban Dev"),
-    "law":    ("tag-law",   "Law & Justice"),
+    "global": ("tag-global", "Travel & Tourism"),
+    "urban":  ("tag-urban",  "City Living"),
+    "law":    ("tag-law",   "Safety & Scams"),
     "career": ("tag-career", "Career"),
     "sports": ("tag-sports", "Sports"),
     "arts":   ("tag-arts",  "Arts & Media"),
-    "family": ("tag-family", "Family & Society"),
+    "family": ("tag-family", "Family"),
 }
 
 _TAG_EMOJI = {
@@ -803,13 +799,13 @@ def build_countdown_widget_html(exam_date: date, is_estimated: bool) -> str:
     est_note = " (est.)" if is_estimated else ""
     return f"""
   <div class="countdown-widget">
-    <div class="countdown-widget-label">⏳ Paper 2{est_note}</div>
+    <div class="countdown-widget-label">⏳ English Papers 1 &amp; 2{est_note}</div>
     <div class="countdown-widget-date" id="exam-date-display">Loading…</div>
     <div class="countdown-widget-ring">
       <span class="countdown-days" id="countdown-days">--</span>
       <span class="countdown-unit" id="countdown-unit">days</span>
     </div>
-    <div class="countdown-widget-tip">One article a day. 加油！</div>
+    <div class="countdown-widget-tip">Paper 3: 10 April 2027. 加油！</div>
     <script>
     (function() {{
       var EXAM = new Date("{date_iso}T00:00:00+08:00");
@@ -3800,8 +3796,6 @@ def merge_into_archive(arc: dict, data: dict, day: str) -> dict:
         t["id"] = _item_id("t", hl)
         arc["trends"].append(t)
         have_t.add(hl)
-    if data.get("exam_date"):
-        arc["exam_date"] = data["exam_date"]
     return arc
 
 
@@ -3826,20 +3820,14 @@ def _sorted_newest(items: list[dict]) -> list[dict]:
 def build_page(data: dict) -> str:
     """Assemble the magazine-style homepage. `data` is the archive."""
     exam_date, _, is_estimated = get_next_exam_date()
-    raw_exam = data.get("exam_date")
-    if raw_exam and raw_exam != "null":
-        try:
-            found = date.fromisoformat(raw_exam)
-            if found > date.today():
-                exam_date, is_estimated = found, False
-        except ValueError:
-            pass
 
     articles = data.get("articles", [])
     newest = _sorted_newest(articles)
     latest = newest[0].get("date", "") if newest else ""
     today = [a for a in articles if a.get("date", "") == latest]
     older = [a for a in newest if a.get("date", "") != latest]
+    fill = max(0, 4 - len(today))          # a quiet news day is topped up with the most recent stories
+    today, older = today + older[:fill], older[fill:]
 
     hero = build_hero_mag(today[0], today[1:]) if today else ""
     featured = today[1:] + older[:8]
@@ -3912,6 +3900,13 @@ def cli() -> bool:
             data = json.load(f)
         from datetime import timezone, timedelta
         day = args[2] if len(args) > 2 else datetime.now(timezone(timedelta(hours=8))).date().isoformat()
+        from check_data import content_errors
+        problems = content_errors(data.get("articles", []) + data.get("trends", []), arc)
+        if problems:
+            print("❌ Not published. The content gate stopped it:")
+            for e in problems:
+                print("  -", e)
+            sys.exit(1)
         merge_into_archive(arc, data, day)
     elif args[0] == "--backfill":
         with open(args[1], encoding="utf-8") as f:
@@ -3924,32 +3919,6 @@ def cli() -> bool:
     return True
 
 
-def main() -> None:
-    if cli():
-        return
-    if not os.environ.get("ANTHROPIC_API_KEY"):
-        print("❌  ANTHROPIC_API_KEY is not set.")
-        print("    Export it:  export ANTHROPIC_API_KEY=sk-ant-...")
-        sys.exit(1)
-
-    print("🚀 HKDSE Daily Brief Generator")
-    print(f"   {datetime.now().strftime('%A, %d %B %Y')}")
-    print()
-
-    data = generate_content()
-    n_art   = len(data.get("articles", []))
-    n_trend = len(data.get("trends",   []))
-    print(f"  ✓ Content: {n_art} articles, {n_trend} trends")
-
-    print("  🏗  Building HTML…")
-    html = build_page(data)
-
-    with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
-        f.write(html)
-
-    print(f"\n✅ Saved → {OUTPUT_FILE}")
-    print(f"   Open:  start {OUTPUT_FILE}")
-
-
 if __name__ == "__main__":
-    main()
+    if not cli():
+        print(cli.__doc__)

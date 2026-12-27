@@ -11,7 +11,10 @@ Fails (exit 1) and lists every problem if:
     in another item of the same batch, or copies the prompt's example phrases
   - a social trend reuses writing-angle labels already used by another trend
   - counts are below the minimums
+  - the independent checker (review.json) has not passed a story: see routine/content_rules.md
+  - a story names political people or subjects, or covers something already removed from the site
 """
+import hashlib
 import json
 import re
 import sys
@@ -39,6 +42,74 @@ def pair_errors(item, name):
         return [f"[{name}] English has {en_n} highlighted phrases but the Chinese has {zh_n} "
                 f'<span class="bwz">…</span> marks — mark the Chinese translation of each one, in the same order']
     return []
+
+
+# Safety net behind the checker: stories about these subjects never belong on the site.
+# (Everyday policy is fine, as long as it is told without politicians.)
+POLITICAL = re.compile(
+    r"\b(Xi Jinping|John Lee|Carrie Lam|Eric Chan|Paul Chan|Chris Tang|Paul Lam|Regina Ip|Trump|Putin|Zelensky?y|Netanyahu"
+    r"|election|electoral|ballot|LegCo|Legislative Council|lawmakers?|legislators?"
+    r"|district council(?:lors?)?|political part(?:y|ies)|democrats?|pro-democracy|pro-Beijing|activists?|dissidents?|protest(?:s|ers?)"
+    r"|national security|sedition|subversion|secession|sovereignty|patriot(?:s|ic|ism)|one country, two systems|national rejuvenation"
+    r"|national education|Taiwan|Palestin\w+|Israel\w*|Gaza|Ukrain\w+|(?:economic|trade|US|international) sanctions?|geopolitic\w*|duty visit|Politburo|Communist Party)\b")
+UNSUITABLE = re.compile(
+    r"\b(suicid\w*|self-harm|murder\w*|rape[ds]?|sexual(?:ly)? (?:assault\w*|abuse\w*|offen[cs]e\w*)|porn\w*|prostitut\w*"
+    r"|swear(?:s|ing)|curs(?:es|ed|ing)|cocaine|ketamine|heroin|cannabis|Mark Six|casino)\b", re.I)
+REVIEW = "review.json"
+MIN_SCORE = 4
+
+
+def plain(h: str) -> str:
+    h = re.sub(r'<span class="tip">.*?</span></span>', "", h or "", flags=re.S)
+    return re.sub(r"<[^>]+>", "", h)
+
+
+def item_text(it: dict) -> str:
+    """Everything a student can read in this item, in English."""
+    sl = it.get("slides") or {}
+    return " ".join([plain(it.get("headline")), plain(it.get("summary_html")), (it.get("cover_text") or {}).get("en", "")]
+                    + [str(v) for k, v in sl.items() if k.endswith("_en")]
+                    + [c.get("label", "") + " " + c.get("text", "") for c in it.get("causes", [])]
+                    + [v.get("phrase", "") + " " + v.get("sample", "") for v in it.get("vocab", [])]
+                    + [v.get("en", "") + " " + v.get("sample", "") for v in it.get("phrases", [])])
+
+
+def fingerprint(text: str) -> str:
+    return hashlib.md5((text or "").strip().lower().encode()).hexdigest()[:12]
+
+
+def content_errors(items, archive, review_path=REVIEW):
+    """The publishing gate. generate.py --merge calls this too, so it cannot be skipped."""
+    errs = []
+    try:
+        with open(review_path, encoding="utf-8") as f:
+            reviews = {r["headline"].strip().lower(): r for r in json.load(f)}
+    except (OSError, ValueError, KeyError, TypeError, AttributeError):
+        reviews = {}
+        errs.append(f"{review_path} is missing or not valid: the independent checker must review every story first "
+                    "(routine/daily.md, step 5)")
+    gone = set(archive.get("removed", []))      # fingerprints of headlines and links taken off the site
+    for it in items:
+        hl = it.get("headline", "")
+        name, rv = hl[:60], reviews.get(hl.strip().lower())
+        if fingerprint(hl) in gone or (it.get("source_url") and fingerprint(it["source_url"]) in gone):
+            errs.append(f"[{name}] was removed from the site before: choose another story")
+        if reviews and not rv:
+            errs.append(f"[{name}] has not been reviewed by the checker")
+        elif rv:
+            if rv.get("political") is not False or rv.get("inappropriate") is not False:
+                errs.append(f"[{name}] checker did not clear it as non-political and suitable: replace the story")
+            if not isinstance(rv.get("score"), (int, float)) or rv["score"] < MIN_SCORE:
+                errs.append(f"[{name}] checker score {rv.get('score')} (needs {MIN_SCORE}+): replace the story")
+            if len(str(rv.get("dse_question") or "").split()) < 6:
+                errs.append(f"[{name}] checker gave no DSE question this story helps with: replace the story")
+        text = item_text(it)
+        for rx, why in ((POLITICAL, "political"), (UNSUITABLE, "unsuitable")):
+            hit = sorted({m.group(0) for m in rx.finditer(text)})
+            if hit:
+                errs.append(f"[{name}] {why} wording found ({', '.join(hit[:5])}): replace the story, or reword it "
+                            "if this is only a passing mention")
+    return errs
 
 
 def norm(t: str) -> str:
@@ -167,7 +238,8 @@ def main():
     else:
         with open(sys.argv[1], encoding="utf-8") as f:
             data = json.load(f)
-        errs = check(data.get("articles", []), data.get("trends", []), archive)
+        new = data.get("articles", []) + data.get("trends", [])
+        errs = content_errors(new, archive) + check(data.get("articles", []), data.get("trends", []), archive)
     if errs:
         print(f"❌ {len(errs)} problem(s):")
         for e in errs:

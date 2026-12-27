@@ -138,6 +138,10 @@ If the push is rejected because the remote changed, do NOT merge archive.json by
   git add archive.json index.html a/ data.json review.json && git commit -m "Daily brief: $(TZ='Asia/Hong_Kong' date +'%Y-%m-%d %H:%M HKT')" && git push origin main
 Repeat up to 3 times. A GitHub Action then makes AI cover images automatically (never use photos from news sites).
 
-STEP 8 — REPORT
+STEP 8 — CAROUSELS AND IDEA BANK
+Read routine/carousels.md and do both parts.
+
+STEP 9 — REPORT
 Output: the headlines published with the checker's score and DSE question for each, the stories rejected and why, the
-check_data.py result, and the pushed commit SHA.
+check_data.py result, and the pushed commit SHA. Then the news carousels made (with the canvas link), what was added to the Idea
+Bank, and any slide mistakes to fix before posting.

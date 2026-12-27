@@ -1834,9 +1834,9 @@ def _tile(a: dict, eager: bool = False) -> str:
         else:
             row = _h_esc(l)
         rows += f'<span class="tile-l">{row}</span>'
-    # one English phrase on every cover: the story's first key phrase of 2 to 4 words
+    # one English phrase on every cover: cover_en if the story has one, else its first key phrase of 2 to 4 words
     words = [v["en"] for v in _slide_data(a)["vocab5"] + [{"en": x.get("phrase", "")} for x in a.get("vocab", [])] if v.get("en")]
-    key = next((w for w in words if 2 <= len(w.split()) <= 4 and len(w) <= 30), words[0] if words else "")
+    key = a.get("cover_en") or next((w for w in words if 2 <= len(w.split()) <= 4 and len(w) <= 30), words[0] if words else "")
     small = f'<span class="tile-s" lang="en">{_h_esc(key)}</span>' if key else ""
     return f'<div class="{cls}" lang="zh-Hant"><div class="tile-type" style="--n:{max(width, 4) + 0.45:.2f}">{rows}{small}</div></div>'
 

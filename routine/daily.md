@@ -75,7 +75,9 @@ CONTENT RULES
      "zh_hl": "the most striking part of zh_title (a number, a twist, a key word) — must appear exactly inside one title line",
      "zh_sub": "one supporting line, ≤14 characters, e.g. 發展局：區內配套不足",
      "en": "English key message, 6–10 words, plain and factual"}
-  Traditional Chinese only (Hong Kong usage). Accurate to the article — no exaggeration or clickbait that the story does not support.
+- cover_en: the 2–4 word English phrase printed under the Chinese headline on the cover (max 30 characters). A real phrase from this
+  story's vocab that fits what the story SAYS: "retrain staff" for a story about bosses retraining workers, not "supplanting human staff".
+  For cover_text: Traditional Chinese only (Hong Kong usage). Accurate to the article — no exaggeration or clickbait that the story does not support.
 - image_scene: 1–2 sentences (40–70 words) describing LITERALLY what the cover picture should show for THIS story, so a reader understands the news at a glance: the real Hong Kong place or venue, what is happening, who is involved (as anonymous people — no named or recognisable individuals) and the key objects. Concrete and visual, not symbolic. Example for a hospital opening: "Elderly residents with walking sticks waiting at a bus stop outside a huge brand-new public hospital in Kai Tak, a green minibus pulling up; Victoria Harbour behind." For sad or sensitive stories (deaths, abuse, arrests, self-harm) describe a calm, respectful setting related to the story and never show harm, injuries, victims or children in distress. No text, signs or logos in the scene.
 - slides: short text for the 5-slide carousel shown at the top of each article (Instagram "DSE英文時事議題" style). Keep every English line ≤ 25 words and every Chinese line ≤ 45 characters so it fits on a phone slide:
     {"topic_en": "3–6 word topic title, e.g. AI Idols and Anti-drug Campaign",
@@ -106,7 +108,8 @@ general-purpose, with exactly this instruction:
    it suitable for ages 12–18; would it really help with HKDSE English; is it accurate, fair and free of contradictions; does
    it repeat an event already in archive.json. Write /home/user/hkdse-daily/review.json: a JSON list with one object per item:
    {\"headline\": exact headline from data.json, \"score\": 0-5, \"political\": true/false, \"inappropriate\": true/false,
-   \"dse_question\": the exact exam-style question it helps with, \"reason\": max 25 words}. Be strict: 3 means reject.
+   \"dse_question\": the exact exam-style question it helps with, \"cover_ok\": true only if cover_en is correct English and does
+   not mislead about the story, \"reason\": max 25 words}. Be strict: 3 means reject.
    Change no other file."
 If no agent tool exists in this session, do the same check yourself as a separate step after re-reading
 routine/content_rules.md, judging each story as if a stranger had written it.

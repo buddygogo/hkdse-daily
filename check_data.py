@@ -105,6 +105,12 @@ def content_errors(items, archive, review_path=REVIEW):
                 errs.append(f"[{name}] checker score {rv.get('score')} (needs {MIN_SCORE}+): replace the story")
             if len(str(rv.get("dse_question") or "").split()) < 6:
                 errs.append(f"[{name}] checker gave no DSE question this story helps with: replace the story")
+        if it.get("cover_text"):
+            ce = it.get("cover_en") or ""
+            if not 2 <= len(ce.split()) <= 4 or len(ce) > 30:
+                errs.append(f"[{name}] cover_en must be a 2-4 word English phrase (max 30 characters)")
+            if rv and rv.get("cover_ok") is not True:
+                errs.append(f"[{name}] checker has not passed the English cover phrase (cover_ok)")
         text = item_text(it)
         for rx, why in ((POLITICAL, "political"), (UNSUITABLE, "unsuitable")):
             hit = sorted({m.group(0) for m in rx.finditer(text)})

@@ -6217,7 +6217,8 @@
     "question_en": "Is building specialised facilities enough to address Hong Kong's youth mental health crisis, or is more needed?",
     "question_zh": "興建專科設施是否足以應對香港青少年的精神健康危機,還是需要更多配套?",
     "question_hl": "youth mental health crisis"
-   }
+   },
+   "cover_en": "therapeutic environment"
   },
   {
    "source_name": "The Standard",
@@ -6589,7 +6590,8 @@
     "question_en": "Should secondary school leavers worry more about AI replacing entry-level jobs, or focus on skills AI cannot easily replace?",
     "question_zh": "中學畢業生應更擔心人工智能取代初級職位,還是應專注培養難以被取代的技能?",
     "question_hl": "skills AI cannot easily replace"
-   }
+   },
+   "cover_en": "retrain staff"
   },
   {
    "source_name": "SCMP",
@@ -10795,7 +10797,7 @@
     "oppose_hl": "prioritise fee-paying overseas pupils' needs over those of existing local students",
     "vocab5": [
      {
-      "en": "bolster standing",
+      "en": "bolster its standing",
       "zh": "提升地位"
      },
      {
@@ -10818,7 +10820,8 @@
     "question_en": "Can expanding visa-holding pupil numbers at DSS schools genuinely build an education hub without affecting local students?",
     "question_zh": "擴大直資學校的持簽證學生人數，能否在不影響本地學生的情況下，真正建立教育樞紐？",
     "question_hl": "genuinely build an education hub without affecting local students"
-   }
+   },
+   "cover_en": "education hub"
   },
   {
    "source_name": "RTHK",
@@ -20474,7 +20477,8 @@
     }
    ],
    "date": "2026-12-14",
-   "id": "a7874e7da"
+   "id": "a7874e7da",
+   "cover_en": "qualification cycle"
   },
   {
    "source_name": "The Standard",

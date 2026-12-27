@@ -56,20 +56,24 @@ COVER = """([line, keys])=>{
  const root=document.querySelector('.s')||document.body.firstElementChild, rs=getComputedStyle(root);
  const all=[...root.querySelectorAll('*')], play=all.some(e=>getComputedStyle(e).fontFamily.includes('Playfair'));
  const face=play?"'Playfair Display',serif":rs.fontFamily, esc=t=>t.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+ if(/^["']?Noto (Sans|Serif)/.test(face)){const q=t=>t.replace(/[“”]/g,'"').replace(/[‘’]/g,"'"); line=q(line); keys=keys.map(q);}  // Chinese fonts draw curly quotes a full character wide
  let bg=rs.backgroundColor, fg=rs.color; if(bg==='rgba(0, 0, 0, 0)')bg='#fff';
  const slot=root.querySelector('[data-picture-slot]'), img=root.querySelector('img');
  if(slot){
   const ss=getComputedStyle(slot), solid=play?bg:ss.backgroundColor, ink=play?fg:ss.color;
-  let t=esc(line); keys.forEach(k=>{const i=t.toLowerCase().indexOf(esc(k).toLowerCase()); if(i>=0)t=t.slice(0,i)+`<b style="background:linear-gradient(transparent 11%,${ink} 11%,${ink} 91%,transparent 91%);color:${solid};font-weight:inherit;padding:0 .14em;-webkit-box-decoration-break:clone;box-decoration-break:clone">`+t.slice(i,i+esc(k).length)+'</b>'+t.slice(i+esc(k).length)});
-  slot.innerHTML=`<div style="width:100%;font-family:${face.replace(/"/g,"'")};font-weight:900;line-height:1.3;color:${ink};text-wrap:balance">${t}</div>`;
+  let t=esc(line); keys.forEach(k=>{const i=t.toLowerCase().indexOf(esc(k).toLowerCase()); if(i>=0)t=t.slice(0,i)+`<b style="background:linear-gradient(transparent 11%,${ink} 11%);color:${solid};font-weight:inherit;padding:0 .14em;-webkit-box-decoration-break:clone;box-decoration-break:clone">`+t.slice(i,i+esc(k).length)+'</b>'+t.slice(i+esc(k).length)});
+  slot.innerHTML=`<div style="width:100%;font-family:${face.replace(/"/g,"'")};font-weight:900;line-height:1.42;color:${ink};text-wrap:balance">${t}</div>`;
   slot.style.boxSizing='border-box'; slot.style.padding='40px 52px'; slot.style.overflow='hidden';
   const d=slot.firstElementChild; let z=148; do{d.style.fontSize=z+'px';z-=4}while(z>60&&(d.scrollHeight>slot.clientHeight-80||d.scrollWidth>d.clientWidth));
  } else if(img){
-  if(getComputedStyle(img).marginTop==='0px')img.style.cssText='margin-top:26px;width:100%;height:500px;min-height:500px;display:block;object-fit:cover';
+  if(getComputedStyle(img).marginTop==='0px')img.style.cssText='margin-top:7px;width:100%;height:500px;min-height:500px;display:block;object-fit:cover';
   const b=img.getBoundingClientRect(), d=document.createElement('div');
-  d.innerHTML=keys.map(k=>k[0].toUpperCase()+k.slice(1)).map(k=>`<span style="background:${bg};color:${fg};padding:.04em .22em;-webkit-box-decoration-break:clone;box-decoration-break:clone">${esc(k)}</span>`).join('<br>');
-  d.style.cssText=`position:absolute;left:${b.left+26}px;bottom:${1350-b.bottom+26}px;width:${b.width-52}px;font-family:${face.replace(/"/g,"'")};font-weight:900;font-size:80px;line-height:1.42;text-wrap:balance`;
+  let t=esc(line);
+  keys.forEach(k=>{const i=t.toLowerCase().indexOf(esc(k).toLowerCase()), n=esc(k).length; if(i>=0)t=t.slice(0,i)+`<b style="background:linear-gradient(transparent 9%,${fg} 9%);color:${bg};font-weight:inherit;padding:0 .16em;-webkit-box-decoration-break:clone;box-decoration-break:clone">`+t.slice(i,i+n)+'</b>'+t.slice(i+n)});
+  d.innerHTML=t;
+  d.style.cssText=`position:absolute;box-sizing:border-box;left:${b.left+24}px;bottom:${1350-b.bottom+24}px;width:${b.width-48}px;padding:20px 30px 24px;background:${bg};color:${fg};font-family:${face.replace(/"/g,"'")};font-weight:900;font-size:62px;line-height:1.42;text-wrap:balance`;
   document.body.style.position='relative'; document.body.style.height='1350px'; document.body.appendChild(d);
+  let z=62; while(z>44&&d.offsetHeight>240)d.style.fontSize=(z-=2)+'px';
  }
  return !!(slot||img);}"""
 
@@ -224,6 +228,8 @@ def do_publish() -> None:
             why = "no checker verdict"
         elif r.get("score", 0) < 4 or r.get("political") or r.get("inappropriate") or r.get("mistakes"):
             why = f"checker: {r.get('score')} {r.get('mistakes') or r.get('reason', '')}"
+        elif r.get("cover_ok") is not True:
+            why = "checker has not passed the English cover line (cover_ok)"
         elif d.get("category") not in TOPICS and d["kind"] in ("ideas", "phrases", "examples"):
             why = "needs a category"
         elif not d.get("cover_en") or not all(k.lower() in d["cover_en"].lower() for k in d.get("cover_hl") or ["\0"]):

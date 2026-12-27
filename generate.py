@@ -653,9 +653,7 @@ CSS = """
     body.is-ideas .ideas-main > .mag-head { display: none; }
     .idea-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2rem clamp(1rem, 2vw, 1.5rem); }
     .idea-grid .tile, .ideas-strip .tile { aspect-ratio: 4 / 5; }
-    .idea-tile .tile-type { justify-content: space-between; padding: 9cqi 7cqi 8cqi; }
-    .tile-en { font-family: var(--f-ui, inherit); font-weight: 700; font-size: max(1rem, 9.4cqi); line-height: 1.24; text-wrap: balance; }
-    .tile-en mark { color: #15172b; background: var(--cm); padding: 0 0.12em; border-radius: 0.12em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+    .idea-tile { background: var(--soft); box-shadow: inset 0 0 0 1px var(--line); }
     .ideas-main .mag-card .story-t { font-size: 1.15rem; }
     .theme-phs { border-top: 1px solid var(--line); margin-top: 1rem; }
     .theme-ph { border-bottom: 1px solid var(--line); }
@@ -2004,26 +2002,12 @@ def load_ideas(path: str = "idea_bank.json") -> None:
     if os.path.exists(path):
         with open(path, encoding="utf-8") as f:
             IDEAS.extend(sorted(sorted(json.load(f), key=lambda i: i["no"]), key=lambda i: i["date"], reverse=True))
-    keys = list(_PALETTE)
-    for n, i in enumerate(IDEAS):              # step through the palette so neighbours differ
-        _COVER_COLOUR[i["id"]] = keys[(n * 4 + 3) % len(keys)]
 
 
 def _idea_tile(i: dict) -> str:
-    t = i["title_zh"]
-    if " " in t:
-        lines = t.split(" ", 1)
-    else:
-        half = -(-len(t) // 2)
-        lines = [t] if len(t) < 5 else [t[:half], t[half:]]
-    # Chinese title on top, one English line below with its key phrase highlighted
-    en = _h_esc(i["cover_en"])
-    for k in i.get("cover_hl", []):
-        en = re.sub(re.escape(_h_esc(k)), lambda m: f"<mark>{m[0]}</mark>", en, count=1, flags=re.I)
-    width = max(sum(1 if ord(c) > 0x2E80 else 0.6 for c in l) for l in lines)
-    zh = "".join(f'<span class="tile-l">{_h_esc(l)}</span>' for l in lines)
-    return (f'<div class="tile idea-tile c-{_COVER_COLOUR[i["id"]]}"><div class="tile-type" style="--n:{max(width, 4) + 0.45:.2f}">'
-            f'<div lang="zh-Hant">{zh}</div><p class="tile-en">{en}</p></div></div>')
+    """The post's own cover, in the design it has on Instagram."""
+    return (f'<div class="tile idea-tile"><img src="ideas/{i["no"]}/cover.webp" width="864" height="1080" loading="lazy" decoding="async" '
+            f'alt="{_h_esc(i["title_zh"] + ". " + i["cover_en"]).replace(chr(34), "&quot;")}"></div>')
 
 
 def _idea_meta(i: dict) -> str:
@@ -2054,9 +2038,10 @@ def _related_ideas(a: dict) -> str:
 
 def _idea_card(i: dict, newest: list[dict]) -> str:
     uid = i["id"]
+    pages = [("cover", i["title_zh"] + ". " + i["title_en"] + ". " + i["cover_en"])] + list(enumerate(i["text"], 1))
     slides = "".join(
-        f'<li><img src="ideas/{i["no"]}/{n}.webp" width="864" height="1080" loading="{"eager" if n == 1 else "lazy"}" decoding="async" '
-        f'alt="{_h_esc(t).replace(chr(34), "&quot;")}"></li>' for n, t in enumerate(i["text"], 1))
+        f'<li><img src="ideas/{i["no"]}/{n}.webp" width="864" height="1080" loading="{"eager" if n == "cover" else "lazy"}" decoding="async" '
+        f'alt="{_h_esc(t).replace(chr(34), "&quot;")}"></li>' for n, t in pages)
     plain = "".join(f"<li>{'<br>'.join(_h_esc(x) for x in t.split(' / '))}</li>" for t in i["text"])
     news = [(a["id"], a["headline"]) for a in newest if i["category"] and i["category"] in _cats(a).split()][:3]
     phrases = (f'<div class="study-drawer"><h2 class="vocab-section-label">Phrases to use</h2>{_phrase_list(i["phrases"])}</div>'

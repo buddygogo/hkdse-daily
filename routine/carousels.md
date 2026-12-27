@@ -36,6 +36,8 @@ A separate task makes a Design canvas called "Buddy Gogo Nightly Pack – YYYY-M
 4. In `idea_draft.json` give each topic, phrase or example bank a `category` (same codes as stories). Leave it empty for speaking tips, better words, notes and quizzes.
    Also write `cover_en`, the English line on the cover (5-9 words, sums up the idea and uses a phrase from the slides), and
    `cover_hl`, a list with the exact phrase to highlight in it.
+   Then `python3 idea_bank.py --covers FOLDER` draws each cover in its own design. If a cover slide already has a Gemini picture
+   (`/_blob/<id>` in slide 1), first save that asset into FOLDER as `<id>.png` or `.webp`. Look at every cover once.
 5. Start a separate checker agent: it reads `routine/content_rules.md`, `idea_draft.json` and the pictures in `ideas/`, and writes
    `idea_review.json`: `{"no", "score" 0-5, "political", "inappropriate", "mistakes": [real errors on the slides], "reason",
    "phrases": [tidied {"en","zh","sample"}: real reusable phrases only, each with one natural sample sentence]}` for each carousel.

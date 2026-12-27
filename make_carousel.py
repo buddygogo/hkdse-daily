@@ -35,6 +35,8 @@ PALETTE = {
     "arts": ("#a01c69", "#fff", "#ffc4e2"),
     "family": ("#ffdcb8", "#15172b", "#ff9763"),
 }
+_NAMES = dict(zip(PALETTE, ("bright blue", "warm yellow", "deep green", "red", "pink", "violet", "dark teal", "mint green", "sky blue", "orange",
+                          "navy", "lime green", "peach", "magenta", "cream")))
 INK, PAPER = "#15172b", "#ffffff"
 FONTS = ("https://fonts.googleapis.com/css2?family=Gabarito:wght@400;600;700;800;900"
          "&family=Noto+Sans+HK:wght@400;500;700;900&display=swap")
@@ -136,9 +138,9 @@ return {{}};
 """
 
 
-def gemini_prompt(a: dict, look: tuple) -> str:
+def gemini_prompt(a: dict, key: str) -> str:
     return (f"Editorial photo-illustration for a Hong Kong student news post. {a['image_scene'].rstrip()} One clear subject, simple "
-            f"uncluttered background, natural light, with {look[0]} as an accent colour. No identifiable faces, no real people, "
+            f"uncluttered background, natural light, with {_NAMES[key]} as an accent colour. No identifiable faces, no real people, "
             "no text or letters, no logos, no flags. Aspect ratio 3:2, landscape.")
 
 
@@ -166,10 +168,10 @@ def main(src: str, out: str) -> None:
             canvas["boards"][name] = {"x": (n - 1) * 1160, "y": y, "w": 1080, "h": 1350, "title": f"{r + 1}.{n} {t}"}
             canvas["order"].append(name)
         canvas["notes"][f"t{r}"] = {"kind": "title1", "x": 0, "y": y - 260, "text": f"{r + 1} · {a['headline']}", "maxW": 7000, "w": 240}
-        canvas["notes"][f"g{r}"] = {"x": 7 * 1160, "y": y, "w": 560, "size": 40, "fill": "orange", "text": "Gemini cover prompt: " + gemini_prompt(a, PALETTE[k])}
+        canvas["notes"][f"g{r}"] = {"x": 7 * 1160, "y": y, "w": 560, "size": 40, "fill": "orange", "text": "Gemini cover prompt: " + gemini_prompt(a, k)}
         canvas["notes"][f"c{r}"] = {"x": 7 * 1160 + 640, "y": y, "w": 560, "size": 40, "fill": "blue", "text": "Caption: " + c["caption"]}
         canvas["noteOrder"] += [f"t{r}", f"g{r}", f"c{r}"]
-        caps.append(f"{r + 1}. {a['headline']}\n\n{c['caption']}\n\nGemini cover prompt:\n{gemini_prompt(a, PALETTE[k])}\n")
+        caps.append(f"{r + 1}. {a['headline']}\n\n{c['caption']}\n\nGemini cover prompt:\n{gemini_prompt(a, k)}\n")
     json.dump(canvas, open(os.path.join(proj, "canvas.json"), "w", encoding="utf-8"), ensure_ascii=False, indent=1)
     open(os.path.join(out, "captions.txt"), "w", encoding="utf-8").write("\n\n".join(caps))
 

@@ -57,6 +57,8 @@ UNSUITABLE = re.compile(
     r"|swear(?:s|ing)|curs(?:es|ed|ing)|cocaine|ketamine|heroin|cannabis|Mark Six|casino)\b", re.I)
 REVIEW = "review.json"
 MIN_SCORE = 4
+TOPICS = {"tech", "school", "env", "hk", "pop", "social", "econ", "health", "global", "urban", "law", "career", "sports",
+          "arts", "family"}
 
 
 def plain(h: str) -> str:

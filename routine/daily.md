@@ -23,13 +23,14 @@ Collect 8–10 candidates from the past 7 days, from RTHK, The Standard, SCMP, M
 HK01 from Chinese). Search by DSE theme, not by news desk: school rules and exams, study stress and sleep, AI and phones,
 social media habits, shopping and saving, food, travel and tourism, sport for teenagers, environment and animals, culture
 and heritage, part-time work and careers, volunteering, family life, public manners, scams and online safety.
-Do not search politics, courts, property, stock market or celebrity pages.
+Also look at housing, cost of living, hospitals and ageing, and big concerts or events that bring visitors.
+Do not search politics, courts, stock market or celebrity gossip pages.
 For every candidate write down the exact Paper 2 or discussion question it would help with. Drop any story where that
 question feels forced. Keep the best 4, at most 2 from one topic. Record the exact article URL (source_url): the article
 page itself, not a section or search page.
 Also find 1 Hong Kong social media trend from the past week that raises something to argue about (habits, spending,
-manners, friendship, privacy, health). Skip the trend if there is no good one: fan events, dances and memes with nothing
-to discuss do not count.
+manners, friendship, privacy, health). Skip the trend if there is no good one: light trends are welcome when they say
+something about parenting, friendship, tourism, spending or identity; jokes with nothing to say do not count.
 
 STEP 4 — WRITE /home/user/hkdse-daily/data.json
 Exact structure (valid JSON, no comments):

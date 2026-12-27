@@ -8,7 +8,8 @@ HKDSE English Language. Everything in this repository is public.
 **Read `routine/content_rules.md` before adding or editing any story.** In short:
 - no political news of any kind
 - nothing unsuitable for a school (swearing, violence, sexual content, self-harm, gambling, gossip)
-- only stories that clearly help with a real DSE English question; no concert listings, stock-market or property news
+- only stories a student could use as an example in DSE writing or speaking (tourism, concerts that draw visitors, housing, cost of
+  living, health, parenting all count); no celebrity gossip, stock-market or company news
 - every new story is judged by a separate checker agent, which writes `review.json`; only scores of 4 or 5 are published
 - `generate.py --merge` refuses anything the checker has not passed. Do not bypass it.
 

@@ -12,6 +12,7 @@ import json
 import os
 import re
 import sys
+from datetime import datetime, timezone
 
 from generate import load_archive
 
@@ -97,9 +98,9 @@ def slides(a: dict, c: dict, look: tuple) -> list[tuple[str, str, str, str]]:
 <p style="font-size:44px;line-height:1.42;margin-top:36px">{hl(c['turn_en'], c.get('turn_hl', []), '#ffe45c')}</p><p class="tr" style="margin-top:24px">{esc(c['turn_zh'])}</p>"""))
     lv = c["level_up"]
     out.append(("Level up", col, fg, f"""
-<h2>句子升級</h2><p class="lab" style="margin-top:44px">Level 3</p><p style="font-size:44px;line-height:1.36;text-decoration:line-through;text-decoration-thickness:3px">{esc(lv['before'])}</p>
-<p class="lab" style="margin-top:44px">Level 5**</p><p class="en" style="font-size:54px">{hl(lv['after'], lv.get('hl', []), mk)}</p><p class="tr">{esc(lv['after_zh'])}</p>
-<p class="zh" style="font-weight:700;font-size:38px;line-height:1.5;margin-top:40px;border-top:3px solid currentColor;padding-top:28px">{esc(lv['why_zh'])}</p>
+<h2>句子升級</h2><p class="lab" style="margin-top:36px">Level 3</p><p style="font-size:44px;line-height:1.36;text-decoration:line-through;text-decoration-thickness:3px">{esc(lv['before'])}</p>
+<p class="lab" style="margin-top:36px">Level 5**</p><p class="en" style="font-size:52px">{hl(lv['after'], lv.get('hl', []), mk)}</p><p class="tr">{esc(lv['after_zh'])}</p>
+<p class="zh" style="font-weight:700;font-size:36px;line-height:1.45;margin-top:32px;border-top:3px solid currentColor;padding-top:26px">{esc(lv['why_zh'])}</p>
 <p class="zh" style="font-weight:900;font-size:44px;line-height:1.35;margin-top:36px">全文同詞彙表：link in bio<br>收藏咗先，寫作嗰陣攞嚟用</p>"""))
     return out
 
@@ -147,9 +148,9 @@ def main(src: str, out: str) -> None:
     proj, png = os.path.join(out, "project"), os.path.join(out, "png")
     os.makedirs(proj, exist_ok=True)
     os.makedirs(png, exist_ok=True)
-    day = max(arc[c["id"]]["date"] for c in items)
-    canvas = {"v": 3, "title": f"HKDSE Daily news carousels {day}", "launch": {"view": "canvas"}, "pages": [], "boards": {}, "order": [],
-              "notes": {}, "noteOrder": []}
+    date_today = datetime.now(timezone.utc).date().isoformat()
+    canvas = {"v": 3, "createdOnFiles": {"v": 1, "at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}, "title": f"HKDSE Daily news carousels {date_today}", "launch": {"view": "canvas"}, "pages": [], "boards": {}, "order": [],
+              "notes": {}, "noteOrder": [], "designSystems": []}
     caps, files, keys, used = [], [], list(PALETTE), set()
     for r, c in enumerate(items):
         a = arc[c["id"]]

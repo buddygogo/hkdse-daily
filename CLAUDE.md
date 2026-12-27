@@ -134,3 +134,4 @@ Or just run `python generate.py` directly.
 - **Icons** come from the SVG sprite in `HTML_TEMPLATE` (`_ico("sound")`), not emoji.
 - **Fonts:** Gabarito (headlines, buttons), Atkinson Hyperlegible Next (reading text), Noto Sans HK (Chinese).
 - Check phone (390px), tablet (820px) and laptop (1366px) widths before publishing.
+- **Theme row:** laptops and tablets show themes in one row under the logo (`build_theme_row()`); what doesn't fit goes under "More topics". Phones use the bottom bar instead.

@@ -671,7 +671,7 @@ CSS = """
              transition: transform 160ms var(--out), background-color 160ms ease; }
     .theme[data-cat]:not([data-cat="all"])::before { content: ""; width: 0.75em; height: 0.75em; border-radius: 3px; background: var(--c); }
     .theme.active { background: var(--c, var(--ink)); color: var(--cf, var(--bg)); }
-    .theme.active[data-cat]::before { display: none; }
+    .theme.active[data-cat]:not([data-cat="all"])::before { background: currentColor; }
     .theme:active { transform: scale(0.97); }
     .theme-more { margin-left: auto; background: var(--soft); }
     .theme-more.active { background: var(--brand-soft); color: var(--ink); }

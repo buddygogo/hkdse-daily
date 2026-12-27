@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#12131f" media="(prefers-color-scheme: dark)" />
   <meta name="description" content="Real Hong Kong news in English and 中文, written for HKDSE English Paper 2." />
-  <meta name="build" content="1798336769" />
+  <meta name="build" content="1798385608" />
   <title>HKDSE Daily 每日英語</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -94,6 +94,27 @@
     .auth-avatar { width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; background: var(--brand); color: var(--brand-ink); font-weight: 700; }
     .auth-user-name { max-width: 9rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
     .saved-count-badge:not(:empty) { background: var(--hl); color: var(--hl-ink); border-radius: 6px; padding: 0 0.4rem; font-size: 0.9rem; font-variant-numeric: tabular-nums; }
+
+    /* theme row (laptop + tablet): as many topics as fit on one line, the rest under "More topics" */
+    .themes { display: none; }
+    .theme { display: inline-flex; align-items: center; gap: 0.45rem; min-height: 40px; padding: 0.3rem 0.7rem; border-radius: 10px; font-weight: 600; font-size: 1rem; white-space: nowrap; flex: none;
+             transition: transform 160ms var(--out), background-color 160ms ease; }
+    .theme[data-cat]:not([data-cat="all"])::before { content: ""; width: 0.75em; height: 0.75em; border-radius: 3px; background: var(--c); }
+    .theme.active { background: var(--c, var(--ink)); color: var(--cf, var(--bg)); }
+    .theme.active[data-cat]:not([data-cat="all"])::before { background: currentColor; }
+    .theme:active { transform: scale(0.97); }
+    .theme-more { margin-left: auto; background: var(--soft); }
+    .theme-more.active { background: var(--brand-soft); color: var(--ink); }
+    @media (hover: hover) and (pointer: fine) { .theme:not(.active):hover { background: var(--soft); } .theme-more:not(.active):hover { background: var(--line); } }
+    @media (min-width: 641px) and (min-height: 500px) {
+      :root { --head: 116px; }
+      .topbar-inner { min-height: 62px; }
+      .themes { display: flex; align-items: center; gap: 0.75rem; height: 53px; padding-bottom: 9px; }
+      .theme-list { display: flex; flex-wrap: wrap; gap: 0 0.2rem; height: 44px; align-content: flex-start; align-items: center; overflow: clip; flex: 1; min-width: 0; margin-left: -0.7rem; }
+      .theme-list .theme { min-height: 44px; }
+      .theme-more { min-height: 44px; }
+      #btn-topics { display: none; }
+    }
 
     /* topics panel: drops out of the header, never scrolls sideways */
     .topic-nav { position: absolute; inset: 100% 0 auto; background: var(--bg); border-bottom: 1px solid var(--line); box-shadow: 0 18px 30px -18px rgba(21, 23, 43, 0.35);
@@ -423,7 +444,9 @@
       </div>
     </div>
   </div>
-  <nav class="topic-nav" id="topic-nav" aria-label="Topics"><div class="wrap topic-inner"><button class="line-stop active" data-cat="all" onclick="filterCards('all')">Home</button><button class="line-stop" style="--c:#e0a800" data-cat="trends" onclick="filterCards('trends')">Trending<span class="n">75</span></button><button class="line-stop c-tech" data-cat="tech" onclick="filterCards('tech')">Technology<span class="n">22</span></button><button class="line-stop c-school" data-cat="school" onclick="filterCards('school')">School Life<span class="n">22</span></button><button class="line-stop c-env" data-cat="env" onclick="filterCards('env')">Environment<span class="n">22</span></button><button class="line-stop c-hk" data-cat="hk" onclick="filterCards('hk')">HK Culture<span class="n">22</span></button><button class="line-stop c-pop" data-cat="pop" onclick="filterCards('pop')">Pop Culture<span class="n">22</span></button><button class="line-stop c-social" data-cat="social" onclick="filterCards('social')">Social Trends<span class="n">22</span></button><button class="line-stop c-econ" data-cat="econ" onclick="filterCards('econ')">Economy<span class="n">21</span></button><button class="line-stop c-health" data-cat="health" onclick="filterCards('health')">Health<span class="n">21</span></button><button class="line-stop c-global" data-cat="global" onclick="filterCards('global')">Global Affairs<span class="n">19</span></button><button class="line-stop c-urban" data-cat="urban" onclick="filterCards('urban')">Urban Dev<span class="n">20</span></button><button class="line-stop c-law" data-cat="law" onclick="filterCards('law')">Law & Justice<span class="n">20</span></button><button class="line-stop c-career" data-cat="career" onclick="filterCards('career')">Career<span class="n">17</span></button><button class="line-stop c-sports" data-cat="sports" onclick="filterCards('sports')">Sports<span class="n">16</span></button><button class="line-stop c-arts" data-cat="arts" onclick="filterCards('arts')">Arts & Media<span class="n">15</span></button><button class="line-stop c-family" data-cat="family" onclick="filterCards('family')">Family & Society<span class="n">18</span></button></div></nav>
+  <nav class="wrap themes" aria-label="Themes"><div class="theme-list"><button class="theme active" data-cat="all" onclick="filterCards('all')">Home</button><button class="theme c-school" data-cat="school" onclick="filterCards('school')">School Life</button><button class="theme c-tech" data-cat="tech" onclick="filterCards('tech')">Technology</button><button class="theme" style="--c:#e0a800;--cf:#15172b" data-cat="trends" onclick="filterCards('trends')">Trending</button><button class="theme c-env" data-cat="env" onclick="filterCards('env')">Environment</button><button class="theme c-hk" data-cat="hk" onclick="filterCards('hk')">HK Culture</button><button class="theme c-pop" data-cat="pop" onclick="filterCards('pop')">Pop Culture</button><button class="theme c-social" data-cat="social" onclick="filterCards('social')">Social Trends</button><button class="theme c-econ" data-cat="econ" onclick="filterCards('econ')">Economy</button><button class="theme c-health" data-cat="health" onclick="filterCards('health')">Health</button><button class="theme c-global" data-cat="global" onclick="filterCards('global')">Global Affairs</button><button class="theme c-urban" data-cat="urban" onclick="filterCards('urban')">Urban Dev</button><button class="theme c-law" data-cat="law" onclick="filterCards('law')">Law & Justice</button><button class="theme c-career" data-cat="career" onclick="filterCards('career')">Career</button><button class="theme c-sports" data-cat="sports" onclick="filterCards('sports')">Sports</button><button class="theme c-arts" data-cat="arts" onclick="filterCards('arts')">Arts & Media</button><button class="theme c-family" data-cat="family" onclick="filterCards('family')">Family & Society</button></div>
+    <button class="theme theme-more" id="btn-more" aria-expanded="false" aria-controls="topic-nav" onclick="toggleTopics()"><svg class="ico" aria-hidden="true"><use href="#i-grid"/></svg>More topics</button></nav>
+  <nav class="topic-nav" id="topic-nav" aria-label="All topics"><div class="wrap topic-inner"><button class="line-stop active" data-cat="all" onclick="filterCards('all')">Home</button><button class="line-stop" style="--c:#e0a800" data-cat="trends" onclick="filterCards('trends')">Trending<span class="n">76</span></button><button class="line-stop c-tech" data-cat="tech" onclick="filterCards('tech')">Technology<span class="n">22</span></button><button class="line-stop c-school" data-cat="school" onclick="filterCards('school')">School Life<span class="n">22</span></button><button class="line-stop c-env" data-cat="env" onclick="filterCards('env')">Environment<span class="n">22</span></button><button class="line-stop c-hk" data-cat="hk" onclick="filterCards('hk')">HK Culture<span class="n">22</span></button><button class="line-stop c-pop" data-cat="pop" onclick="filterCards('pop')">Pop Culture<span class="n">22</span></button><button class="line-stop c-social" data-cat="social" onclick="filterCards('social')">Social Trends<span class="n">22</span></button><button class="line-stop c-econ" data-cat="econ" onclick="filterCards('econ')">Economy<span class="n">22</span></button><button class="line-stop c-health" data-cat="health" onclick="filterCards('health')">Health<span class="n">21</span></button><button class="line-stop c-global" data-cat="global" onclick="filterCards('global')">Global Affairs<span class="n">19</span></button><button class="line-stop c-urban" data-cat="urban" onclick="filterCards('urban')">Urban Dev<span class="n">21</span></button><button class="line-stop c-law" data-cat="law" onclick="filterCards('law')">Law & Justice<span class="n">21</span></button><button class="line-stop c-career" data-cat="career" onclick="filterCards('career')">Career<span class="n">17</span></button><button class="line-stop c-sports" data-cat="sports" onclick="filterCards('sports')">Sports<span class="n">17</span></button><button class="line-stop c-arts" data-cat="arts" onclick="filterCards('arts')">Arts & Media<span class="n">15</span></button><button class="line-stop c-family" data-cat="family" onclick="filterCards('family')">Family & Society<span class="n">18</span></button></div></nav>
 </header>
 
 <!-- MY WORDS -->
@@ -477,31 +500,31 @@
   <h1 class="mag-h2 topic-only" id="topic-title"></h1>
   
   <section class="today" aria-label="Today's stories">
-    <article class="story lead c-law" data-cat="law"><div class="tile c-law" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">終院批出</span><span class="tile-l"><mark>上訴許可</mark></span><span class="tile-s">明年4月開庭審理</span></div></div>
+    <article class="story lead c-sports" data-cat="sports"><div class="tile c-sports" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">世界盃</span><span class="tile-l"><mark>臨陣生變</mark></span><span class="tile-s">張家朗選拔未明</span></div></div>
       <div class="lead-text">
-        <h1 class="story-t" id="hl-a218cba04"><a href="#a218cba04" onclick="return openLink(event,'a218cba04')">Hong Kong's Top Court Grants 11 Jailed 'Hong Kong 47' Democrats Leave to Appeal</a></h1>
-        <p class="excerpt">Hong Kong's top court has granted eleven jailed pro-democracy figures permission to challenge their subversion convictions, in a ruling that will keep the city's largest national security trial before the…</p>
-        <div class="meta" id="meta-a218cba04"><span class="topic c-law">Law & Justice</span><span class="src">Hong Kong Free Press</span><span>25 Dec 2026</span></div>
+        <h1 class="story-t" id="hl-ae91ca3f2"><a href="#ae91ca3f2" onclick="return openLink(event,'ae91ca3f2')">Hong Kong Fencing Coach Calls for Fix as Politics Disrupts World Cup Calendar</a></h1>
+        <p class="excerpt">Hong Kong’s head foil coach, Greg Koenig, has called for a long-term fix after fencing’s governing body stripped France of a men’s foil World Cup leg scheduled for mid-January in…</p>
+        <div class="meta" id="meta-ae91ca3f2"><span class="topic c-sports">Sports</span><span class="src">SCMP</span><span>27 Dec 2026</span></div>
         <span class="btn" aria-hidden="true">Read the story<svg class="ico" aria-hidden="true"><use href="#i-right"/></svg></span>
       </div>
-      <div id="body-a218cba04" data-src="a/a218cba04.html" hidden></div>
+      <div id="body-ae91ca3f2" data-src="a/ae91ca3f2.html" hidden></div>
     </article>
     <div class="today-side">
       <div class="also">
-        <article class="story" data-cat="urban"><div class="tile c-urban" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">過渡屋變</span><span class="tile-l"><mark>人才公寓</mark></span><span class="tile-s">恒地申請重新規劃</span></div></div>
-          <div><h3 class="story-t" id="hl-ac8c0fabd"><a href="#ac8c0fabd" onclick="return openLink(event,'ac8c0fabd')">Developer Seeks to Convert Hong Kong's Largest Transitional Housing Site Into 'Talent Flats'</a></h3>
-          <div class="meta" id="meta-ac8c0fabd"><span class="topic c-urban">Urban Dev</span><span class="src">SCMP</span><span>25 Dec 2026</span></div></div>
-          <div id="body-ac8c0fabd" data-src="a/ac8c0fabd.html" hidden></div>
+        <article class="story" data-cat="urban"><div class="tile c-urban" lang="zh-Hant"><div class="tile-type" style="--n:5.65"><span class="tile-l">七商爭地</span><span class="tile-l">長實奪<mark>32億</mark></span><span class="tile-s">七大發展商競投地皮</span></div></div>
+          <div><h3 class="story-t" id="hl-aba5011d9"><a href="#aba5011d9" onclick="return openLink(event,'aba5011d9')">CK Asset Wins Sha Tin Housing Site for HK$3.2 Billion Amid Seven-Way Bidding War</a></h3>
+          <div class="meta" id="meta-aba5011d9"><span class="topic c-urban">Urban Dev</span><span class="src">SCMP</span><span>27 Dec 2026</span></div></div>
+          <div id="body-aba5011d9" data-src="a/aba5011d9.html" hidden></div>
         </article>
-        <article class="story" data-cat="family"><div class="tile c-family" lang="zh-Hant"><div class="tile-type" style="--n:5.25"><span class="tile-l">生效一年</span><span class="tile-l">舉報<mark>233</mark>宗</span><span class="tile-s">惟漏洞未必堵塞</span></div></div>
-          <div><h3 class="story-t" id="hl-a2804b7ca"><a href="#a2804b7ca" onclick="return openLink(event,'a2804b7ca')">Hong Kong's New Child Abuse Reporting Law: A First-Year Review</a></h3>
-          <div class="meta" id="meta-a2804b7ca"><span class="topic c-family">Family & Society</span><span class="src">HK01</span><span>25 Dec 2026</span></div></div>
-          <div id="body-a2804b7ca" data-src="a/a2804b7ca.html" hidden></div>
+        <article class="story" data-cat="law"><div class="tile c-law" lang="zh-Hant"><div class="tile-type" style="--n:5.25"><span class="tile-l">走私瘦針</span><span class="tile-l">檢值<mark>230萬</mark></span><span class="tile-s">七人被捕准保釋</span></div></div>
+          <div><h3 class="story-t" id="hl-a0d233a46"><a href="#a0d233a46" onclick="return openLink(event,'a0d233a46')">Hong Kong Customs Seizes HK$2.3 Million of Illegal Weight-Loss Jabs, Arrests Seven</a></h3>
+          <div class="meta" id="meta-a0d233a46"><span class="topic c-law">Law & Justice</span><span class="src">SCMP</span><span>27 Dec 2026</span></div></div>
+          <div id="body-a0d233a46" data-src="a/a0d233a46.html" hidden></div>
         </article>
-        <article class="story" data-cat="global"><div class="tile c-global" lang="zh-Hant"><div class="tile-type" style="--n:5.85"><span class="tile-l">聖誕新年</span><span class="tile-l"><mark>1038萬</mark>人次</span><span class="tile-s">料聖誕日出境最繁忙</span></div></div>
-          <div><h3 class="story-t" id="hl-a55b47582"><a href="#a55b47582" onclick="return openLink(event,'a55b47582')">Hong Kong Braces for 10.38 Million Cross-Border Trips Over Christmas and New Year</a></h3>
-          <div class="meta" id="meta-a55b47582"><span class="topic c-global">Global Affairs</span><span class="src">SCMP</span><span>25 Dec 2026</span></div></div>
-          <div id="body-a55b47582" data-src="a/a55b47582.html" hidden></div>
+        <article class="story" data-cat="econ"><div class="tile c-econ" lang="zh-Hant"><div class="tile-type" style="--n:6.85"><span class="tile-l">首三季增<mark>5.1%</mark></span><span class="tile-l">陳茂波籲審慎</span><span class="tile-s">籲及早應對外部風險</span></div></div>
+          <div><h3 class="story-t" id="hl-aa1be1af6"><a href="#aa1be1af6" onclick="return openLink(event,'aa1be1af6')">Hong Kong Must Adopt 'Bottom-Line Thinking' to Weather Global Risks, Paul Chan Says</a></h3>
+          <div class="meta" id="meta-aa1be1af6"><span class="topic c-econ">Economy</span><span class="src">SCMP</span><span>27 Dec 2026</span></div></div>
+          <div id="body-aa1be1af6" data-src="a/aa1be1af6.html" hidden></div>
         </article>
       </div>
       <div class="home-only">
@@ -533,6 +556,26 @@
   <section class="mag-section feat">
     <div class="mag-head home-only"><h2 class="mag-h2">Featured stories</h2></div>
     <div class="mag-grid">
+      <article class="story mag-card" data-cat="law"><div class="tile c-law" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">終院批出</span><span class="tile-l"><mark>上訴許可</mark></span><span class="tile-s">明年4月開庭審理</span></div></div>
+        <h3 class="story-t" id="hl-a218cba04"><a href="#a218cba04" onclick="return openLink(event,'a218cba04')">Hong Kong's Top Court Grants 11 Jailed 'Hong Kong 47' Democrats Leave to Appeal</a></h3>
+        <div class="meta" id="meta-a218cba04"><span class="topic c-law">Law & Justice</span><span class="src">Hong Kong Free Press</span><span>25 Dec 2026</span></div>
+        <div id="body-a218cba04" data-src="a/a218cba04.html" hidden></div>
+      </article>
+      <article class="story mag-card" data-cat="urban"><div class="tile c-urban" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">過渡屋變</span><span class="tile-l"><mark>人才公寓</mark></span><span class="tile-s">恒地申請重新規劃</span></div></div>
+        <h3 class="story-t" id="hl-ac8c0fabd"><a href="#ac8c0fabd" onclick="return openLink(event,'ac8c0fabd')">Developer Seeks to Convert Hong Kong's Largest Transitional Housing Site Into 'Talent Flats'</a></h3>
+        <div class="meta" id="meta-ac8c0fabd"><span class="topic c-urban">Urban Dev</span><span class="src">SCMP</span><span>25 Dec 2026</span></div>
+        <div id="body-ac8c0fabd" data-src="a/ac8c0fabd.html" hidden></div>
+      </article>
+      <article class="story mag-card" data-cat="family"><div class="tile c-family" lang="zh-Hant"><div class="tile-type" style="--n:5.25"><span class="tile-l">生效一年</span><span class="tile-l">舉報<mark>233</mark>宗</span><span class="tile-s">惟漏洞未必堵塞</span></div></div>
+        <h3 class="story-t" id="hl-a2804b7ca"><a href="#a2804b7ca" onclick="return openLink(event,'a2804b7ca')">Hong Kong's New Child Abuse Reporting Law: A First-Year Review</a></h3>
+        <div class="meta" id="meta-a2804b7ca"><span class="topic c-family">Family & Society</span><span class="src">HK01</span><span>25 Dec 2026</span></div>
+        <div id="body-a2804b7ca" data-src="a/a2804b7ca.html" hidden></div>
+      </article>
+      <article class="story mag-card" data-cat="global"><div class="tile c-global" lang="zh-Hant"><div class="tile-type" style="--n:5.85"><span class="tile-l">聖誕新年</span><span class="tile-l"><mark>1038萬</mark>人次</span><span class="tile-s">料聖誕日出境最繁忙</span></div></div>
+        <h3 class="story-t" id="hl-a55b47582"><a href="#a55b47582" onclick="return openLink(event,'a55b47582')">Hong Kong Braces for 10.38 Million Cross-Border Trips Over Christmas and New Year</a></h3>
+        <div class="meta" id="meta-a55b47582"><span class="topic c-global">Global Affairs</span><span class="src">SCMP</span><span>25 Dec 2026</span></div>
+        <div id="body-a55b47582" data-src="a/a55b47582.html" hidden></div>
+      </article>
       <article class="story mag-card" data-cat="global"><div class="tile c-global" lang="zh-Hant"><div class="tile-type" style="--n:8.45"><span class="tile-l">李家超晉京述職</span><span class="tile-l">獲習近平<mark>充分肯定</mark></span><span class="tile-s">任內最後一次晉京述職</span></div></div>
         <h3 class="story-t" id="hl-a40d0ef58"><a href="#a40d0ef58" onclick="return openLink(event,'a40d0ef58')">Xi Jinping Fully Affirms John Lee's Work in Final Duty Visit of Term</a></h3>
         <div class="meta" id="meta-a40d0ef58"><span class="topic c-global">Global Affairs</span><span class="src">SCMP</span><span>24 Dec 2026</span></div>
@@ -553,26 +596,6 @@
         <div class="meta" id="meta-a833ece41"><span class="topic c-career">Career</span><span class="src">The Standard</span><span>24 Dec 2026</span></div>
         <div id="body-a833ece41" data-src="a/a833ece41.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="tech"><div class="tile c-tech" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">網絡攻擊</span><span class="tile-l">暴增<mark>3倍</mark></span><span class="tile-s">證監會促金融機構加強防範</span></div></div>
-        <h3 class="story-t" id="hl-ae3d6f368"><a href="#ae3d6f368" onclick="return openLink(event,'ae3d6f368')">Hong Kong Braces for Cyberattack Surge as IT Staff Give Up Holidays</a></h3>
-        <div class="meta" id="meta-ae3d6f368"><span class="topic c-tech">Technology</span><span class="src">SCMP</span><span>23 Dec 2026</span></div>
-        <div id="body-ae3d6f368" data-src="a/ae3d6f368.html" hidden></div>
-      </article>
-      <article class="story mag-card" data-cat="school"><div class="tile c-school" lang="zh-Hant"><div class="tile-type" style="--n:6.25"><span class="tile-l">小學合併</span><span class="tile-l">資助達<mark>500萬</mark></span><span class="tile-s">教局推計劃助縮班學校</span></div></div>
-        <h3 class="story-t" id="hl-abfc12ec1"><a href="#abfc12ec1" onclick="return openLink(event,'abfc12ec1')">Hong Kong Offers Up to HK$5 Million to Encourage Primary School Mergers</a></h3>
-        <div class="meta" id="meta-abfc12ec1"><span class="topic c-school">School Life</span><span class="src">The Standard</span><span>23 Dec 2026</span></div>
-        <div id="body-abfc12ec1" data-src="a/abfc12ec1.html" hidden></div>
-      </article>
-      <article class="story mag-card" data-cat="env"><div class="tile c-env" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">棄置量</span><span class="tile-l">連跌<mark>4年</mark></span><span class="tile-s">回收率升至35%</span></div></div>
-        <h3 class="story-t" id="hl-adc071912"><a href="#adc071912" onclick="return openLink(event,'adc071912')">Hong Kong's Waste Disposal Falls for a Fourth Straight Year as Recycling Rate Hits 35%</a></h3>
-        <div class="meta" id="meta-adc071912"><span class="topic c-env">Environment</span><span class="src">The Standard</span><span>23 Dec 2026</span></div>
-        <div id="body-adc071912" data-src="a/adc071912.html" hidden></div>
-      </article>
-      <article class="story mag-card" data-cat="hk"><div class="tile c-hk" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l"><mark>提早</mark>慶冬至</span><span class="tile-l">避寒潮</span><span class="tile-s">冬至大過年家家團圓</span></div></div>
-        <h3 class="story-t" id="hl-a2eadb9e3"><a href="#a2eadb9e3" onclick="return openLink(event,'a2eadb9e3')">Hongkongers Mark Winter Solstice Early as Cold Weather Warning Bites</a></h3>
-        <div class="meta" id="meta-a2eadb9e3"><span class="topic c-hk">HK Culture</span><span class="src">SCMP</span><span>23 Dec 2026</span></div>
-        <div id="body-a2eadb9e3" data-src="a/a2eadb9e3.html" hidden></div>
-      </article>
     </div>
   </section>
 
@@ -580,6 +603,38 @@
     <section class="mag-section">
       <div class="mag-head home-only"><h2 class="mag-h2">The latest</h2></div>
       
+      <article class="story mag-list-item" data-cat="tech"><div class="tile c-tech" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">網絡攻擊</span><span class="tile-l">暴增<mark>3倍</mark></span><span class="tile-s">證監會促金融機構加強防範</span></div></div>
+        <div class="mag-list-text">
+          <h3 class="story-t" id="hl-ae3d6f368"><a href="#ae3d6f368" onclick="return openLink(event,'ae3d6f368')">Hong Kong Braces for Cyberattack Surge as IT Staff Give Up Holidays</a></h3>
+          <p class="excerpt">Hong Kong’s financial sector is bracing for a possible surge in cyberattacks over the Christmas and New Year holidays, as reduced staffing is thought to leave…</p>
+          <div class="meta" id="meta-ae3d6f368"><span class="topic c-tech">Technology</span><span class="src">SCMP</span><span>23 Dec 2026</span></div>
+        </div>
+        <div id="body-ae3d6f368" data-src="a/ae3d6f368.html" hidden></div>
+      </article>
+      <article class="story mag-list-item" data-cat="school"><div class="tile c-school" lang="zh-Hant"><div class="tile-type" style="--n:6.25"><span class="tile-l">小學合併</span><span class="tile-l">資助達<mark>500萬</mark></span><span class="tile-s">教局推計劃助縮班學校</span></div></div>
+        <div class="mag-list-text">
+          <h3 class="story-t" id="hl-abfc12ec1"><a href="#abfc12ec1" onclick="return openLink(event,'abfc12ec1')">Hong Kong Offers Up to HK$5 Million to Encourage Primary School Mergers</a></h3>
+          <p class="excerpt">Hong Kong’s Education Bureau on Monday unveiled a new merger incentive scheme for primary schools, aimed at helping institutions cope with the city’s declining birth rate…</p>
+          <div class="meta" id="meta-abfc12ec1"><span class="topic c-school">School Life</span><span class="src">The Standard</span><span>23 Dec 2026</span></div>
+        </div>
+        <div id="body-abfc12ec1" data-src="a/abfc12ec1.html" hidden></div>
+      </article>
+      <article class="story mag-list-item" data-cat="env"><div class="tile c-env" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">棄置量</span><span class="tile-l">連跌<mark>4年</mark></span><span class="tile-s">回收率升至35%</span></div></div>
+        <div class="mag-list-text">
+          <h3 class="story-t" id="hl-adc071912"><a href="#adc071912" onclick="return openLink(event,'adc071912')">Hong Kong's Waste Disposal Falls for a Fourth Straight Year as Recycling Rate Hits 35%</a></h3>
+          <p class="excerpt">Hong Kong’s municipal solid waste disposal fell for a fourth straight year in 2025, dropping 1.8 percent to about 3.77 million tonnes, according to the Environmental…</p>
+          <div class="meta" id="meta-adc071912"><span class="topic c-env">Environment</span><span class="src">The Standard</span><span>23 Dec 2026</span></div>
+        </div>
+        <div id="body-adc071912" data-src="a/adc071912.html" hidden></div>
+      </article>
+      <article class="story mag-list-item" data-cat="hk"><div class="tile c-hk" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l"><mark>提早</mark>慶冬至</span><span class="tile-l">避寒潮</span><span class="tile-s">冬至大過年家家團圓</span></div></div>
+        <div class="mag-list-text">
+          <h3 class="story-t" id="hl-a2eadb9e3"><a href="#a2eadb9e3" onclick="return openLink(event,'a2eadb9e3')">Hongkongers Mark Winter Solstice Early as Cold Weather Warning Bites</a></h3>
+          <p class="excerpt">Many Hongkongers marked Dongzhi, or the winter solstice, a few days early this week, as falling temperatures and a cold weather warning prompted some families to…</p>
+          <div class="meta" id="meta-a2eadb9e3"><span class="topic c-hk">HK Culture</span><span class="src">SCMP</span><span>23 Dec 2026</span></div>
+        </div>
+        <div id="body-a2eadb9e3" data-src="a/a2eadb9e3.html" hidden></div>
+      </article>
       <article class="story mag-list-item" data-cat="career"><div class="tile c-career" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l"><mark>家傭請願</mark></span><span class="tile-l">促加薪</span><span class="tile-s">調查指日做足20小時</span></div></div>
         <div class="mag-list-text">
           <h3 class="story-t" id="hl-a4def1315"><a href="#a4def1315" onclick="return openLink(event,'a4def1315')">Domestic Workers Rally for HK$6,172 Living Wage on International Migrants Day</a></h3>
@@ -596,45 +651,19 @@
         </div>
         <div id="body-a0bac9734" data-src="a/a0bac9734.html" hidden></div>
       </article>
-      <article class="story mag-list-item" data-cat="global"><div class="tile c-global" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l"><mark>習近平</mark></span><span class="tile-l">讚李家超</span><span class="tile-s">連任問題未正面回應</span></div></div>
-        <div class="mag-list-text">
-          <h3 class="story-t" id="hl-ad0ca54fe"><a href="#ad0ca54fe" onclick="return openLink(event,'ad0ca54fe')">Xi Jinping Praises John Lee's Work as Hong Kong Leader Sidesteps 2027 Election Question</a></h3>
-          <p class="excerpt">President Xi Jinping on Monday gave a full endorsement to Chief Executive John Lee&rsquo;s performance over the past year, meeting him in Beijing during what was…</p>
-          <div class="meta" id="meta-ad0ca54fe"><span class="topic c-global">Global Affairs</span><span class="src">HKFP</span><span>22 Dec 2026</span></div>
-        </div>
-        <div id="body-ad0ca54fe" data-src="a/ad0ca54fe.html" hidden></div>
-      </article>
-      <article class="story mag-list-item" data-cat="family"><div class="tile c-family" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">收費爭議</span><span class="tile-l"><mark>佔85%</mark></span><span class="tile-s">消委會促訂標準入住協議</span></div></div>
-        <div class="mag-list-text">
-          <h3 class="story-t" id="hl-a93de6f7e"><a href="#a93de6f7e" onclick="return openLink(event,'a93de6f7e')">Fee Disputes Make Up 85% of Complaints About Hong Kong's Elderly Care Homes: Watchdog</a></h3>
-          <p class="excerpt">Fee disputes account for 85 percent of all complaints about Hong Kong&rsquo;s private elderly care homes, the Consumer Council said, after scrutinising 86 complaints filed between…</p>
-          <div class="meta" id="meta-a93de6f7e"><span class="topic c-family">Family & Society</span><span class="src">HKFP</span><span>22 Dec 2026</span></div>
-        </div>
-        <div id="body-a93de6f7e" data-src="a/a93de6f7e.html" hidden></div>
-      </article>
-      <article class="story mag-list-item" data-cat="social"><div class="tile c-social" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l"><mark>百年老店</mark></span><span class="tile-l">中環熄燈</span><span class="tile-s">租約屆滿 旗艦店結業</span></div></div>
-        <div class="mag-list-text">
-          <h3 class="story-t" id="hl-a72811d5b"><a href="#a72811d5b" onclick="return openLink(event,'a72811d5b')">Sincere's Central Flagship Closes After 126 Years, Leaving Just One Store Standing</a></h3>
-          <p class="excerpt">Sincere, Hong Kong's oldest Chinese-owned department store, is closing its flagship Central branch after 126 years, becoming the latest casualty of soaring commercial rents and shifting…</p>
-          <div class="meta" id="meta-a72811d5b"><span class="topic c-social">Social Trends</span><span class="src">SCMP</span><span>21 Dec 2026</span></div>
-        </div>
-        <div id="body-a72811d5b" data-src="a/a72811d5b.html" hidden></div>
-      </article>
-      <article class="story mag-list-item" data-cat="econ"><div class="tile c-econ" lang="zh-Hant"><div class="tile-type" style="--n:6.45"><span class="tile-l">IPO收官</span><span class="tile-l">穩守<mark>全球第二</mark></span><span class="tile-s">全年料集資四千二百億</span></div></div>
-        <div class="mag-list-text">
-          <h3 class="story-t" id="hl-aec281e0b"><a href="#aec281e0b" onclick="return openLink(event,'aec281e0b')">Hong Kong's IPO Market Set for Quiet Year-End Finish, but Still Ranks No 2 Globally</a></h3>
-          <p class="excerpt">Hong Kong's initial public offering market is set to close 2026 on a noticeably subdued note, with only a handful of companies still planning to debut…</p>
-          <div class="meta" id="meta-aec281e0b"><span class="topic c-econ">Economy</span><span class="src">SCMP</span><span>21 Dec 2026</span></div>
-        </div>
-        <div id="body-aec281e0b" data-src="a/aec281e0b.html" hidden></div>
-      </article>
     </section>
-    <aside class="home-only"><div class="trending-box"><div class="mag-head"><h2 class="mag-h2">Trending</h2></div><div class="story trend-row"><h3 class="story-t"><a href="#t5cf056d4" onclick="return openLink(event,'t5cf056d4')">Why Teens Everywhere — Hong Kong Included — Keep Shouting '67' for No Reason</a></h3><div class="meta"><span>25 Dec 2026</span><span>4 essay angles</span></div></div><div class="story trend-row"><h3 class="story-t"><a href="#t668bcfa9" onclick="return openLink(event,'t668bcfa9')">Twins Fans Go Viral Over 100-Year-Old Grandma's Six-Night Marathon</a></h3><div class="meta"><span>24 Dec 2026</span><span>4 essay angles</span></div></div><div class="story trend-row"><h3 class="story-t"><a href="#tb1e77846" onclick="return openLink(event,'tb1e77846')">IShowSpeed's Hong Kong Livestream Return Goes Viral on Instagram and Threads</a></h3><div class="meta"><span>23 Dec 2026</span><span>4 essay angles</span></div></div><div class="story trend-row"><h3 class="story-t"><a href="#t514fa225" onclick="return openLink(event,'t514fa225')">Threads Nostalgia Checklist Asks: How 'Hongkonger' Are You?</a></h3><div class="meta"><span>22 Dec 2026</span><span>4 essay angles</span></div></div><div class="story trend-row"><h3 class="story-t"><a href="#t598c986d" onclick="return openLink(event,'t598c986d')">IShowSpeed's Chaotic Hong Kong Livestream Breaks the Internet</a></h3><div class="meta"><span>21 Dec 2026</span><span>4 essay angles</span></div></div><button class="see-all" onclick="filterCards('trends')">See all trends<svg class="ico" aria-hidden="true"><use href="#i-right"/></svg></button></div></aside>
+    <aside class="home-only"><div class="trending-box"><div class="mag-head"><h2 class="mag-h2">Trending</h2></div><div class="story trend-row"><h3 class="story-t"><a href="#t45992da0" onclick="return openLink(event,'t45992da0')">Evangelical Group's K-Pop-Style 'Jesus Birthday Market' Draws Selfie Crowds</a></h3><div class="meta"><span>27 Dec 2026</span><span>4 essay angles</span></div></div><div class="story trend-row"><h3 class="story-t"><a href="#t5cf056d4" onclick="return openLink(event,'t5cf056d4')">Why Teens Everywhere — Hong Kong Included — Keep Shouting '67' for No Reason</a></h3><div class="meta"><span>25 Dec 2026</span><span>4 essay angles</span></div></div><div class="story trend-row"><h3 class="story-t"><a href="#t668bcfa9" onclick="return openLink(event,'t668bcfa9')">Twins Fans Go Viral Over 100-Year-Old Grandma's Six-Night Marathon</a></h3><div class="meta"><span>24 Dec 2026</span><span>4 essay angles</span></div></div><div class="story trend-row"><h3 class="story-t"><a href="#tb1e77846" onclick="return openLink(event,'tb1e77846')">IShowSpeed's Hong Kong Livestream Return Goes Viral on Instagram and Threads</a></h3><div class="meta"><span>23 Dec 2026</span><span>4 essay angles</span></div></div><div class="story trend-row"><h3 class="story-t"><a href="#t514fa225" onclick="return openLink(event,'t514fa225')">Threads Nostalgia Checklist Asks: How 'Hongkonger' Are You?</a></h3><div class="meta"><span>22 Dec 2026</span><span>4 essay angles</span></div></div><button class="see-all" onclick="filterCards('trends')">See all trends<svg class="ico" aria-hidden="true"><use href="#i-right"/></svg></button></div></aside>
   </div>
 
   <section class="mag-section topic-only">
       <div class="mag-head"><h2 class="mag-h2">Social trends</h2></div>
       <div class="trends-grid">
+    <article class="story trend-main-item c-trend" data-cat="trends">
+      <h3 class="story-t" id="hl-t45992da0"><a href="#t45992da0" onclick="return openLink(event,'t45992da0')">Evangelical Group's K-Pop-Style 'Jesus Birthday Market' Draws Selfie Crowds</a></h3>
+      <p class="excerpt">A Hong Kong evangelical group has borrowed the visual language of South Korean K-pop fan-event culture for an unlikely subject: the story of Jesus. Running Thursday…</p>
+      <div class="meta" id="meta-t45992da0"><span>Instagram, TikTok</span><span>27 Dec 2026</span></div>
+      <div id="body-t45992da0" data-src="a/t45992da0.html" hidden></div>
+    </article>
     <article class="story trend-main-item c-trend" data-cat="trends">
       <h3 class="story-t" id="hl-t5cf056d4"><a href="#t5cf056d4" onclick="return openLink(event,'t5cf056d4')">Why Teens Everywhere — Hong Kong Included — Keep Shouting '67' for No Reason</a></h3>
       <p class="excerpt">Few internet trends baffle Hong Kong parents quite like "67". The two digits carry no fixed meaning at all; teenagers now shout the number while tilting…</p>
@@ -1646,6 +1675,11 @@
     <div class="mag-head"><h2 class="mag-h2">Social Trends</h2>
       <button class="see-all home-only" onclick="filterCards('social')">See all<span class="ico-r"><svg class="ico" aria-hidden="true"><use href="#i-right"/></svg></span></button></div>
     <div class="mag-grid">
+      <article class="story mag-card" data-cat="social"><div class="tile c-social" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l"><mark>百年老店</mark></span><span class="tile-l">中環熄燈</span><span class="tile-s">租約屆滿 旗艦店結業</span></div></div>
+        <h3 class="story-t" id="hl-a72811d5b"><a href="#a72811d5b" onclick="return openLink(event,'a72811d5b')">Sincere's Central Flagship Closes After 126 Years, Leaving Just One Store Standing</a></h3>
+        <div class="meta" id="meta-a72811d5b"><span class="topic c-social">Social Trends</span><span class="src">SCMP</span><span>21 Dec 2026</span></div>
+        <div id="body-a72811d5b" data-src="a/a72811d5b.html" hidden></div>
+      </article>
       <article class="story mag-card" data-cat="social"><div class="tile c-social" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">血庫僅夠</span><span class="tile-l">撐<mark>4</mark>日</span><span class="tile-s">年輕捐血者銳減</span></div></div>
         <h3 class="story-t" id="hl-a769356ec"><a href="#a769356ec" onclick="return openLink(event,'a769356ec')">Hong Kong Blood Reserves Fall to Four Days Amid Youth Donor Slump</a></h3>
         <div class="meta" id="meta-a769356ec"><span class="topic c-social">Social Trends</span><span class="src">SCMP</span><span>16 Dec 2026</span></div>
@@ -1752,6 +1786,11 @@
     <div class="mag-head"><h2 class="mag-h2">Economy</h2>
       <button class="see-all home-only" onclick="filterCards('econ')">See all<span class="ico-r"><svg class="ico" aria-hidden="true"><use href="#i-right"/></svg></span></button></div>
     <div class="mag-grid">
+      <article class="story mag-card" data-cat="econ"><div class="tile c-econ" lang="zh-Hant"><div class="tile-type" style="--n:6.45"><span class="tile-l">IPO收官</span><span class="tile-l">穩守<mark>全球第二</mark></span><span class="tile-s">全年料集資四千二百億</span></div></div>
+        <h3 class="story-t" id="hl-aec281e0b"><a href="#aec281e0b" onclick="return openLink(event,'aec281e0b')">Hong Kong's IPO Market Set for Quiet Year-End Finish, but Still Ranks No 2 Globally</a></h3>
+        <div class="meta" id="meta-aec281e0b"><span class="topic c-econ">Economy</span><span class="src">SCMP</span><span>21 Dec 2026</span></div>
+        <div id="body-aec281e0b" data-src="a/aec281e0b.html" hidden></div>
+      </article>
       <article class="story mag-card" data-cat="econ"><div class="tile c-econ" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l"><mark>AI憂慮</mark></span><span class="tile-l">拖累恒指</span><span class="tile-s">創近三周新低</span></div></div>
         <h3 class="story-t" id="hl-a5b4f02ee"><a href="#a5b4f02ee" onclick="return openLink(event,'a5b4f02ee')">Hong Kong Stocks Slide Near Three-Week Low as AI Spending Doubts Resurface</a></h3>
         <div class="meta" id="meta-a5b4f02ee"><span class="topic c-econ">Economy</span><span class="src">SCMP</span><span>18 Dec 2026</span></div>
@@ -1969,6 +2008,11 @@
     <div class="mag-head"><h2 class="mag-h2">Global Affairs</h2>
       <button class="see-all home-only" onclick="filterCards('global')">See all<span class="ico-r"><svg class="ico" aria-hidden="true"><use href="#i-right"/></svg></span></button></div>
     <div class="mag-grid">
+      <article class="story mag-card" data-cat="global"><div class="tile c-global" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l"><mark>習近平</mark></span><span class="tile-l">讚李家超</span><span class="tile-s">連任問題未正面回應</span></div></div>
+        <h3 class="story-t" id="hl-ad0ca54fe"><a href="#ad0ca54fe" onclick="return openLink(event,'ad0ca54fe')">Xi Jinping Praises John Lee's Work as Hong Kong Leader Sidesteps 2027 Election Question</a></h3>
+        <div class="meta" id="meta-ad0ca54fe"><span class="topic c-global">Global Affairs</span><span class="src">HKFP</span><span>22 Dec 2026</span></div>
+        <div id="body-ad0ca54fe" data-src="a/ad0ca54fe.html" hidden></div>
+      </article>
       <article class="story mag-card" data-cat="global"><div class="tile c-global" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l"><mark>國際商會</mark></span><span class="tile-l">落戶香港</span><span class="tile-s">設全球貿易融資中心</span></div></div>
         <h3 class="story-t" id="hl-a2b7aca0b"><a href="#a2b7aca0b" onclick="return openLink(event,'a2b7aca0b')">HKMA and ICC Sign Deal to Build Hong Kong's First Global Trade Finance Hub</a></h3>
         <div class="meta" id="meta-a2b7aca0b"><span class="topic c-global">Global Affairs</span><span class="src">The Standard</span><span>16 Dec 2026</span></div>
@@ -2500,6 +2544,11 @@
     <div class="mag-head"><h2 class="mag-h2">Family & Society</h2>
       <button class="see-all home-only" onclick="filterCards('family')">See all<span class="ico-r"><svg class="ico" aria-hidden="true"><use href="#i-right"/></svg></span></button></div>
     <div class="mag-grid">
+      <article class="story mag-card" data-cat="family"><div class="tile c-family" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">收費爭議</span><span class="tile-l"><mark>佔85%</mark></span><span class="tile-s">消委會促訂標準入住協議</span></div></div>
+        <h3 class="story-t" id="hl-a93de6f7e"><a href="#a93de6f7e" onclick="return openLink(event,'a93de6f7e')">Fee Disputes Make Up 85% of Complaints About Hong Kong's Elderly Care Homes: Watchdog</a></h3>
+        <div class="meta" id="meta-a93de6f7e"><span class="topic c-family">Family & Society</span><span class="src">HKFP</span><span>22 Dec 2026</span></div>
+        <div id="body-a93de6f7e" data-src="a/a93de6f7e.html" hidden></div>
+      </article>
       <article class="story mag-card" data-cat="family"><div class="tile c-family" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">慈雲山婆婆</span><span class="tile-l"><mark>疑斬傷</mark>老伴</span><span class="tile-s">女兒凌晨報警</span></div></div>
         <h3 class="story-t" id="hl-a5679f9ff"><a href="#a5679f9ff" onclick="return openLink(event,'a5679f9ff')">Elderly Woman Held After Alleged Meat Cleaver Attack on Husband at Tsz Wan Shan Flat</a></h3>
         <div class="meta" id="meta-a5679f9ff"><span class="topic c-family">Family & Society</span><span class="src">South China Morning Post</span><span>17 Dec 2026</span></div>
@@ -2618,18 +2667,30 @@
     var nav = document.getElementById('topic-nav');
     var on = nav.classList.toggle('open', open);
     document.getElementById('btn-topics').setAttribute('aria-expanded', on);
+    document.getElementById('btn-more').setAttribute('aria-expanded', on);
     _syncTabs();
   }
   document.addEventListener('click', function(e) {
     if (document.querySelector('.topic-nav.open') && !e.target.closest('.site-header, .tabbar')) toggleTopics(false);
   });
 
+  // Theme row: anything that wraps past the first line is hidden (it stays under "More topics")
+  function fitThemes() {
+    var list = document.querySelectorAll('.theme-list .theme');
+    list.forEach(function(b) { b.style.visibility = b.offsetTop > list[0].offsetTop + 8 ? 'hidden' : ''; });
+    var cur = document.querySelector('.theme-list .theme.active');
+    document.getElementById('btn-more').classList.toggle('active', !!cur && cur.style.visibility === 'hidden');
+  }
+  window.addEventListener('resize', fitThemes);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitThemes);
+  fitThemes();
+
   function filterCards(cat) {
     closeFull();
     toggleTopics(false);
     var home = cat === 'all';
     document.body.classList.toggle('is-topic', !home);
-    document.querySelectorAll('.line-stop').forEach(function(b) {
+    document.querySelectorAll('.line-stop, .theme[data-cat]').forEach(function(b) {
       b.classList.toggle('active', b.dataset.cat === cat);
       if (b.dataset.cat === cat && !home) document.getElementById('topic-title').textContent = b.firstChild.textContent;
     });
@@ -2642,6 +2703,7 @@
       var h = sec.classList.contains('mag-section') && sec.querySelector('.mag-head:not(.home-only)');
       if (h) h.hidden = !home;
     });
+    fitThemes();
     _syncTabs();
     window.scrollTo(0, 0);
   }

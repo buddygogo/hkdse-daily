@@ -138,7 +138,7 @@ def do_import(folder: str, canvas_file: str, day: str) -> None:
                 del found[k]
             phrases = [{"en": en, "zh": zh, "sample": next((s for s in sents if k in s.lower() and len(s.split()) >= 6), "")}
                        for k, (en, zh) in found.items()]
-            draft.append({"id": f"i{no}", "no": no, **info[no], "category": "", "date": day, "slides": len(alt),
+            draft.append({"id": f"i{no}", "no": no, **info[no], "category": "", "cover_en": "", "cover_hl": [], "date": day, "slides": len(alt),
                           "phrases": phrases, "text": alt})
             print(f"  NO.{no}: {info[no]['title_zh']} | {info[no]['title_en']} | {len(alt)} slides, {len(phrases)} phrases")
         b.close()
@@ -160,6 +160,8 @@ def do_publish() -> None:
             why = f"checker: {r.get('score')} {r.get('mistakes') or r.get('reason', '')}"
         elif d.get("category") not in TOPICS and d["kind"] in ("ideas", "phrases", "examples"):
             why = "needs a category"
+        elif not d.get("cover_en") or not all(k.lower() in d["cover_en"].lower() for k in d.get("cover_hl") or ["\0"]):
+            why = "needs an English cover line with its key phrase"
         elif d["no"] in have:
             why = "already on the site"
         else:

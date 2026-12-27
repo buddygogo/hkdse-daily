@@ -6,7 +6,7 @@
   <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
   <meta name="theme-color" content="#12131f" media="(prefers-color-scheme: dark)" />
   <meta name="description" content="Real Hong Kong news in English and 中文, written for HKDSE English Paper 2." />
-  <meta name="build" content="1798389320" />
+  <meta name="build" content="1798389924" />
   <title>HKDSE Daily 每日英語</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -142,7 +142,7 @@
     .tile-l { display: block; font-weight: 900; line-height: 1.22; white-space: nowrap; letter-spacing: -0.02em; font-size: min(21cqi, calc(86cqi / var(--n, 6))); }
     .tile-l mark { color: #15172b; background: var(--cm); padding: 0 0.06em; margin-inline: 0.04em; border-radius: 0.06em; }
     .tile-l mark:first-child { margin-left: -0.06em; }
-    .tile-s { display: block; font-weight: 700; font-size: max(0.72rem, 5.4cqi); line-height: 1.35; margin-top: 4.5cqi; }
+    .tile-s { display: block; font-family: var(--f-ui); font-weight: 700; font-size: max(0.88rem, 7cqi); line-height: 1.2; margin-top: 4.5cqi; }
     .tile img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 
     /* story blocks share: tile, headline link that covers the block, one meta line */
@@ -356,6 +356,7 @@
       .also { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
       .also .story, .also .story:first-child { grid-template-columns: minmax(0, 1fr); align-content: start; border: 0; padding: 0; }
       .also .tile { aspect-ratio: 4 / 3; }
+      .also .tile-s { display: block; }
       .mag-grid, body.is-topic .mag { grid-template-columns: repeat(3, minmax(0, 1fr)); }
       body:not(.is-topic) .lib .mag-card:nth-child(4), body:not(.is-topic) .feat .mag-card:nth-child(n+7) { display: none; }
       .mag-split { grid-template-columns: minmax(0, 1fr); gap: 0; }
@@ -378,6 +379,9 @@
     body.is-ideas .ideas-main > .mag-head { display: none; }
     .idea-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2rem clamp(1rem, 2vw, 1.5rem); }
     .idea-grid .tile, .ideas-strip .tile { aspect-ratio: 4 / 5; }
+    .idea-tile .tile-type { justify-content: space-between; padding: 9cqi 7cqi 8cqi; }
+    .tile-en { font-family: var(--f-ui, inherit); font-weight: 700; font-size: max(1rem, 9.4cqi); line-height: 1.24; text-wrap: balance; }
+    .tile-en mark { color: #15172b; background: var(--cm); padding: 0 0.12em; border-radius: 0.12em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
     .ideas-main .mag-card .story-t { font-size: 1.15rem; }
     .theme-phs { border-top: 1px solid var(--line); margin-top: 1rem; }
     .theme-ph { border-bottom: 1px solid var(--line); }
@@ -432,6 +436,7 @@
       .also .story, .also .story:first-child { grid-template-columns: 104px minmax(0, 1fr); align-items: center; padding-block: 0.85rem; border-top: 1px solid var(--line); }
       .also .story:first-child { border-top: 0; padding-top: 0; }
       .also .tile { aspect-ratio: 1; }
+      .also .tile-s { display: none; }
       .mag-grid, body.is-topic .mag { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.6rem 0.9rem; }
       body:not(.is-topic) .lib .mag-card:nth-child(4) { display: flex; }
       .mag-card .story-t { font-size: 1.08rem; }
@@ -558,7 +563,7 @@
   <h1 class="mag-h2 topic-only" id="topic-title"></h1>
   
   <section class="today" aria-label="Today's stories">
-    <article class="story lead c-global" data-cat="global"><div class="tile c-global" lang="zh-Hant"><div class="tile-type" style="--n:5.85"><span class="tile-l">聖誕新年</span><span class="tile-l"><mark>1038萬</mark>人次</span><span class="tile-s">料聖誕日出境最繁忙</span></div></div>
+    <article class="story lead c-global" data-cat="global"><div class="tile c-global" lang="zh-Hant"><div class="tile-type" style="--n:5.85"><span class="tile-l">聖誕新年</span><span class="tile-l"><mark>1038萬</mark>人次</span><span class="tile-s" lang="en">cross-border trip</span></div></div>
       <div class="lead-text">
         <h1 class="story-t" id="hl-a55b47582"><a href="#a55b47582" onclick="return openLink(event,'a55b47582')">Hong Kong Braces for 10.38 Million Cross-Border Trips Over Christmas and New Year</a></h1>
         <p class="excerpt">Hong Kong is braced for one of its busiest travel stretches of the year, with authorities projecting roughly 10.38 million cross-border trips through the city's land checkpoints during the Christmas…</p>
@@ -569,17 +574,17 @@
     </article>
     <div class="today-side">
       <div class="also">
-        <article class="story" data-cat="urban"><div class="tile c-urban" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">過渡屋或變</span><span class="tile-l"><mark>人才公寓</mark></span><span class="tile-s">恒地申請重新規劃</span></div></div>
+        <article class="story" data-cat="urban"><div class="tile c-urban" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">過渡屋或變</span><span class="tile-l"><mark>人才公寓</mark></span><span class="tile-s" lang="en">transitional housing</span></div></div>
           <div><h3 class="story-t" id="hl-ac8c0fabd"><a href="#ac8c0fabd" onclick="return openLink(event,'ac8c0fabd')">Developer Seeks to Convert Hong Kong's Largest Transitional Housing Site Into 'Talent Flats'</a></h3>
           <div class="meta" id="meta-ac8c0fabd"><span class="topic c-urban">City Living</span><span class="src">SCMP</span><span>25 Dec 2026</span></div></div>
           <div id="body-ac8c0fabd" data-src="a/ac8c0fabd.html" hidden></div>
         </article>
-        <article class="story" data-cat="career"><div class="tile c-career" lang="zh-Hant"><div class="tile-type" style="--n:6.45"><span class="tile-l">明年首季指數</span><span class="tile-l">跌至<mark>5%</mark></span><span class="tile-s">遠遜亞太區均值38%</span></div></div>
+        <article class="story" data-cat="career"><div class="tile c-career" lang="zh-Hant"><div class="tile-type" style="--n:6.45"><span class="tile-l">明年首季指數</span><span class="tile-l">跌至<mark>5%</mark></span><span class="tile-s" lang="en">net employment outlook</span></div></div>
           <div><h3 class="story-t" id="hl-a833ece41"><a href="#a833ece41" onclick="return openLink(event,'a833ece41')">Hong Kong's Hiring Outlook Stays Positive but Cools for Q1 2027</a></h3>
           <div class="meta" id="meta-a833ece41"><span class="topic c-career">Career</span><span class="src">The Standard</span><span>24 Dec 2026</span></div></div>
           <div id="body-a833ece41" data-src="a/a833ece41.html" hidden></div>
         </article>
-        <article class="story" data-cat="school"><div class="tile c-school" lang="zh-Hant"><div class="tile-type" style="--n:6.25"><span class="tile-l">小學合併</span><span class="tile-l">資助達<mark>500萬</mark></span><span class="tile-s">教局推計劃助縮班學校</span></div></div>
+        <article class="story" data-cat="school"><div class="tile c-school" lang="zh-Hant"><div class="tile-type" style="--n:6.25"><span class="tile-l">小學合併</span><span class="tile-l">資助達<mark>500萬</mark></span><span class="tile-s" lang="en">declining birth rate</span></div></div>
           <div><h3 class="story-t" id="hl-abfc12ec1"><a href="#abfc12ec1" onclick="return openLink(event,'abfc12ec1')">Hong Kong Offers Up to HK$5 Million to Encourage Primary School Mergers</a></h3>
           <div class="meta" id="meta-abfc12ec1"><span class="topic c-school">School Life</span><span class="src">The Standard</span><span>23 Dec 2026</span></div></div>
           <div id="body-abfc12ec1" data-src="a/abfc12ec1.html" hidden></div>
@@ -611,42 +616,42 @@
   <section class="mag-section feat">
     <div class="mag-head home-only"><h2 class="mag-h2">Featured stories</h2></div>
     <div class="mag-grid">
-      <article class="story mag-card" data-cat="env"><div class="tile c-env" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">棄置量</span><span class="tile-l">連跌<mark>4年</mark></span><span class="tile-s">回收率升至35%</span></div></div>
+      <article class="story mag-card" data-cat="env"><div class="tile c-env" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">棄置量</span><span class="tile-l">連跌<mark>4年</mark></span><span class="tile-s" lang="en">municipal solid waste</span></div></div>
         <h3 class="story-t" id="hl-adc071912"><a href="#adc071912" onclick="return openLink(event,'adc071912')">Hong Kong's Waste Disposal Falls for a Fourth Straight Year as Recycling Rate Hits 35%</a></h3>
         <div class="meta" id="meta-adc071912"><span class="topic c-env">Environment</span><span class="src">The Standard</span><span>23 Dec 2026</span></div>
         <div id="body-adc071912" data-src="a/adc071912.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="tech"><div class="tile c-tech" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">網絡攻擊</span><span class="tile-l">升逾<mark>3倍</mark></span><span class="tile-s">證監會促金融機構加強防範</span></div></div>
+      <article class="story mag-card" data-cat="tech"><div class="tile c-tech" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">網絡攻擊</span><span class="tile-l">升逾<mark>3倍</mark></span><span class="tile-s" lang="en">cybersecurity incident</span></div></div>
         <h3 class="story-t" id="hl-ae3d6f368"><a href="#ae3d6f368" onclick="return openLink(event,'ae3d6f368')">Hong Kong Braces for Cyberattack Surge as IT Staff Give Up Holidays</a></h3>
         <div class="meta" id="meta-ae3d6f368"><span class="topic c-tech">Technology</span><span class="src">SCMP</span><span>23 Dec 2026</span></div>
         <div id="body-ae3d6f368" data-src="a/ae3d6f368.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="sports"><div class="tile c-sports" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l"><mark>54獎牌</mark></span><span class="tile-l">撥10億</span><span class="tile-s">政府加碼扶持精英體育</span></div></div>
+      <article class="story mag-card" data-cat="sports"><div class="tile c-sports" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l"><mark>54獎牌</mark></span><span class="tile-l">撥10億</span><span class="tile-s" lang="en">elite athletes</span></div></div>
         <h3 class="story-t" id="hl-a0bac9734"><a href="#a0bac9734" onclick="return openLink(event,'a0bac9734')">Hong Kong Pledges HK$1 Billion for Elite Sport After Record Asian Games Haul</a></h3>
         <div class="meta" id="meta-a0bac9734"><span class="topic c-sports">Sports</span><span class="src">The Standard</span><span>22 Dec 2026</span></div>
         <div id="body-a0bac9734" data-src="a/a0bac9734.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="family"><div class="tile c-family" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">收費爭議</span><span class="tile-l"><mark>佔85%</mark></span><span class="tile-s">消委會促訂標準入住協議</span></div></div>
+      <article class="story mag-card" data-cat="family"><div class="tile c-family" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">收費爭議</span><span class="tile-l"><mark>佔85%</mark></span><span class="tile-s" lang="en">fee dispute</span></div></div>
         <h3 class="story-t" id="hl-a93de6f7e"><a href="#a93de6f7e" onclick="return openLink(event,'a93de6f7e')">Fee Disputes Make Up 85% of Complaints About Hong Kong's Elderly Care Homes: Watchdog</a></h3>
         <div class="meta" id="meta-a93de6f7e"><span class="topic c-family">Family</span><span class="src">HKFP</span><span>22 Dec 2026</span></div>
         <div id="body-a93de6f7e" data-src="a/a93de6f7e.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="econ"><div class="tile c-econ" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l"><mark>百年老店</mark></span><span class="tile-l">中環熄燈</span><span class="tile-s">租約屆滿 旗艦店結業</span></div></div>
+      <article class="story mag-card" data-cat="econ"><div class="tile c-econ" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l"><mark>百年老店</mark></span><span class="tile-l">中環熄燈</span><span class="tile-s" lang="en">heritage retailer</span></div></div>
         <h3 class="story-t" id="hl-a72811d5b"><a href="#a72811d5b" onclick="return openLink(event,'a72811d5b')">Sincere's Central Flagship Closes After 126 Years, Leaving Just One Store Standing</a></h3>
         <div class="meta" id="meta-a72811d5b"><span class="topic c-econ">Money & Shopping</span><span class="src">SCMP</span><span>21 Dec 2026</span></div>
         <div id="body-a72811d5b" data-src="a/a72811d5b.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="school"><div class="tile c-law" lang="zh-Hant"><div class="tile-type" style="--n:4.65"><span class="tile-l">智能眼鏡</span><span class="tile-l">入場即<mark>DQ</mark></span><span class="tile-s">違規即撤銷全部成績</span></div></div>
+      <article class="story mag-card" data-cat="school"><div class="tile c-law" lang="zh-Hant"><div class="tile-type" style="--n:4.65"><span class="tile-l">智能眼鏡</span><span class="tile-l">入場即<mark>DQ</mark></span><span class="tile-s" lang="en">zero-tolerance policy</span></div></div>
         <h3 class="story-t" id="hl-a871d4685"><a href="#a871d4685" onclick="return openLink(event,'a871d4685')">HKEAA Bans Smart Glasses and Wearables From 2027 DSE Exams</a></h3>
         <div class="meta" id="meta-a871d4685"><span class="topic c-school">School Life</span><span class="src">SCMP</span><span>20 Dec 2026</span></div>
         <div id="body-a871d4685" data-src="a/a871d4685.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="hk"><div class="tile c-hk" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">首批傳承人</span><span class="tile-l"><mark>21人15組</mark></span><span class="tile-s">涵蓋粵劇、舞火龍等18項目</span></div></div>
+      <article class="story mag-card" data-cat="hk"><div class="tile c-hk" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">首批傳承人</span><span class="tile-l"><mark>21人15組</mark></span><span class="tile-s" lang="en">cultural inheritance</span></div></div>
         <h3 class="story-t" id="hl-a0bc88a10"><a href="#a0bc88a10" onclick="return openLink(event,'a0bc88a10')">Hong Kong Names Its First Batch of Intangible Cultural Heritage Bearers</a></h3>
         <div class="meta" id="meta-a0bc88a10"><span class="topic c-hk">HK Culture</span><span class="src">The Standard</span><span>20 Dec 2026</span></div>
         <div id="body-a0bc88a10" data-src="a/a0bc88a10.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="health"><div class="tile c-health" lang="zh-Hant"><div class="tile-type" style="--n:4.65"><span class="tile-l">年篩<mark>12萬</mark></span><span class="tile-l">長者健康</span><span class="tile-s">醫衞局推健康老齡計劃</span></div></div>
+      <article class="story mag-card" data-cat="health"><div class="tile c-health" lang="zh-Hant"><div class="tile-type" style="--n:4.65"><span class="tile-l">年篩<mark>12萬</mark></span><span class="tile-l">長者健康</span><span class="tile-s" lang="en">ageing population</span></div></div>
         <h3 class="story-t" id="hl-a50af2ca1"><a href="#a50af2ca1" onclick="return openLink(event,'a50af2ca1')">Hong Kong to Launch Annual Health Screening for 120,000 Elderly Residents</a></h3>
         <div class="meta" id="meta-a50af2ca1"><span class="topic c-health">Health</span><span class="src">SCMP</span><span>19 Dec 2026</span></div>
         <div id="body-a50af2ca1" data-src="a/a50af2ca1.html" hidden></div>
@@ -658,7 +663,7 @@
     <section class="mag-section">
       <div class="mag-head home-only"><h2 class="mag-h2">The latest</h2></div>
       
-      <article class="story mag-list-item" data-cat="tech"><div class="tile c-school" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l"><mark>800校</mark>癱瘓</span><span class="tile-l">系統遭入侵</span><span class="tile-s">eClass遭令堵塞漏洞</span></div></div>
+      <article class="story mag-list-item" data-cat="tech"><div class="tile c-school" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l"><mark>800校</mark>癱瘓</span><span class="tile-l">系統遭入侵</span><span class="tile-s" lang="en">cybersecurity loophole</span></div></div>
         <div class="mag-list-text">
           <h3 class="story-t" id="hl-a123efc2d"><a href="#a123efc2d" onclick="return openLink(event,'a123efc2d')">Hong Kong Orders eClass to Fix Security Loopholes After Cyberattack Hits 800 Schools</a></h3>
           <p class="excerpt">Education authorities have ordered eClass, the cloud-based school intranet used by more than 800 institutions across Hong Kong and Macau, to plug its cybersecurity loopholes after…</p>
@@ -666,7 +671,7 @@
         </div>
         <div id="body-a123efc2d" data-src="a/a123efc2d.html" hidden></div>
       </article>
-      <article class="story mag-list-item" data-cat="env"><div class="tile c-urban" lang="zh-Hant"><div class="tile-type" style="--n:5.65"><span class="tile-l"><mark>急凍6度</mark></span><span class="tile-l">市區探10度</span><span class="tile-s">天文台發寒冷天氣警告</span></div></div>
+      <article class="story mag-list-item" data-cat="env"><div class="tile c-urban" lang="zh-Hant"><div class="tile-type" style="--n:5.65"><span class="tile-l"><mark>急凍6度</mark></span><span class="tile-l">市區探10度</span><span class="tile-s" lang="en">cold weather warning</span></div></div>
         <div class="mag-list-text">
           <h3 class="story-t" id="hl-ad2ea62a6"><a href="#ad2ea62a6" onclick="return openLink(event,'ad2ea62a6')">Cold Front Triggers Hong Kong's Cold Weather Warning, Temperatures Set to Plunge</a></h3>
           <p class="excerpt">The Hong Kong Observatory issued a cold weather warning at 11.45am on Friday as a cold front swept across the southern China coast, sending temperatures plunging…</p>
@@ -674,7 +679,7 @@
         </div>
         <div id="body-ad2ea62a6" data-src="a/ad2ea62a6.html" hidden></div>
       </article>
-      <article class="story mag-list-item" data-cat="law"><div class="tile c-law" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l"><mark>7成</mark>企業</span><span class="tile-l">隱瞞外洩</span><span class="tile-s">通報卻不說受影響人數</span></div></div>
+      <article class="story mag-list-item" data-cat="law"><div class="tile c-law" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l"><mark>7成</mark>企業</span><span class="tile-l">隱瞞外洩</span><span class="tile-s" lang="en">partial disclosure</span></div></div>
         <div class="mag-list-text">
           <h3 class="story-t" id="hl-a0701ad65"><a href="#a0701ad65" onclick="return openLink(event,'a0701ad65')">Most Hong Kong Firms That Report Data Breaches Still Won't Say How Many Victims</a></h3>
           <p class="excerpt">A new review of this year's corporate data breaches has found that roughly seven in ten Hong Kong organisations that did come forward to disclose an…</p>
@@ -682,7 +687,7 @@
         </div>
         <div id="body-a0701ad65" data-src="a/a0701ad65.html" hidden></div>
       </article>
-      <article class="story mag-list-item" data-cat="urban"><div class="tile c-social" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">擊敗杜拜</span><span class="tile-l">奪<mark>全球第一</mark></span><span class="tile-s">終結六年稱霸紀錄</span></div></div>
+      <article class="story mag-list-item" data-cat="urban"><div class="tile c-social" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">擊敗杜拜</span><span class="tile-l">奪<mark>全球第一</mark></span><span class="tile-s" lang="en">a regional aviation hub</span></div></div>
         <div class="mag-list-text">
           <h3 class="story-t" id="hl-a174e1ee2"><a href="#a174e1ee2" onclick="return openLink(event,'a174e1ee2')">Hong Kong International Airport Ends Dubai's Six-Year Reign as World's Leading Airport</a></h3>
           <p class="excerpt">Hong Kong International Airport has been crowned "World's Leading Airport" at the 2026 World Travel Awards, ending Dubai International Airport's six-year reign at the top. The…</p>
@@ -690,7 +695,7 @@
         </div>
         <div id="body-a174e1ee2" data-src="a/a174e1ee2.html" hidden></div>
       </article>
-      <article class="story mag-list-item" data-cat="career"><div class="tile c-hk" lang="zh-Hant"><div class="tile-type" style="--n:6.45"><span class="tile-l"><mark>六成</mark>打工仔</span><span class="tile-l">嫌人工加得少</span><span class="tile-s">增長5%人工僅加1.7%</span></div></div>
+      <article class="story mag-list-item" data-cat="career"><div class="tile c-hk" lang="zh-Hant"><div class="tile-type" style="--n:6.45"><span class="tile-l"><mark>六成</mark>打工仔</span><span class="tile-l">嫌人工加得少</span><span class="tile-s" lang="en">wage stagnation</span></div></div>
         <div class="mag-list-text">
           <h3 class="story-t" id="hl-a6ff4dd01"><a href="#a6ff4dd01" onclick="return openLink(event,'a6ff4dd01')">Nearly 60% of Hong Kong Workers Say This Year's Pay Rise Wasn't Enough, Survey Finds</a></h3>
           <p class="excerpt">An annual survey released this week by the Federation of Hong Kong and Kowloon Labour Unions has found that close to 60 per cent of local…</p>
@@ -698,7 +703,7 @@
         </div>
         <div id="body-a6ff4dd01" data-src="a/a6ff4dd01.html" hidden></div>
       </article>
-      <article class="story mag-list-item" data-cat="global"><div class="tile c-arts" lang="zh-Hant"><div class="tile-type" style="--n:6.25"><span class="tile-l">來回博覽館</span><span class="tile-l">車費減至<mark>$53</mark></span><span class="tile-s">元旦起新優惠登場</span></div></div>
+      <article class="story mag-list-item" data-cat="global"><div class="tile c-arts" lang="zh-Hant"><div class="tile-type" style="--n:6.25"><span class="tile-l">來回博覽館</span><span class="tile-l">車費減至<mark>$53</mark></span><span class="tile-s" lang="en">fare subsidy</span></div></div>
         <div class="mag-list-text">
           <h3 class="story-t" id="hl-a0b01cc96"><a href="#a0b01cc96" onclick="return openLink(event,'a0b01cc96')">MTR to Cut AsiaWorld-Expo Return Fares From January as Hong Kong Chases Bigger Crowds</a></h3>
           <p class="excerpt">MTR Corporation has announced that from 1 January it will roll out new discounted same-day return fares to AsiaWorld-Expo Station, part of a wider package of…</p>
@@ -713,7 +718,7 @@
   <section class="mag-section home-only ideas-strip">
     <div class="mag-head"><h2 class="mag-h2">Idea bank</h2>
       <button class="see-all" onclick="filterCards('ideas')">See all<span class="ico-r"><svg class="ico" aria-hidden="true"><use href="#i-right"/></svg></span></button></div>
-    <div class="mag-grid"><div class="story mag-card"><div class="tile c-pop" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">課本又</span><span class="tile-l">加價</span></div></div><h3 class="story-t"><a href="#i086" onclick="return openLink(event,'i086')">Textbooks Cost More</a></h3><div class="meta"><span>Topic ideas</span><span>School Life</span></div></div><div class="story mag-card"><div class="tile c-career" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">上山追霜</span></div></div><h3 class="story-t"><a href="#i087" onclick="return openLink(event,'i087')">Chasing Frost: Thrill or Risk?</a></h3><div class="meta"><span>Topic ideas</span><span>Environment</span></div></div><div class="story mag-card"><div class="tile c-health" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">招牌撞色</span></div></div><h3 class="story-t"><a href="#i088" onclick="return openLink(event,'i088')">When a Shop Sign Gets It Wrong</a></h3><div class="meta"><span>Topic ideas</span><span>HK Culture</span></div></div><div class="story mag-card"><div class="tile c-tech" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">健康生活</span></div></div><h3 class="story-t"><a href="#i089" onclick="return openLink(event,'i089')">Healthy Living</a></h3><div class="meta"><span>Phrase bank</span><span>Health</span></div></div></div></section>
+    <div class="mag-grid"><div class="story mag-card"><div class="tile idea-tile c-pop"><div class="tile-type" style="--n:4.45"><div lang="zh-Hant"><span class="tile-l">課本又</span><span class="tile-l">加價</span></div><p class="tile-en">Rising prices are <mark>a heavy burden</mark> on families</p></div></div><h3 class="story-t"><a href="#i086" onclick="return openLink(event,'i086')">Textbooks Cost More</a></h3><div class="meta"><span>Topic ideas</span><span>School Life</span></div></div><div class="story mag-card"><div class="tile idea-tile c-career"><div class="tile-type" style="--n:4.45"><div lang="zh-Hant"><span class="tile-l">上山追霜</span></div><p class="tile-en"><mark>A rare treat</mark>, or <mark>a dangerous ordeal</mark>?</p></div></div><h3 class="story-t"><a href="#i087" onclick="return openLink(event,'i087')">Chasing Frost: Thrill or Risk?</a></h3><div class="meta"><span>Topic ideas</span><span>Environment</span></div></div><div class="story mag-card"><div class="tile idea-tile c-health"><div class="tile-type" style="--n:4.45"><div lang="zh-Hant"><span class="tile-l">招牌撞色</span></div><p class="tile-en">One colour can <mark>send the wrong message</mark></p></div></div><h3 class="story-t"><a href="#i088" onclick="return openLink(event,'i088')">When a Shop Sign Gets It Wrong</a></h3><div class="meta"><span>Topic ideas</span><span>HK Culture</span></div></div><div class="story mag-card"><div class="tile idea-tile c-tech"><div class="tile-type" style="--n:4.45"><div lang="zh-Hant"><span class="tile-l">健康生活</span></div><p class="tile-en"><mark>Strike a balance</mark> between study and rest</p></div></div><h3 class="story-t"><a href="#i089" onclick="return openLink(event,'i089')">Healthy Living</a></h3><div class="meta"><span>Phrase bank</span><span>Health</span></div></div></div></section>
   <section class="mag-section topic-only">
       <div class="mag-head"><h2 class="mag-h2">Social trends</h2></div>
       <div class="trends-grid">
@@ -921,22 +926,22 @@
     <div class="mag-head"><h2 class="mag-h2">Technology</h2>
       <button class="see-all home-only" onclick="filterCards('tech')">See all<span class="ico-r"><svg class="ico" aria-hidden="true"><use href="#i-right"/></svg></span></button></div>
     <div class="mag-grid">
-      <article class="story mag-card" data-cat="tech"><div class="tile c-pop" lang="zh-Hant"><div class="tile-type" style="--n:6.45"><span class="tile-l"><mark>逾千</mark>市民</span><span class="tile-l">試搭無人的士</span><span class="tile-s">百度14日免費體驗</span></div></div>
+      <article class="story mag-card" data-cat="tech"><div class="tile c-pop" lang="zh-Hant"><div class="tile-type" style="--n:6.45"><span class="tile-l"><mark>逾千</mark>市民</span><span class="tile-l">試搭無人的士</span><span class="tile-s" lang="en">autonomous vehicle</span></div></div>
         <h3 class="story-t" id="hl-aca4d4603"><a href="#aca4d4603" onclick="return openLink(event,'aca4d4603')">Over 1,000 Hongkongers to Trial Baidu's Robotaxis in City-First Public Scheme</a></h3>
         <div class="meta" id="meta-aca4d4603"><span class="topic c-tech">Technology</span><span class="src">SCMP</span><span>26 Oct 2026</span></div>
         <div id="body-aca4d4603" data-src="a/aca4d4603.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="tech"><div class="tile c-env" lang="zh-Hant"><div class="tile-type" style="--n:5.65"><span class="tile-l">逾半僱主</span><span class="tile-l"><mark>視AI為助力</mark></span><span class="tile-s">入門職位恐首當其衝</span></div></div>
+      <article class="story mag-card" data-cat="tech"><div class="tile c-env" lang="zh-Hant"><div class="tile-type" style="--n:5.65"><span class="tile-l">逾半僱主</span><span class="tile-l"><mark>視AI為助力</mark></span><span class="tile-s" lang="en">supplanting human staff</span></div></div>
         <h3 class="story-t" id="hl-ad174631a"><a href="#ad174631a" onclick="return openLink(event,'ad174631a')">Over half of HK entrepreneurs see AI as catalyst for workforce growth: HSBC</a></h3>
         <div class="meta" id="meta-ad174631a"><span class="topic c-tech">Technology</span><span class="src">The Standard</span><span>1 Oct 2026</span></div>
         <div id="body-ad174631a" data-src="a/ad174631a.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="tech"><div class="tile c-urban" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l"><mark>智能試驗</mark></span><span class="tile-l">護航私隱</span><span class="tile-s">校園人工智能先行先試</span></div></div>
+      <article class="story mag-card" data-cat="tech"><div class="tile c-urban" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l"><mark>智能試驗</mark></span><span class="tile-l">護航私隱</span><span class="tile-s" lang="en">pilot scheme</span></div></div>
         <h3 class="story-t" id="hl-a33999b67"><a href="#a33999b67" onclick="return openLink(event,'a33999b67')">Hong Kong Launches AI Privacy Sandbox to Safeguard Students' Data in Schools</a></h3>
         <div class="meta" id="meta-a33999b67"><span class="topic c-tech">Technology</span><span class="src">OpenGov Asia</span><span>10 Sep 2026</span></div>
         <div id="body-a33999b67" data-src="a/a33999b67.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="tech"><div class="tile c-law" lang="zh-Hant"><div class="tile-type" style="--n:5.65"><span class="tile-l">港大上海</span><span class="tile-l">設<mark>AI實驗室</mark></span><span class="tile-s">300學生駐校研習AI</span></div></div>
+      <article class="story mag-card" data-cat="tech"><div class="tile c-law" lang="zh-Hant"><div class="tile-type" style="--n:5.65"><span class="tile-l">港大上海</span><span class="tile-l">設<mark>AI實驗室</mark></span><span class="tile-s" lang="en">hands-on experience</span></div></div>
         <h3 class="story-t" id="hl-a109fa3b8"><a href="#a109fa3b8" onclick="return openLink(event,'a109fa3b8')">HKU Partners with Tech Giants to Open AI Labs at Expanded Shanghai Campus</a></h3>
         <div class="meta" id="meta-a109fa3b8"><span class="topic c-tech">Technology</span><span class="src">SCMP</span><span>7 Sep 2026</span></div>
         <div id="body-a109fa3b8" data-src="a/a109fa3b8.html" hidden></div>
@@ -947,62 +952,62 @@
     <div class="mag-head"><h2 class="mag-h2">School Life</h2>
       <button class="see-all home-only" onclick="filterCards('school')">See all<span class="ico-r"><svg class="ico" aria-hidden="true"><use href="#i-right"/></svg></span></button></div>
     <div class="mag-grid">
-      <article class="story mag-card" data-cat="school"><div class="tile c-pop" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">快樂指數</span><span class="tile-l"><mark>創新高</mark></span><span class="tile-s">惟欺凌壓力未見紓緩</span></div></div>
+      <article class="story mag-card" data-cat="school"><div class="tile c-pop" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">快樂指數</span><span class="tile-l"><mark>創新高</mark></span><span class="tile-s" lang="en">wellbeing index</span></div></div>
         <h3 class="story-t" id="hl-a1c191041"><a href="#a1c191041" onclick="return openLink(event,'a1c191041')">Hong Kong Student Happiness Hits Record High, But Bullying and Pressure Still Climb</a></h3>
         <div class="meta" id="meta-a1c191041"><span class="topic c-school">School Life</span><span class="src">The Standard</span><span>15 Dec 2026</span></div>
         <div id="body-a1c191041" data-src="a/a1c191041.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="school"><div class="tile c-env" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">書價<mark>飆升</mark></span><span class="tile-l">教局設專組</span><span class="tile-s">教局拒設價格上限</span></div></div>
+      <article class="story mag-card" data-cat="school"><div class="tile c-env" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">書價<mark>飆升</mark></span><span class="tile-l">教局設專組</span><span class="tile-s" lang="en">recommended textbook list</span></div></div>
         <h3 class="story-t" id="hl-a1769b268"><a href="#a1769b268" onclick="return openLink(event,'a1769b268')">Hong Kong Reviews Textbook Policy After Sharpest Price Rise Since 2020</a></h3>
         <div class="meta" id="meta-a1769b268"><span class="topic c-school">School Life</span><span class="src">SCMP</span><span>11 Dec 2026</span></div>
         <div id="body-a1769b268" data-src="a/a1769b268.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="school"><div class="tile c-urban" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">招生莫只</span><span class="tile-l">靠<mark>排名榜</mark></span><span class="tile-s">英國校長籲增簽證誘因</span></div></div>
+      <article class="story mag-card" data-cat="school"><div class="tile c-urban" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">招生莫只</span><span class="tile-l">靠<mark>排名榜</mark></span><span class="tile-s" lang="en">league table</span></div></div>
         <h3 class="story-t" id="hl-abbbfdd41"><a href="#abbbfdd41" onclick="return openLink(event,'abbbfdd41')">Hong Kong Told to Look Beyond Rankings to Win Over International Students</a></h3>
         <div class="meta" id="meta-abbbfdd41"><span class="topic c-school">School Life</span><span class="src">South China Morning Post</span><span>14 Nov 2026</span></div>
         <div id="body-abbbfdd41" data-src="a/abbbfdd41.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="school"><div class="tile c-social" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">數學見<mark>新低</mark></span><span class="tile-l">英文創新高</span><span class="tile-s">教育局稱整體穩定</span></div></div>
+      <article class="story mag-card" data-cat="school"><div class="tile c-social" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">數學見<mark>新低</mark></span><span class="tile-l">英文創新高</span><span class="tile-s" lang="en">learning loss</span></div></div>
         <h3 class="story-t" id="hl-a5c77c286"><a href="#a5c77c286" onclick="return openLink(event,'a5c77c286')">Hong Kong Primary Three Pupils' Maths Skills Hit All-Time Low, Even as English Soars</a></h3>
         <div class="meta" id="meta-a5c77c286"><span class="topic c-school">School Life</span><span class="src">SCMP</span><span>5 Nov 2026</span></div>
         <div id="body-a5c77c286" data-src="a/a5c77c286.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="school"><div class="tile c-career" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">留港升學熱</span><span class="tile-l"><mark>五千人</mark>撐場</span><span class="tile-s">留港升學漸成主流</span></div></div>
+      <article class="story mag-card" data-cat="school"><div class="tile c-career" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">留港升學熱</span><span class="tile-l"><mark>五千人</mark>撐場</span><span class="tile-s" lang="en">soaring tuition costs</span></div></div>
         <h3 class="story-t" id="hl-a31dfe086"><a href="#a31dfe086" onclick="return openLink(event,'a31dfe086')">Study Expo Draws 5,000 Visitors as More Students Choose to Stay in Hong Kong</a></h3>
         <div class="meta" id="meta-a31dfe086"><span class="topic c-school">School Life</span><span class="src">Mingpao</span><span>2 Nov 2026</span></div>
         <div id="body-a31dfe086" data-src="a/a31dfe086.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="school"><div class="tile c-hk" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">三大學城</span><span class="tile-l"><mark>搶人才</mark>大計</span><span class="tile-s">學者憂步伐太急</span></div></div>
+      <article class="story mag-card" data-cat="school"><div class="tile c-hk" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">三大學城</span><span class="tile-l"><mark>搶人才</mark>大計</span><span class="tile-s" lang="en">talent hub</span></div></div>
         <h3 class="story-t" id="hl-ab864a74a"><a href="#ab864a74a" onclick="return openLink(event,'ab864a74a')">Hong Kong Unveils Three University Towns to Lure the World's Top Scholars</a></h3>
         <div class="meta" id="meta-ab864a74a"><span class="topic c-school">School Life</span><span class="src">SCMP</span><span>29 Oct 2026</span></div>
         <div id="body-ab864a74a" data-src="a/ab864a74a.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="school"><div class="tile c-global" lang="zh-Hant"><div class="tile-type" style="--n:6.65"><span class="tile-l">直資多收<mark>20</mark>生</span><span class="tile-l">打造國際學府</span><span class="tile-s">非本地生增至170人</span></div></div>
+      <article class="story mag-card" data-cat="school"><div class="tile c-global" lang="zh-Hant"><div class="tile-type" style="--n:6.65"><span class="tile-l">直資多收<mark>20</mark>生</span><span class="tile-l">打造國際學府</span><span class="tile-s" lang="en">bolster standing</span></div></div>
         <h3 class="story-t" id="hl-a80df78d0"><a href="#a80df78d0" onclick="return openLink(event,'a80df78d0')">Hong Kong's DSS Schools Welcome 20 More Visa-Holding Pupils as City Pushes 'Education Hub' Drive</a></h3>
         <div class="meta" id="meta-a80df78d0"><span class="topic c-school">School Life</span><span class="src">SCMP</span><span>23 Oct 2026</span></div>
         <div id="body-a80df78d0" data-src="a/a80df78d0.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="school"><div class="tile c-arts" lang="zh-Hant"><div class="tile-type" style="--n:5.25"><span class="tile-l">非本地生</span><span class="tile-l">學費加<mark>26%</mark></span><span class="tile-s">限額同步擴大至五成</span></div></div>
+      <article class="story mag-card" data-cat="school"><div class="tile c-arts" lang="zh-Hant"><div class="tile-type" style="--n:5.25"><span class="tile-l">非本地生</span><span class="tile-l">學費加<mark>26%</mark></span><span class="tile-s" lang="en">non-local undergraduate</span></div></div>
         <h3 class="story-t" id="hl-a3fbd5aed"><a href="#a3fbd5aed" onclick="return openLink(event,'a3fbd5aed')">Hong Kong Public Universities' Non-Local Fees Jump by Up to 26% as Quota Expands</a></h3>
         <div class="meta" id="meta-a3fbd5aed"><span class="topic c-school">School Life</span><span class="src">SCMP</span><span>9 Oct 2026</span></div>
         <div id="body-a3fbd5aed" data-src="a/a3fbd5aed.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="school"><div class="tile c-health" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">幼師加班</span><span class="tile-l">卻<mark>零薪酬</mark></span><span class="tile-s">收生荒下幼師通宵籌辦活動</span></div></div>
+      <article class="story mag-card" data-cat="school"><div class="tile c-health" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">幼師加班</span><span class="tile-l">卻<mark>零薪酬</mark></span><span class="tile-s" lang="en">unpaid overtime</span></div></div>
         <h3 class="story-t" id="hl-a04bf6219"><a href="#a04bf6219" onclick="return openLink(event,'a04bf6219')">Hong Kong Kindergarten Teachers Face Unpaid Festival Overtime Amid Admission Crunch</a></h3>
         <div class="meta" id="meta-a04bf6219"><span class="topic c-school">School Life</span><span class="src">The Standard</span><span>26 Sep 2026</span></div>
         <div id="body-a04bf6219" data-src="a/a04bf6219.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="school"><div class="tile c-econ" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l"><mark>AI素養</mark></span><span class="tile-l">學校新規</span><span class="tile-s">每校獲資助推AI教育</span></div></div>
+      <article class="story mag-card" data-cat="school"><div class="tile c-econ" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l"><mark>AI素養</mark></span><span class="tile-l">學校新規</span><span class="tile-s" lang="en">one-off grant</span></div></div>
         <h3 class="story-t" id="hl-a4fd66420"><a href="#a4fd66420" onclick="return openLink(event,'a4fd66420')">Hong Kong Schools Told to Build AI Literacy Under New Digital Education Blueprint</a></h3>
         <div class="meta" id="meta-a4fd66420"><span class="topic c-school">School Life</span><span class="src">The Standard</span><span>24 Sep 2026</span></div>
         <div id="body-a4fd66420" data-src="a/a4fd66420.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="school"><div class="tile c-sports" lang="zh-Hant"><div class="tile-type" style="--n:5.65"><span class="tile-l">港大新規</span><span class="tile-l">AI素養<mark>必修</mark></span><span class="tile-s">新生須完成AI基礎課</span></div></div>
+      <article class="story mag-card" data-cat="school"><div class="tile c-sports" lang="zh-Hant"><div class="tile-type" style="--n:5.65"><span class="tile-l">港大新規</span><span class="tile-l">AI素養<mark>必修</mark></span><span class="tile-s" lang="en">compulsory component</span></div></div>
         <h3 class="story-t" id="hl-aa11d6ee8"><a href="#aa11d6ee8" onclick="return openLink(event,'aa11d6ee8')">HKU Makes AI Literacy Compulsory as New Students Begin 2026-27 Academic Year</a></h3>
         <div class="meta" id="meta-aa11d6ee8"><span class="topic c-school">School Life</span><span class="src">HKU Press Office</span><span>14 Sep 2026</span></div>
         <div id="body-aa11d6ee8" data-src="a/aa11d6ee8.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="school"><div class="tile c-family" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">8校零班</span><span class="tile-l">批准<mark>合併</mark></span><span class="tile-s">出生率創新低</span></div></div>
+      <article class="story mag-card" data-cat="school"><div class="tile c-family" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">8校零班</span><span class="tile-l">批准<mark>合併</mark></span><span class="tile-s" lang="en">record-low birth rate</span></div></div>
         <h3 class="story-t" id="hl-a7d44abc5"><a href="#a7d44abc5" onclick="return openLink(event,'a7d44abc5')">Eight 'Zero-Class' Primary Schools Approved for Merger as Hong Kong's Birth Rate Hits Record Low</a></h3>
         <div class="meta" id="meta-a7d44abc5"><span class="topic c-school">School Life</span><span class="src">The Standard</span><span>6 Sep 2026</span></div>
         <div id="body-a7d44abc5" data-src="a/a7d44abc5.html" hidden></div>
@@ -1013,72 +1018,72 @@
     <div class="mag-head"><h2 class="mag-h2">Environment</h2>
       <button class="see-all home-only" onclick="filterCards('env')">See all<span class="ico-r"><svg class="ico" aria-hidden="true"><use href="#i-right"/></svg></span></button></div>
     <div class="mag-grid">
-      <article class="story mag-card" data-cat="env"><div class="tile c-social" lang="zh-Hant"><div class="tile-type" style="--n:6.45"><span class="tile-l"><mark>破紀錄</mark></span><span class="tile-l">尖沙咀現雷聲</span><span class="tile-s">酷熱後數日轉暴雨</span></div></div>
+      <article class="story mag-card" data-cat="env"><div class="tile c-social" lang="zh-Hant"><div class="tile-type" style="--n:6.45"><span class="tile-l"><mark>破紀錄</mark></span><span class="tile-l">尖沙咀現雷聲</span><span class="tile-s" lang="en">amber rainstorm signal</span></div></div>
         <h3 class="story-t" id="hl-ae2e75f77"><a href="#ae2e75f77" onclick="return openLink(event,'ae2e75f77')">Observatory Issues Hong Kong's First-Ever December Rainstorm Warning</a></h3>
         <div class="meta" id="meta-ae2e75f77"><span class="topic c-env">Environment</span><span class="src">RTHK</span><span>11 Dec 2026</span></div>
         <div id="body-ae2e75f77" data-src="a/ae2e75f77.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="env"><div class="tile c-career" lang="zh-Hant"><div class="tile-type" style="--n:5.65"><span class="tile-l">PM2.5</span><span class="tile-l">降至<mark>14微克</mark></span><span class="tile-s">官方稱目標現實但具挑戰</span></div></div>
+      <article class="story mag-card" data-cat="env"><div class="tile c-career" lang="zh-Hant"><div class="tile-type" style="--n:5.65"><span class="tile-l">PM2.5</span><span class="tile-l">降至<mark>14微克</mark></span><span class="tile-s" lang="en">fine particulate matter</span></div></div>
         <h3 class="story-t" id="hl-a0ca7dfac"><a href="#a0ca7dfac" onclick="return openLink(event,'a0ca7dfac')">Can Hong Kong Meet Its 2030 Clean Air Target? Ships and Building Sites Come Under Focus</a></h3>
         <div class="meta" id="meta-a0ca7dfac"><span class="topic c-env">Environment</span><span class="src">The Standard</span><span>8 Nov 2026</span></div>
         <div id="body-a0ca7dfac" data-src="a/a0ca7dfac.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="env"><div class="tile c-hk" lang="zh-Hant"><div class="tile-type" style="--n:6.25"><span class="tile-l">破<mark>142年</mark>紀錄</span><span class="tile-l">下週急降溫</span><span class="tile-s">天文台:高溫反常</span></div></div>
+      <article class="story mag-card" data-cat="env"><div class="tile c-hk" lang="zh-Hant"><div class="tile-type" style="--n:6.25"><span class="tile-l">破<mark>142年</mark>紀錄</span><span class="tile-l">下週急降溫</span><span class="tile-s" lang="en">unprecedented heatwave</span></div></div>
         <h3 class="story-t" id="hl-a8e094fbb"><a href="#a8e094fbb" onclick="return openLink(event,'a8e094fbb')">Hong Kong Logs Warmest October in 142 Years, Cooler Air on the Way</a></h3>
         <div class="meta" id="meta-a8e094fbb"><span class="topic c-env">Environment</span><span class="src">The Standard</span><span>2 Nov 2026</span></div>
         <div id="body-a8e094fbb" data-src="a/a8e094fbb.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="env"><div class="tile c-global" lang="zh-Hant"><div class="tile-type" style="--n:6.45"><span class="tile-l">焚化爐大火</span><span class="tile-l">全城反思<mark>減廢</mark></span><span class="tile-s">環團促源頭減廢</span></div></div>
+      <article class="story mag-card" data-cat="env"><div class="tile c-global" lang="zh-Hant"><div class="tile-type" style="--n:6.45"><span class="tile-l">焚化爐大火</span><span class="tile-l">全城反思<mark>減廢</mark></span><span class="tile-s" lang="en">waste-to-energy incinerator</span></div></div>
         <h3 class="story-t" id="hl-a1ea42282"><a href="#a1ea42282" onclick="return openLink(event,'a1ea42282')">Fire at Hong Kong's First Incinerator Reignites Debate Over Waste Strategy</a></h3>
         <div class="meta" id="meta-a1ea42282"><span class="topic c-env">Environment</span><span class="src">SCMP</span><span>29 Oct 2026</span></div>
         <div id="body-a1ea42282" data-src="a/a1ea42282.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="env"><div class="tile c-arts" lang="zh-Hant"><div class="tile-type" style="--n:5.85"><span class="tile-l">霜降破紀錄</span><span class="tile-l"><mark>32.3度</mark>新高</span><span class="tile-s">打破2006年紀錄</span></div></div>
+      <article class="story mag-card" data-cat="env"><div class="tile c-arts" lang="zh-Hant"><div class="tile-type" style="--n:5.85"><span class="tile-l">霜降破紀錄</span><span class="tile-l"><mark>32.3度</mark>新高</span><span class="tile-s" lang="en">solar term</span></div></div>
         <h3 class="story-t" id="hl-ae12b5c10"><a href="#ae12b5c10" onclick="return openLink(event,'ae12b5c10')">Hong Kong Logs Hottest 'Frost' Solar Term on Record as Heatwave Lingers into Late October</a></h3>
         <div class="meta" id="meta-ae12b5c10"><span class="topic c-env">Environment</span><span class="src">SCMP</span><span>24 Oct 2026</span></div>
         <div id="body-ae12b5c10" data-src="a/ae12b5c10.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="env"><div class="tile c-health" lang="zh-Hant"><div class="tile-type" style="--n:6.45"><span class="tile-l">煙霞連日</span><span class="tile-l">健康風險<mark>嚴重</mark></span><span class="tile-s">銅鑼灣空氣指數達154</span></div></div>
+      <article class="story mag-card" data-cat="env"><div class="tile c-health" lang="zh-Hant"><div class="tile-type" style="--n:6.45"><span class="tile-l">煙霞連日</span><span class="tile-l">健康風險<mark>嚴重</mark></span><span class="tile-s" lang="en">Air Quality Health Index</span></div></div>
         <h3 class="story-t" id="hl-a2d801aaa"><a href="#a2d801aaa" onclick="return openLink(event,'a2d801aaa')">Smog Lingers Over Hong Kong as 'Serious' Health Risk Warning Follows Weak Winds</a></h3>
         <div class="meta" id="meta-a2d801aaa"><span class="topic c-env">Environment</span><span class="src">HKFP</span><span>16 Oct 2026</span></div>
         <div id="body-a2d801aaa" data-src="a/a2d801aaa.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="env"><div class="tile c-econ" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">垃圾徵費</span><span class="tile-l"><mark>擱置</mark>轉回收</span><span class="tile-s">24小時自助回收擴展</span></div></div>
+      <article class="story mag-card" data-cat="env"><div class="tile c-econ" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">垃圾徵費</span><span class="tile-l"><mark>擱置</mark>轉回收</span><span class="tile-s" lang="en">carrot-only approach</span></div></div>
         <h3 class="story-t" id="hl-af12ca81d"><a href="#af12ca81d" onclick="return openLink(event,'af12ca81d')">Hong Kong to Expand Community Recycling After Shelving Waste-Charging Scheme</a></h3>
         <div class="meta" id="meta-af12ca81d"><span class="topic c-env">Environment</span><span class="src">South China Morning Post</span><span>13 Oct 2026</span></div>
         <div id="body-af12ca81d" data-src="a/af12ca81d.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="env"><div class="tile c-sports" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">九月破紀錄</span><span class="tile-l">雨量僅<mark>3成</mark></span><span class="tile-s">氣溫創十大高位</span></div></div>
+      <article class="story mag-card" data-cat="env"><div class="tile c-sports" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">九月破紀錄</span><span class="tile-l">雨量僅<mark>3成</mark></span><span class="tile-s" lang="en">monthly review</span></div></div>
         <h3 class="story-t" id="hl-a90b42f90"><a href="#a90b42f90" onclick="return openLink(event,'a90b42f90')">Hong Kong Just Had One of Its Hottest, Driest Septembers on Record</a></h3>
         <div class="meta" id="meta-a90b42f90"><span class="topic c-env">Environment</span><span class="src">The Standard</span><span>6 Oct 2026</span></div>
         <div id="body-a90b42f90" data-src="a/a90b42f90.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="env"><div class="tile c-family" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">七圖看</span><span class="tile-l">香港<mark>氣候</mark></span><span class="tile-s">酷熱日增四倍 暴雨紀錄頻破</span></div></div>
+      <article class="story mag-card" data-cat="env"><div class="tile c-family" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">七圖看</span><span class="tile-l">香港<mark>氣候</mark></span><span class="tile-s" lang="en">record-breaking heatwave</span></div></div>
         <h3 class="story-t" id="hl-a58f63bc1"><a href="#a58f63bc1" onclick="return openLink(event,'a58f63bc1')">Hong Kong's Changing Climate in 7 Charts: From Quadrupled 'Very Hot Days' to Record Rainfall</a></h3>
         <div class="meta" id="meta-a58f63bc1"><span class="topic c-env">Environment</span><span class="src">HKFP</span><span>28 Sep 2026</span></div>
         <div id="body-a58f63bc1" data-src="a/a58f63bc1.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="env"><div class="tile c-tech" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">廢紙在地</span><span class="tile-l">煮成<mark>紙漿</mark></span><span class="tile-s">本地處理減海外依賴</span></div></div>
+      <article class="story mag-card" data-cat="env"><div class="tile c-tech" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">廢紙在地</span><span class="tile-l">煮成<mark>紙漿</mark></span><span class="tile-s" lang="en">chronic vulnerability</span></div></div>
         <h3 class="story-t" id="hl-acdb42d85"><a href="#acdb42d85" onclick="return openLink(event,'acdb42d85')">Hong Kong to Pulp All Recovered Waste Paper Locally From October 1 in Recycling Overhaul</a></h3>
         <div class="meta" id="meta-acdb42d85"><span class="topic c-env">Environment</span><span class="src">The Standard</span><span>26 Sep 2026</span></div>
         <div id="body-acdb42d85" data-src="a/acdb42d85.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="env"><div class="tile c-school" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">缺乏統一</span><span class="tile-l"><mark>氣候論述</mark></span><span class="tile-s">廿二指標難凝聚綠色共識</span></div></div>
+      <article class="story mag-card" data-cat="env"><div class="tile c-school" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">缺乏統一</span><span class="tile-l"><mark>氣候論述</mark></span><span class="tile-s" lang="en">binding target</span></div></div>
         <h3 class="story-t" id="hl-a2b3a7b27"><a href="#a2b3a7b27" onclick="return openLink(event,'a2b3a7b27')">Hong Kong 'Lacks a Climate Narrative' to Unite Its Green Efforts, Critics Say</a></h3>
         <div class="meta" id="meta-a2b3a7b27"><span class="topic c-env">Environment</span><span class="src">South China Morning Post</span><span>24 Sep 2026</span></div>
         <div id="body-a2b3a7b27" data-src="a/a2b3a7b27.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="env"><div class="tile c-pop" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">濕地保護</span><span class="tile-l"><mark>缺硬指標</mark></span><span class="tile-s">綠色和平批北都藍圖</span></div></div>
+      <article class="story mag-card" data-cat="env"><div class="tile c-pop" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">濕地保護</span><span class="tile-l"><mark>缺硬指標</mark></span><span class="tile-s" lang="en">migratory bird habitat</span></div></div>
         <h3 class="story-t" id="hl-a99876aa9"><a href="#a99876aa9" onclick="return openLink(event,'a99876aa9')">Greenpeace Criticises Lack of Wetland Protection in Northern Metropolis Development Plan</a></h3>
         <div class="meta" id="meta-a99876aa9"><span class="topic c-env">Environment</span><span class="src">Hong Kong Free Press</span><span>18 Sep 2026</span></div>
         <div id="body-a99876aa9" data-src="a/a99876aa9.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="env"><div class="tile c-env" lang="zh-Hant"><div class="tile-type" style="--n:6.85"><span class="tile-l">海豚襲港</span><span class="tile-l">破<mark>36.9度</mark>紀錄</span><span class="tile-s">天文台錄得史上最熱一天</span></div></div>
+      <article class="story mag-card" data-cat="env"><div class="tile c-env" lang="zh-Hant"><div class="tile-type" style="--n:6.85"><span class="tile-l">海豚襲港</span><span class="tile-l">破<mark>36.9度</mark>紀錄</span><span class="tile-s" lang="en">record-breaking heat</span></div></div>
         <h3 class="story-t" id="hl-a7ac01081"><a href="#a7ac01081" onclick="return openLink(event,'a7ac01081')">Hong Kong Logs Hottest Day on Record as Typhoon Dolphin Brings Extreme Heat</a></h3>
         <div class="meta" id="meta-a7ac01081"><span class="topic c-env">Environment</span><span class="src">Hong Kong Free Press</span><span>14 Sep 2026</span></div>
         <div id="body-a7ac01081" data-src="a/a7ac01081.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="env"><div class="tile c-urban" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l"><mark>酷熱風險</mark></span><span class="tile-l">長者受困</span><span class="tile-s">四成長者居高危地區</span></div></div>
+      <article class="story mag-card" data-cat="env"><div class="tile c-urban" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l"><mark>酷熱風險</mark></span><span class="tile-l">長者受困</span><span class="tile-s" lang="en">heat shelter</span></div></div>
         <h3 class="story-t" id="hl-ae70c1e6b"><a href="#ae70c1e6b" onclick="return openLink(event,'ae70c1e6b')">Nearly 40% of Hong Kong's Elderly Face Medium to Extreme Heat Risk, Greenpeace Study Finds</a></h3>
         <div class="meta" id="meta-ae70c1e6b"><span class="topic c-env">Environment</span><span class="src">Hong Kong Free Press</span><span>11 Sep 2026</span></div>
         <div id="body-ae70c1e6b" data-src="a/ae70c1e6b.html" hidden></div>
@@ -1089,27 +1094,27 @@
     <div class="mag-head"><h2 class="mag-h2">HK Culture</h2>
       <button class="see-all home-only" onclick="filterCards('hk')">See all<span class="ico-r"><svg class="ico" aria-hidden="true"><use href="#i-right"/></svg></span></button></div>
     <div class="mag-grid">
-      <article class="story mag-card" data-cat="hk"><div class="tile c-global" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l"><mark>12</mark>古蹟</span><span class="tile-l">周遊北都</span><span class="tile-s">重建前夕的導賞活動</span></div></div>
+      <article class="story mag-card" data-cat="hk"><div class="tile c-global" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l"><mark>12</mark>古蹟</span><span class="tile-l">周遊北都</span><span class="tile-s" lang="en">declared monument</span></div></div>
         <h3 class="story-t" id="hl-aaae21b7e"><a href="#aaae21b7e" onclick="return openLink(event,'aaae21b7e')">Heritage Fiesta Invites Hong Kong's Youth to Rediscover the Northern Metropolis's Past</a></h3>
         <div class="meta" id="meta-aaae21b7e"><span class="topic c-hk">HK Culture</span><span class="src">SCMP</span><span>15 Dec 2026</span></div>
         <div id="body-aaae21b7e" data-src="a/aaae21b7e.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="hk"><div class="tile c-arts" lang="zh-Hant"><div class="tile-type" style="--n:7.45"><span class="tile-l">全港<mark>僅存</mark>龍窰</span><span class="tile-l">辦藝術節救遺產</span><span class="tile-s">屯門龍窰續命工程</span></div></div>
+      <article class="story mag-card" data-cat="hk"><div class="tile c-arts" lang="zh-Hant"><div class="tile-type" style="--n:7.45"><span class="tile-l">全港<mark>僅存</mark>龍窰</span><span class="tile-l">辦藝術節救遺產</span><span class="tile-s" lang="en">intangible cultural heritage</span></div></div>
         <h3 class="story-t" id="hl-a8d1f7610"><a href="#a8d1f7610" onclick="return openLink(event,'a8d1f7610')">Hong Kong's Last Dragon Kiln Finds New Life Through Local Ceramic Art Fair</a></h3>
         <div class="meta" id="meta-a8d1f7610"><span class="topic c-hk">HK Culture</span><span class="src">SCMP</span><span>12 Dec 2026</span></div>
         <div id="body-a8d1f7610" data-src="a/a8d1f7610.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="hk"><div class="tile c-health" lang="zh-Hant"><div class="tile-type" style="--n:6.45"><span class="tile-l"><mark>七百年</mark>蠔業</span><span class="tile-l">靠超級蠔翻身</span><span class="tile-s">蠔隻死亡率曾達八成</span></div></div>
+      <article class="story mag-card" data-cat="hk"><div class="tile c-health" lang="zh-Hant"><div class="tile-type" style="--n:6.45"><span class="tile-l"><mark>七百年</mark>蠔業</span><span class="tile-l">靠超級蠔翻身</span><span class="tile-s" lang="en">genomic selection</span></div></div>
         <h3 class="story-t" id="hl-a7be97896"><a href="#a7be97896" onclick="return openLink(event,'a7be97896')">Hong Kong's 700-Year-Old Oyster Industry Goes Hi-Tech With a 'Super' Specimen</a></h3>
         <div class="meta" id="meta-a7be97896"><span class="topic c-hk">HK Culture</span><span class="src">SCMP</span><span>8 Nov 2026</span></div>
         <div id="body-a7be97896" data-src="a/a7be97896.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="hk"><div class="tile c-econ" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">廟會爆棚</span><span class="tile-l"><mark>十八萬人</mark></span><span class="tile-s">廟會辦足二十年</span></div></div>
+      <article class="story mag-card" data-cat="hk"><div class="tile c-econ" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">廟會爆棚</span><span class="tile-l"><mark>十八萬人</mark></span><span class="tile-s" lang="en">intangible heritage</span></div></div>
         <h3 class="story-t" id="hl-a3a08dedf"><a href="#a3a08dedf" onclick="return openLink(event,'a3a08dedf')">Tai Kok Tsui Temple Fair Draws Record 180,000 in 20th-Anniversary Celebration</a></h3>
         <div class="meta" id="meta-a3a08dedf"><span class="topic c-hk">HK Culture</span><span class="src">The Standard</span><span>5 Nov 2026</span></div>
         <div id="body-a3a08dedf" data-src="a/a3a08dedf.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="hk"><div class="tile c-sports" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">廟宇清真寺</span><span class="tile-l"><mark>同列古蹟</mark></span><span class="tile-s">監獄內寺廟首現保護</span></div></div>
+      <article class="story mag-card" data-cat="hk"><div class="tile c-sports" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">廟宇清真寺</span><span class="tile-l"><mark>同列古蹟</mark></span><span class="tile-s" lang="en">declared monument</span></div></div>
         <h3 class="story-t" id="hl-ae41a8cfb"><a href="#ae41a8cfb" onclick="return openLink(event,'ae41a8cfb')">Two Historic Buildings Declared Monuments: Wan Chai's Hung Shing Temple and Stanley Mosque</a></h3>
         <div class="meta" id="meta-ae41a8cfb"><span class="topic c-hk">HK Culture</span><span class="src">The Standard</span><span>9 Oct 2026</span></div>
         <div id="body-ae41a8cfb" data-src="a/ae41a8cfb.html" hidden></div>
@@ -1119,7 +1124,7 @@
         <div class="meta" id="meta-ae40ba514"><span class="topic c-hk">HK Culture</span><span class="src">Zolima CityMag</span><span>28 Sep 2026</span></div>
         <div id="body-ae40ba514" data-src="a/ae40ba514.html" data-photo="covers/ae40ba514.jpg" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="hk"><div class="tile c-tech" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l"><mark>花燈薈萃</mark></span><span class="tile-l">首辦國際展</span><span class="tile-s">維園三千花燈賀中秋</span></div></div>
+      <article class="story mag-card" data-cat="hk"><div class="tile c-tech" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l"><mark>花燈薈萃</mark></span><span class="tile-l">首辦國際展</span><span class="tile-s" lang="en">citywide celebration</span></div></div>
         <h3 class="story-t" id="hl-a0e28934e"><a href="#a0e28934e" onclick="return openLink(event,'a0e28934e')">Hong Kong Stages First International Lantern Spectacular for Mid-Autumn Festival</a></h3>
         <div class="meta" id="meta-a0e28934e"><span class="topic c-hk">HK Culture</span><span class="src">The Standard</span><span>14 Sep 2026</span></div>
         <div id="body-a0e28934e" data-src="a/a0e28934e.html" hidden></div>
@@ -1130,42 +1135,42 @@
     <div class="mag-head"><h2 class="mag-h2">Pop Culture</h2>
       <button class="see-all home-only" onclick="filterCards('pop')">See all<span class="ico-r"><svg class="ico" aria-hidden="true"><use href="#i-right"/></svg></span></button></div>
     <div class="mag-grid">
-      <article class="story mag-card" data-cat="pop"><div class="tile c-pop" lang="zh-Hant"><div class="tile-type" style="--n:6.45"><span class="tile-l"><mark>280萬</mark>人潮</span><span class="tile-l">巨星接力開騷</span><span class="tile-s">巨星陣容陸續有來</span></div></div>
+      <article class="story mag-card" data-cat="pop"><div class="tile c-pop" lang="zh-Hant"><div class="tile-type" style="--n:6.45"><span class="tile-l"><mark>280萬</mark>人潮</span><span class="tile-l">巨星接力開騷</span><span class="tile-s" lang="en">mega-event venue</span></div></div>
         <h3 class="story-t" id="hl-aaef6068d"><a href="#aaef6068d" onclick="return openLink(event,'aaef6068d')">Kai Tak Sports Park Tops 2.8 Million Visitors, Gears Up to Host BTS and Bruno Mars</a></h3>
         <div class="meta" id="meta-aaef6068d"><span class="topic c-pop">Pop Culture</span><span class="src">The Standard</span><span>13 Nov 2026</span></div>
         <div id="body-aaef6068d" data-src="a/aaef6068d.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="pop"><div class="tile c-env" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">巨星過港率</span><span class="tile-l">僅<mark>21%</mark></span><span class="tile-s">智庫促革新票務場地</span></div></div>
+      <article class="story mag-card" data-cat="pop"><div class="tile c-env" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">巨星過港率</span><span class="tile-l">僅<mark>21%</mark></span><span class="tile-s" lang="en">concert economy</span></div></div>
         <h3 class="story-t" id="hl-aebd151cd"><a href="#aebd151cd" onclick="return openLink(event,'aebd151cd')">Think Tank Urges Hong Kong to Overhaul Ticketing and Venue Rules to Win Back World Tours</a></h3>
         <div class="meta" id="meta-aebd151cd"><span class="topic c-pop">Pop Culture</span><span class="src">HKFP</span><span>10 Nov 2026</span></div>
         <div id="body-aebd151cd" data-src="a/aebd151cd.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="pop"><div class="tile c-urban" lang="zh-Hant"><div class="tile-type" style="--n:6.45"><span class="tile-l">經典重現</span><span class="tile-l"><mark>啓德</mark>三場開騷</span><span class="tile-s">BigBang連開三場演唱會</span></div></div>
+      <article class="story mag-card" data-cat="pop"><div class="tile c-urban" lang="zh-Hant"><div class="tile-type" style="--n:6.45"><span class="tile-l">經典重現</span><span class="tile-l"><mark>啓德</mark>三場開騷</span><span class="tile-s" lang="en">comeback tour</span></div></div>
         <h3 class="story-t" id="hl-a5a26577c"><a href="#a5a26577c" onclick="return openLink(event,'a5a26577c')">BigBang Set for Three-Night Comeback at Kai Tak Stadium as 'Cosmos' World Tour Hits Hong Kong</a></h3>
         <div class="meta" id="meta-a5a26577c"><span class="topic c-pop">Pop Culture</span><span class="src">Time Out Hong Kong</span><span>27 Sep 2026</span></div>
         <div id="body-a5a26577c" data-src="a/a5a26577c.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="pop"><div class="tile c-social" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">粵韓流行</span><span class="tile-l">誰能<mark>走出去</mark></span><span class="tile-s">本地復甦對比全球系統輸出</span></div></div>
+      <article class="story mag-card" data-cat="pop"><div class="tile c-social" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">粵韓流行</span><span class="tile-l">誰能<mark>走出去</mark></span><span class="tile-s" lang="en">cultural export</span></div></div>
         <h3 class="story-t" id="hl-a5cf98412"><a href="#a5cf98412" onclick="return openLink(event,'a5cf98412')">Why K-pop Conquered Global Pop Culture While Cantopop and C-pop Lagged Behind</a></h3>
         <div class="meta" id="meta-a5cf98412"><span class="topic c-pop">Pop Culture</span><span class="src">Time</span><span>22 Sep 2026</span></div>
         <div id="body-a5cf98412" data-src="a/a5cf98412.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="pop"><div class="tile c-career" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l"><mark>千人迎接</mark></span><span class="tile-l">韓流女團</span><span class="tile-s">歌迷通宵排隊等候</span></div></div>
+      <article class="story mag-card" data-cat="pop"><div class="tile c-career" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l"><mark>千人迎接</mark></span><span class="tile-l">韓流女團</span><span class="tile-s" lang="en">overnight queuing culture</span></div></div>
         <h3 class="story-t" id="hl-a8880cf33"><a href="#a8880cf33" onclick="return openLink(event,'a8880cf33')">BABYMONSTER Draws Over 1,000 Fans at Tsim Sha Tsui Appearance</a></h3>
         <div class="meta" id="meta-a8880cf33"><span class="topic c-pop">Pop Culture</span><span class="src">The Standard</span><span>19 Sep 2026</span></div>
         <div id="body-a8880cf33" data-src="a/a8880cf33.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="pop"><div class="tile c-hk" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">少女追星</span><span class="tile-l">累家<mark>斷津貼</mark></span><span class="tile-s">演唱會門票引發福利爭論</span></div></div>
+      <article class="story mag-card" data-cat="pop"><div class="tile c-hk" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">少女追星</span><span class="tile-l">累家<mark>斷津貼</mark></span><span class="tile-s" lang="en">welfare subsidy</span></div></div>
         <h3 class="story-t" id="hl-a7773b80c"><a href="#a7773b80c" onclick="return openLink(event,'a7773b80c')">China Teen's Hong Kong Concert Trip Costs Family Government Subsidies, Sparking Mixed Reaction</a></h3>
         <div class="meta" id="meta-a7773b80c"><span class="topic c-pop">Pop Culture</span><span class="src">SCMP</span><span>13 Sep 2026</span></div>
         <div id="body-a7773b80c" data-src="a/a7773b80c.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="pop"><div class="tile c-global" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l"><mark>啟德開騷</mark></span><span class="tile-l">樂壇熱潮</span><span class="tile-s">韓流本地樂壇並駕齊驅</span></div></div>
+      <article class="story mag-card" data-cat="pop"><div class="tile c-global" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l"><mark>啟德開騷</mark></span><span class="tile-l">樂壇熱潮</span><span class="tile-s" lang="en">regional entertainment hub</span></div></div>
         <h3 class="story-t" id="hl-a12ee2329"><a href="#a12ee2329" onclick="return openLink(event,'a12ee2329')">Kai Tak Stadium Cements Hong Kong's Status as Asia's Live Music Hub</a></h3>
         <div class="meta" id="meta-a12ee2329"><span class="topic c-pop">Pop Culture</span><span class="src">The Standard</span><span>10 Sep 2026</span></div>
         <div id="body-a12ee2329" data-src="a/a12ee2329.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="pop"><div class="tile c-arts" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">亞洲站</span><span class="tile-l">全數<mark>押後</mark></span><span class="tile-s">啟德首秀告吹惹不滿</span></div></div>
+      <article class="story mag-card" data-cat="pop"><div class="tile c-arts" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">亞洲站</span><span class="tile-l">全數<mark>押後</mark></span><span class="tile-s" lang="en">non-refundable booking</span></div></div>
         <h3 class="story-t" id="hl-aa4d0548b"><a href="#aa4d0548b" onclick="return openLink(event,'aa4d0548b')">Post Malone Postpones Hong Kong Stadium Concert, Leaving Fans Frustrated</a></h3>
         <div class="meta" id="meta-aa4d0548b"><span class="topic c-pop">Pop Culture</span><span class="src">SCMP</span><span>7 Sep 2026</span></div>
         <div id="body-aa4d0548b" data-src="a/aa4d0548b.html" hidden></div>
@@ -1176,37 +1181,37 @@
     <div class="mag-head"><h2 class="mag-h2">Social Trends</h2>
       <button class="see-all home-only" onclick="filterCards('social')">See all<span class="ico-r"><svg class="ico" aria-hidden="true"><use href="#i-right"/></svg></span></button></div>
     <div class="mag-grid">
-      <article class="story mag-card" data-cat="social"><div class="tile c-social" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">血庫僅夠</span><span class="tile-l">撐<mark>4</mark>日</span><span class="tile-s">年輕捐血者銳減</span></div></div>
+      <article class="story mag-card" data-cat="social"><div class="tile c-social" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">血庫僅夠</span><span class="tile-l">撐<mark>4</mark>日</span><span class="tile-s" lang="en">blood reserve</span></div></div>
         <h3 class="story-t" id="hl-a769356ec"><a href="#a769356ec" onclick="return openLink(event,'a769356ec')">Hong Kong Blood Reserves Fall to Four Days Amid Youth Donor Slump</a></h3>
         <div class="meta" id="meta-a769356ec"><span class="topic c-social">Social Trends</span><span class="src">SCMP</span><span>16 Dec 2026</span></div>
         <div id="body-a769356ec" data-src="a/a769356ec.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="social"><div class="tile c-career" lang="zh-Hant"><div class="tile-type" style="--n:7.45"><span class="tile-l">學生淪招募目標</span><span class="tile-l"><mark>58人</mark>被捕</span><span class="tile-s">黑幫瞄準校園及網絡</span></div></div>
+      <article class="story mag-card" data-cat="social"><div class="tile c-career" lang="zh-Hant"><div class="tile-type" style="--n:7.45"><span class="tile-l">學生淪招募目標</span><span class="tile-l"><mark>58人</mark>被捕</span><span class="tile-s" lang="en">organised crime</span></div></div>
         <h3 class="story-t" id="hl-a85e41f41"><a href="#a85e41f41" onclick="return openLink(event,'a85e41f41')">Police Warn Parents as Gangs Recruit Teenagers Through Online Games</a></h3>
         <div class="meta" id="meta-a85e41f41"><span class="topic c-social">Social Trends</span><span class="src">The Standard</span><span>1 Nov 2026</span></div>
         <div id="body-a85e41f41" data-src="a/a85e41f41.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="social"><div class="tile c-hk" lang="zh-Hant"><div class="tile-type" style="--n:5.25"><span class="tile-l">欺凌個案</span><span class="tile-l">三年升<mark>32%</mark></span><span class="tile-s">教育局：年均496宗</span></div></div>
+      <article class="story mag-card" data-cat="social"><div class="tile c-hk" lang="zh-Hant"><div class="tile-type" style="--n:5.25"><span class="tile-l">欺凌個案</span><span class="tile-l">三年升<mark>32%</mark></span><span class="tile-s" lang="en">bullying case</span></div></div>
         <h3 class="story-t" id="hl-a063d46fc"><a href="#a063d46fc" onclick="return openLink(event,'a063d46fc')">School Bullying Cases in Hong Kong Rise 32% to Nearly 500 a Year</a></h3>
         <div class="meta" id="meta-a063d46fc"><span class="topic c-social">Social Trends</span><span class="src">SCMP</span><span>27 Oct 2026</span></div>
         <div id="body-a063d46fc" data-src="a/a063d46fc.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="social"><div class="tile c-global" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">首間兒童</span><span class="tile-l"><mark>精神科病房</mark></span><span class="tile-s">葵涌醫院重建後啟用</span></div></div>
+      <article class="story mag-card" data-cat="social"><div class="tile c-global" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">首間兒童</span><span class="tile-l"><mark>精神科病房</mark></span><span class="tile-s" lang="en">redevelopment scheme</span></div></div>
         <h3 class="story-t" id="hl-ad19e5fc2"><a href="#ad19e5fc2" onclick="return openLink(event,'ad19e5fc2')">Hong Kong Opens First Dedicated Psychiatric Facility for Children and Teenagers</a></h3>
         <div class="meta" id="meta-ad19e5fc2"><span class="topic c-social">Social Trends</span><span class="src">SCMP</span><span>30 Sep 2026</span></div>
         <div id="body-ad19e5fc2" data-src="a/ad19e5fc2.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="social"><div class="tile c-arts" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">新學年</span><span class="tile-l">重視<mark>身心</mark></span><span class="tile-s">社評呼籲學校家庭同心支援</span></div></div>
+      <article class="story mag-card" data-cat="social"><div class="tile c-arts" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">新學年</span><span class="tile-l">重視<mark>身心</mark></span><span class="tile-s" lang="en">academic pressure</span></div></div>
         <h3 class="story-t" id="hl-aeaf2bc3c"><a href="#aeaf2bc3c" onclick="return openLink(event,'aeaf2bc3c')">Editorial Urges Renewed Focus on Student Mental Health as Term Gets Under Way</a></h3>
         <div class="meta" id="meta-aeaf2bc3c"><span class="topic c-social">Social Trends</span><span class="src">Sunday Examiner</span><span>27 Sep 2026</span></div>
         <div id="body-aeaf2bc3c" data-src="a/aeaf2bc3c.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="social"><div class="tile c-health" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">焦慮指數</span><span class="tile-l"><mark>創五年新高</mark></span><span class="tile-s">學業壓力居首要原因</span></div></div>
+      <article class="story mag-card" data-cat="social"><div class="tile c-health" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">焦慮指數</span><span class="tile-l"><mark>創五年新高</mark></span><span class="tile-s" lang="en">exam-driven culture</span></div></div>
         <h3 class="story-t" id="hl-abf923330"><a href="#abf923330" onclick="return openLink(event,'abf923330')">Experts warn of 'academic pressure crisis' as student anxiety hits five-year high</a></h3>
         <div class="meta" id="meta-abf923330"><span class="topic c-social">Social Trends</span><span class="src">RTHK</span><span>17 Sep 2026</span></div>
         <div id="body-abf923330" data-src="a/abf923330.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="social"><div class="tile c-econ" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">無家者<mark>蟲患</mark></span><span class="tile-l">健康警號</span><span class="tile-s">酷熱暴雨夾擊露宿者</span></div></div>
+      <article class="story mag-card" data-cat="social"><div class="tile c-econ" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">無家者<mark>蟲患</mark></span><span class="tile-l">健康警號</span><span class="tile-s" lang="en">rough sleeper</span></div></div>
         <h3 class="story-t" id="hl-aaaa810e2"><a href="#aaaa810e2" onclick="return openLink(event,'aaaa810e2')">'Covered in bites': pests and extreme heat worsen health risks for Hong Kong's homeless, NGO warns</a></h3>
         <div class="meta" id="meta-aaaa810e2"><span class="topic c-social">Social Trends</span><span class="src">Hong Kong Free Press</span><span>8 Sep 2026</span></div>
         <div id="body-aaaa810e2" data-src="a/aaaa810e2.html" hidden></div>
@@ -1217,27 +1222,27 @@
     <div class="mag-head"><h2 class="mag-h2">Money & Shopping</h2>
       <button class="see-all home-only" onclick="filterCards('econ')">See all<span class="ico-r"><svg class="ico" aria-hidden="true"><use href="#i-right"/></svg></span></button></div>
     <div class="mag-grid">
-      <article class="story mag-card" data-cat="econ"><div class="tile c-sports" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">天星小輪</span><span class="tile-l">明年<mark>加價</mark></span><span class="tile-s">行會通過明年1月生效</span></div></div>
+      <article class="story mag-card" data-cat="econ"><div class="tile c-sports" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">天星小輪</span><span class="tile-l">明年<mark>加價</mark></span><span class="tile-s" lang="en">franchised route</span></div></div>
         <h3 class="story-t" id="hl-a2260ff78"><a href="#a2260ff78" onclick="return openLink(event,'a2260ff78')">Star Ferry Fares to Rise Again as Government Approves Smaller Increase Than Sought</a></h3>
         <div class="meta" id="meta-a2260ff78"><span class="topic c-econ">Money & Shopping</span><span class="src">The Standard</span><span>22 Oct 2026</span></div>
         <div id="body-a2260ff78" data-src="a/a2260ff78.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="econ"><div class="tile c-family" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">假期湧入</span><span class="tile-l"><mark>129萬</mark>客</span><span class="tile-s">食肆零售同創佳績</span></div></div>
+      <article class="story mag-card" data-cat="econ"><div class="tile c-family" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">假期湧入</span><span class="tile-l"><mark>129萬</mark>客</span><span class="tile-s" lang="en">occupancy rate</span></div></div>
         <h3 class="story-t" id="hl-aff98d4f5"><a href="#aff98d4f5" onclick="return openLink(event,'aff98d4f5')">Golden Week Boom Lifts Hong Kong's Retail and Dining Trade</a></h3>
         <div class="meta" id="meta-aff98d4f5"><span class="topic c-econ">Money & Shopping</span><span class="src">The Standard</span><span>6 Oct 2026</span></div>
         <div id="body-aff98d4f5" data-src="a/aff98d4f5.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="econ"><div class="tile c-tech" lang="zh-Hant"><div class="tile-type" style="--n:6.85"><span class="tile-l">通脹維持1.7%</span><span class="tile-l"><mark>水電費飆升</mark></span><span class="tile-s">住戶開支壓力漸增</span></div></div>
+      <article class="story mag-card" data-cat="econ"><div class="tile c-tech" lang="zh-Hant"><div class="tile-type" style="--n:6.85"><span class="tile-l">通脹維持1.7%</span><span class="tile-l"><mark>水電費飆升</mark></span><span class="tile-s" lang="en">underlying inflation rate</span></div></div>
         <h3 class="story-t" id="hl-a895db36c"><a href="#a895db36c" onclick="return openLink(event,'a895db36c')">Hong Kong Inflation Holds at 1.7% as Utility and Transport Costs Bite</a></h3>
         <div class="meta" id="meta-a895db36c"><span class="topic c-econ">Money & Shopping</span><span class="src">The Standard</span><span>30 Sep 2026</span></div>
         <div id="body-a895db36c" data-src="a/a895db36c.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="econ"><div class="tile c-school" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">買一送一</span><span class="tile-l">實惠<mark>成疑</mark></span><span class="tile-s">消委會籲比較單價</span></div></div>
+      <article class="story mag-card" data-cat="econ"><div class="tile c-school" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">買一送一</span><span class="tile-l">實惠<mark>成疑</mark></span><span class="tile-s" lang="en">headline discount</span></div></div>
         <h3 class="story-t" id="hl-aca037876"><a href="#aca037876" onclick="return openLink(event,'aca037876')">Consumer Watchdog Questions Value of Supermarket 'Buy-One-Get-One-Free' Deals</a></h3>
         <div class="meta" id="meta-aca037876"><span class="topic c-econ">Money & Shopping</span><span class="src">South China Morning Post</span><span>15 Sep 2026</span></div>
         <div id="body-aca037876" data-src="a/aca037876.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="econ"><div class="tile c-pop" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">燃料附加費</span><span class="tile-l">連升<mark>四個月</mark></span><span class="tile-s">中小企籲設能源補貼</span></div></div>
+      <article class="story mag-card" data-cat="econ"><div class="tile c-pop" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">燃料附加費</span><span class="tile-l">連升<mark>四個月</mark></span><span class="tile-s" lang="en">fuel clause charge</span></div></div>
         <h3 class="story-t" id="hl-a1b6f51bc"><a href="#a1b6f51bc" onclick="return openLink(event,'a1b6f51bc')">Households and Small Businesses Squeezed as Power Fuel Surcharges Soar for Fourth Straight Month</a></h3>
         <div class="meta" id="meta-a1b6f51bc"><span class="topic c-econ">Money & Shopping</span><span class="src">South China Morning Post</span><span>6 Sep 2026</span></div>
         <div id="body-a1b6f51bc" data-src="a/a1b6f51bc.html" hidden></div>
@@ -1248,37 +1253,37 @@
     <div class="mag-head"><h2 class="mag-h2">Health</h2>
       <button class="see-all home-only" onclick="filterCards('health')">See all<span class="ico-r"><svg class="ico" aria-hidden="true"><use href="#i-right"/></svg></span></button></div>
     <div class="mag-grid">
-      <article class="story mag-card" data-cat="health"><div class="tile c-econ" lang="zh-Hant"><div class="tile-type" style="--n:6.45"><span class="tile-l">捐<mark>一億五千萬</mark></span><span class="tile-l">助女性讀醫</span><span class="tile-s">三大院校各獲5000萬</span></div></div>
+      <article class="story mag-card" data-cat="health"><div class="tile c-econ" lang="zh-Hant"><div class="tile-type" style="--n:6.45"><span class="tile-l">捐<mark>一億五千萬</mark></span><span class="tile-l">助女性讀醫</span><span class="tile-s" lang="en">graduate-entry programme</span></div></div>
         <h3 class="story-t" id="hl-aac666a1c"><a href="#aac666a1c" onclick="return openLink(event,'aac666a1c')">Hong Kong Charity Pledges HK$150 Million to Train More Women as Doctors</a></h3>
         <div class="meta" id="meta-aac666a1c"><span class="topic c-health">Health</span><span class="src">SCMP</span><span>13 Dec 2026</span></div>
         <div id="body-aac666a1c" data-src="a/aac666a1c.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="health"><div class="tile c-sports" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l"><mark>立百病毒</mark></span><span class="tile-l">機場嚴防</span><span class="tile-s">每日航班加強檢查</span></div></div>
+      <article class="story mag-card" data-cat="health"><div class="tile c-sports" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l"><mark>立百病毒</mark></span><span class="tile-l">機場嚴防</span><span class="tile-s" lang="en">import a case</span></div></div>
         <h3 class="story-t" id="hl-a6b012d49"><a href="#a6b012d49" onclick="return openLink(event,'a6b012d49')">Hong Kong Steps Up Airport Checks Over Nipah Virus Outbreak</a></h3>
         <div class="meta" id="meta-a6b012d49"><span class="topic c-health">Health</span><span class="src">SCMP</span><span>11 Dec 2026</span></div>
         <div id="body-a6b012d49" data-src="a/a6b012d49.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="health"><div class="tile c-family" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">拍眼底</span><span class="tile-l">揪出<mark>腦退化</mark></span><span class="tile-s">黃大仙免費篩查2700長者</span></div></div>
+      <article class="story mag-card" data-cat="health"><div class="tile c-family" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">拍眼底</span><span class="tile-l">揪出<mark>腦退化</mark></span><span class="tile-s" lang="en">early detection</span></div></div>
         <h3 class="story-t" id="hl-ad1306d65"><a href="#ad1306d65" onclick="return openLink(event,'ad1306d65')">CUHK to Offer Free AI Eye-Scan Dementia Screening to 2,700 Elderly Residents in Wong Tai Sin</a></h3>
         <div class="meta" id="meta-ad1306d65"><span class="topic c-health">Health</span><span class="src">SCMP</span><span>12 Nov 2026</span></div>
         <div id="body-ad1306d65" data-src="a/ad1306d65.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="health"><div class="tile c-tech" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">醫學院</span><span class="tile-l">能解<mark>醫生荒</mark></span><span class="tile-s">科大目標2028年收生</span></div></div>
+      <article class="story mag-card" data-cat="health"><div class="tile c-tech" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">醫學院</span><span class="tile-l">能解<mark>醫生荒</mark></span><span class="tile-s" lang="en">doctor shortage</span></div></div>
         <h3 class="story-t" id="hl-ac99b81bc"><a href="#ac99b81bc" onclick="return openLink(event,'ac99b81bc')">Can Hong Kong's Third Medical School Ease the Doctor Shortage?</a></h3>
         <div class="meta" id="meta-ac99b81bc"><span class="topic c-health">Health</span><span class="src">The Standard</span><span>29 Oct 2026</span></div>
         <div id="body-ac99b81bc" data-src="a/ac99b81bc.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="health"><div class="tile c-school" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">全港<mark>最大</mark></span><span class="tile-l">醫院啟用</span><span class="tile-s">長者轉車近兩小時</span></div></div>
+      <article class="story mag-card" data-cat="health"><div class="tile c-school" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">全港<mark>最大</mark></span><span class="tile-l">醫院啟用</span><span class="tile-s" lang="en">phased operations</span></div></div>
         <h3 class="story-t" id="hl-afbc4a69a"><a href="#afbc4a69a" onclick="return openLink(event,'afbc4a69a')">Kai Tak Hospital Opens Its Doors, But Elderly Patients Struggle to Get There</a></h3>
         <div class="meta" id="meta-afbc4a69a"><span class="topic c-health">Health</span><span class="src">The Standard</span><span>6 Oct 2026</span></div>
         <div id="body-afbc4a69a" data-src="a/afbc4a69a.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="health"><div class="tile c-pop" lang="zh-Hant"><div class="tile-type" style="--n:5.65"><span class="tile-l">午膳中毒</span><span class="tile-l"><mark>39師生不適</mark></span><span class="tile-s">課室分餐模式惹交叉污染疑慮</span></div></div>
+      <article class="story mag-card" data-cat="health"><div class="tile c-pop" lang="zh-Hant"><div class="tile-type" style="--n:5.65"><span class="tile-l">午膳中毒</span><span class="tile-l"><mark>39師生不適</mark></span><span class="tile-s" lang="en">unannounced inspection</span></div></div>
         <h3 class="story-t" id="hl-adf23a87a"><a href="#adf23a87a" onclick="return openLink(event,'adf23a87a')">Food Poisoning Cluster Sickens 39 at Sha Tin Primary School, Prompting Scrutiny of Lunch Suppliers</a></h3>
         <div class="meta" id="meta-adf23a87a"><span class="topic c-health">Health</span><span class="src">SCMP</span><span>22 Sep 2026</span></div>
         <div id="body-adf23a87a" data-src="a/adf23a87a.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="health"><div class="tile c-env" lang="zh-Hant"><div class="tile-type" style="--n:6.45"><span class="tile-l">暑季流感升</span><span class="tile-l">籲幼童<mark>速接種</mark></span><span class="tile-s">衛生處籲從速接種疫苗</span></div></div>
+      <article class="story mag-card" data-cat="health"><div class="tile c-env" lang="zh-Hant"><div class="tile-type" style="--n:6.45"><span class="tile-l">暑季流感升</span><span class="tile-l">籲幼童<mark>速接種</mark></span><span class="tile-s" lang="en">bolster immunity</span></div></div>
         <h3 class="story-t" id="hl-ab48ebbd1"><a href="#ab48ebbd1" onclick="return openLink(event,'ab48ebbd1')">Hong Kong Parents Urged to Vaccinate Children as Summer Flu Cases Climb</a></h3>
         <div class="meta" id="meta-ab48ebbd1"><span class="topic c-health">Health</span><span class="src">Hong Kong Free Press</span><span>15 Sep 2026</span></div>
         <div id="body-ab48ebbd1" data-src="a/ab48ebbd1.html" hidden></div>
@@ -1289,22 +1294,22 @@
     <div class="mag-head"><h2 class="mag-h2">Travel & Tourism</h2>
       <button class="see-all home-only" onclick="filterCards('global')">See all<span class="ico-r"><svg class="ico" aria-hidden="true"><use href="#i-right"/></svg></span></button></div>
     <div class="mag-grid">
-      <article class="story mag-card" data-cat="global"><div class="tile c-health" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">幻彩詠香江</span><span class="tile-l">出演<mark>尾場</mark></span><span class="tile-s">11月18日告別演出</span></div></div>
+      <article class="story mag-card" data-cat="global"><div class="tile c-health" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">幻彩詠香江</span><span class="tile-l">出演<mark>尾場</mark></span><span class="tile-s" lang="en">cultural icon</span></div></div>
         <h3 class="story-t" id="hl-afe1e9fc2"><a href="#afe1e9fc2" onclick="return openLink(event,'afe1e9fc2')">Hong Kong's Symphony of Lights to Take Its Final Bow After Two Decades</a></h3>
         <div class="meta" id="meta-afe1e9fc2"><span class="topic c-global">Travel & Tourism</span><span class="src">The Standard</span><span>13 Nov 2026</span></div>
         <div id="body-afe1e9fc2" data-src="a/afe1e9fc2.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="global"><div class="tile c-econ" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l"><mark>44%</mark>港人</span><span class="tile-l">北上買餸</span><span class="tile-s">深圳漸貴港人北上更遠</span></div></div>
+      <article class="story mag-card" data-cat="global"><div class="tile c-econ" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l"><mark>44%</mark>港人</span><span class="tile-l">北上買餸</span><span class="tile-s" lang="en">cost-of-living pressure</span></div></div>
         <h3 class="story-t" id="hl-ae6e3d4ab"><a href="#ae6e3d4ab" onclick="return openLink(event,'ae6e3d4ab')">Shenzhen Too Pricey? Cost-Conscious Hongkongers Dig Deeper Into Mainland China</a></h3>
         <div class="meta" id="meta-ae6e3d4ab"><span class="topic c-global">Travel & Tourism</span><span class="src">SCMP</span><span>4 Nov 2026</span></div>
         <div id="body-ae6e3d4ab" data-src="a/ae6e3d4ab.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="global"><div class="tile c-sports" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">山頂燈飾</span><span class="tile-l"><mark>觸礁告終</mark></span><span class="tile-s">居民批破壞山景</span></div></div>
+      <article class="story mag-card" data-cat="global"><div class="tile c-sports" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">山頂燈飾</span><span class="tile-l"><mark>觸礁告終</mark></span><span class="tile-s" lang="en">stakeholder engagement</span></div></div>
         <h3 class="story-t" id="hl-ac25cf8b9"><a href="#ac25cf8b9" onclick="return openLink(event,'ac25cf8b9')">Hong Kong Scraps Lighting Attraction at The Peak After Public Outcry</a></h3>
         <div class="meta" id="meta-ac25cf8b9"><span class="topic c-global">Travel & Tourism</span><span class="src">South China Morning Post</span><span>3 Nov 2026</span></div>
         <div id="body-ac25cf8b9" data-src="a/ac25cf8b9.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="global"><div class="tile c-family" lang="zh-Hant"><div class="tile-type" style="--n:6.45"><span class="tile-l">黃金週<mark>爆客</mark></span><span class="tile-l">生態景點超載</span><span class="tile-s">破邊洲率先限流</span></div></div>
+      <article class="story mag-card" data-cat="global"><div class="tile c-family" lang="zh-Hant"><div class="tile-type" style="--n:6.45"><span class="tile-l">黃金週<mark>爆客</mark></span><span class="tile-l">生態景點超載</span><span class="tile-s" lang="en">eco-sensitive site</span></div></div>
         <h3 class="story-t" id="hl-a54f26cc3"><a href="#a54f26cc3" onclick="return openLink(event,'a54f26cc3')">Golden Week Crowds Test Hong Kong's Eco-Sensitive Sites</a></h3>
         <div class="meta" id="meta-a54f26cc3"><span class="topic c-global">Travel & Tourism</span><span class="src">South China Morning Post</span><span>5 Oct 2026</span></div>
         <div id="body-a54f26cc3" data-src="a/a54f26cc3.html" hidden></div>
@@ -1315,27 +1320,27 @@
     <div class="mag-head"><h2 class="mag-h2">City Living</h2>
       <button class="see-all home-only" onclick="filterCards('urban')">See all<span class="ico-r"><svg class="ico" aria-hidden="true"><use href="#i-right"/></svg></span></button></div>
     <div class="mag-grid">
-      <article class="story mag-card" data-cat="urban"><div class="tile c-career" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">學生宿舍</span><span class="tile-l">租金<mark>狂升</mark></span><span class="tile-s">內地生湧港供不應求</span></div></div>
+      <article class="story mag-card" data-cat="urban"><div class="tile c-career" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">學生宿舍</span><span class="tile-l">租金<mark>狂升</mark></span><span class="tile-s" lang="en">purpose-built student housing</span></div></div>
         <h3 class="story-t" id="hl-a62301fb8"><a href="#a62301fb8" onclick="return openLink(event,'a62301fb8')">Can Hong Kong's Student Housing Boom Keep Growing?</a></h3>
         <div class="meta" id="meta-a62301fb8"><span class="topic c-urban">City Living</span><span class="src">SCMP</span><span>10 Dec 2026</span></div>
         <div id="body-a62301fb8" data-src="a/a62301fb8.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="urban"><div class="tile c-hk" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l"><mark>500萬</mark>裝</span><span class="tile-l">防撞欄柱</span><span class="tile-s">居民憂影響街景人流</span></div></div>
+      <article class="story mag-card" data-cat="urban"><div class="tile c-hk" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l"><mark>500萬</mark>裝</span><span class="tile-l">防撞欄柱</span><span class="tile-s" lang="en">crowd-flow data</span></div></div>
         <h3 class="story-t" id="hl-ad6f66e69"><a href="#ad6f66e69" onclick="return openLink(event,'ad6f66e69')">Causeway Bay's HK$5 Million Anti-Ram Bollards Spark Streetscape Debate</a></h3>
         <div class="meta" id="meta-ad6f66e69"><span class="topic c-urban">City Living</span><span class="src">SCMP</span><span>7 Nov 2026</span></div>
         <div id="body-ad6f66e69" data-src="a/ad6f66e69.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="urban"><div class="tile c-global" lang="zh-Hant"><div class="tile-type" style="--n:6.45"><span class="tile-l">新口岸啟用</span><span class="tile-l">日均<mark>五萬</mark>人次</span><span class="tile-s">聯合查驗五分鐘過關</span></div></div>
+      <article class="story mag-card" data-cat="urban"><div class="tile c-global" lang="zh-Hant"><div class="tile-type" style="--n:6.45"><span class="tile-l">新口岸啟用</span><span class="tile-l">日均<mark>五萬</mark>人次</span><span class="tile-s" lang="en">passenger throughput</span></div></div>
         <h3 class="story-t" id="hl-a12f3a166"><a href="#a12f3a166" onclick="return openLink(event,'a12f3a166')">New Huanggang Port Opens Monday With Initial 50,000 Daily Travellers</a></h3>
         <div class="meta" id="meta-a12f3a166"><span class="topic c-urban">City Living</span><span class="src">The Standard</span><span>12 Oct 2026</span></div>
         <div id="body-a12f3a166" data-src="a/a12f3a166.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="urban"><div class="tile c-arts" lang="zh-Hant"><div class="tile-type" style="--n:4.65"><span class="tile-l"><mark>14</mark>戶申請</span><span class="tile-l">劃分出租</span><span class="tile-s">房屋局：出租前須先補地價</span></div></div>
+      <article class="story mag-card" data-cat="urban"><div class="tile c-arts" lang="zh-Hant"><div class="tile-type" style="--n:4.65"><span class="tile-l"><mark>14</mark>戶申請</span><span class="tile-l">劃分出租</span><span class="tile-s" lang="en">substandard housing</span></div></div>
         <h3 class="story-t" id="hl-a8f7a3447"><a href="#a8f7a3447" onclick="return openLink(event,'a8f7a3447')">Bid to Turn Subsidised Flats into Subdivided Units Sparks Abuse Fears</a></h3>
         <div class="meta" id="meta-a8f7a3447"><span class="topic c-urban">City Living</span><span class="src">SCMP</span><span>8 Oct 2026</span></div>
         <div id="body-a8f7a3447" data-src="a/a8f7a3447.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="urban"><div class="tile c-health" lang="zh-Hant"><div class="tile-type" style="--n:6.45"><span class="tile-l">東涌三座</span><span class="tile-l">混凝土<mark>未達標</mark></span><span class="tile-s">房署下令加做強度測試</span></div></div>
+      <article class="story mag-card" data-cat="urban"><div class="tile c-health" lang="zh-Hant"><div class="tile-type" style="--n:6.45"><span class="tile-l">東涌三座</span><span class="tile-l">混凝土<mark>未達標</mark></span><span class="tile-s" lang="en">structural integrity</span></div></div>
         <h3 class="story-t" id="hl-ac37c3ed3"><a href="#ac37c3ed3" onclick="return openLink(event,'ac37c3ed3')">Quality Concerns Prompt Further Tests on Concrete Used in 3 Public Housing Blocks</a></h3>
         <div class="meta" id="meta-ac37c3ed3"><span class="topic c-urban">City Living</span><span class="src">SCMP</span><span>13 Sep 2026</span></div>
         <div id="body-ac37c3ed3" data-src="a/ac37c3ed3.html" hidden></div>
@@ -1346,22 +1351,22 @@
     <div class="mag-head"><h2 class="mag-h2">Safety & Scams</h2>
       <button class="see-all home-only" onclick="filterCards('law')">See all<span class="ico-r"><svg class="ico" aria-hidden="true"><use href="#i-right"/></svg></span></button></div>
     <div class="mag-grid">
-      <article class="story mag-card" data-cat="law"><div class="tile c-pop" lang="zh-Hant"><div class="tile-type" style="--n:4.85"><span class="tile-l">一周瘋狂</span><span class="tile-l">蝕<mark>6000萬</mark></span><span class="tile-s">一人損失4500萬</span></div></div>
+      <article class="story mag-card" data-cat="law"><div class="tile c-pop" lang="zh-Hant"><div class="tile-type" style="--n:4.85"><span class="tile-l">一周瘋狂</span><span class="tile-l">蝕<mark>6000萬</mark></span><span class="tile-s" lang="en">investment scam</span></div></div>
         <h3 class="story-t" id="hl-ab12656ca"><a href="#ab12656ca" onclick="return openLink(event,'ab12656ca')">Investment Scams Drain Over $60 Million in a Week, Police Say</a></h3>
         <div class="meta" id="meta-ab12656ca"><span class="topic c-law">Safety & Scams</span><span class="src">The Standard</span><span>9 Nov 2026</span></div>
         <div id="body-ab12656ca" data-src="a/ab12656ca.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="law"><div class="tile c-env" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l"><mark>二千</mark>顧客</span><span class="tile-l">接獲騙案</span><span class="tile-s">航空零售商外洩資料</span></div></div>
+      <article class="story mag-card" data-cat="law"><div class="tile c-env" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l"><mark>二千</mark>顧客</span><span class="tile-l">接獲騙案</span><span class="tile-s" lang="en">data breach</span></div></div>
         <h3 class="story-t" id="hl-a71434468"><a href="#a71434468" onclick="return openLink(event,'a71434468')">Nearly 2,000 Hong Kong Airlines and Retail Customers Hit by Scam Calls After Data Breaches</a></h3>
         <div class="meta" id="meta-a71434468"><span class="topic c-law">Safety & Scams</span><span class="src">SCMP</span><span>31 Oct 2026</span></div>
         <div id="body-a71434468" data-src="a/a71434468.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="law"><div class="tile c-urban" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">學生涉騙</span><span class="tile-l">逾<mark>216萬</mark></span><span class="tile-s">十人涉洗黑錢被捕</span></div></div>
+      <article class="story mag-card" data-cat="law"><div class="tile c-urban" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">學生涉騙</span><span class="tile-l">逾<mark>216萬</mark></span><span class="tile-s" lang="en">suspected core member</span></div></div>
         <h3 class="story-t" id="hl-af8dfbc1f"><a href="#af8dfbc1f" onclick="return openLink(event,'af8dfbc1f')">Police Warn Students About Fake Job Adverts After HK$2.16m Fraud Case</a></h3>
         <div class="meta" id="meta-af8dfbc1f"><span class="topic c-law">Safety & Scams</span><span class="src">SCMP</span><span>9 Oct 2026</span></div>
         <div id="body-af8dfbc1f" data-src="a/af8dfbc1f.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="law"><div class="tile c-social" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">驗牌驗狗</span><span class="tile-l">恐變<mark>鬥犬</mark></span><span class="tile-s">打鼓嶺奪命案後修法</span></div></div>
+      <article class="story mag-card" data-cat="law"><div class="tile c-social" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">驗牌驗狗</span><span class="tile-l">恐變<mark>鬥犬</mark></span><span class="tile-s" lang="en">visual assessment</span></div></div>
         <h3 class="story-t" id="hl-aab2b405a"><a href="#aab2b405a" onclick="return openLink(event,'aab2b405a')">Pet Dogs Could Be Reclassified as Fighting Breeds During Routine Checks</a></h3>
         <div class="meta" id="meta-aab2b405a"><span class="topic c-law">Safety & Scams</span><span class="src">RTHK</span><span>4 Sep 2026</span></div>
         <div id="body-aab2b405a" data-src="a/aab2b405a.html" hidden></div>
@@ -1372,37 +1377,37 @@
     <div class="mag-head"><h2 class="mag-h2">Career</h2>
       <button class="see-all home-only" onclick="filterCards('career')">See all<span class="ico-r"><svg class="ico" aria-hidden="true"><use href="#i-right"/></svg></span></button></div>
     <div class="mag-grid">
-      <article class="story mag-card" data-cat="career"><div class="tile c-global" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">初級職位</span><span class="tile-l"><mark>買少見少</mark></span><span class="tile-s">專家：要練人類技能</span></div></div>
+      <article class="story mag-card" data-cat="career"><div class="tile c-global" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">初級職位</span><span class="tile-l"><mark>買少見少</mark></span><span class="tile-s" lang="en">entry-level vacancy</span></div></div>
         <h3 class="story-t" id="hl-a64eff7e1"><a href="#a64eff7e1" onclick="return openLink(event,'a64eff7e1')">Experts Urge Hong Kong Graduates to Sharpen ‘Human Skills’ as AI Reshapes Entry-Level Jobs</a></h3>
         <div class="meta" id="meta-a64eff7e1"><span class="topic c-career">Career</span><span class="src">The Standard</span><span>9 Dec 2026</span></div>
         <div id="body-a64eff7e1" data-src="a/a64eff7e1.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="career"><div class="tile c-arts" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l"><mark>3萬</mark>職位</span><span class="tile-l">助青年就業</span><span class="tile-s">入職六月享$6000津貼</span></div></div>
+      <article class="story mag-card" data-cat="career"><div class="tile c-arts" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l"><mark>3萬</mark>職位</span><span class="tile-l">助青年就業</span><span class="tile-s" lang="en">wage subsidy</span></div></div>
         <h3 class="story-t" id="hl-a08ac119e"><a href="#a08ac119e" onclick="return openLink(event,'a08ac119e')">Government Unveils 30,000-Place Youth Job Scheme, But Can It Deliver Lasting Careers?</a></h3>
         <div class="meta" id="meta-a08ac119e"><span class="topic c-career">Career</span><span class="src">SCMP</span><span>7 Nov 2026</span></div>
         <div id="body-a08ac119e" data-src="a/a08ac119e.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="career"><div class="tile c-health" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l"><mark>七成</mark>工人</span><span class="tile-l">工資不達標</span><span class="tile-s">工會促設配對機制</span></div></div>
+      <article class="story mag-card" data-cat="career"><div class="tile c-health" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l"><mark>七成</mark>工人</span><span class="tile-l">工資不達標</span><span class="tile-s" lang="en">wage stagnation</span></div></div>
         <h3 class="story-t" id="hl-a7647fddb"><a href="#a7647fddb" onclick="return openLink(event,'a7647fddb')">Survey Finds Severe Underemployment in Hong Kong's Construction Sector</a></h3>
         <div class="meta" id="meta-a7647fddb"><span class="topic c-career">Career</span><span class="src">The Standard</span><span>2 Nov 2026</span></div>
         <div id="body-a7647fddb" data-src="a/a7647fddb.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="career"><div class="tile c-econ" lang="zh-Hant"><div class="tile-type" style="--n:7.25"><span class="tile-l">畢業廣告跌<mark>22%</mark></span><span class="tile-l">AI搶飯碗?</span><span class="tile-s">文書職位首當其衝</span></div></div>
+      <article class="story mag-card" data-cat="career"><div class="tile c-econ" lang="zh-Hant"><div class="tile-type" style="--n:7.25"><span class="tile-l">畢業廣告跌<mark>22%</mark></span><span class="tile-l">AI搶飯碗?</span><span class="tile-s" lang="en">entry-level position</span></div></div>
         <h3 class="story-t" id="hl-ac5648cf0"><a href="#ac5648cf0" onclick="return openLink(event,'ac5648cf0')">Fresh Graduates Face a Shrinking Job Market as AI Rewrites Hiring Rules</a></h3>
         <div class="meta" id="meta-ac5648cf0"><span class="topic c-career">Career</span><span class="src">SCMP</span><span>1 Nov 2026</span></div>
         <div id="body-ac5648cf0" data-src="a/ac5648cf0.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="career"><div class="tile c-sports" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">人才來港</span><span class="tile-l">破<mark>六十九萬</mark></span><span class="tile-s">官員︓計劃見成果</span></div></div>
+      <article class="story mag-card" data-cat="career"><div class="tile c-sports" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">人才來港</span><span class="tile-l">破<mark>六十九萬</mark></span><span class="tile-s" lang="en">bear fruit</span></div></div>
         <h3 class="story-t" id="hl-ae91f7a9b"><a href="#ae91f7a9b" onclick="return openLink(event,'ae91f7a9b')">Hong Kong Talent Schemes Draw 690,000 Applications, With 320,000 Already Arrived</a></h3>
         <div class="meta" id="meta-ae91f7a9b"><span class="topic c-career">Career</span><span class="src">The Standard</span><span>25 Oct 2026</span></div>
         <div id="body-ae91f7a9b" data-src="a/ae91f7a9b.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="career"><div class="tile c-family" lang="zh-Hant"><div class="tile-type" style="--n:7.85"><span class="tile-l">失業率升至<mark>3.9%</mark></span><span class="tile-l">15.5萬人失業</span><span class="tile-s">政府稱將密切監察外圍風險</span></div></div>
+      <article class="story mag-card" data-cat="career"><div class="tile c-family" lang="zh-Hant"><div class="tile-type" style="--n:7.85"><span class="tile-l">失業率升至<mark>3.9%</mark></span><span class="tile-l">15.5萬人失業</span><span class="tile-s" lang="en">unemployment rate</span></div></div>
         <h3 class="story-t" id="hl-ab4a11cd2"><a href="#ab4a11cd2" onclick="return openLink(event,'ab4a11cd2')">Hong Kong's Unemployment Rate Climbs to 3.9% as Fresh Graduates Enter a Cooling Job Market</a></h3>
         <div class="meta" id="meta-ab4a11cd2"><span class="topic c-career">Career</span><span class="src">RTHK</span><span>23 Oct 2026</span></div>
         <div id="body-ab4a11cd2" data-src="a/ab4a11cd2.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="career"><div class="tile c-tech" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">港投招募</span><span class="tile-l"><mark>首批</mark>實習生</span><span class="tile-s">月薪11800元</span></div></div>
+      <article class="story mag-card" data-cat="career"><div class="tile c-tech" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">港投招募</span><span class="tile-l"><mark>首批</mark>實習生</span><span class="tile-s" lang="en">hands-on exposure</span></div></div>
         <h3 class="story-t" id="hl-a6ca2f7e3"><a href="#a6ca2f7e3" onclick="return openLink(event,'a6ca2f7e3')">Hong Kong Investment Corporation Launches First Full-Time Internship Scheme</a></h3>
         <div class="meta" id="meta-a6ca2f7e3"><span class="topic c-career">Career</span><span class="src">The Standard</span><span>15 Oct 2026</span></div>
         <div id="body-a6ca2f7e3" data-src="a/a6ca2f7e3.html" hidden></div>
@@ -1412,12 +1417,12 @@
         <div class="meta" id="meta-a75a5c15f"><span class="topic c-career">Career</span><span class="src">SCMP</span><span>2 Oct 2026</span></div>
         <div id="body-a75a5c15f" data-src="a/a75a5c15f.html" data-photo="covers/a75a5c15f.jpg" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="career"><div class="tile c-pop" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l"><mark>智能轉型</mark></span><span class="tile-l">飯碗告急</span><span class="tile-s">初級職位首當其衝</span></div></div>
+      <article class="story mag-card" data-cat="career"><div class="tile c-pop" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l"><mark>智能轉型</mark></span><span class="tile-l">飯碗告急</span><span class="tile-s" lang="en">workforce shift</span></div></div>
         <h3 class="story-t" id="hl-a93113c0a"><a href="#a93113c0a" onclick="return openLink(event,'a93113c0a')">Hong Kong Embraces Workforce Shift Amid AI Revolution</a></h3>
         <div class="meta" id="meta-a93113c0a"><span class="topic c-career">Career</span><span class="src">China Daily (Hong Kong Edition)</span><span>12 Sep 2026</span></div>
         <div id="body-a93113c0a" data-src="a/a93113c0a.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="career"><div class="tile c-env" lang="zh-Hant"><div class="tile-type" style="--n:5.65"><span class="tile-l">政府坦承</span><span class="tile-l">AI<mark>淘汰</mark>職位</span><span class="tile-s">畢業生職缺跌六成</span></div></div>
+      <article class="story mag-card" data-cat="career"><div class="tile c-env" lang="zh-Hant"><div class="tile-type" style="--n:5.65"><span class="tile-l">政府坦承</span><span class="tile-l">AI<mark>淘汰</mark>職位</span><span class="tile-s" lang="en">automation-driven displacement</span></div></div>
         <h3 class="story-t" id="hl-a181184cb"><a href="#a181184cb" onclick="return openLink(event,'a181184cb')">Hong Kong to Roll Out AI Upskilling Drive as Government Concedes Automation Will Displace Some Jobs</a></h3>
         <div class="meta" id="meta-a181184cb"><span class="topic c-career">Career</span><span class="src">South China Morning Post</span><span>6 Sep 2026</span></div>
         <div id="body-a181184cb" data-src="a/a181184cb.html" hidden></div>
@@ -1428,42 +1433,42 @@
     <div class="mag-head"><h2 class="mag-h2">Sports</h2>
       <button class="see-all home-only" onclick="filterCards('sports')">See all<span class="ico-r"><svg class="ico" aria-hidden="true"><use href="#i-right"/></svg></span></button></div>
     <div class="mag-grid">
-      <article class="story mag-card" data-cat="sports"><div class="tile c-family" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l"><mark>奧運席位</mark></span><span class="tile-l">非必然</span><span class="tile-s">張家朗蔡俊彥面臨新秀挑戰</span></div></div>
+      <article class="story mag-card" data-cat="sports"><div class="tile c-family" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l"><mark>奧運席位</mark></span><span class="tile-l">非必然</span><span class="tile-s" lang="en">a foregone conclusion</span></div></div>
         <h3 class="story-t" id="hl-a7874e7da"><a href="#a7874e7da" onclick="return openLink(event,'a7874e7da')">Fencing Stars Cheung Ka-long and Ryan Choi Told: Olympic Spot Not Guaranteed</a></h3>
         <div class="meta" id="meta-a7874e7da"><span class="topic c-sports">Sports</span><span class="src">SCMP</span><span>14 Dec 2026</span></div>
         <div id="body-a7874e7da" data-src="a/a7874e7da.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="sports"><div class="tile c-tech" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">田徑隊</span><span class="tile-l">亞運<mark>零獎牌</mark></span><span class="tile-s">資助制度惹爭議</span></div></div>
+      <article class="story mag-card" data-cat="sports"><div class="tile c-tech" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">田徑隊</span><span class="tile-l">亞運<mark>零獎牌</mark></span><span class="tile-s" lang="en">results-based funding</span></div></div>
         <h3 class="story-t" id="hl-a904cd38d"><a href="#a904cd38d" onclick="return openLink(event,'a904cd38d')">Hong Kong Athletics Faces Funding Reckoning After Asian Games Shutout</a></h3>
         <div class="meta" id="meta-a904cd38d"><span class="topic c-sports">Sports</span><span class="src">South China Morning Post</span><span>14 Nov 2026</span></div>
         <div id="body-a904cd38d" data-src="a/a904cd38d.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="sports"><div class="tile c-school" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">傷患纏身</span><span class="tile-l"><mark>堅拒放棄</mark></span><span class="tile-s">教練：傷勢可避免</span></div></div>
+      <article class="story mag-card" data-cat="sports"><div class="tile c-school" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">傷患纏身</span><span class="tile-l"><mark>堅拒放棄</mark></span><span class="tile-s" lang="en">overcome adversity</span></div></div>
         <h3 class="story-t" id="hl-a48c7d37b"><a href="#a48c7d37b" onclick="return openLink(event,'a48c7d37b')">Hong Kong Triathlete Vows to Keep Fighting After Painful World Cup Setback</a></h3>
         <div class="meta" id="meta-a48c7d37b"><span class="topic c-sports">Sports</span><span class="src">SCMP</span><span>10 Nov 2026</span></div>
         <div id="body-a48c7d37b" data-src="a/a48c7d37b.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="sports"><div class="tile c-pop" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">武術奪金</span><span class="tile-l">香港<mark>首金</mark></span><span class="tile-s">青奧武術首次設獎</span></div></div>
+      <article class="story mag-card" data-cat="sports"><div class="tile c-pop" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">武術奪金</span><span class="tile-l">香港<mark>首金</mark></span><span class="tile-s" lang="en">medal debut</span></div></div>
         <h3 class="story-t" id="hl-afa3607fb"><a href="#afa3607fb" onclick="return openLink(event,'afa3607fb')">Poon Hao-ran Delivers Hong Kong's First-Ever Youth Olympics Gold in Wushu</a></h3>
         <div class="meta" id="meta-afa3607fb"><span class="topic c-sports">Sports</span><span class="src">The Standard</span><span>5 Nov 2026</span></div>
         <div id="body-afa3607fb" data-src="a/afa3607fb.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="sports"><div class="tile c-env" lang="zh-Hant"><div class="tile-type" style="--n:7.45"><span class="tile-l">北部都會馬拉松</span><span class="tile-l"><mark>萬五人</mark>酷熱開跑</span><span class="tile-s">鄉議局辦百周年賽事</span></div></div>
+      <article class="story mag-card" data-cat="sports"><div class="tile c-env" lang="zh-Hant"><div class="tile-type" style="--n:7.45"><span class="tile-l">北部都會馬拉松</span><span class="tile-l"><mark>萬五人</mark>酷熱開跑</span><span class="tile-s" lang="en">inaugural edition</span></div></div>
         <h3 class="story-t" id="hl-a330f12cb"><a href="#a330f12cb" onclick="return openLink(event,'a330f12cb')">Inaugural Northern Metropolis Marathon Draws 15,000 Runners Despite Heat</a></h3>
         <div class="meta" id="meta-a330f12cb"><span class="topic c-sports">Sports</span><span class="src">RTHK</span><span>2 Nov 2026</span></div>
         <div id="body-a330f12cb" data-src="a/a330f12cb.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="sports"><div class="tile c-urban" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l"><mark>41面獎牌</mark></span><span class="tile-l">馬會獎巨款</span><span class="tile-s">硬地滾球創最佳戰績</span></div></div>
+      <article class="story mag-card" data-cat="sports"><div class="tile c-urban" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l"><mark>41面獎牌</mark></span><span class="tile-l">馬會獎巨款</span><span class="tile-s" lang="en">medal haul</span></div></div>
         <h3 class="story-t" id="hl-aa48309bd"><a href="#aa48309bd" onclick="return openLink(event,'aa48309bd')">HKJC Awards Over HK$5.5 Million to Celebrate Hong Kong Athletes at the Asian Para Games</a></h3>
         <div class="meta" id="meta-aa48309bd"><span class="topic c-sports">Sports</span><span class="src">The Standard</span><span>25 Oct 2026</span></div>
         <div id="body-aa48309bd" data-src="a/aa48309bd.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="sports"><div class="tile c-law" lang="zh-Hant"><div class="tile-type" style="--n:7.45"><span class="tile-l">劉慧茵<mark>奪金</mark></span><span class="tile-l">港隊添四銀四銅</span><span class="tile-s">殘亞運港隊累積21獎牌</span></div></div>
+      <article class="story mag-card" data-cat="sports"><div class="tile c-law" lang="zh-Hant"><div class="tile-type" style="--n:7.45"><span class="tile-l">劉慧茵<mark>奪金</mark></span><span class="tile-l">港隊添四銀四銅</span><span class="tile-s" lang="en">classification system</span></div></div>
         <h3 class="story-t" id="hl-aa492fbb7"><a href="#aa492fbb7" onclick="return openLink(event,'aa492fbb7')">Hong Kong Claims First Gold of Asian Para Games as Boccia Star Vivian Lau Triumphs in Nagoya</a></h3>
         <div class="meta" id="meta-aa492fbb7"><span class="topic c-sports">Sports</span><span class="src">SCMP</span><span>22 Oct 2026</span></div>
         <div id="body-aa492fbb7" data-src="a/aa492fbb7.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="sports"><div class="tile c-social" lang="zh-Hant"><div class="tile-type" style="--n:6.45"><span class="tile-l"><mark>六千</mark>車手</span><span class="tile-l">闖中九龍幹線</span><span class="tile-s">首次開放予單車活動</span></div></div>
+      <article class="story mag-card" data-cat="sports"><div class="tile c-social" lang="zh-Hant"><div class="tile-type" style="--n:6.45"><span class="tile-l"><mark>六千</mark>車手</span><span class="tile-l">闖中九龍幹線</span><span class="tile-s" lang="en">road closure</span></div></div>
         <h3 class="story-t" id="hl-a070253fe"><a href="#a070253fe" onclick="return openLink(event,'a070253fe')">Hong Kong Cyclothon Returns With New Central Kowloon Bypass Route</a></h3>
         <div class="meta" id="meta-a070253fe"><span class="topic c-sports">Sports</span><span class="src">The Standard</span><span>12 Oct 2026</span></div>
         <div id="body-a070253fe" data-src="a/a070253fe.html" hidden></div>
@@ -1474,42 +1479,42 @@
     <div class="mag-head"><h2 class="mag-h2">Arts & Media</h2>
       <button class="see-all home-only" onclick="filterCards('arts')">See all<span class="ico-r"><svg class="ico" aria-hidden="true"><use href="#i-right"/></svg></span></button></div>
     <div class="mag-grid">
-      <article class="story mag-card" data-cat="arts"><div class="tile c-arts" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">藝術館</span><span class="tile-l">牽手<mark>奢牌</mark></span><span class="tile-s">六百文物免費展出</span></div></div>
+      <article class="story mag-card" data-cat="arts"><div class="tile c-arts" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">藝術館</span><span class="tile-l">牽手<mark>奢牌</mark></span><span class="tile-s" lang="en">curatorial autonomy</span></div></div>
         <h3 class="story-t" id="hl-a4163fc3d"><a href="#a4163fc3d" onclick="return openLink(event,'a4163fc3d')">Hong Kong Museum of Art Pairs French Jewellery With Chinese Treasures in New Colour Show</a></h3>
         <div class="meta" id="meta-a4163fc3d"><span class="topic c-arts">Arts & Media</span><span class="src">The Standard</span><span>9 Dec 2026</span></div>
         <div id="body-a4163fc3d" data-src="a/a4163fc3d.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="arts"><div class="tile c-health" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l"><mark>AI拍戲</mark></span><span class="tile-l">政府唔抗拒</span><span class="tile-s">基金檢討料拍板</span></div></div>
+      <article class="story mag-card" data-cat="arts"><div class="tile c-health" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l"><mark>AI拍戲</mark></span><span class="tile-l">政府唔抗拒</span><span class="tile-s" lang="en">generative AI</span></div></div>
         <h3 class="story-t" id="hl-a9882e382"><a href="#a9882e382" onclick="return openLink(event,'a9882e382')">Hong Kong Weighs Funding AI-Generated Films Under Film Fund Review</a></h3>
         <div class="meta" id="meta-a9882e382"><span class="topic c-arts">Arts & Media</span><span class="src">The Standard</span><span>10 Nov 2026</span></div>
         <div id="body-a9882e382" data-src="a/a9882e382.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="arts"><div class="tile c-econ" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">最低調的</span><span class="tile-l"><mark>香港影帝</mark></span><span class="tile-s">獲獎無數卻迴避鎂光燈</span></div></div>
+      <article class="story mag-card" data-cat="arts"><div class="tile c-econ" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">最低調的</span><span class="tile-l"><mark>香港影帝</mark></span><span class="tile-s" lang="en">critical acclaim</span></div></div>
         <h3 class="story-t" id="hl-ab2574244"><a href="#ab2574244" onclick="return openLink(event,'ab2574244')">How Tony Leung Chiu-wai Became Hong Kong's Most Decorated — and Most Reluctant — Movie Star</a></h3>
         <div class="meta" id="meta-ab2574244"><span class="topic c-arts">Arts & Media</span><span class="src">SCMP</span><span>8 Nov 2026</span></div>
         <div id="body-ab2574244" data-src="a/ab2574244.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="arts"><div class="tile c-sports" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">三大館<mark>結盟</mark></span><span class="tile-l">藏品大融合</span><span class="tile-s">紐約巴黎香港三方合作</span></div></div>
+      <article class="story mag-card" data-cat="arts"><div class="tile c-sports" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">三大館<mark>結盟</mark></span><span class="tile-l">藏品大融合</span><span class="tile-s" lang="en">cultural diplomacy</span></div></div>
         <h3 class="story-t" id="hl-af65086a1"><a href="#af65086a1" onclick="return openLink(event,'af65086a1')">M+ Forges Historic Three-Way Alliance with MoMA and Centre Pompidou</a></h3>
         <div class="meta" id="meta-af65086a1"><span class="topic c-arts">Arts & Media</span><span class="src">The Standard</span><span>5 Nov 2026</span></div>
         <div id="body-af65086a1" data-src="a/af65086a1.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="arts"><div class="tile c-family" lang="zh-Hant"><div class="tile-type" style="--n:7.45"><span class="tile-l">資助看表現</span><span class="tile-l">九大藝團<mark>大改革</mark></span><span class="tile-s">資助制度擬大革新</span></div></div>
+      <article class="story mag-card" data-cat="arts"><div class="tile c-family" lang="zh-Hant"><div class="tile-type" style="--n:7.45"><span class="tile-l">資助看表現</span><span class="tile-l">九大藝團<mark>大改革</mark></span><span class="tile-s" lang="en">artistic merit</span></div></div>
         <h3 class="story-t" id="hl-ab0e3c434"><a href="#ab0e3c434" onclick="return openLink(event,'ab0e3c434')">Art or Box Office? Hong Kong Rethinks How It Funds Its Top Arts Groups</a></h3>
         <div class="meta" id="meta-ab0e3c434"><span class="topic c-arts">Arts & Media</span><span class="src">SCMP</span><span>26 Oct 2026</span></div>
         <div id="body-ab0e3c434" data-src="a/ab0e3c434.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="arts"><div class="tile c-tech" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">愛馬仕開騷</span><span class="tile-l"><mark>免費</mark>入場</span><span class="tile-s">免費展演至11.8</span></div></div>
+      <article class="story mag-card" data-cat="arts"><div class="tile c-tech" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">愛馬仕開騷</span><span class="tile-l"><mark>免費</mark>入場</span><span class="tile-s" lang="en">black-box theatre</span></div></div>
         <h3 class="story-t" id="hl-a19bce6f7"><a href="#a19bce6f7" onclick="return openLink(event,'a19bce6f7')">Hermès Turns West Kowloon Freespace into Free Stage for Its House Story</a></h3>
         <div class="meta" id="meta-a19bce6f7"><span class="topic c-arts">Arts & Media</span><span class="src">SCMP</span><span>24 Oct 2026</span></div>
         <div id="body-a19bce6f7" data-src="a/a19bce6f7.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="arts"><div class="tile c-school" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">非遺墟市</span><span class="tile-l"><mark>免費</mark>三日</span><span class="tile-s">文化中心任賞傳統技藝</span></div></div>
+      <article class="story mag-card" data-cat="arts"><div class="tile c-school" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">非遺墟市</span><span class="tile-l"><mark>免費</mark>三日</span><span class="tile-s" lang="en">intangible cultural heritage</span></div></div>
         <h3 class="story-t" id="hl-aed63f86c"><a href="#aed63f86c" onclick="return openLink(event,'aed63f86c')">Hong Kong's Intangible Cultural Heritage Mart Returns for Three Days of Craft and Performance in November</a></h3>
         <div class="meta" id="meta-aed63f86c"><span class="topic c-arts">Arts & Media</span><span class="src">The Standard</span><span>16 Oct 2026</span></div>
         <div id="body-aed63f86c" data-src="a/aed63f86c.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="arts"><div class="tile c-pop" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">消失<mark>60年</mark></span><span class="tile-l">梵高現身港</span><span class="tile-s">估價約14億港元</span></div></div>
+      <article class="story mag-card" data-cat="arts"><div class="tile c-pop" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">消失<mark>60年</mark></span><span class="tile-l">梵高現身港</span><span class="tile-s" lang="en">travelling preview</span></div></div>
         <h3 class="story-t" id="hl-ac2aa8d23"><a href="#ac2aa8d23" onclick="return openLink(event,'ac2aa8d23')">Unseen Van Gogh Painting Draws Crowds in Hong Kong Ahead of New York Auction</a></h3>
         <div class="meta" id="meta-ac2aa8d23"><span class="topic c-arts">Arts & Media</span><span class="src">HKFP</span><span>15 Oct 2026</span></div>
         <div id="body-ac2aa8d23" data-src="a/ac2aa8d23.html" hidden></div>
@@ -1520,47 +1525,47 @@
     <div class="mag-head"><h2 class="mag-h2">Family</h2>
       <button class="see-all home-only" onclick="filterCards('family')">See all<span class="ico-r"><svg class="ico" aria-hidden="true"><use href="#i-right"/></svg></span></button></div>
     <div class="mag-grid">
-      <article class="story mag-card" data-cat="family"><div class="tile c-tech" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">幼童應</span><span class="tile-l">戒<mark>社交媒體</mark></span><span class="tile-s">機構倡家庭協議非立法</span></div></div>
+      <article class="story mag-card" data-cat="family"><div class="tile c-tech" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">幼童應</span><span class="tile-l">戒<mark>社交媒體</mark></span><span class="tile-s" lang="en">screen-time agreement</span></div></div>
         <h3 class="story-t" id="hl-af0ea11cc"><a href="#af0ea11cc" onclick="return openLink(event,'af0ea11cc')">Health Advisers Urge Hong Kong Families to Set Screen-Time Agreements, Stop Short of a Legal Ban</a></h3>
         <div class="meta" id="meta-af0ea11cc"><span class="topic c-family">Family</span><span class="src">HKFP</span><span>16 Dec 2026</span></div>
         <div id="body-af0ea11cc" data-src="a/af0ea11cc.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="family"><div class="tile c-school" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l"><mark>四萬用戶</mark></span><span class="tile-l">資料外洩</span><span class="tile-s">安居協會籲防詐騙來電</span></div></div>
+      <article class="story mag-card" data-cat="family"><div class="tile c-school" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l"><mark>四萬用戶</mark></span><span class="tile-l">資料外洩</span><span class="tile-s" lang="en">unauthorised access</span></div></div>
         <h3 class="story-t" id="hl-a4323424f"><a href="#a4323424f" onclick="return openLink(event,'a4323424f')">Elderly Charity's EasyHome App Hacked, 40,000 Users' Data Exposed</a></h3>
         <div class="meta" id="meta-a4323424f"><span class="topic c-family">Family</span><span class="src">The Standard</span><span>14 Dec 2026</span></div>
         <div id="body-a4323424f" data-src="a/a4323424f.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="family"><div class="tile c-pop" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">中產家庭</span><span class="tile-l"><mark>得益最少</mark></span><span class="tile-s">一次性津貼僅杯水車薪</span></div></div>
+      <article class="story mag-card" data-cat="family"><div class="tile c-pop" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">中產家庭</span><span class="tile-l"><mark>得益最少</mark></span><span class="tile-s" lang="en">pro-natal policy</span></div></div>
         <h3 class="story-t" id="hl-a514e835e"><a href="#a514e835e" onclick="return openLink(event,'a514e835e')">Study Finds Middle-Income Hong Kong Families Get Least Help With Birth Support Scheme</a></h3>
         <div class="meta" id="meta-a514e835e"><span class="topic c-family">Family</span><span class="src">SCMP</span><span>9 Dec 2026</span></div>
         <div id="body-a514e835e" data-src="a/a514e835e.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="family"><div class="tile c-env" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l"><mark>逾半</mark>照顧者</span><span class="tile-l">寧捱唔求助</span><span class="tile-s">怕被標籤拒用彈性上班</span></div></div>
+      <article class="story mag-card" data-cat="family"><div class="tile c-env" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l"><mark>逾半</mark>照顧者</span><span class="tile-l">寧捱唔求助</span><span class="tile-s" lang="en">work-life balance</span></div></div>
         <h3 class="story-t" id="hl-a8806049c"><a href="#a8806049c" onclick="return openLink(event,'a8806049c')">Hong Kong Working Carers Shun Family-Friendly Measures Amid Stigma Fears, Study Finds</a></h3>
         <div class="meta" id="meta-a8806049c"><span class="topic c-family">Family</span><span class="src">SCMP</span><span>8 Nov 2026</span></div>
         <div id="body-a8806049c" data-src="a/a8806049c.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="family"><div class="tile c-urban" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">外地護老</span><span class="tile-l"><mark>分階段</mark>推行</span><span class="tile-s">最快2027年起見人手</span></div></div>
+      <article class="story mag-card" data-cat="family"><div class="tile c-urban" lang="zh-Hant"><div class="tile-type" style="--n:5.45"><span class="tile-l">外地護老</span><span class="tile-l"><mark>分階段</mark>推行</span><span class="tile-s" lang="en">foreign care workers</span></div></div>
         <h3 class="story-t" id="hl-a8c6241ae"><a href="#a8c6241ae" onclick="return openLink(event,'a8c6241ae')">Foreign Caregiver Pilot Scheme to Roll Out Gradually From 2027, Labour Chief Says</a></h3>
         <div class="meta" id="meta-a8c6241ae"><span class="topic c-family">Family</span><span class="src">The Standard</span><span>30 Oct 2026</span></div>
         <div id="body-a8c6241ae" data-src="a/a8c6241ae.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="family"><div class="tile c-law" lang="zh-Hant"><div class="tile-type" style="--n:6.25"><span class="tile-l">700人造記錄</span><span class="tile-l">家長<mark>推爆門</mark></span><span class="tile-s">嘉頓致歉承認混亂</span></div></div>
+      <article class="story mag-card" data-cat="family"><div class="tile c-law" lang="zh-Hant"><div class="tile-type" style="--n:6.25"><span class="tile-l">700人造記錄</span><span class="tile-l">家長<mark>推爆門</mark></span><span class="tile-s" lang="en">staggered dismissal</span></div></div>
         <h3 class="story-t" id="hl-abcaca527"><a href="#abcaca527" onclick="return openLink(event,'abcaca527')">Garden Apologises After Crowd Chaos Mars 700-Pupil Sandwich Record Bid</a></h3>
         <div class="meta" id="meta-abcaca527"><span class="topic c-family">Family</span><span class="src">The Standard</span><span>13 Oct 2026</span></div>
         <div id="body-abcaca527" data-src="a/abcaca527.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="family"><div class="tile c-social" lang="zh-Hant"><div class="tile-type" style="--n:6.45"><span class="tile-l">出生跌穿<mark>3萬</mark></span><span class="tile-l">創六十年新低</span><span class="tile-s">2萬獎勵金未扭轉頹勢</span></div></div>
+      <article class="story mag-card" data-cat="family"><div class="tile c-social" lang="zh-Hant"><div class="tile-type" style="--n:6.45"><span class="tile-l">出生跌穿<mark>3萬</mark></span><span class="tile-l">創六十年新低</span><span class="tile-s" lang="en">year-on-year plunge</span></div></div>
         <h3 class="story-t" id="hl-a1d4c2ff5"><a href="#a1d4c2ff5" onclick="return openLink(event,'a1d4c2ff5')">No Silver Bullet for Hong Kong's Falling Birth Rate, Editorial Warns</a></h3>
         <div class="meta" id="meta-a1d4c2ff5"><span class="topic c-family">Family</span><span class="src">SCMP</span><span>4 Oct 2026</span></div>
         <div id="body-a1d4c2ff5" data-src="a/a1d4c2ff5.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="family"><div class="tile c-career" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">外傭最低</span><span class="tile-l"><mark>工資上調</mark></span><span class="tile-s">加至每月五千二百二十元</span></div></div>
+      <article class="story mag-card" data-cat="family"><div class="tile c-career" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">外傭最低</span><span class="tile-l"><mark>工資上調</mark></span><span class="tile-s" lang="en">minimum allowable wage</span></div></div>
         <h3 class="story-t" id="hl-a6aa14573"><a href="#a6aa14573" onclick="return openLink(event,'a6aa14573')">Hong Kong Raises Minimum Wage for Foreign Domestic Helpers to HK$5,220</a></h3>
         <div class="meta" id="meta-a6aa14573"><span class="topic c-family">Family</span><span class="src">HK01</span><span>3 Oct 2026</span></div>
         <div id="body-a6aa14573" data-src="a/a6aa14573.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="family"><div class="tile c-hk" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l"><mark>同行時刻</mark></span><span class="tile-l">守護童心</span><span class="tile-s">藝人同行談育兒情緒</span></div></div>
+      <article class="story mag-card" data-cat="family"><div class="tile c-hk" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l"><mark>同行時刻</mark></span><span class="tile-l">守護童心</span><span class="tile-s" lang="en">emotional wellbeing</span></div></div>
         <h3 class="story-t" id="hl-a66220c89"><a href="#a66220c89" onclick="return openLink(event,'a66220c89')">Save the Children Hong Kong Launches "Every Moment Matters" Mental Health Campaign</a></h3>
         <div class="meta" id="meta-a66220c89"><span class="topic c-family">Family</span><span class="src">Media OutReach Newswire</span><span>10 Sep 2026</span></div>
         <div id="body-a66220c89" data-src="a/a66220c89.html" hidden></div>
@@ -1571,102 +1576,102 @@
       <div class="mag-head"><h2 class="mag-h2">Idea bank</h2></div>
       <div class="kinds" role="group" aria-label="Type of post"><button class="kind on" aria-pressed="true" data-k="" onclick="filterIdeas(this)">All</button><button class="kind" aria-pressed="false" data-k="ideas" onclick="filterIdeas(this)">Topic ideas</button><button class="kind" aria-pressed="false" data-k="phrases" onclick="filterIdeas(this)">Phrase bank</button><button class="kind" aria-pressed="false" data-k="speaking" onclick="filterIdeas(this)">Speaking</button><button class="kind" aria-pressed="false" data-k="upgrade" onclick="filterIdeas(this)">Better words</button><button class="kind" aria-pressed="false" data-k="notes" onclick="filterIdeas(this)">Notes</button><button class="kind" aria-pressed="false" data-k="quiz" onclick="filterIdeas(this)">Quiz</button></div>
       <div class="idea-grid">
-      <article class="story mag-card" data-cat="ideas school" data-kind="ideas"><div class="tile c-pop" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">課本又</span><span class="tile-l">加價</span></div></div>
+      <article class="story mag-card" data-cat="ideas school" data-kind="ideas"><div class="tile idea-tile c-pop"><div class="tile-type" style="--n:4.45"><div lang="zh-Hant"><span class="tile-l">課本又</span><span class="tile-l">加價</span></div><p class="tile-en">Rising prices are <mark>a heavy burden</mark> on families</p></div></div>
         <h3 class="story-t" id="hl-i086"><a href="#i086" onclick="return openLink(event,'i086')">Textbooks Cost More</a></h3>
         <div class="meta" id="meta-i086"><span>Topic ideas</span><span>School Life</span></div>
         <div id="body-i086" data-idea="1" data-src="a/i086.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="ideas env" data-kind="ideas"><div class="tile c-career" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">上山追霜</span></div></div>
+      <article class="story mag-card" data-cat="ideas env" data-kind="ideas"><div class="tile idea-tile c-career"><div class="tile-type" style="--n:4.45"><div lang="zh-Hant"><span class="tile-l">上山追霜</span></div><p class="tile-en"><mark>A rare treat</mark>, or <mark>a dangerous ordeal</mark>?</p></div></div>
         <h3 class="story-t" id="hl-i087"><a href="#i087" onclick="return openLink(event,'i087')">Chasing Frost: Thrill or Risk?</a></h3>
         <div class="meta" id="meta-i087"><span>Topic ideas</span><span>Environment</span></div>
         <div id="body-i087" data-idea="1" data-src="a/i087.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="ideas hk" data-kind="ideas"><div class="tile c-health" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">招牌撞色</span></div></div>
+      <article class="story mag-card" data-cat="ideas hk" data-kind="ideas"><div class="tile idea-tile c-health"><div class="tile-type" style="--n:4.45"><div lang="zh-Hant"><span class="tile-l">招牌撞色</span></div><p class="tile-en">One colour can <mark>send the wrong message</mark></p></div></div>
         <h3 class="story-t" id="hl-i088"><a href="#i088" onclick="return openLink(event,'i088')">When a Shop Sign Gets It Wrong</a></h3>
         <div class="meta" id="meta-i088"><span>Topic ideas</span><span>HK Culture</span></div>
         <div id="body-i088" data-idea="1" data-src="a/i088.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="ideas health" data-kind="phrases"><div class="tile c-tech" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">健康生活</span></div></div>
+      <article class="story mag-card" data-cat="ideas health" data-kind="phrases"><div class="tile idea-tile c-tech"><div class="tile-type" style="--n:4.45"><div lang="zh-Hant"><span class="tile-l">健康生活</span></div><p class="tile-en"><mark>Strike a balance</mark> between study and rest</p></div></div>
         <h3 class="story-t" id="hl-i089"><a href="#i089" onclick="return openLink(event,'i089')">Healthy Living</a></h3>
         <div class="meta" id="meta-i089"><span>Phrase bank</span><span>Health</span></div>
         <div id="body-i089" data-idea="1" data-src="a/i089.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="ideas " data-kind="upgrade"><div class="tile c-env" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">唔好再寫</span><span class="tile-l">help</span></div></div>
+      <article class="story mag-card" data-cat="ideas " data-kind="upgrade"><div class="tile idea-tile c-env"><div class="tile-type" style="--n:4.45"><div lang="zh-Hant"><span class="tile-l">唔好再寫</span><span class="tile-l">help</span></div><p class="tile-en">Try <mark>tackle</mark>, <mark>ease</mark> or <mark>boost</mark> instead</p></div></div>
         <h3 class="story-t" id="hl-i090"><a href="#i090" onclick="return openLink(event,'i090')">Stop Writing &quot;Help&quot;</a></h3>
         <div class="meta" id="meta-i090"><span>Better words</span></div>
         <div id="body-i090" data-idea="1" data-src="a/i090.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="ideas " data-kind="speaking"><div class="tile c-hk" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">追問技巧</span></div></div>
+      <article class="story mag-card" data-cat="ideas " data-kind="speaking"><div class="tile idea-tile c-hk"><div class="tile-type" style="--n:4.45"><div lang="zh-Hant"><span class="tile-l">追問技巧</span></div><p class="tile-en"><mark>What makes you say that?</mark></p></div></div>
         <h3 class="story-t" id="hl-i091"><a href="#i091" onclick="return openLink(event,'i091')">Follow-up Questions That Score</a></h3>
         <div class="meta" id="meta-i091"><span>Speaking</span></div>
         <div id="body-i091" data-idea="1" data-src="a/i091.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="ideas " data-kind="notes"><div class="tile c-econ" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">演講辭</span><span class="tile-l">格式</span></div></div>
+      <article class="story mag-card" data-cat="ideas " data-kind="notes"><div class="tile idea-tile c-econ"><div class="tile-type" style="--n:4.45"><div lang="zh-Hant"><span class="tile-l">演講辭</span><span class="tile-l">格式</span></div><p class="tile-en"><mark>It is my honour to</mark> speak to you today</p></div></div>
         <h3 class="story-t" id="hl-i092"><a href="#i092" onclick="return openLink(event,'i092')">Speech format cheat sheet</a></h3>
         <div class="meta" id="meta-i092"><span>Notes</span></div>
         <div id="body-i092" data-idea="1" data-src="a/i092.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="ideas " data-kind="quiz"><div class="tile c-school" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">被動式</span><span class="tile-l">改錯</span></div></div>
+      <article class="story mag-card" data-cat="ideas " data-kind="quiz"><div class="tile idea-tile c-school"><div class="tile-type" style="--n:4.45"><div lang="zh-Hant"><span class="tile-l">被動式</span><span class="tile-l">改錯</span></div><p class="tile-en">Results <mark>will be announced</mark>, not &quot;will announce&quot;</p></div></div>
         <h3 class="story-t" id="hl-i093"><a href="#i093" onclick="return openLink(event,'i093')">Passive Voice Spot-the-Mistake</a></h3>
         <div class="meta" id="meta-i093"><span>Quiz</span></div>
         <div id="body-i093" data-idea="1" data-src="a/i093.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="ideas school" data-kind="ideas"><div class="tile c-urban" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">校園禁</span><span class="tile-l">手機</span></div></div>
+      <article class="story mag-card" data-cat="ideas school" data-kind="ideas"><div class="tile idea-tile c-urban"><div class="tile-type" style="--n:4.45"><div lang="zh-Hant"><span class="tile-l">校園禁</span><span class="tile-l">手機</span></div><p class="tile-en">Do phone bans <mark>treat the symptom, not the cause</mark>?</p></div></div>
         <h3 class="story-t" id="hl-i003"><a href="#i003" onclick="return openLink(event,'i003')">Phones Off, Minds On?</a></h3>
         <div class="meta" id="meta-i003"><span>Topic ideas</span><span>School Life</span></div>
         <div id="body-i003" data-idea="1" data-src="a/i003.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="ideas tech" data-kind="ideas"><div class="tile c-global" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">短片成癮</span></div></div>
+      <article class="story mag-card" data-cat="ideas tech" data-kind="ideas"><div class="tile idea-tile c-global"><div class="tile-type" style="--n:4.45"><div lang="zh-Hant"><span class="tile-l">短片成癮</span></div><p class="tile-en">Short videos <mark>keep users hooked</mark> for hours</p></div></div>
         <h3 class="story-t" id="hl-i004"><a href="#i004" onclick="return openLink(event,'i004')">Endless Scroll, Shrinking Focus</a></h3>
         <div class="meta" id="meta-i004"><span>Topic ideas</span><span>Technology</span></div>
         <div id="body-i004" data-idea="1" data-src="a/i004.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="ideas social" data-kind="ideas"><div class="tile c-sports" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">銀髮經濟</span></div></div>
+      <article class="story mag-card" data-cat="ideas social" data-kind="ideas"><div class="tile idea-tile c-sports"><div class="tile-type" style="--n:4.45"><div lang="zh-Hant"><span class="tile-l">銀髮經濟</span></div><p class="tile-en">Treat older people as <mark>an asset</mark>, not a burden</p></div></div>
         <h3 class="story-t" id="hl-i005"><a href="#i005" onclick="return openLink(event,'i005')">Grey Hair, Golden Chances</a></h3>
         <div class="meta" id="meta-i005"><span>Topic ideas</span><span>Social Trends</span></div>
         <div id="body-i005" data-idea="1" data-src="a/i005.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="ideas econ" data-kind="ideas"><div class="tile c-law" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">夜經濟</span></div></div>
+      <article class="story mag-card" data-cat="ideas econ" data-kind="ideas"><div class="tile idea-tile c-law"><div class="tile-type" style="--n:4.45"><div lang="zh-Hant"><span class="tile-l">夜經濟</span></div><p class="tile-en">Can night markets <mark>revive the city&#x27;s nightlife</mark>?</p></div></div>
         <h3 class="story-t" id="hl-i006"><a href="#i006" onclick="return openLink(event,'i006')">After Dark, Open for Business</a></h3>
         <div class="meta" id="meta-i006"><span>Topic ideas</span><span>Money & Shopping</span></div>
         <div id="body-i006" data-idea="1" data-src="a/i006.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="ideas env" data-kind="ideas"><div class="tile c-social" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">走塑生活</span></div></div>
+      <article class="story mag-card" data-cat="ideas env" data-kind="ideas"><div class="tile idea-tile c-social"><div class="tile-type" style="--n:4.45"><div lang="zh-Hant"><span class="tile-l">走塑生活</span></div><p class="tile-en">Make <mark>the green option</mark> the convenient one</p></div></div>
         <h3 class="story-t" id="hl-i007"><a href="#i007" onclick="return openLink(event,'i007')">Life Without Plastic?</a></h3>
         <div class="meta" id="meta-i007"><span>Topic ideas</span><span>Environment</span></div>
         <div id="body-i007" data-idea="1" data-src="a/i007.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="ideas career" data-kind="ideas"><div class="tile c-arts" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">學生兼職</span></div></div>
+      <article class="story mag-card" data-cat="ideas career" data-kind="ideas"><div class="tile idea-tile c-arts"><div class="tile-type" style="--n:4.45"><div lang="zh-Hant"><span class="tile-l">學生兼職</span></div><p class="tile-en">How can students <mark>juggle work and school</mark>?</p></div></div>
         <h3 class="story-t" id="hl-i010"><a href="#i010" onclick="return openLink(event,'i010')">Earn, Learn or Burn Out?</a></h3>
         <div class="meta" id="meta-i010"><span>Topic ideas</span><span>Career</span></div>
         <div id="body-i010" data-idea="1" data-src="a/i010.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="ideas env" data-kind="ideas"><div class="tile c-family" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">剩食問題</span></div></div>
+      <article class="story mag-card" data-cat="ideas env" data-kind="ideas"><div class="tile idea-tile c-family"><div class="tile-type" style="--n:4.45"><div lang="zh-Hant"><span class="tile-l">剩食問題</span></div><p class="tile-en"><mark>Reduce waste at source</mark>, one meal at a time</p></div></div>
         <h3 class="story-t" id="hl-i011"><a href="#i011" onclick="return openLink(event,'i011')">Too Good to Waste</a></h3>
         <div class="meta" id="meta-i011"><span>Topic ideas</span><span>Environment</span></div>
         <div id="body-i011" data-idea="1" data-src="a/i011.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="ideas global" data-kind="ideas"><div class="tile c-pop" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">旅客破</span><span class="tile-l">五千萬</span></div></div>
+      <article class="story mag-card" data-cat="ideas global" data-kind="ideas"><div class="tile idea-tile c-pop"><div class="tile-type" style="--n:4.45"><div lang="zh-Hant"><span class="tile-l">旅客破</span><span class="tile-l">五千萬</span></div><p class="tile-en">Tourism should not <mark>come at the expense of</mark> residents</p></div></div>
         <h3 class="story-t" id="hl-i014"><a href="#i014" onclick="return openLink(event,'i014')">Fifty Million Visitors Later</a></h3>
         <div class="meta" id="meta-i014"><span>Topic ideas</span><span>Travel & Tourism</span></div>
         <div id="body-i014" data-idea="1" data-src="a/i014.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="ideas tech" data-kind="ideas"><div class="tile c-career" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">AI</span><span class="tile-l">年度熱搜</span></div></div>
+      <article class="story mag-card" data-cat="ideas tech" data-kind="ideas"><div class="tile idea-tile c-career"><div class="tile-type" style="--n:4.45"><div lang="zh-Hant"><span class="tile-l">AI</span><span class="tile-l">年度熱搜</span></div><p class="tile-en">Does AI let us <mark>skip the hard work</mark> of thinking?</p></div></div>
         <h3 class="story-t" id="hl-i015"><a href="#i015" onclick="return openLink(event,'i015')">Ask the Chatbot First?</a></h3>
         <div class="meta" id="meta-i015"><span>Topic ideas</span><span>Technology</span></div>
         <div id="body-i015" data-idea="1" data-src="a/i015.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="ideas global" data-kind="ideas"><div class="tile c-health" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">盛事之都</span></div></div>
+      <article class="story mag-card" data-cat="ideas global" data-kind="ideas"><div class="tile idea-tile c-health"><div class="tile-type" style="--n:4.45"><div lang="zh-Hant"><span class="tile-l">盛事之都</span></div><p class="tile-en">Mega events put the city <mark>on the world stage</mark></p></div></div>
         <h3 class="story-t" id="hl-i020"><a href="#i020" onclick="return openLink(event,'i020')">City of Mega Events</a></h3>
         <div class="meta" id="meta-i020"><span>Topic ideas</span><span>Travel & Tourism</span></div>
         <div id="body-i020" data-idea="1" data-src="a/i020.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="ideas arts" data-kind="ideas"><div class="tile c-tech" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">港產片</span><span class="tile-l">懷舊熱</span></div></div>
+      <article class="story mag-card" data-cat="ideas arts" data-kind="ideas"><div class="tile idea-tile c-tech"><div class="tile-type" style="--n:4.45"><div lang="zh-Hant"><span class="tile-l">港產片</span><span class="tile-l">懷舊熱</span></div><p class="tile-en">Does nostalgia <mark>hold back fresh creativity</mark>?</p></div></div>
         <h3 class="story-t" id="hl-i024"><a href="#i024" onclick="return openLink(event,'i024')">Why Nostalgia Sells</a></h3>
         <div class="meta" id="meta-i024"><span>Topic ideas</span><span>Arts & Media</span></div>
         <div id="body-i024" data-idea="1" data-src="a/i024.html" hidden></div>
       </article>
-      <article class="story mag-card" data-cat="ideas econ" data-kind="ideas"><div class="tile c-env" lang="zh-Hant"><div class="tile-type" style="--n:4.45"><span class="tile-l">北上消</span><span class="tile-l">費潮</span></div></div>
+      <article class="story mag-card" data-cat="ideas econ" data-kind="ideas"><div class="tile idea-tile c-env"><div class="tile-type" style="--n:4.45"><div lang="zh-Hant"><span class="tile-l">北上消</span><span class="tile-l">費潮</span></div><p class="tile-en">Going north helps families <mark>stretch their budgets further</mark></p></div></div>
         <h3 class="story-t" id="hl-i025"><a href="#i025" onclick="return openLink(event,'i025')">Weekends Across the Border</a></h3>
         <div class="meta" id="meta-i025"><span>Topic ideas</span><span>Money & Shopping</span></div>
         <div id="body-i025" data-idea="1" data-src="a/i025.html" hidden></div>

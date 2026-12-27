@@ -416,7 +416,7 @@ CSS = """
     .tile-l { display: block; font-weight: 900; line-height: 1.22; white-space: nowrap; letter-spacing: -0.02em; font-size: min(21cqi, calc(86cqi / var(--n, 6))); }
     .tile-l mark { color: #15172b; background: var(--cm); padding: 0 0.06em; margin-inline: 0.04em; border-radius: 0.06em; }
     .tile-l mark:first-child { margin-left: -0.06em; }
-    .tile-s { display: block; font-weight: 700; font-size: max(0.72rem, 5.4cqi); line-height: 1.35; margin-top: 4.5cqi; }
+    .tile-s { display: block; font-family: var(--f-ui); font-weight: 700; font-size: max(0.88rem, 7cqi); line-height: 1.2; margin-top: 4.5cqi; }
     .tile img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 
     /* story blocks share: tile, headline link that covers the block, one meta line */
@@ -630,6 +630,7 @@ CSS = """
       .also { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
       .also .story, .also .story:first-child { grid-template-columns: minmax(0, 1fr); align-content: start; border: 0; padding: 0; }
       .also .tile { aspect-ratio: 4 / 3; }
+      .also .tile-s { display: block; }
       .mag-grid, body.is-topic .mag { grid-template-columns: repeat(3, minmax(0, 1fr)); }
       body:not(.is-topic) .lib .mag-card:nth-child(4), body:not(.is-topic) .feat .mag-card:nth-child(n+7) { display: none; }
       .mag-split { grid-template-columns: minmax(0, 1fr); gap: 0; }
@@ -652,6 +653,9 @@ CSS = """
     body.is-ideas .ideas-main > .mag-head { display: none; }
     .idea-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2rem clamp(1rem, 2vw, 1.5rem); }
     .idea-grid .tile, .ideas-strip .tile { aspect-ratio: 4 / 5; }
+    .idea-tile .tile-type { justify-content: space-between; padding: 9cqi 7cqi 8cqi; }
+    .tile-en { font-family: var(--f-ui, inherit); font-weight: 700; font-size: max(1rem, 9.4cqi); line-height: 1.24; text-wrap: balance; }
+    .tile-en mark { color: #15172b; background: var(--cm); padding: 0 0.12em; border-radius: 0.12em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
     .ideas-main .mag-card .story-t { font-size: 1.15rem; }
     .theme-phs { border-top: 1px solid var(--line); margin-top: 1rem; }
     .theme-ph { border-bottom: 1px solid var(--line); }
@@ -706,6 +710,7 @@ CSS = """
       .also .story, .also .story:first-child { grid-template-columns: 104px minmax(0, 1fr); align-items: center; padding-block: 0.85rem; border-top: 1px solid var(--line); }
       .also .story:first-child { border-top: 0; padding-top: 0; }
       .also .tile { aspect-ratio: 1; }
+      .also .tile-s { display: none; }
       .mag-grid, body.is-topic .mag { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.6rem 0.9rem; }
       body:not(.is-topic) .lib .mag-card:nth-child(4) { display: flex; }
       .mag-card .story-t { font-size: 1.08rem; }
@@ -1831,7 +1836,10 @@ def _tile(a: dict, eager: bool = False) -> str:
         else:
             row = _h_esc(l)
         rows += f'<span class="tile-l">{row}</span>'
-    small = f'<span class="tile-s">{_h_esc(ct["zh_sub"])}</span>' if ct.get("zh_sub") else ""
+    # one English phrase on every cover: the story's first key phrase of 2 to 4 words
+    words = [v["en"] for v in _slide_data(a)["vocab5"] + [{"en": x.get("phrase", "")} for x in a.get("vocab", [])] if v.get("en")]
+    key = next((w for w in words if 2 <= len(w.split()) <= 4 and len(w) <= 30), words[0] if words else "")
+    small = f'<span class="tile-s" lang="en">{_h_esc(key)}</span>' if key else ""
     return f'<div class="{cls}" lang="zh-Hant"><div class="tile-type" style="--n:{max(width, 4) + 0.45:.2f}">{rows}{small}</div></div>'
 
 
@@ -2008,7 +2016,14 @@ def _idea_tile(i: dict) -> str:
     else:
         half = -(-len(t) // 2)
         lines = [t] if len(t) < 5 else [t[:half], t[half:]]
-    return _tile({"id": i["id"], "category": i["category"], "cover_text": {"zh_title": lines}})
+    # Chinese title on top, one English line below with its key phrase highlighted
+    en = _h_esc(i["cover_en"])
+    for k in i.get("cover_hl", []):
+        en = re.sub(re.escape(_h_esc(k)), lambda m: f"<mark>{m[0]}</mark>", en, count=1, flags=re.I)
+    width = max(sum(1 if ord(c) > 0x2E80 else 0.6 for c in l) for l in lines)
+    zh = "".join(f'<span class="tile-l">{_h_esc(l)}</span>' for l in lines)
+    return (f'<div class="tile idea-tile c-{_COVER_COLOUR[i["id"]]}"><div class="tile-type" style="--n:{max(width, 4) + 0.45:.2f}">'
+            f'<div lang="zh-Hant">{zh}</div><p class="tile-en">{en}</p></div></div>')
 
 
 def _idea_meta(i: dict) -> str:

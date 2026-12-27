@@ -48,6 +48,8 @@ Never estimate a date.
 
 - **Covers:** an article without a photo shows its own `cover_text` headline in large type in one of the palette colours
   (`_tile()`). Never go back to gradients or emoji as pictures.
+- **Every cover carries English as well as Chinese:** Idea Bank covers show `cover_en` with its key phrase highlighted; news covers
+  show the story's first key phrase under the Chinese headline.
 - **Yellow highlighter = a phrase worth learning.** Do not use it as decoration.
 - **No sideways scrolling anywhere:** no carousels, rails, tickers or scrolling menus. Lists wrap or stack.
 - **Idea Bank slides are stacked and scroll down**, one column at every width. Never turn them into a swipe carousel.

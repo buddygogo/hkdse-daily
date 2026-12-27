@@ -665,6 +665,27 @@ CSS = """
     .auth-user-name { max-width: 9rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
     .saved-count-badge:not(:empty) { background: var(--hl); color: var(--hl-ink); border-radius: 6px; padding: 0 0.4rem; font-size: 0.9rem; font-variant-numeric: tabular-nums; }
 
+    /* theme row (laptop + tablet): as many topics as fit on one line, the rest under "More topics" */
+    .themes { display: none; }
+    .theme { display: inline-flex; align-items: center; gap: 0.45rem; min-height: 40px; padding: 0.3rem 0.7rem; border-radius: 10px; font-weight: 600; font-size: 1rem; white-space: nowrap; flex: none;
+             transition: transform 160ms var(--out), background-color 160ms ease; }
+    .theme[data-cat]:not([data-cat="all"])::before { content: ""; width: 0.75em; height: 0.75em; border-radius: 3px; background: var(--c); }
+    .theme.active { background: var(--c, var(--ink)); color: var(--cf, var(--bg)); }
+    .theme.active[data-cat]::before { display: none; }
+    .theme:active { transform: scale(0.97); }
+    .theme-more { margin-left: auto; background: var(--soft); }
+    .theme-more.active { background: var(--brand-soft); color: var(--ink); }
+    @media (hover: hover) and (pointer: fine) { .theme:not(.active):hover { background: var(--soft); } .theme-more:not(.active):hover { background: var(--line); } }
+    @media (min-width: 641px) and (min-height: 500px) {
+      :root { --head: 116px; }
+      .topbar-inner { min-height: 62px; }
+      .themes { display: flex; align-items: center; gap: 0.75rem; height: 53px; padding-bottom: 9px; }
+      .theme-list { display: flex; flex-wrap: wrap; gap: 0 0.2rem; height: 44px; align-content: flex-start; align-items: center; overflow: clip; flex: 1; min-width: 0; margin-left: -0.7rem; }
+      .theme-list .theme { min-height: 44px; }
+      .theme-more { min-height: 44px; }
+      #btn-topics { display: none; }
+    }
+
     /* topics panel: drops out of the header, never scrolls sideways */
     .topic-nav { position: absolute; inset: 100% 0 auto; background: var(--bg); border-bottom: 1px solid var(--line); box-shadow: 0 18px 30px -18px rgba(21, 23, 43, 0.35);
                  max-height: calc(100dvh - var(--head)); overflow-y: auto; overscroll-behavior: contain;
@@ -982,18 +1003,30 @@ JS = """
     var nav = document.getElementById('topic-nav');
     var on = nav.classList.toggle('open', open);
     document.getElementById('btn-topics').setAttribute('aria-expanded', on);
+    document.getElementById('btn-more').setAttribute('aria-expanded', on);
     _syncTabs();
   }
   document.addEventListener('click', function(e) {
     if (document.querySelector('.topic-nav.open') && !e.target.closest('.site-header, .tabbar')) toggleTopics(false);
   });
 
+  // Theme row: anything that wraps past the first line is hidden (it stays under "More topics")
+  function fitThemes() {
+    var list = document.querySelectorAll('.theme-list .theme');
+    list.forEach(function(b) { b.style.visibility = b.offsetTop > list[0].offsetTop + 8 ? 'hidden' : ''; });
+    var cur = document.querySelector('.theme-list .theme.active');
+    document.getElementById('btn-more').classList.toggle('active', !!cur && cur.style.visibility === 'hidden');
+  }
+  window.addEventListener('resize', fitThemes);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitThemes);
+  fitThemes();
+
   function filterCards(cat) {
     closeFull();
     toggleTopics(false);
     var home = cat === 'all';
     document.body.classList.toggle('is-topic', !home);
-    document.querySelectorAll('.line-stop').forEach(function(b) {
+    document.querySelectorAll('.line-stop, .theme[data-cat]').forEach(function(b) {
       b.classList.toggle('active', b.dataset.cat === cat);
       if (b.dataset.cat === cat && !home) document.getElementById('topic-title').textContent = b.firstChild.textContent;
     });
@@ -1006,6 +1039,7 @@ JS = """
       var h = sec.classList.contains('mag-section') && sec.querySelector('.mag-head:not(.home-only)');
       if (h) h.hidden = !home;
     });
+    fitThemes();
     _syncTabs();
     window.scrollTo(0, 0);
   }
@@ -1768,7 +1802,9 @@ HTML_TEMPLATE = """\
       </div>
     </div>
   </div>
-  <nav class="topic-nav" id="topic-nav" aria-label="Topics"><div class="wrap topic-inner">{topic_nav}</div></nav>
+  <nav class="wrap themes" aria-label="Themes"><div class="theme-list">{theme_row}</div>
+    <button class="theme theme-more" id="btn-more" aria-expanded="false" aria-controls="topic-nav" onclick="toggleTopics()"><svg class="ico" aria-hidden="true"><use href="#i-grid"/></svg>More topics</button></nav>
+  <nav class="topic-nav" id="topic-nav" aria-label="All topics"><div class="wrap topic-inner">{topic_nav}</div></nav>
 </header>
 
 <!-- MY WORDS -->
@@ -2075,6 +2111,19 @@ def _grid_card(a: dict) -> str:
       </article>"""
 
 
+def build_theme_row(articles: list[dict], trends: list[dict]) -> str:
+    """Row of themes under the logo on laptops and tablets."""
+    have = {c for a in articles for c in _cats(a).split()}
+    items = ['<button class="theme active" data-cat="all" onclick="filterCards(\'all\')">Home</button>']
+    order = ["school", "tech"] + [c for c in _CAT_ORDER if c not in ("school", "tech")]
+    for cat in order:
+        if cat in have:
+            items.append(f'<button class="theme c-{cat}" data-cat="{cat}" onclick="filterCards(\'{cat}\')">{_TAG_META.get(cat, ("", cat))[1]}</button>')
+    if trends:
+        items.insert(3, '<button class="theme" style="--c:#e0a800;--cf:#15172b" data-cat="trends" onclick="filterCards(\'trends\')">Trending</button>')
+    return "".join(items)
+
+
 def build_topic_nav(articles: list[dict], trends: list[dict]) -> str:
     counts: dict[str, int] = {}
     for a in articles:
@@ -2214,6 +2263,7 @@ def build_page(data: dict) -> str:
         css=CSS,
         js=JS,
         topic_nav=build_topic_nav(articles, trends),
+        theme_row=build_theme_row(articles, trends),
         hero=hero,
         featured="".join(_grid_card(a) for a in featured),
         latest="".join(_list_item(a) for a in latest_list),

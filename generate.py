@@ -643,6 +643,56 @@ CSS = """
       .lang-zh .bi-grid .bi-zh { border: 0; padding: 0; }
     }
 
+    /* ══ IDEA BANK ═════════════════════════════════════════════════════════ */
+    .kinds { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.75rem; }
+    .kind { min-height: 44px; padding: 0 1rem; border: 2px solid var(--line); border-radius: 999px; font-weight: 600; transition: transform 160ms var(--out), background-color 160ms ease, border-color 160ms ease; }
+    .kind:active { transform: scale(0.97); }
+    .kind.on { background: var(--ink); border-color: var(--ink); color: var(--bg); }
+    body:not(.is-ideas) .kinds { display: none; }
+    body.is-ideas .ideas-main > .mag-head { display: none; }
+    .idea-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2rem clamp(1rem, 2vw, 1.5rem); }
+    .idea-grid .tile, .ideas-strip .tile { aspect-ratio: 4 / 5; }
+    .ideas-main .mag-card .story-t { font-size: 1.15rem; }
+    .theme-phs { border-top: 1px solid var(--line); margin-top: 1rem; }
+    .theme-ph { border-bottom: 1px solid var(--line); }
+    .theme-ph summary { display: flex; align-items: center; gap: 0.75rem; min-height: 60px; cursor: pointer; list-style: none; font-size: 1.15rem; font-weight: 700; }
+    .theme-ph summary::-webkit-details-marker { display: none; }
+    .theme-ph summary::before { content: ""; width: 14px; height: 14px; border-radius: 4px; background: var(--c); }
+    .theme-ph summary i { margin-left: auto; font-style: normal; font-weight: 400; font-size: 1rem; color: var(--sub); }
+    .theme-ph .ph-list { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 320px), 1fr)); column-gap: 2.5rem; padding-bottom: 1.25rem; }
+    .ph-list li { padding-block: 0.8rem; border-top: 1px solid var(--line); }
+    .ph-top { display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; }
+    .ph-top b { font-size: 1.15rem; line-height: 1.3; font-weight: 700; overflow-wrap: anywhere; }
+    .ph-top .en-tools { display: flex; flex: none; }
+    .ph-zh { font: 500 1rem/1.6 var(--f-zh); color: var(--sub); }
+    .ph-list p { font-family: var(--f-read); font-size: 1.05rem; line-height: 1.55; margin-top: 0.3rem; }
+    .idea-read { display: grid; grid-template-columns: minmax(0, 620px) minmax(0, 1fr); gap: clamp(1.5rem, 4vw, 3.5rem); align-items: start; }
+    .slides { list-style: none; display: grid; gap: 1rem; }
+    .slides img { display: block; width: 100%; height: auto; border-radius: 14px; background: var(--soft); }
+    .idea-side .vocab-section-label { margin-top: 0; }
+    .full-overlay.is-idea :is(.lang-switch, .full-cover) { display: none; }
+    .full-overlay.is-idea .full-head { display: block; }
+    .related { margin-block: 2rem; }
+    .related h2 { font-weight: 800; font-size: 1.25rem; margin-bottom: 0.5rem; }
+    .related a { display: block; padding-block: 0.75rem; border-top: 1px solid var(--line); font-size: 1.1rem; font-weight: 600; line-height: 1.35; }
+    .plain summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
+    .plain ol { padding-left: 1.25rem; font-family: var(--f-read); font-size: 1.05rem; line-height: 1.65; }
+    .plain li { padding-block: 0.75rem; }
+    @media (hover: hover) and (pointer: fine) { .kind:not(.on):hover { border-color: var(--ink); } .related a:hover, .theme-ph summary:hover span { text-decoration: underline; text-underline-offset: 4px; } }
+    @media (max-width: 1000px) {
+      .idea-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .idea-read { grid-template-columns: minmax(0, 640px); justify-content: center; }
+      .ideas-strip .mag-card:nth-child(4) { display: none; }
+    }
+    @media (max-width: 640px) {
+      .idea-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.6rem 0.9rem; }
+      .ideas-strip .mag-card:nth-child(4) { display: flex; }
+      .full-overlay.is-idea .article-actions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .is-idea .full-overlay-topbar { margin-inline: calc(var(--gut) * -1); padding-inline: var(--gut); }
+      .slides { gap: 0.6rem; margin-inline: calc(var(--gut) * -1); }
+      .slides img { border-radius: 0; }
+    }
+
     /* ══ PHONE ══════════════════════════════════════════════════════════════ */
     @media (max-width: 640px) {
       :root { --head: 56px; }
@@ -684,7 +734,7 @@ CSS = """
       .mag-footer-inner { grid-template-columns: minmax(0, 1fr); }
       .saved-panel { inset: auto 0 0; width: 100%; height: 88dvh; border-radius: 20px 20px 0 0; transform: translateY(100%); }
       .share-sheet { place-items: end center; }
-      .tabbar { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); position: fixed; inset: auto 0 0; z-index: 120; background: var(--bg); border-top: 1px solid var(--line); padding: 0.3rem 0.4rem calc(0.3rem + env(safe-area-inset-bottom)); }
+      .tabbar { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); position: fixed; inset: auto 0 0; z-index: 120; background: var(--bg); border-top: 1px solid var(--line); padding: 0.3rem 0.4rem calc(0.3rem + env(safe-area-inset-bottom)); }
       .tab { display: grid; justify-items: center; gap: 0.15rem; min-height: 52px; align-content: center; border-radius: 10px; font-weight: 600; font-size: 0.85rem; color: var(--muted); transition: transform 160ms var(--out); }
       .tab .ico { width: 24px; height: 24px; }
       .tab.on { color: var(--brand); }
@@ -747,6 +797,7 @@ JS = """
     toggleTopics(false);
     var home = cat === 'all';
     document.body.classList.toggle('is-topic', !home);
+    document.body.classList.toggle('is-ideas', cat === 'ideas');
     document.querySelectorAll('.line-stop, .theme[data-cat]').forEach(function(b) {
       b.classList.toggle('active', b.dataset.cat === cat);
       if (b.dataset.cat === cat && !home) document.getElementById('topic-title').textContent = b.firstChild.textContent;
@@ -760,9 +811,21 @@ JS = """
       var h = sec.classList.contains('mag-section') && sec.querySelector('.mag-head:not(.home-only)');
       if (h) h.hidden = !home;
     });
+    var all = document.querySelector('.kind');
+    if (all) filterIdeas(all, true);
     fitThemes();
     _syncTabs();
     window.scrollTo(0, 0);
+  }
+
+  // Idea Bank page: show one type of post
+  function filterIdeas(btn, reset) {
+    document.querySelectorAll('.kind').forEach(function(b) {
+      b.classList.toggle('on', b === btn);
+      b.setAttribute('aria-pressed', b === btn);
+    });
+    if (reset) return;
+    document.querySelectorAll('.idea-grid .story').forEach(function(c) { c.hidden = !!btn.dataset.k && c.dataset.kind !== btn.dataset.k; });
   }
 
   var _lang = 'both';
@@ -777,11 +840,14 @@ JS = """
 
   function _syncTabs() {
     var t = document.querySelector('.topic-nav.open') || document.body.classList.contains('is-topic');
+    var i = document.body.classList.contains('is-ideas') && !document.querySelector('.topic-nav.open');
     document.getElementById('tab-home').classList.toggle('on', !t);
-    document.getElementById('tab-topics').classList.toggle('on', !!t);
+    document.getElementById('tab-topics').classList.toggle('on', !!t && !i);
+    document.getElementById('tab-ideas').classList.toggle('on', i);
   }
   function tabTo(where) {
     if (where === 'home') filterCards('all');
+    else if (where === 'ideas') filterCards('ideas');
     else if (where === 'topics') toggleTopics();
     else if (where === 'vocab') toggleSavedPanel();
     else if (window._fb && window._fb.auth.currentUser) signOutGoogle();
@@ -1191,7 +1257,9 @@ JS = """
     var srcMeta = document.getElementById('meta-' + uid);
     var srcBody = document.getElementById('body-' + uid);
     if (!overlay || !srcBody) return;
-    if (!overlay.classList.contains('open')) {
+    overlay.classList.toggle('is-idea', !!srcBody.dataset.idea);
+    if (overlay.classList.contains('open')) history.replaceState({ full: uid }, '', '#' + uid);
+    else {
       _scrollBeforeFull = window.scrollY;
       _lastFocus = document.activeElement;
       // the phone's own Back button closes the article instead of leaving the site
@@ -1508,6 +1576,7 @@ HTML_TEMPLATE = """\
   <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
   <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11.500 12 4.500l8 7V20h-5.500v-5.500h-5V20H4z"/></symbol>
   <symbol id="i-grid" viewBox="0 0 24 24"><path d="M4.500 4.500h6v6h-6zM13.500 4.500h6v6h-6zM4.500 13.500h6v6h-6zM13.500 13.500h6v6h-6z"/></symbol>
+  <symbol id="i-idea" viewBox="0 0 24 24"><path d="M9 17.500h6M10 20.500h4M12 3.500a6.200 6.200 0 0 0-3.800 11.100c.5.400.8 1 .8 1.600v1.300h6v-1.300c0-.6.300-1.200.8-1.600A6.200 6.200 0 0 0 12 3.500z"/></symbol>
   <symbol id="i-user" viewBox="0 0 24 24"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4.500 20.500c.8-3.700 3.800-5.500 7.500-5.500s6.700 1.800 7.500 5.500"/></symbol>
 </defs></svg>
 
@@ -1595,13 +1664,16 @@ HTML_TEMPLATE = """\
     <aside class="home-only">{trending}</aside>
   </div>
 
+  {ideas_strip}
   {trends_main}
   {library}
+  {ideas_main}
 </main>
 
 <nav class="tabbar" aria-label="App navigation">
   <button class="tab on" id="tab-home" onclick="tabTo('home')"><svg class="ico" aria-hidden="true"><use href="#i-home"/></svg><span>Home</span></button>
   <button class="tab" id="tab-topics" onclick="tabTo('topics')"><svg class="ico" aria-hidden="true"><use href="#i-grid"/></svg><span>Topics</span></button>
+  <button class="tab" id="tab-ideas" onclick="tabTo('ideas')"><svg class="ico" aria-hidden="true"><use href="#i-idea"/></svg><span>Ideas</span></button>
   <button class="tab" onclick="tabTo('vocab')"><svg class="ico" aria-hidden="true"><use href="#i-save"/></svg><span>My Words</span></button>
   <button class="tab" id="tab-me" onclick="tabTo('me')"><svg class="ico" aria-hidden="true"><use href="#i-user"/></svg><span>Sign in</span></button>
 </nav>
@@ -1799,6 +1871,7 @@ def _hidden_body(a: dict, uid: str) -> str:
         + _bilingual_html(a.get("summary_html", ""), a.get("summary_zh_html", ""), "news-body")
         + _think_html(a)
         + _study_notes_html(a, uid)
+        + _related_ideas(a)
         + _actions_html(uid)
     )
     photo = a.get("cover") or _banner_photo(a)      # the finished poster is shown whole in the article
@@ -1877,8 +1950,10 @@ def build_theme_row(articles: list[dict], trends: list[dict]) -> str:
     for cat in _ROW_ORDER:
         if cat in have:
             items.append(f'<button class="theme c-{cat}" data-cat="{cat}" onclick="filterCards(\'{cat}\')">{_TAG_META.get(cat, ("", cat))[1]}</button>')
+    if IDEAS:
+        items.insert(1, '<button class="theme theme-ideas" style="--c:#15172b" data-cat="ideas" onclick="filterCards(\'ideas\')">Idea Bank</button>')
     if trends:
-        items.insert(3, '<button class="theme" style="--c:#e0a800;--cf:#15172b" data-cat="trends" onclick="filterCards(\'trends\')">Trending</button>')
+        items.insert(4, '<button class="theme" style="--c:#e0a800;--cf:#15172b" data-cat="trends" onclick="filterCards(\'trends\')">Trending</button>')
     return "".join(items)
 
 
@@ -1888,6 +1963,8 @@ def build_topic_nav(articles: list[dict], trends: list[dict]) -> str:
         for c in set(_cats(a).split()):
             counts[c] = counts.get(c, 0) + 1
     items = ['<button class="line-stop active" data-cat="all" onclick="filterCards(\'all\')">Home</button>']
+    if IDEAS:
+        items.append(f'<button class="line-stop" style="--c:#15172b" data-cat="ideas" onclick="filterCards(\'ideas\')">Idea Bank<span class="n">{len(IDEAS)}</span></button>')
     if trends:
         items.append(f'<button class="line-stop" style="--c:#e0a800" data-cat="trends" onclick="filterCards(\'trends\')">Trending<span class="n">{len(trends)}</span></button>')
     for cat in _CAT_ORDER:
@@ -1905,6 +1982,123 @@ def build_trending(trends: list[dict]) -> str:
     )
     return (f'<div class="trending-box"><div class="mag-head"><h2 class="mag-h2">Trending</h2></div>{rows}'
             f'<button class="see-all" onclick="filterCards(\'trends\')">See all trends{_ico("right")}</button></div>')
+
+
+# ── IDEA BANK (the Buddy Gogo Instagram carousels, brought in by idea_bank.py) ─────────
+
+_KIND = {"ideas": "Topic ideas", "phrases": "Phrase bank", "examples": "Example bank", "speaking": "Speaking",
+         "upgrade": "Better words", "notes": "Notes", "quiz": "Quiz"}
+IDEAS: list[dict] = []
+
+
+def load_ideas(path: str = "idea_bank.json") -> None:
+    IDEAS.clear()
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as f:
+            IDEAS.extend(sorted(sorted(json.load(f), key=lambda i: i["no"]), key=lambda i: i["date"], reverse=True))
+    keys = list(_PALETTE)
+    for n, i in enumerate(IDEAS):              # step through the palette so neighbours differ
+        _COVER_COLOUR[i["id"]] = keys[(n * 4 + 3) % len(keys)]
+
+
+def _idea_tile(i: dict) -> str:
+    t = i["title_zh"]
+    if " " in t:
+        lines = t.split(" ", 1)
+    else:
+        half = -(-len(t) // 2)
+        lines = [t] if len(t) < 5 else [t[:half], t[half:]]
+    return _tile({"id": i["id"], "category": i["category"], "cover_text": {"zh_title": lines}})
+
+
+def _idea_meta(i: dict) -> str:
+    topic = _TAG_META.get(i["category"], ("", ""))[1]
+    return f'<span>{_KIND.get(i["kind"], "Topic ideas")}</span>' + (f"<span>{topic}</span>" if topic else "")
+
+
+def _phrase_list(phrases: list[dict]) -> str:
+    return '<ul class="ph-list">' + "".join(
+        f'<li><div class="ph-top"><b>{_h_esc(p["en"])}</b><span class="en-tools">{_say_btn(p["en"], "speak-btn-sm")}'
+        f'{_save_btn(p["en"], p["zh"], p.get("sample", ""), "save-vocab-btn-sm")}</span></div>'
+        f'<span class="ph-zh" lang="zh-Hant">{_h_esc(p["zh"])}</span>'
+        + (f'<p>{_mark(p["sample"], p["en"], "key")}</p>' if p.get("sample") else "") + "</li>"
+        for p in phrases) + "</ul>"
+
+
+def _related(title: str, rows: list[tuple]) -> str:
+    if not rows:
+        return ""
+    return (f'<div class="related"><h2>{title}</h2><ul>'
+            + "".join(f"<li>{_open_link(uid, _h_esc(text))}</li>" for uid, text in rows) + "</ul></div>")
+
+
+def _related_ideas(a: dict) -> str:
+    cats = _cats(a).split()
+    return _related("Idea banks on this theme", [(i["id"], f'{i["title_en"]} {i["title_zh"]}') for i in IDEAS if i["category"] in cats][:3])
+
+
+def _idea_card(i: dict, newest: list[dict]) -> str:
+    uid = i["id"]
+    slides = "".join(
+        f'<li><img src="ideas/{i["no"]}/{n}.webp" width="864" height="1080" loading="{"eager" if n == 1 else "lazy"}" decoding="async" '
+        f'alt="{_h_esc(t).replace(chr(34), "&quot;")}"></li>' for n, t in enumerate(i["text"], 1))
+    plain = "".join(f"<li>{'<br>'.join(_h_esc(x) for x in t.split(' / '))}</li>" for t in i["text"])
+    news = [(a["id"], a["headline"]) for a in newest if i["category"] and i["category"] in _cats(a).split()][:3]
+    phrases = (f'<div class="study-drawer"><h2 class="vocab-section-label">Phrases to use</h2>{_phrase_list(i["phrases"])}</div>'
+               if i["phrases"] else "")
+    _FRAGMENTS[uid] = (
+        f'<div class="idea-read"><ol class="slides">{slides}</ol><div class="idea-side">{phrases}'
+        f'{_related("News on this theme", news)}'
+        f'<details class="plain"><summary>Read the slides as text</summary><ol>{plain}</ol></details>'
+        f'<div class="article-actions"><button class="act-btn" onclick="printArticle(\'{uid}\', \'en\')">{_ico("print")}Print phrases</button>'
+        f'<button class="act-btn act-share" onclick="shareArticle(\'{uid}\')">{_ico("share")}Share</button></div></div></div>')
+    return f"""
+      <article class="story mag-card" data-cat="ideas {i["category"]}" data-kind="{i["kind"]}">{_idea_tile(i)}
+        <h3 class="story-t" id="hl-{uid}">{_open_link(uid, _h_esc(i["title_en"]))}</h3>
+        <div class="meta" id="meta-{uid}">{_idea_meta(i)}</div>
+        <div id="body-{uid}" data-idea="1" data-src="a/{uid}.html" hidden></div>
+      </article>"""
+
+
+def build_ideas_main(newest: list[dict]) -> str:
+    """The Idea Bank page. The same cards and phrases also show up on the page of their own topic."""
+    if not IDEAS:
+        return ""
+    kinds = [k for k in _KIND if any(i["kind"] == k for i in IDEAS)]
+    chips = '<button class="kind on" aria-pressed="true" data-k="" onclick="filterIdeas(this)">All</button>' + "".join(
+        f'<button class="kind" aria-pressed="false" data-k="{k}" onclick="filterIdeas(this)">{_KIND[k]}</button>' for k in kinds)
+    cards = "".join(_idea_card(i, newest) for i in IDEAS)
+    groups = ""
+    for cat in _ROW_ORDER + ["env"]:
+        ph, seen = [], set()
+        for i in IDEAS:
+            for p in i["phrases"] if i["category"] == cat else []:
+                if p["en"].lower() not in seen:
+                    seen.add(p["en"].lower())
+                    ph.append(p)
+        if ph:
+            groups += (f'<details class="theme-ph c-{cat}" data-cat="ideas {cat}"><summary><span>{_TAG_META[cat][1]}</span>'
+                       f'<i>{len(ph)} phrases</i></summary>{_phrase_list(ph)}</details>')
+    return f"""<section class="mag-section topic-only ideas-main">
+      <div class="mag-head"><h2 class="mag-h2">Idea bank</h2></div>
+      <div class="kinds" role="group" aria-label="Type of post">{chips}</div>
+      <div class="idea-grid">{cards}
+      </div></section>
+    <section class="mag-section topic-only ideas-phrases">
+      <h2 class="mag-h2">Phrases by theme</h2>
+      <div class="theme-phs">{groups}</div></section>"""
+
+
+def build_ideas_strip() -> str:
+    """Homepage: the four newest idea banks."""
+    if not IDEAS:
+        return ""
+    cards = "".join(f'<div class="story mag-card">{_idea_tile(i)}<h3 class="story-t">{_open_link(i["id"], _h_esc(i["title_en"]))}</h3>'
+                    f'<div class="meta">{_idea_meta(i)}</div></div>' for i in IDEAS[:4])
+    return f"""<section class="mag-section home-only ideas-strip">
+    <div class="mag-head"><h2 class="mag-h2">Idea bank</h2>
+      <button class="see-all" onclick="filterCards('ideas')">See all<span class="ico-r">{_ico('right')}</span></button></div>
+    <div class="mag-grid">{cards}</div></section>"""
 
 
 ARCHIVE_FILE = "archive.json"
@@ -1983,6 +2177,7 @@ def build_page(data: dict) -> str:
     articles = data.get("articles", [])
     newest = _sorted_newest(articles)
     assign_cover_colours(newest)
+    load_ideas()
     latest = newest[0].get("date", "") if newest else ""
     today = [a for a in newest if a.get("date", "") == latest]
     older = [a for a in newest if a.get("date", "") != latest]
@@ -2022,6 +2217,8 @@ def build_page(data: dict) -> str:
         trending=build_trending(trends),
         trends_main=build_trend_main_html(trends),
         library=library_html,
+        ideas_strip=build_ideas_strip(),
+        ideas_main=build_ideas_main(newest),
         build=str(int(time.time())),
     )
 

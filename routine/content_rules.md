@@ -25,23 +25,29 @@ celebrity gossip and relationships, or mocking/shaming a private person. Also re
 dwell on a disaster's victims. Prevention and wellbeing stories (exam stress, anti-bullying,
 online safety, anti-scam) are fine when handled calmly.
 
-## Test 3: Clearly useful for DSE English
-The story must let a student write or discuss something the exam plausibly asks: an argumentative
-essay, article, letter to the editor, proposal, speech, report, or a group discussion. It needs an
-issue with two sides or causes/effects/solutions a teenager can discuss from experience. Typical
-themes: school life and learning, technology and AI, social media, health and stress, sport,
-environment and animals, consumer habits, food, travel and tourism, culture and heritage, arts,
-youth work and careers, volunteering, family and generations, city living, public manners.
-Remove:
-- entertainment listings and gossip: concert runs, encores, tickets sold, awards, casting, fan news
-  (keep pop culture only when the real subject is an issue: fan spending, AI idols, influence on teens)
-- narrow corporate, property, land-sale, stock-market, tax or finance news
-- technical court rulings, single crimes, routine arrests and customs seizures
-- one-off oddities and memes with nothing to argue about
-- specialist sports administration or results with no wider issue
+## Test 3: Useful as a DSE English example
+Ask: "Could a student use this as an example in an essay, article, letter, speech, proposal or group discussion?"
+It does not have to be a debate in itself. Good examples for common themes are welcome:
+- tourism and the city's image: big concerts, festivals, landmarks, sports events, airport, cross-border travel
+- pop culture: K-pop and Cantopop visits, fan culture, ticketing, nostalgia, films (as events that affect the city or fans)
+- cost of living and shopping: inflation, power bills, wages, shop closures
+- housing and city living: public and subsidised flats, subdivided units, student housing, street design
+- health and ageing: hospitals, access for the elderly, care homes, vaccines
+- technology: AI labs, AI at work and school, data leaks, scams, cyber safety
+- school and work: exams, universities, internships, graduate jobs
+- family and parenting, including light trends about how parents talk to children
+- environment, sport (perseverance, funding, inclusion), arts, heritage, food, social media habits
+Still remove:
+- celebrity gossip, and routine show reports with no link to tourism, fans, spending or culture (e.g. "singer adds encore")
+- stock-market, IPO, land-tender, corporate appointment, bank and tax news
+- technical court cases, routine arrests, one-off oddities and jokes with nothing to say about society
+- the same event covered twice: keep the best one
 
 ## Scoring (0–5)
-5 = could be a real DSE question tomorrow · 4 = clearly useful · 3 = useful with a stretch ·
-2 = weak · 1 = irrelevant · 0 = fails Test 1 or Test 2.
-**Publish or keep only 4 and 5.** When unsure between 3 and 4, ask: "What exact Paper 2 question
-would this help with?" If no natural question comes to mind quickly, it is a 3.
+5 = could be a real DSE question tomorrow · 4 = a clear, ready-to-use example for a common theme ·
+3 = usable only with a stretch · 2 = weak · 1 = irrelevant · 0 = fails Test 1 or Test 2.
+**Publish or keep only 4 and 5.** Name the exact Paper 2 or speaking question the story helps with.
+
+Teacher's decisions so far: KEEP the "Jayden ah, mami already told you" trend (parenting), BABYMONSTER in Tsim Sha Tsui and
+BIGBANG at Kai Tak (tourism), Kai Tak Stadium as a live-music hub, HKU's AI labs, inflation at 1.7%, access to Kai Tak
+Hospital for the elderly, and subdividing subsidised flats (housing). REMOVE the Twins encore report and the swearing manager.

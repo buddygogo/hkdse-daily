@@ -8,7 +8,8 @@ HKDSE English Language. Everything in this repository is public.
 **Read `routine/content_rules.md` before adding or editing any story.** In short:
 - no political news of any kind
 - nothing unsuitable for a school (swearing, violence, sexual content, self-harm, gambling, gossip)
-- only stories that clearly help with a real DSE English question; no concert listings, stock-market or property news
+- only stories a student could use as an example in DSE writing or speaking (tourism, concerts that draw visitors, housing, cost of
+  living, health, parenting all count); no celebrity gossip, stock-market or company news
 - every new story is judged by a separate checker agent, which writes `review.json`; only scores of 4 or 5 are published
 - `generate.py --merge` refuses anything the checker has not passed. Do not bypass it.
 
@@ -19,6 +20,9 @@ Stories taken down are remembered as fingerprints under `removed` in `archive.js
 - `routine/daily.md`: what the scheduled task does every day (find, write, check, publish)
 - `archive.json`: every article and trend; `index.html` and `a/` are generated from it, so never edit those by hand
 - `python3 generate.py --build` rebuilds the site; `python3 check_data.py data.json` runs the quality gate
+- `idea_bank.py` + `idea_bank.json` + `ideas/`: the Idea Bank, brought in from the Buddy Gogo Instagram carousels
+- `make_carousel.py`: turns chosen stories into 7-slide Instagram carousels with Gemini cover prompts
+- `routine/carousels.md`: how both run every day
 - `.github/workflows/`: makes AI covers when `archive.json` changes on `main`. Never use news-site photos.
 
 ## Exam dates
@@ -46,6 +50,7 @@ Never estimate a date.
   (`_tile()`). Never go back to gradients or emoji as pictures.
 - **Yellow highlighter = a phrase worth learning.** Do not use it as decoration.
 - **No sideways scrolling anywhere:** no carousels, rails, tickers or scrolling menus. Lists wrap or stack.
+- **Idea Bank slides are stacked and scroll down**, one column at every width. Never turn them into a swipe carousel.
 - **Icons** come from the SVG sprite in `HTML_TEMPLATE` (`_ico("sound")`), not emoji.
 - **Fonts:** Gabarito (headlines, buttons), Atkinson Hyperlegible Next (reading text), Noto Sans HK (Chinese).
 - Check phone (390px), tablet (820px) and laptop (1366px) widths before publishing.

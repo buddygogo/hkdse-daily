@@ -4,10 +4,12 @@
     python3 idea_bank.py --import FOLDER canvas.json [YYYY-MM-DD]
         FOLDER holds the slide files (*.dc.html, any file names) of a carousel canvas. Draws every slide as a picture in
         ideas/<no>/, collects the phrases, and writes a draft to idea_draft.json.
+    python3 idea_bank.py --covers FOLDER
+        Draws the cover (slide 1) of every draft, in its own design, once the draft has its English line (cover_en). A Gemini
+        picture is used when FOLDER holds it as <asset id>.png/.webp/.jpg; an empty picture space shows the English line.
     python3 idea_bank.py --publish
         Adds the drafts that idea_review.json passed to idea_bank.json. Then run: python3 generate.py --build
 
-Slide 1 (the cover) is left out: its picture is usually still an empty Gemini slot, and the site draws its own cover.
 """
 import glob
 import json
@@ -24,7 +26,9 @@ KINDS = {"idea bank": "ideas", "phrase bank": "phrases", "example bank": "exampl
          "upgrade room": "upgrade", "freebie": "notes", "quiz": "quiz"}
 CJK = "\u3400-\u9fff"
 # Lines that only make sense inside Instagram
-SWAPS = [(r"留言「[^」]*」[^<]*", "完整詞組喺下面"), (r"留言一句，我幫你升級", "試吓自己升級一句"), (r"，?tag 同學一齊挑戰", "，同學一齊挑戰"), (r"(\d\d / \d\d) →", r"\1 ↓"), (r"swipe 落去([^<→]*)→?", r"碌落去\1"), (r"SWIPE →", "↓"), (r"完整版喺免費筆記[^<]*", "")]
+SWAPS = [(r"留言「[^」]*」[^<]*", "完整詞組喺下面"), (r"留言一句，我幫你升級", "試吓自己升級一句"), (r"，?tag 同學一齊挑戰", "，同學一齊挑戰"), (r"(\d\d / \d\d) →", r"\1 ↓"), (r"swipe 落去([^<→]*)→?", r"碌落去\1"), (r"SWIPE →", "↓"), (r"完整版喺免費筆記[^<]*", ""),
+         (r"文末留言[^<]*", ""), (r"答案喺最後一頁", "答案喺後面"), (r" · PAPER 2", ""),
+         (r"<p[^>]*>Gemini cover prompt.*?</p>", "")]
 ASKS = re.compile(r"Comment\s*(?:<[^>]+>|\s)*[\"“]|留言\s*[A-Z]{3,}")       # a slide that only asks for comments is left out
 
 COLLECT = """()=>{
@@ -45,6 +49,29 @@ COLLECT = """()=>{
  });
  const big=[...document.querySelectorAll('body *')].filter(e=>e.scrollWidth>1082||e.getBoundingClientRect().bottom>1352).length;
  return {phrases:out,text:text,over:big};}"""
+
+
+# English on the cover: the full line where the Gemini picture is missing, the key phrase as a sticker where there is one
+COVER = """([line, keys])=>{
+ const root=document.querySelector('.s')||document.body.firstElementChild, rs=getComputedStyle(root);
+ const all=[...root.querySelectorAll('*')], play=all.some(e=>getComputedStyle(e).fontFamily.includes('Playfair'));
+ const face=play?"'Playfair Display',serif":rs.fontFamily, esc=t=>t.replace(/&/g,'&amp;').replace(/</g,'&lt;');
+ let bg=rs.backgroundColor, fg=rs.color; if(bg==='rgba(0, 0, 0, 0)')bg='#fff';
+ const slot=root.querySelector('[data-picture-slot]'), img=root.querySelector('img');
+ if(slot){
+  const ss=getComputedStyle(slot), solid=play?bg:ss.backgroundColor, ink=play?fg:ss.color;
+  let t=esc(line); keys.forEach(k=>{const i=t.toLowerCase().indexOf(esc(k).toLowerCase()); if(i>=0)t=t.slice(0,i)+`<b style="background:linear-gradient(transparent 11%,${ink} 11%,${ink} 91%,transparent 91%);color:${solid};font-weight:inherit;padding:0 .14em;-webkit-box-decoration-break:clone;box-decoration-break:clone">`+t.slice(i,i+esc(k).length)+'</b>'+t.slice(i+esc(k).length)});
+  slot.innerHTML=`<div style="width:100%;font-family:${face.replace(/"/g,"'")};font-weight:900;line-height:1.3;color:${ink};text-wrap:balance">${t}</div>`;
+  slot.style.boxSizing='border-box'; slot.style.padding='40px 52px'; slot.style.overflow='hidden';
+  const d=slot.firstElementChild; let z=148; do{d.style.fontSize=z+'px';z-=4}while(z>60&&(d.scrollHeight>slot.clientHeight-80||d.scrollWidth>d.clientWidth));
+ } else if(img){
+  if(getComputedStyle(img).marginTop==='0px')img.style.cssText='margin-top:26px;width:100%;height:500px;min-height:500px;display:block;object-fit:cover';
+  const b=img.getBoundingClientRect(), d=document.createElement('div');
+  d.innerHTML=keys.map(k=>k[0].toUpperCase()+k.slice(1)).map(k=>`<span style="background:${bg};color:${fg};padding:.04em .22em;-webkit-box-decoration-break:clone;box-decoration-break:clone">${esc(k)}</span>`).join('<br>');
+  d.style.cssText=`position:absolute;left:${b.left+26}px;bottom:${1350-b.bottom+26}px;width:${b.width-52}px;font-family:${face.replace(/"/g,"'")};font-weight:900;font-size:80px;line-height:1.42;text-wrap:balance`;
+  document.body.style.position='relative'; document.body.style.height='1350px'; document.body.appendChild(d);
+ }
+ return !!(slot||img);}"""
 
 
 def _font_links(head: str) -> str:
@@ -89,7 +116,7 @@ def _read_slides(folder: str) -> dict:
         no = re.search(r"NO\.(\d+)", h) or re.search(r"<title>(\d+)", h)
         text = re.sub(r"<[^>]+>", " ", body[1])
         n = re.search(r"P\.0(\d)", text) or re.search(r"\b0?(\d)\s*/\s*0?\d\b", text)
-        if no and n and not ASKS.search(body[1]):
+        if no and n and (int(n[1]) == 1 or not ASKS.search(body[1])):
             out.setdefault(no[1], {})[int(n[1])] = h
     return out
 
@@ -113,14 +140,9 @@ def do_import(folder: str, canvas_file: str, day: str) -> None:
             alt, found = [], {}
             for n in sorted(k for k in slides[no] if k > 1):
                 h = slides[no][n]
-                head = re.search(r"<helmet>(.*?)</helmet>", h, re.S)[1]
-                body = re.sub(r"<script.*?</script>", "", re.search(r"</helmet>(.*?)</x-dc>", h, re.S)[1], flags=re.S)
-                for a, z in SWAPS:
-                    body = re.sub(a, z, body)
-                links = _font_links(head)
-                head = re.sub(r"<link[^>]*>", "", head)
                 tmp = os.path.join(FONTS, "slide.html")
-                open(tmp, "w", encoding="utf-8").write(f'<!doctype html><html lang="zh-Hant"><meta charset="utf-8">{links}<style>body{{margin:0}}</style>{head}{body}')
+                page = _page(h)
+                open(tmp, "w", encoding="utf-8").write(page)
                 pg.goto("file://" + tmp)
                 pg.evaluate("document.fonts.ready.then(()=>1)")
                 d = pg.evaluate(COLLECT)
@@ -145,6 +167,50 @@ def do_import(folder: str, canvas_file: str, day: str) -> None:
     json.dump(draft, open(DRAFT, "w", encoding="utf-8"), ensure_ascii=False, indent=1)
 
 
+def _page(h: str) -> str:
+    """A slide as a plain page that opens without the canvas."""
+    head = re.search(r"<helmet>(.*?)</helmet>", h, re.S)[1]
+    body = re.sub(r"<script.*?</script>", "", re.search(r"</helmet>(.*?)</x-dc>", h, re.S)[1], flags=re.S)
+    for a, z in SWAPS:
+        body = re.sub(a, z, body)
+    links = _font_links(head)
+    head = re.sub(r"<link[^>]*>", "", head)
+    return f'<!doctype html><html lang="zh-Hant"><meta charset="utf-8">{links}<style>body{{margin:0}}</style>{head}{body}'
+
+
+def do_covers(folder: str) -> None:
+    from playwright.sync_api import sync_playwright
+    from PIL import Image
+    slides, items = _read_slides(folder), []
+    for f in (DRAFT, BANK):
+        if os.path.exists(f):
+            items += json.load(open(f, encoding="utf-8"))
+    with sync_playwright() as p:
+        pg = p.chromium.launch().new_page(viewport={"width": 1080, "height": 1350})
+        for i in items:
+            h = slides.get(i["no"], {}).get(1)
+            if not h or not i.get("cover_en"):
+                continue
+
+            def picture(m):
+                hit = glob.glob(os.path.join(os.path.abspath(folder), "**", re.search(r"/_blob/(\w+)", m[0])[1] + ".*"), recursive=True)
+                if hit:
+                    return re.sub(r"/_blob/\w+", "file://" + hit[0], m[0])
+                return '<div data-picture-slot style="margin-top:26px;width:100%;height:500px;box-sizing:border-box;display:flex;align-items:center;background:rgba(127,127,127,.18)"></div>'
+
+            tmp = os.path.join(FONTS, "slide.html")
+            open(tmp, "w", encoding="utf-8").write(re.sub(r"<img[^>]*/_blob/\w+[^>]*>", picture, _page(h)))
+            pg.goto("file://" + tmp)
+            pg.evaluate("document.fonts.ready.then(()=>1)")
+            ok = pg.evaluate(COVER, [i["cover_en"], i.get("cover_hl", [])])
+            pg.wait_for_timeout(150)
+            pg.screenshot(path=tmp + ".png")
+            out = os.path.join(HERE, "ideas", i["no"])
+            os.makedirs(out, exist_ok=True)
+            Image.open(tmp + ".png").convert("RGB").resize((864, 1080), Image.LANCZOS).save(os.path.join(out, "cover.webp"), quality=84, method=6)
+            print(f"  NO.{i['no']}: cover{'' if ok else ' (no picture space found, look at it)'}")
+
+
 def do_publish() -> None:
     from check_data import POLITICAL, UNSUITABLE, TOPICS
     draft, review = (json.load(open(f, encoding="utf-8")) for f in (DRAFT, REVIEW))
@@ -162,6 +228,8 @@ def do_publish() -> None:
             why = "needs a category"
         elif not d.get("cover_en") or not all(k.lower() in d["cover_en"].lower() for k in d.get("cover_hl") or ["\0"]):
             why = "needs an English cover line with its key phrase"
+        elif not os.path.exists(os.path.join(HERE, "ideas", d["no"], "cover.webp")):
+            why = "needs its cover (--covers)"
         elif d["no"] in have:
             why = "already on the site"
         else:
@@ -186,6 +254,8 @@ def do_publish() -> None:
 if __name__ == "__main__":
     if sys.argv[1:2] == ["--import"] and len(sys.argv) > 3:
         do_import(sys.argv[2], sys.argv[3], sys.argv[4] if len(sys.argv) > 4 else date.today().isoformat())
+    elif sys.argv[1:2] == ["--covers"] and len(sys.argv) == 3:
+        do_covers(sys.argv[2])
     elif sys.argv[1:] == ["--publish"]:
         do_publish()
     else:

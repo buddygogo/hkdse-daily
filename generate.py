@@ -1,31 +1,19 @@
 #!/usr/bin/env python3
 """
-HKDSE Daily Brief Generator
-════════════════════════════
-Self-updating daily news website for HKDSE English Paper 2 students.
+Builds the HKDSE Daily website from archive.json.
 
-Setup:
-    pip install anthropic requests beautifulsoup4
-    export ANTHROPIC_API_KEY=sk-ant-...
+    python generate.py --build               rebuild the site
+    python generate.py --merge data.json     add new stories (only if the content gate passes them) and rebuild
+    python generate.py --backfill patch.json fix old stories and rebuild
 
-Run:
-    python generate.py
-
-Output:
-    index.html  ← open in browser or deploy to GitHub Pages
-
-For GitHub Actions automation, see .github/workflows/daily.yml
+New stories are written by the daily routine (routine/daily.md) and must follow routine/content_rules.md.
 """
-
 import os
 import time
 import sys
 import json
 import re
-import requests
 from datetime import date, datetime
-from bs4 import BeautifulSoup
-import anthropic
 
 # ── CONFIG ────────────────────────────────────────────────────────────────────
 
@@ -33,305 +21,22 @@ OUTPUT_FILE = "index.html"
 MODEL       = "claude-opus-4-6"
 
 # HKDSE English Language Paper 2 dates.
-# Update yearly from: https://www.hkeaa.edu.hk/en/HKDSE/exam_schedule/
-# The script will also search for the current/next year's date automatically.
-KNOWN_EXAM_DATES: dict[int, date] = {
-    2024: date(2024, 4, 24),
-    2025: date(2025, 4, 24),
-    2026: date(2026, 4, 23),
-    2027: date(2027, 4, 22),  # estimated — update when HKEAA publishes
+# Official dates, checked against the HKEAA timetable (revised):
+#   https://www.hkeaa.edu.hk/doclibrary/hkdse/exam_timetable/2027_dse_timetable.pdf
+# Add next year's dates here when HKEAA publishes them (usually in May).
+# Never guess: if no date is listed the countdown is simply not shown.
+KNOWN_EXAM_DATES: dict[int, dict[str, date]] = {
+    2027: {"paper12": date(2027, 4, 9), "paper3": date(2027, 4, 10)},
 }
 
 # ── EXAM DATE HELPERS ─────────────────────────────────────────────────────────
 
-def get_next_exam_date() -> tuple[date, int, bool]:
-    """
-    Returns (exam_date, year, is_estimated).
-    Finds the next upcoming HKDSE English Paper 2 date.
-    """
-    today = date.today()
+def get_next_exam() -> dict[str, date] | None:
+    """The next HKDSE English sitting: Papers 1 and 2 share a day, Paper 3 has its own."""
     for year in sorted(KNOWN_EXAM_DATES):
-        d = KNOWN_EXAM_DATES[year]
-        if d >= today:
-            return d, year, False
-    # Past all known dates — estimate April 22 of next year
-    next_year = today.year + 1
-    return date(next_year, 4, 22), next_year, True
-
-
-# ── IMAGE FETCH ───────────────────────────────────────────────────────────────
-
-_HEADERS = {
-    "User-Agent": (
-        "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) "
-        "AppleWebKit/537.36 (KHTML, like Gecko) "
-        "Chrome/124.0.0.0 Safari/537.36"
-    )
-}
-
-
-def fetch_og_image(url: str, timeout: int = 7) -> str | None:
-    """Fetch og:image (or twitter:image) meta tag from an article URL."""
-    if not url or not url.startswith("http"):
-        return None
-    try:
-        resp = requests.get(url, headers=_HEADERS, timeout=timeout, allow_redirects=True)
-        soup = BeautifulSoup(resp.text, "html.parser")
-        for prop in ("og:image", "og:image:secure_url"):
-            tag = soup.find("meta", property=prop)
-            if tag and tag.get("content", "").startswith("http"):
-                return tag["content"]
-        for name in ("twitter:image", "twitter:image:src"):
-            tag = soup.find("meta", attrs={"name": name})
-            if tag and tag.get("content", "").startswith("http"):
-                return tag["content"]
-    except Exception:
-        pass
+        if KNOWN_EXAM_DATES[year]["paper3"] >= date.today():
+            return KNOWN_EXAM_DATES[year]
     return None
-
-
-# ── CONTENT GENERATION PROMPT ─────────────────────────────────────────────────
-
-GENERATION_PROMPT = """\
-You are generating content for the HKDSE Daily Brief — a daily English learning resource
-for Hong Kong secondary school students preparing for HKDSE Paper 2 (Writing).
-Today is {today}.
-
-══ STEP 1a — SEARCH INSTAGRAM ACCOUNTS (OPTIONAL, 0–1 ARTICLE) ══════════════
-Optionally search for ONE recent post from either of these two Instagram accounts.
-The posts are written in Traditional Chinese — you must translate them into English.
-
-  • hk01news  → search: "hk01news instagram" OR "HK01 新聞 site:instagram.com" OR "hk01.com news today"
-  • hk01education → search: "hk01education instagram" OR "HK01 教育 site:instagram.com" OR "hk01.com education today"
-
-If you find a post within the past 48 hours:
-  1. Identify the Chinese news story or topic
-  2. Find the full original article on hk01.com if possible
-  3. Translate the headline and key facts into English
-  4. Use this as one article entry with source_name: "HK01 News" or "HK01 Education"
-
-Include AT MOST 1 story from these accounts. If no recent post is found, skip entirely.
-The total article count is 4 per day: 0–1 from HK01, 3 from English sources.
-
-══ STEP 1b — SEARCH FOR ENGLISH-SOURCE NEWS (EXACTLY 3 ARTICLES) ════════════
-Use web_search to find exactly 3 real, current news articles published in the past 24–48 hours
-from English-language sources (in addition to any HK01 article), for a TOTAL of 4 articles. Try:
-  • "Hong Kong news today"
-  • "Hong Kong education technology 2026"
-  • "Hong Kong environment policy 2026"
-  • "Hong Kong social issues today"
-  • "Hong Kong pop culture trend"
-  • "Hong Kong economy inflation 2026"
-  • "Hong Kong public health 2026"
-  • "Hong Kong housing urban development 2026"
-  • "Hong Kong global affairs 2026"
-  • "Hong Kong career jobs youth 2026"
-  • "Hong Kong law crime 2026"
-  • "Hong Kong sports achievement 2026"
-  • "Hong Kong arts culture 2026"
-  • "Hong Kong media journalism 2026"
-  • "Hong Kong family elderly 2026"
-
-Prefer English sources ONLY here: South China Morning Post, RTHK, The Standard, Mingpao English.
-Aim for variety — do not repeat the same topic as the HK01 articles above.
-Topics to cover (pick varied topics each day, ensure no two articles share the same category):
-  • School life, education policy, student wellbeing, learning
-  • Technology, AI, social media, digital life
-  • Pop culture (K-pop, C-pop, entertainment, gaming, fashion)
-  • HK culture & tradition (heritage, festivals, identity, food culture)
-  • Social trends & issues (mental health, youth, inequality, consumer behaviour)
-  • Environment (climate, pollution, sustainability, green policy)
-  • Economy & finance (inflation, cost of living, job market, business)
-  • Health & medicine (public health, mental health, medical innovation, wellbeing)
-  • Global affairs & geopolitics (international relations, trade, diplomacy)
-  • Urban development & housing (smart city, infrastructure, transport, property)
-  • Law, justice & ethics (crime trends, legal reform, social justice, rights)
-  • Career & future of work (employment, skills gap, AI in workplace, entrepreneurship)
-  • Sports & fitness (HK athletes, youth sport, wellness trends)
-  • Arts, media & journalism (film, music, publishing, press freedom)
-  • Family & society (elderly care, parenting, gender, community)
-
-══ STEP 2 — SEARCH FOR SOCIAL MEDIA TRENDS ═══════════════════════════════════
-Use web_search to find 1–2 current Hong Kong social media trends. Try:
-  • "Hong Kong TikTok trend 2026"
-  • "viral Hong Kong social media today"
-  • "trending Hong Kong Instagram 2026"
-  • "Hong Kong youth trend 2026"
-
-Examples of good trends: blind box collecting, viral food trends, new K-pop/C-pop moments,
-viral challenges, new consumer product waves, gaming trends, fashion trends.
-
-══ STEP 3 — SEARCH FOR HKDSE EXAM DATE ═══════════════════════════════════════
-Search: "HKDSE {next_year} English Language exam date timetable site:hkeaa.edu.hk"
-and also: "HKDSE {next_year} exam timetable English Paper 2"
-If you find a confirmed date for Paper 2 (Writing), include it. Otherwise return null.
-
-══ OUTPUT FORMAT ══════════════════════════════════════════════════════════════
-Return ONLY a valid JSON object. No markdown fences. No explanation. Just JSON.
-
-{{
-  "exam_date": "YYYY-MM-DD or null",
-  "articles": [
-    {{
-      "source_name": "HK01 News",
-      "source_url": "https://www.hk01.com/...",
-      "published_date": "9 June 2026",
-      "headline": "English translation of the Chinese headline",
-      "category": "tech",
-      "summary_html": "...(see writing rules below)...",
-      "vocab": [
-        {{
-          "phrase": "uncritical reliance on",
-          "zh": "不加批判地依賴……",
-          "sample": "Students must guard against uncritical reliance on social media for news."
-        }}
-      ],
-      "phrases": [
-        {{"en": "uncritical reliance", "zh": "不加批判的依賴", "sample": "An uncritical reliance on technology may undermine students' independent thinking skills."}},
-        {{"en": "alleviate pressure", "zh": "減輕壓力", "sample": "Policymakers must introduce measures to alleviate pressure on young people in a highly competitive society."}}
-      ],
-      "writing_angles": [
-        {{
-          "label": "Psychological dimension",
-          "zh_label": "心理層面",
-          "text": "The <span class=\"bw\">compulsive need<span class=\"tip\"><span class=\"tip-en\">an irresistible urge driven by anxiety or habit</span><span class=\"tip-zh\">強迫性需求</span></span></span> to stay informed may trigger <span class=\"bw\">information overload<span class=\"tip\"><span class=\"tip-en\">the state of being overwhelmed by excessive data</span><span class=\"tip-zh\">資訊過載</span></span></span>, paradoxically reducing critical engagement and increasing anxiety among young readers."
-        }},
-        {{
-          "label": "Sociological dimension",
-          "zh_label": "社會學層面",
-          "text": "<span class=\"bw\">Peer influence<span class=\"tip\"><span class=\"tip-en\">pressure from people of the same age group</span><span class=\"tip-zh\">同儕影響</span></span></span> and the desire for <span class=\"bw\">social validation<span class=\"tip\"><span class=\"tip-en\">approval and acceptance from others</span><span class=\"tip-zh\">社會認同</span></span></span> drive conformist behaviour, as individuals adopt attitudes and habits primarily to align with the dominant norms of their social circle."
-        }},
-        {{
-          "label": "Economic dimension",
-          "zh_label": "經濟層面",
-          "text": "The <span class=\"bw\">commodification<span class=\"tip\"><span class=\"tip-en\">the process of turning something into a product to be bought and sold</span><span class=\"tip-zh\">商品化</span></span></span> of attention has created a system in which <span class=\"bw\">vested commercial interests<span class=\"tip\"><span class=\"tip-en\">businesses with a financial stake in influencing behaviour</span><span class=\"tip-zh\">既得商業利益</span></span></span> profit from prolonged engagement, often at the expense of users' wellbeing."
-        }},
-        {{
-          "label": "Policy dimension",
-          "zh_label": "政策層面",
-          "text": "In the absence of <span class=\"bw\">regulatory oversight<span class=\"tip\"><span class=\"tip-en\">government supervision to ensure rules are followed</span><span class=\"tip-zh\">監管</span></span></span>, <span class=\"bw\">self-regulatory mechanisms<span class=\"tip\"><span class=\"tip-en\">voluntary rules set by an industry to govern itself</span><span class=\"tip-zh\">自我監管機制</span></span></span> have proven inadequate to protect vulnerable groups, making binding legislation an urgent necessity."
-        }}
-      ]
-    }}
-  ],
-  "trends": [
-    {{
-      "platforms": ["tiktok", "ig"],
-      "headline": "🎁 The Blind Box Craze Sweeps Hong Kong",
-      "summary_html": "...(see writing rules below)...",
-      "causes": [
-        {{"label": "Dopamine and uncertainty", "text": "The random outcome activates the brain's reward system..."}}
-      ]
-    }}
-  ]
-}}
-
-══ TRANSLATION RULES (for HK01 / Chinese-source articles) ════════════════════
-When an article originates from hk01news or hk01education (or any Chinese-language source):
-  • Translate the headline into natural, idiomatic English (not word-for-word)
-  • Write the summary_html entirely in English — no Chinese in the body text
-  • The vocab zh field and phrases zh field should still be Traditional Chinese as normal
-  • The English summary must be original prose, not a translation dump —
-    write it as a HKDSE Paper 2 model paragraph from the start
-
-══ WRITING RULES ══════════════════════════════════════════════════════════════
-
-summary_html for articles (150–220 words):
-- Formal HKDSE Paper 2 essay style: complex sentences, hedging, discourse markers
-- Use: "It is widely argued that…", "Critics contend that…", "Nevertheless,",
-  "By the same token,", "One cannot deny that…", "It is worth noting that…"
-- Bold 6–10 key phrases using EXACTLY this span structure (no IPA pronunciation anywhere):
-    <span class="bw">key phrase<span class="tip"><span class="tip-en">English definition</span><span class="tip-zh">釋義（繁體）</span></span></span>
-- Surround paragraphs with <p> tags
-
-summary_html for articles (250–300 words, MINIMUM 120 words):
-- Each article must have at least 120 words. Target 250 words average.
-- Use at least 3–4 paragraphs for full development
-
-summary_html for trends (100–150 words):
-- Same tooltip format as above
-
-vocab: 10–12 items per article
-- phrase: the English phrase (DO NOT number them)
-- zh: Traditional Chinese characters only — no romanisation, no pronunciation
-- sample: full HKDSE-quality sentence using the phrase in a meaningful, exam-relevant context
-
-phrases: 10–15 rows for quick-reference table
-- en: English phrase or expression
-- zh: Traditional Chinese only — no romanisation, no pronunciation
-- sample: one DSE-style sentence demonstrating the phrase in context
-
-causes: 4–5 items per trend
-- label: short title
-- text: 1–2 sentences as HKDSE writing angle (sociological, psychological, economic, technological)
-
-writing_angles: 4–5 items per article (REQUIRED for every article)
-- label: short angle title in English (e.g. "Psychological dimension", "Economic dimension")
-- zh_label: Traditional Chinese translation of the label (e.g. "心理層面", "經濟層面")
-- text: 2–3 sentences of DSE-quality analytical writing on this angle. Use the SAME tooltip span
-  format as summary_html to bold 2–4 key analytical terms:
-    <span class="bw">key term<span class="tip"><span class="tip-en">English definition</span><span class="tip-zh">繁體中文釋義</span></span></span>
-  Cover a mix of: psychological / sociological / economic / political / technological / ethical / cultural angles.
-  Each angle must be a distinct analytical lens — no overlap between angles.
-
-category: one of tech / school / env / hk / pop / social / econ / health / global / urban / law / career / sports / arts / family
-  (space-separated if multiple, e.g. "tech school")
-platforms: array of: tiktok / ig / threads / fb
-"""
-
-
-# ── CONTENT GENERATION ───────────────────────────────────────────────────────
-
-def generate_content() -> dict:
-    """Call Claude with web search to generate today's HKDSE content."""
-    client = anthropic.Anthropic()
-
-    try:
-        tz = __import__("zoneinfo").ZoneInfo("Asia/Hong_Kong")
-    except ImportError:
-        try:
-            import pytz
-            tz = pytz.timezone("Asia/Hong_Kong")
-        except ImportError:
-            tz = None
-
-    now   = datetime.now(tz=tz) if tz else datetime.utcnow()
-    today = now.strftime("%A, %d %B %Y")
-    next_year = now.year + 1
-
-    prompt = GENERATION_PROMPT.format(today=today, next_year=next_year)
-
-    print("  🔍 Searching news and trends with Claude…")
-
-    response = client.messages.create(
-        model=MODEL,
-        max_tokens=16000,
-        tools=[{"type": "web_search_20260209", "name": "web_search"}],
-        messages=[{"role": "user", "content": prompt}],
-    )
-
-    # Extract final text block
-    raw = ""
-    for block in response.content:
-        if hasattr(block, "text") and block.text:
-            raw += block.text
-
-    # Strip markdown code fences if present
-    raw = raw.strip()
-    raw = re.sub(r"^```(?:json)?\s*\n?", "", raw, flags=re.MULTILINE)
-    raw = re.sub(r"\n?```\s*$",          "", raw, flags=re.MULTILINE)
-    raw = raw.strip()
-
-    try:
-        return json.loads(raw)
-    except json.JSONDecodeError:
-        # Try to pull JSON out of any surrounding text
-        m = re.search(r"\{[\s\S]+\}", raw)
-        if m:
-            return json.loads(m.group())
-        print("⚠  Could not parse JSON. Raw response:")
-        print(raw[:800])
-        sys.exit(1)
 
 
 # ── HTML BUILDING ─────────────────────────────────────────────────────────────
@@ -345,15 +50,15 @@ _TAG_META = {
     "hk":     ("tag-hk",    "HK Culture"),
     "pop":    ("tag-pop",    "Pop Culture"),
     "social": ("tag-social", "Social Trends"),
-    "econ":   ("tag-econ",  "Economy"),
+    "econ":   ("tag-econ",  "Money & Shopping"),
     "health": ("tag-health", "Health"),
-    "global": ("tag-global", "Global Affairs"),
-    "urban":  ("tag-urban",  "Urban Dev"),
-    "law":    ("tag-law",   "Law & Justice"),
+    "global": ("tag-global", "Travel & Tourism"),
+    "urban":  ("tag-urban",  "City Living"),
+    "law":    ("tag-law",   "Safety & Scams"),
     "career": ("tag-career", "Career"),
     "sports": ("tag-sports", "Sports"),
     "arts":   ("tag-arts",  "Arts & Media"),
-    "family": ("tag-family", "Family & Society"),
+    "family": ("tag-family", "Family"),
 }
 
 _PLATFORM_META = {
@@ -550,30 +255,29 @@ def build_trend_main_html(trends: list[dict]) -> str:
       </div></section>"""
 
 
-def build_countdown_widget_html(exam_date: date, is_estimated: bool) -> str:
-    """Countdown as a right-sidebar widget."""
-    date_iso = exam_date.isoformat()
-    est_note = " (est.)" if is_estimated else ""
+def build_countdown_widget_html(exam: dict[str, date] | None) -> str:
+    """Countdown to Papers 1 and 2, then to Paper 3 the next day."""
+    if not exam:
+        return ""
+    d12, d3 = exam["paper12"], exam["paper3"]
+    nice = lambda d: f"{d.strftime('%a')} {d.day} {d.strftime('%b')}"
     return f"""
-  <div class="countdown-widget">
+  <div class="countdown-widget" id="countdown">
     <span class="countdown-days" id="countdown-days">--</span>
-    <div class="countdown-text"><span><span id="countdown-unit" style="display:inline">days</span> to Paper 2{est_note}. 加油！</span>
-      <span class="countdown-date" id="exam-date-display"></span></div>
+    <div class="countdown-text"><span id="countdown-to">days to DSE English. 加油！</span>
+      <span class="countdown-date">Papers 1 and 2: {nice(d12)} {d12.year}</span>
+      <span class="countdown-date">Paper 3: {nice(d3)} {d3.year}</span></div>
     <script>
     (function() {{
-      var EXAM = new Date("{date_iso}T00:00:00+08:00");
-      document.getElementById('exam-date-display').textContent =
-        EXAM.toLocaleDateString('en-HK', {{month:'long', day:'numeric', year:'numeric', timeZone:'Asia/Hong_Kong'}});
-      function tick() {{
-        var diff = Math.ceil((EXAM - new Date()) / 86400000);
-        var dEl = document.getElementById('countdown-days');
-        var uEl = document.getElementById('countdown-unit');
-        if (diff > 1)       {{ dEl.textContent = diff;    uEl.textContent = 'days'; }}
-        else if (diff === 1){{ dEl.textContent = '1';     uEl.textContent = 'day'; }}
-        else if (diff === 0){{ dEl.textContent = '0'; uEl.textContent = 'days'; }}
-        else                {{ dEl.closest('.countdown-widget').hidden = true; }}
-      }}
-      tick(); setInterval(tick, 60000);
+      // whole calendar days in Hong Kong, so the number changes at midnight there
+      var today = new Date(new Date().toLocaleDateString('en-CA', {{timeZone: 'Asia/Hong_Kong'}}));
+      var left = function(d) {{ return Math.round((new Date(d) - today) / 86400000); }};
+      var a = left('{d12.isoformat()}'), b = left('{d3.isoformat()}');
+      var n = a >= 0 ? a : b;
+      document.getElementById('countdown').hidden = n < 0;
+      document.getElementById('countdown-days').textContent = n;
+      document.getElementById('countdown-to').textContent =
+        (n === 1 ? 'day' : 'days') + (a >= 0 ? ' to DSE English. 加油！' : ' to Paper 3. 加油！');
     }})();
     </script>
   </div>"""
@@ -665,7 +369,9 @@ CSS = """
     .auth-user-name { max-width: 9rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
     .saved-count-badge:not(:empty) { background: var(--hl); color: var(--hl-ink); border-radius: 6px; padding: 0 0.4rem; font-size: 0.9rem; font-variant-numeric: tabular-nums; }
 
-    /* theme row (laptop + tablet): as many topics as fit on one line, the rest under "More topics" */
+    /* theme row (laptop + tablet): two lines of topics at the top of the page, one line once you
+       scroll or read, the rest under "More topics". The header keeps its full height in the page,
+       so shrinking it never makes the content jump. */
     .themes { display: none; }
     .theme { display: inline-flex; align-items: center; gap: 0.45rem; min-height: 40px; padding: 0.3rem 0.7rem; border-radius: 10px; font-weight: 600; font-size: 1rem; white-space: nowrap; flex: none;
              transition: transform 160ms var(--out), background-color 160ms ease; }
@@ -678,9 +384,14 @@ CSS = """
     @media (hover: hover) and (pointer: fine) { .theme:not(.active):hover { background: var(--soft); } .theme-more:not(.active):hover { background: var(--line); } }
     @media (min-width: 641px) and (min-height: 500px) {
       :root { --head: 116px; }
+      .site-header { height: 160px; background: none; border: 0; pointer-events: none; }
+      .site-header > * { pointer-events: auto; }
+      .head-in { position: relative; background: var(--bg); border-bottom: 1px solid var(--line); }
       .topbar-inner { min-height: 62px; }
-      .themes { display: flex; align-items: center; gap: 0.75rem; height: 53px; padding-bottom: 9px; }
-      .theme-list { display: flex; flex-wrap: wrap; gap: 0 0.2rem; height: 44px; align-content: flex-start; align-items: center; overflow: clip; flex: 1; min-width: 0; margin-left: -0.7rem; }
+      .themes { display: flex; align-items: flex-start; gap: 0.75rem; height: 97px; }
+      .compact .themes { height: 53px; }
+      .compact .theme-list { height: 44px; }
+      .theme-list { display: flex; flex-wrap: wrap; gap: 0 0.2rem; height: 88px; align-content: flex-start; align-items: center; overflow: clip; flex: 1; min-width: 0; margin-left: -0.7rem; }
       .theme-list .theme { min-height: 44px; }
       .theme-more { min-height: 44px; }
       #btn-topics { display: none; }
@@ -740,7 +451,7 @@ CSS = """
     .lead .story-t { font-weight: 800; font-size: clamp(1.7rem, 2.75vw, 2.5rem); line-height: 1.1; letter-spacing: -0.025em; text-wrap: balance; }
     .lead .excerpt { color: inherit; font-size: 1.08rem; }
     .lead .meta, .lead .topic { color: inherit; }
-    .lead .topic::before { background: var(--cm); }
+    .lead .topic::before { background: currentColor; }
     .lead .btn { align-self: flex-start; background: var(--cf); color: var(--c); }
     .today-side { display: flex; flex-direction: column; gap: 1.25rem; }
     .also .story { display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 0.9rem; align-items: center; padding-block: 0.85rem; border-top: 1px solid var(--line); }
@@ -1007,16 +718,26 @@ JS = """
     _syncTabs();
   }
   document.addEventListener('click', function(e) {
-    if (document.querySelector('.topic-nav.open') && !e.target.closest('.site-header, .tabbar')) toggleTopics(false);
+    if (document.querySelector('.topic-nav.open') && !e.target.closest(".head-in, .tabbar")) toggleTopics(false);
   });
 
   // Theme row: anything that wraps past the first line is hidden (it stays under "More topics")
   function fitThemes() {
     var list = document.querySelectorAll('.theme-list .theme');
-    list.forEach(function(b) { b.style.visibility = b.offsetTop > list[0].offsetTop + 8 ? 'hidden' : ''; });
+    if (!list.length) return;
+    var room = list[0].parentNode.clientHeight - 8;
+    list.forEach(function(b) { b.style.visibility = b.offsetTop - list[0].offsetTop > room - 30 ? 'hidden' : ''; });
     var cur = document.querySelector('.theme-list .theme.active');
-    document.getElementById('btn-more').classList.toggle('active', !!cur && cur.style.visibility === 'hidden');
+    document.getElementById('btn-more').classList.toggle('active', !cur || cur.style.visibility === 'hidden');
   }
+  function setCompact() {
+    var on = window.scrollY > 120 || !!document.querySelector('.full-overlay.open');
+    if (document.documentElement.classList.contains('compact') !== on) {
+      document.documentElement.classList.toggle('compact', on);
+      fitThemes();
+    }
+  }
+  window.addEventListener('scroll', setCompact, { passive: true });
   window.addEventListener('resize', fitThemes);
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitThemes);
   fitThemes();
@@ -1503,6 +1224,7 @@ JS = """
 
     overlay.scrollTop = 0;
     overlay.classList.add('open');
+    setCompact();
     document.documentElement.style.overflow = 'hidden';
     overlay.focus({ preventScroll: true });
   }
@@ -1511,6 +1233,7 @@ JS = """
     var overlay = document.getElementById('full-overlay');
     if (!overlay || !overlay.classList.contains('open')) return;
     overlay.classList.remove('open');
+    setCompact();
     _wpHide();
     document.documentElement.style.overflow = '';
     window.scrollTo(0, _scrollBeforeFull);
@@ -1557,7 +1280,7 @@ JS = """
     _wp.lastChild.textContent = zh ? zh.textContent : '';
     var r = el.getClientRects()[0], w = _wp.offsetWidth, h = _wp.offsetHeight, vw = document.documentElement.clientWidth;
     var x = Math.max(12, Math.min(vw - w - 12, r.left + r.width / 2 - w / 2));
-    var head = document.querySelector('.site-header').offsetHeight, below = el.getBoundingClientRect().bottom + 10;
+    var head = document.querySelector('.head-in').offsetHeight, below = el.getBoundingClientRect().bottom + 10;
     var above = r.top - h - 10 > head;
     var y = above ? r.top - h - 10 : Math.max(8, Math.min(below, window.innerHeight - h - 8));
     _wp.style.left = x + 'px';
@@ -1788,7 +1511,7 @@ HTML_TEMPLATE = """\
   <symbol id="i-user" viewBox="0 0 24 24"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4.500 20.500c.8-3.700 3.800-5.500 7.500-5.500s6.700 1.800 7.500 5.500"/></symbol>
 </defs></svg>
 
-<header class="site-header">
+<header class="site-header"><div class="head-in">
   <div class="wrap topbar-inner">
     <a class="logo" href="./" onclick="filterCards('all'); return false" aria-label="HKDSE Daily, home">HKDSE Daily<span class="logo-zh" lang="zh-Hant">每日英語</span></a>
     <div class="topbar-right">
@@ -1805,7 +1528,7 @@ HTML_TEMPLATE = """\
   <nav class="wrap themes" aria-label="Themes"><div class="theme-list">{theme_row}</div>
     <button class="theme theme-more" id="btn-more" aria-expanded="false" aria-controls="topic-nav" onclick="toggleTopics()"><svg class="ico" aria-hidden="true"><use href="#i-grid"/></svg>More topics</button></nav>
   <nav class="topic-nav" id="topic-nav" aria-label="All topics"><div class="wrap topic-inner">{topic_nav}</div></nav>
-</header>
+</div></header>
 
 <!-- MY WORDS -->
 <div class="saved-panel-overlay" id="saved-panel-overlay" onclick="if(event.target===this)toggleSavedPanel()">
@@ -1982,11 +1705,47 @@ def _banner_photo(a: dict):
     return None
 
 
+# Cover colours. Each topic keeps its own colour for its label and menu square, but its covers
+# rotate through the whole palette, so a topic page never turns into a wall of one colour.
+# Keys are the c-<topic> colour classes in CSS; the value is the hue family.
+_PALETTE = {
+    "tech": "blue", "school": "yellow", "law": "blue", "pop": "pink", "env": "green", "urban": "orange",
+    "social": "violet", "career": "lime", "hk": "red", "global": "sky", "arts": "pink", "health": "mint",
+    "econ": "green", "sports": "orange", "family": "cream",
+}
+_COVER_COLOUR: dict[str, str] = {}
+
+
+def assign_cover_colours(newest_first: list[dict]) -> None:
+    """Pick each cover's colour: unlike the 4 before it in its topic and its neighbours on the homepage."""
+    _COVER_COLOUR.clear()
+    keys, by_topic, page = list(_PALETTE), {}, []
+    for a in newest_first:
+        topic = _first_cat(a)
+        prev = by_topic.setdefault(topic, [])
+        start = keys.index(topic) if topic in keys else 0
+        order = keys[start:] + keys[:start]          # the topic's own colour is first choice
+        near = page[-3:] if len(page) < 18 else []   # only the top of the homepage mixes topics
+
+        def cost(k: str) -> tuple:
+            fam = _PALETTE[k]
+            return (sum(fam == _PALETTE[x] for x in prev[-4:] + near), prev.count(k), order.index(k))
+
+        pick = min(order, key=cost)
+        _COVER_COLOUR[a.get("id")] = pick
+        prev.append(pick)
+        page.append(pick)
+
+
+def _colour(a: dict) -> str:
+    return "c-" + _COVER_COLOUR.get(a.get("id"), _first_cat(a))
+
+
 def _tile(a: dict, eager: bool = False) -> str:
     """Cover: the article's photo if it has one, otherwise its Chinese cover headline
     (cover_text) set in large type on the topic colour, with zh_hl highlighted."""
     photo = _banner_photo(a)
-    cls = f"tile c-{_first_cat(a)}"
+    cls = f"tile {_colour(a)}"
     if photo:
         return f'<div class="{cls}"><img src="{photo}" alt="" loading="{"eager" if eager else "lazy"}"></div>'
     ct = a.get("cover_text") or {}
@@ -2071,7 +1830,7 @@ def build_today(today: list[dict], countdown: str) -> str:
         </article>""" for o in today[1:4])
     return f"""
   <section class="today" aria-label="Today's stories">
-    <article class="story lead c-{_first_cat(a)}" data-cat="{_cats(a)}">{_tile(a, True)}
+    <article class="story lead {_colour(a)}" data-cat="{_cats(a)}">{_tile(a, True)}
       <div class="lead-text">
         <h1 class="story-t" id="hl-{uid}">{_open_link(uid, a.get('headline', ''))}</h1>
         <p class="excerpt">{_excerpt(a.get('summary_html', ''), 30)}</p>
@@ -2115,8 +1874,7 @@ def build_theme_row(articles: list[dict], trends: list[dict]) -> str:
     """Row of themes under the logo on laptops and tablets."""
     have = {c for a in articles for c in _cats(a).split()}
     items = ['<button class="theme active" data-cat="all" onclick="filterCards(\'all\')">Home</button>']
-    order = ["school", "tech"] + [c for c in _CAT_ORDER if c not in ("school", "tech")]
-    for cat in order:
+    for cat in _ROW_ORDER:
         if cat in have:
             items.append(f'<button class="theme c-{cat}" data-cat="{cat}" onclick="filterCards(\'{cat}\')">{_TAG_META.get(cat, ("", cat))[1]}</button>')
     if trends:
@@ -2150,6 +1908,9 @@ def build_trending(trends: list[dict]) -> str:
 
 
 ARCHIVE_FILE = "archive.json"
+# Order of the theme row; anything left out (Environment) is still under "More topics"
+_ROW_ORDER = ["school", "tech", "health", "social", "pop", "global", "career", "sports", "hk", "econ",
+              "law", "family", "arts", "urban"]
 _CAT_ORDER = ["tech", "school", "env", "hk", "pop", "social", "econ", "health",
               "global", "urban", "law", "career", "sports", "arts", "family"]
 
@@ -2196,8 +1957,6 @@ def merge_into_archive(arc: dict, data: dict, day: str) -> dict:
         t["id"] = _item_id("t", hl)
         arc["trends"].append(t)
         have_t.add(hl)
-    if data.get("exam_date"):
-        arc["exam_date"] = data["exam_date"]
     return arc
 
 
@@ -2221,23 +1980,16 @@ def _sorted_newest(items: list[dict]) -> list[dict]:
 
 def build_page(data: dict) -> str:
     """Assemble the magazine-style homepage. `data` is the archive."""
-    exam_date, _, is_estimated = get_next_exam_date()
-    raw_exam = data.get("exam_date")
-    if raw_exam and raw_exam != "null":
-        try:
-            found = date.fromisoformat(raw_exam)
-            if found > date.today():
-                exam_date, is_estimated = found, False
-        except ValueError:
-            pass
-
     articles = data.get("articles", [])
     newest = _sorted_newest(articles)
+    assign_cover_colours(newest)
     latest = newest[0].get("date", "") if newest else ""
-    today = [a for a in articles if a.get("date", "") == latest]
+    today = [a for a in newest if a.get("date", "") == latest]
     older = [a for a in newest if a.get("date", "") != latest]
+    fill = max(0, 4 - len(today))          # a quiet news day is topped up with the most recent stories
+    today, older = today + older[:fill], older[fill:]
 
-    hero = build_today(today, build_countdown_widget_html(exam_date, is_estimated)) if today else ""
+    hero = build_today(today, build_countdown_widget_html(get_next_exam())) if today else ""
     extra = today[4:]                      # a normal day has 4 stories; any more join the featured grid
     featured = (extra + older)[:8]
     latest_list = (extra + older)[8:14]
@@ -2305,6 +2057,13 @@ def cli() -> bool:
             data = json.load(f)
         from datetime import timezone, timedelta
         day = args[2] if len(args) > 2 else datetime.now(timezone(timedelta(hours=8))).date().isoformat()
+        from check_data import content_errors
+        problems = content_errors(data.get("articles", []) + data.get("trends", []), arc)
+        if problems:
+            print("❌ Not published. The content gate stopped it:")
+            for e in problems:
+                print("  -", e)
+            sys.exit(1)
         merge_into_archive(arc, data, day)
     elif args[0] == "--backfill":
         with open(args[1], encoding="utf-8") as f:
@@ -2317,32 +2076,6 @@ def cli() -> bool:
     return True
 
 
-def main() -> None:
-    if cli():
-        return
-    if not os.environ.get("ANTHROPIC_API_KEY"):
-        print("❌  ANTHROPIC_API_KEY is not set.")
-        print("    Export it:  export ANTHROPIC_API_KEY=sk-ant-...")
-        sys.exit(1)
-
-    print("🚀 HKDSE Daily Brief Generator")
-    print(f"   {datetime.now().strftime('%A, %d %B %Y')}")
-    print()
-
-    data = generate_content()
-    n_art   = len(data.get("articles", []))
-    n_trend = len(data.get("trends",   []))
-    print(f"  ✓ Content: {n_art} articles, {n_trend} trends")
-
-    print("  🏗  Building HTML…")
-    html = build_page(data)
-
-    with open(OUTPUT_FILE, "w", encoding="utf-8") as f:
-        f.write(html)
-
-    print(f"\n✅ Saved → {OUTPUT_FILE}")
-    print(f"   Open:  start {OUTPUT_FILE}")
-
-
 if __name__ == "__main__":
-    main()
+    if not cli():
+        print(cli.__doc__)

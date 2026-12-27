@@ -124,3 +124,13 @@ Or just run `python generate.py` directly.
 | sports   | Sports & Fitness         |
 | arts     | Arts & Media             |
 | family   | Family & Society         |
+
+## Design rules (keep these when editing `generate.py`)
+
+- **Covers:** an article without a photo shows its own `cover_text` headline in large type on its topic colour
+  (`_tile()`). Never go back to gradients or emoji as pictures.
+- **Yellow highlighter = a phrase worth learning.** Do not use it as decoration.
+- **No sideways scrolling anywhere:** no carousels, rails, tickers or scrolling menus. Lists wrap or stack.
+- **Icons** come from the SVG sprite in `HTML_TEMPLATE` (`_ico("sound")`), not emoji.
+- **Fonts:** Gabarito (headlines, buttons), Atkinson Hyperlegible Next (reading text), Noto Sans HK (Chinese).
+- Check phone (390px), tablet (820px) and laptop (1366px) widths before publishing.

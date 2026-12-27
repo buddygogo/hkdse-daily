@@ -356,88 +356,19 @@ _TAG_META = {
     "family": ("tag-family", "Family & Society"),
 }
 
-_TAG_EMOJI = {
-    "tech": "🖥", "school": "📚", "env": "🌿", "hk": "🏮", "pop": "🎵",
-    "social": "📊", "econ": "💰", "health": "🏥", "global": "🌍", "urban": "🏗",
-    "law": "⚖️", "career": "🎓", "sports": "🏅", "arts": "🎨", "family": "👨‍👩‍👧",
-}
-
 _PLATFORM_META = {
     "tiktok":  ("pt-tiktok",  "TikTok"),
     "ig":      ("pt-ig",      "Instagram"),
     "threads": ("pt-threads", "Threads"),
     "fb":      ("pt-fb",      "Facebook"),
+    "xhs":     ("",           "Xiaohongshu"),
+    "x":       ("",           "X"),
+    "youtube": ("",           "YouTube"),
 }
-
-# Source names that originated from Instagram — shown with IG badge
-_INSTAGRAM_SOURCES = {"HK01 News", "HK01 Education"}
-
-# Designed fallback covers — used when an article has no photo yet
-_COVER_GRADIENTS = {
-    "tech":   ("#1d3b8f", "#3aa0ff"), "school": ("#5b2a86", "#b46cf0"),
-    "env":    ("#14532d", "#4fbf6b"), "hk":     ("#8a1c1c", "#e8663d"),
-    "pop":    ("#9d174d", "#f472b6"), "social": ("#334155", "#7c93b8"),
-    "econ":   ("#7a5a00", "#e0b12e"), "health": ("#0f5e63", "#34c3b5"),
-    "global": ("#0b3d5c", "#3b9cc9"), "urban":  ("#3f3f46", "#a1a1aa"),
-    "law":    ("#3b2f1e", "#a0825a"), "career": ("#1e3a5f", "#5b8fd6"),
-    "sports": ("#9a3412", "#fb923c"), "arts":   ("#6b1d5c", "#d45fb4"),
-    "family": ("#7c2d12", "#f59e6b"),
-}
-
-
-# Each topic is an "MTR line" with its own colour
-_LINE_COLOURS = {
-    "tech": "#0075C2", "school": "#00A650", "env": "#9BB21B", "hk": "#E2231A",
-    "pop": "#E8479A", "social": "#7D499D", "econ": "#F38B00", "health": "#00888E",
-    "global": "#4BA8DE", "urban": "#9A3B26", "law": "#1D3F73", "career": "#5F6F2A",
-    "sports": "#D9A400", "arts": "#B5307A", "family": "#8C5E3C",
-}
-
-
-def build_route_strip(articles: list[dict], trends: list[dict]) -> str:
-    counts = {}
-    for a in articles:
-        counts[_first_cat(a)] = counts.get(_first_cat(a), 0) + 1
-    stops = [f'<button class="line-stop active" data-cat="all" onclick="filterCards(\'all\',this)" style="--line:#151922">'
-             f'<span class="stop-dot"></span><span class="stop-name">All topics</span></button>']
-    if trends:
-        stops.append(f'<button class="line-stop" data-cat="trends" onclick="filterCards(\'trends\',this)" style="--line:#D7261E">'
-                     f'<span class="stop-dot"></span><span class="stop-name">Social trends</span></button>')
-    for cat in _CAT_ORDER:
-        lbl = _TAG_META.get(cat, ("", cat))[1]
-        n = counts.get(cat, 0)
-        stops.append(f'<button class="line-stop{" empty" if not n else ""}" data-cat="{cat}" onclick="filterCards(\'{cat}\',this)" '
-                     f'style="--line:{_LINE_COLOURS[cat]}"><span class="stop-dot"></span>'
-                     f'<span class="stop-name">{lbl}</span></button>')
-    return "".join(stops)
-
 
 def _first_cat(article: dict) -> str:
     cats = (article.get("category") or "social").split()
     return cats[0] if cats else "social"
-
-
-def _cover_html(article: dict, image_url: str | None, img_cls: str, wrap_fallback_cls: str) -> str:
-    """Real photo if we have one, with a designed topic cover behind it as fallback."""
-    cat = _first_cat(article)
-    c1, c2 = _COVER_GRADIENTS.get(cat, ("#1e293b", "#475569"))
-    emoji = _TAG_EMOJI.get(cat, "📰")
-    label = _TAG_META.get(cat, ("", "News"))[1]
-    fallback = (
-        f'<div class="cover-fallback {wrap_fallback_cls}" style="background:linear-gradient(135deg,{c1},{c2})">'
-        f'<span class="cover-emoji">{emoji}</span><span class="cover-label">{label}</span></div>'
-    )
-    # Cards crop their image, so prefer our text-free AI photo; the typeset poster (with words) is
-    # shown uncropped on the first slide instead. News-site photos are never used.
-    url = _banner_photo(article) or article.get("cover")
-    if not url:
-        return fallback
-    safe = url.replace('"', '%22')
-    alt = (article.get("headline") or "").replace('"', '')
-    return (
-        f'{fallback}<img class="{img_cls}" src="{safe}" alt="{alt}" loading="lazy" '
-        f'onerror="this.remove()">'
-    )
 
 
 def _causes_html(causes: list[dict]) -> str:
@@ -449,14 +380,14 @@ def _causes_html(causes: list[dict]) -> str:
         items += f"""
           <li class="angle">
             <div class="angle-head"><strong>{label}</strong>
-              <button class="speak-btn" onclick="speak('{_speak(label + '. ' + text)}')" title="Listen">🔊</button>
+              {_say_btn(label + '. ' + text)}
               {f'<span class="angle-zh-label">{lzh}</span>' if lzh else ''}</div>
             <div class="angle-text">{text}</div>
             {f'<div class="angle-zh" lang="zh-Hant">{tzh}</div>' if tzh else ''}
           </li>"""
     return f"""
         <div class="causes-block">
-          <div class="causes-title">DSE writing angles 寫作角度</div>
+          <h2 class="causes-title">DSE writing angles 寫作角度</h2>
           <ul class="causes-list">{items}</ul>
         </div>"""
 
@@ -465,9 +396,9 @@ def _actions_html(uid: str) -> str:
     """Print / share buttons shown at the bottom of each article."""
     return f"""
       <div class="article-actions">
-        <button class="act-btn" onclick="printArticle('{uid}', 'both')">🖨 Print</button>
-        <button class="act-btn" onclick="listenArticle('{uid}', this)">🔊 Listen</button>
-        <button class="act-btn act-share" onclick="shareArticle('{uid}')">Share</button>
+        <button class="act-btn" onclick="printArticle('{uid}', 'both')">{_ico('print')}Print</button>
+        <button class="act-btn" onclick="listenArticle('{uid}', this)">{_ico('sound')}<span>Listen</span></button>
+        <button class="act-btn act-share" onclick="shareArticle('{uid}')">{_ico('share')}Share</button>
       </div>"""
 
 
@@ -502,165 +433,84 @@ def _bilingual_html(en_html: str, zh_html: str, en_cls: str = "news-body") -> st
       </div>"""
 
 
-def _source_badge(source_name: str) -> str:
-    """Return an Instagram badge span if the source came from Instagram."""
-    if source_name in _INSTAGRAM_SOURCES:
-        return '<span class="ig-source-badge">📸 Instagram</span>'
-    return ""
-
-
 def _speak(text: str) -> str:
-    """Escape single quotes for inline onclick."""
-    return text.replace("'", "\\'")
+    """Make text safe inside onclick="speak('…')"."""
+    import html as _h
+    return _h.escape((text or "").replace("\\", "\\\\").replace("'", "\\'"), quote=False).replace('"', "&quot;")
+
+
+def _ico(name: str) -> str:
+    """Line icon from the sprite in HTML_TEMPLATE."""
+    return f'<svg class="ico" aria-hidden="true"><use href="#i-{name}"/></svg>'
+
+
+def _say_btn(text: str, cls: str = "speak-btn") -> str:
+    return f'<button class="mini {cls}" onclick="speak(\'{_speak(text)}\')" aria-label="Listen" title="Listen">{_ico("sound")}</button>'
+
+
+def _save_btn(phrase: str, zh: str, sample: str, cls: str = "save-vocab-btn") -> str:
+    return (f'<button class="mini {cls}" title="Save to My Words" aria-label="Save to My Words" '
+            f'onclick="saveVocab(\'{_speak(phrase)}\',\'{_speak(zh)}\',\'{_speak(sample)}\',this)">{_ico("save")}</button>')
+
+
+_EMOJI = re.compile("(?:[0-9#*]\ufe0f?\u20e3|[\U0001F000-\U0001FAFF\u2190-\u21ff\u2300-\u27bf\u2b00-\u2bff\ufe0f\u200d\U000E0020-\U000E007F])+")
+
+
+def _strip_emoji(text: str) -> str:
+    """Trend headlines are written as "emoji + headline"; the page shows only the words."""
+    return " ".join(_EMOJI.sub(" ", text or "").split())
 
 
 def _study_notes_html(article: dict, uid: str) -> str:
-    """Collapsible study notes block (vocab + phrase table)."""
-    vocab_html = ""
-    for i, v in enumerate(article.get("vocab", []), 1):
-        phrase  = v.get("phrase", "")
-        zh      = v.get("zh", "")
-        sample  = v.get("sample", "")
-        ph_esc  = _speak(phrase)
-        zh_esc  = _speak(zh)
-        smp_esc = _speak(sample)
-        vocab_html += f"""
+    """Study notes: vocabulary, phrases, writing angles, personal notes."""
+    vocab_html = "".join(f"""
         <div class="vocab-item">
-          <div class="vocab-phrase">
-            <span class="vocab-num">{i}</span>
-            {phrase}
-            <button class="speak-btn" onclick="speak('{ph_esc}')">🔊</button>
-            <button class="save-vocab-btn" title="Save to My List"
-              onclick="saveVocab('{ph_esc}','{zh_esc}','{smp_esc}',this)">💾</button>
-          </div>
-          <div class="vocab-zh">{zh}</div>
-          <div class="vocab-sample">"{sample}"</div>
-        </div>"""
+          <div class="vocab-phrase"><span>{v.get("phrase", "")}</span>{_say_btn(v.get("phrase", ""))}{_save_btn(v.get("phrase", ""), v.get("zh", ""), v.get("sample", ""))}</div>
+          <div class="vocab-zh" lang="zh-Hant">{v.get("zh", "")}</div>
+          <div class="vocab-sample">{v.get("sample", "")}</div>
+        </div>""" for v in article.get("vocab", []))
 
-    rows_html = ""
-    for p in article.get("phrases", []):
-        en     = p.get("en", "")
-        zh     = p.get("zh", "")
-        sample = p.get("sample", "")
-        en_esc = _speak(en)
-        zh_esc = _speak(zh)
-        sm_esc = _speak(sample)
-        rows_html += f"""
+    rows_html = "".join(f"""
         <tr>
-          <td class="en-col">{en}
-            <button class="speak-btn-sm" onclick="speak('{en_esc}')">🔊</button>
-            <button class="save-vocab-btn-sm" title="Save"
-              onclick="saveVocab('{en_esc}','{zh_esc}','{sm_esc}',this)">💾</button>
-          </td>
-          <td class="zh-col">{zh}</td>
-          <td class="sample-col">{sample}</td>
-        </tr>"""
-
-    # Writing angles
-    angles_html = ""
-    for angle in article.get("writing_angles", []):
-        label    = angle.get("label", "")
-        zh_label = angle.get("zh_label", "")
-        text     = angle.get("text", "")
-        # strip HTML tags to make a plain-text saveable version
-        text_plain = re.sub(r"<[^>]+>", "", text)
-        lbl_esc  = _speak(label)
-        zh_esc   = _speak(zh_label)
-        txt_esc  = _speak(text_plain[:300])
-        angles_html += f"""
-        <li class="writing-angle-item">
-          <div class="writing-angle-header">
-            <span class="writing-angle-label">{label}</span>
-            <span class="writing-angle-zh">{zh_label}</span>
-            <button class="save-vocab-btn-sm" title="Save writing angle"
-              onclick="saveVocab('{lbl_esc}','{zh_esc}','{txt_esc}',this)">💾</button>
-          </div>
-          <div class="writing-angle-text">{text}</div>
-        </li>"""
+          <td class="en-col"><span>{p.get("en", "")}</span><span class="en-tools">{_say_btn(p.get("en", ""), "speak-btn-sm")}{_save_btn(p.get("en", ""), p.get("zh", ""), p.get("sample", ""), "save-vocab-btn-sm")}</span></td>
+          <td class="zh-col" lang="zh-Hant">{p.get("zh", "")}</td>
+          <td class="sample-col">{p.get("sample", "")}</td>
+        </tr>""" for p in article.get("phrases", []))
 
     angles_block = ""
-    if angles_html:
-        angles_block = f"""
-      <div class="vocab-section-label" style="margin-top:1.4rem;">✍️ DSE Writing Angles</div>
-      <ul class="writing-angles-list">{angles_html}</ul>"""
+    if article.get("writing_angles"):
+        items = "".join(f"""
+        <li class="writing-angle-item">
+          <div class="writing-angle-header">
+            <span class="writing-angle-label">{x.get("label", "")}</span>
+            <span class="writing-angle-zh">{x.get("zh_label", "")}</span>
+            {_save_btn(x.get("label", ""), x.get("zh_label", ""), re.sub(r"<[^>]+>", "", x.get("text", ""))[:300], "save-vocab-btn-sm")}
+          </div>
+          <div class="writing-angle-text">{x.get("text", "")}</div>
+        </li>""" for x in article["writing_angles"])
+        angles_block = f'<h2 class="vocab-section-label">DSE writing angles</h2><ul class="writing-angles-list">{items}</ul>'
 
     note_key = article.get("id") or uid
     return f"""
-    <div class="study-toggle" onclick="toggleStudy('{uid}')">
-      <span class="study-toggle-label">📖 Study Notes</span>
-      <span class="study-toggle-icon" id="icon-{uid}">▾</span>
-    </div>
     <div class="study-drawer" id="drawer-{uid}">
-      <div class="vocab-section-label">Key Vocabulary</div>
-      <div class="vocab-grid">{vocab_html}</div>
-      <div class="vocab-section-label" style="margin-top:1.2rem;">Quick Reference — Phrases &amp; Sample Sentences</div>
-      <div class="phrase-table-wrap">
-        <table class="phrase-table">
-          <thead><tr><th>Phrase / Expression</th><th>釋義</th><th>DSE Sample Sentence</th></tr></thead>
-          <tbody>{rows_html}</tbody>
-        </table>
-      </div>{angles_block}
+      {f'<h2 class="vocab-section-label">Key vocabulary</h2><div class="vocab-grid">{vocab_html}</div>' if vocab_html else ''}
+      {f"""<h2 class="vocab-section-label">Phrases for Paper 2</h2>
+      <table class="phrase-table">
+        <thead><tr><th>Phrase / Expression</th><th>釋義</th><th>DSE Sample Sentence</th></tr></thead>
+        <tbody>{rows_html}</tbody>
+      </table>""" if rows_html else ''}{angles_block}
       <div class="article-note-section" data-note="{note_key}">
-        <div class="note-label">✏️ My Notes</div>
+        <div class="note-label">My notes</div>
         <p class="note-login-hint">
-          <button onclick="signInWithGoogle()">Sign in with Google</button> to save personal notes for this article
+          <button onclick="signInWithGoogle()">Sign in with Google</button> to save your own notes on this article.
         </p>
-        <textarea class="note-textarea" placeholder="Write your own notes, essay ideas, or vocabulary reminders here…"></textarea>
+        <textarea class="note-textarea" aria-label="My notes" placeholder="Essay ideas, words to remember…"></textarea>
         <div class="note-save-row">
           <button class="note-save-btn" onclick="saveNote('{note_key}', this)">Save note</button>
-          <span class="note-status"></span>
+          <span class="note-status" role="status"></span>
         </div>
       </div>
     </div>"""
-
-
-def build_hero_html(article: dict, image_url: str | None, uid: str) -> str:
-    """First article rendered as a full-width hero card."""
-    cats     = article.get("category", "social").split()
-    data_cat = " ".join(cats)
-    first_cat = cats[0] if cats else "social"
-    tag_cls  = _TAG_META.get(first_cat, ("tag-social", "Social"))[0]
-    tag_lbl  = _TAG_META.get(first_cat, ("tag-social", "Social"))[1]
-    tag_em   = _TAG_EMOJI.get(first_cat, "📰")
-
-    src_name = article.get("source_name", "Source")
-    src_url  = article.get("source_url",  "#")
-    pub      = article.get("published_date", "")
-    ig_badge = _source_badge(src_name)
-
-    img_html = _cover_html(article, image_url, "hero-img", "cover-hero")
-    if article.get("banner"):  # wide 21:9 banner for the top story, when one exists
-        alt = (article.get("headline") or "").replace('"', '')
-        img_html = f'<img class="hero-img" src="{article["banner"]}" alt="{alt}" onerror="this.remove()">'
-    top_cls = "hero-top has-banner" if article.get("banner") else "hero-top"
-
-    study = _study_notes_html(article, uid)
-
-    hl_esc = article.get('headline','').replace("'", "&#39;")
-
-    return f"""
-  <article class="hero-card" data-cat="{data_cat}">
-    <div class="{top_cls}">
-      <div class="hero-media" onclick="openFull('{uid}')">
-        {img_html}
-      </div>
-      <div class="hero-head">
-        <span class="cat-chip {tag_cls}" style="--line:{_LINE_COLOURS.get(first_cat, '#151922')}">{tag_lbl}</span>
-        <h2 class="hero-headline clickable-headline" id="hl-{uid}" onclick="openFull('{uid}')">{article.get('headline','')}</h2>
-        <div class="hero-byline" id="meta-{uid}">
-          <a class="hero-source" href="{src_url}" target="_blank" rel="noopener">{src_name}</a>
-          {ig_badge}
-          {f'<span class="hero-dot">·</span><span class="hero-pub">{pub}</span>' if pub else ''}
-        </div>
-        <p class="hero-excerpt">{_excerpt(article.get('summary_html', ''), 60)}</p>
-      </div>
-    </div>
-    <div class="hero-body" id="body-{uid}">
-      {_bilingual_html(article.get('summary_html',''), article.get('summary_zh_html',''))}
-      {study}
-      {_actions_html(uid)}
-    </div>
-  </article>"""
 
 
 _FRAGMENTS: dict[str, str] = {}   # a/<id>.html files written next to index.html
@@ -669,132 +519,35 @@ _FRAGMENTS: dict[str, str] = {}   # a/<id>.html files written next to index.html
 def _excerpt(html: str, words: int = 38) -> str:
     text = re.sub(r"<span class=\"tip\">.*?</span></span>", "", html or "", flags=re.S)
     text = re.sub(r"<[^>]+>", " ", text)
-    text = " ".join(text.split())
+    text = re.sub(r"\s+([,.;:!?])", r"\1", _strip_emoji(text))
     parts = text.split(" ")
     return " ".join(parts[:words]) + ("…" if len(parts) > words else "")
 
 
-def build_article_card_html(article: dict, image_url: str | None, uid: str, lazy: bool = False) -> str:
-    """Grid card. lazy=True keeps only a preview in the page; full text loads from a/<id>.html."""
-    cats     = article.get("category", "social").split()
-    data_cat = " ".join(cats)
-    first_cat = cats[0] if cats else "social"
-    tag_cls  = _TAG_META.get(first_cat, ("tag-social", "Social"))[0]
-    tag_lbl  = _TAG_META.get(first_cat, ("tag-social", "Social"))[1]
-    tag_em   = _TAG_EMOJI.get(first_cat, "📰")
-
-    src_name = article.get("source_name", "Source")
-    src_url  = article.get("source_url",  "#")
-    pub      = article.get("published_date", "")
-    ig_badge = _source_badge(src_name)
-
-    img_html = f'<div class="card-thumb-wrap" onclick="openFull(\'{uid}\')">{_cover_html(article, image_url, "card-thumb", "cover-card")}</div>'
-
-    full_body = (
-        _bilingual_html(article.get('summary_html', ''), article.get('summary_zh_html', ''), 'card-summary news-body')
-        + _study_notes_html(article, uid)
-        + _actions_html(uid)
-    )
-    if lazy:
-        _FRAGMENTS[uid] = full_body
-        body_html = (f'<div id="body-{uid}" data-src="a/{uid}.html">'
-                     f'<p class="card-summary card-excerpt" onclick="openFull(\'{uid}\')">{_excerpt(article.get("summary_html", ""))}</p></div>')
-    else:
-        body_html = f'<div id="body-{uid}">{full_body}</div>'
-    date_chip = f'<span class="card-dot">·</span><span class="card-pub">{_nice_date(article["date"])}</span>' if lazy and article.get("date") else (
-        f'<span class="card-dot">·</span><span class="card-pub">{pub}</span>' if pub else '')
-
-    return f"""
-  <article class="article-card" data-cat="{data_cat}">
-    {img_html}
-    <div class="card-body">
-      <span class="cat-chip {tag_cls}" style="--line:{_LINE_COLOURS.get(first_cat, '#151922')}">{tag_lbl}</span>
-      <h3 class="card-headline clickable-headline" id="hl-{uid}" onclick="openFull('{uid}')">{article.get('headline','')}</h3>
-      <div class="card-meta" id="meta-{uid}">
-        <a class="card-source" href="{src_url}" target="_blank" rel="noopener">{src_name}</a>
-        {ig_badge}
-        {date_chip}
-      </div>
-      {body_html}
-    </div>
-  </article>"""
-
-
-def _trend_notes(trend: dict, uid: str) -> str:
-    """Trends get the same study notes as articles once they have vocab/phrases."""
-    if not (trend.get("vocab") or trend.get("phrases")):
-        return ""
-    return _study_notes_html(trend, uid + "-n")
-
-
-def build_trend_sidebar_html(trend: dict, idx: int) -> str:
-    """Trend rendered as a compact sidebar item."""
-    plat_html = "".join(
-        f'<span class="platform-tag {_PLATFORM_META.get(p, ("pt-fb",""))[0]}">'
-        f'{_PLATFORM_META.get(p, ("pt-fb", p.upper()))[1]}</span>'
-        for p in trend.get("platforms", [])
-    )
-    causes_html = "".join(
-        f'<li><strong>{c.get("label","")}:</strong> {c.get("text","")}</li>'
-        for c in trend.get("causes", [])
-    )
-    uid = "s" + (trend.get("id") or f"trend-{idx}")  # 's' prefix: sidebar copy, avoids ID clash with the main feed
-    return f"""
-  <div class="trend-item" data-cat="social pop">
-    <div class="trend-item-platforms">{plat_html}</div>
-    <h4 class="trend-item-headline clickable-headline" id="hl-{uid}" onclick="openFull('{uid}')">{trend.get('headline','')}</h4>
-    <div class="trend-study-toggle" onclick="toggleStudy('{uid}')">
-      <span>Full analysis</span><span id="icon-{uid}">▾</span>
-    </div>
-    <div id="meta-{uid}" style="display:none"><span>Social Trend</span></div>
-    <div id="body-{uid}">
-      <div class="study-drawer" id="drawer-{uid}">
-        {_bilingual_html(trend.get('summary_html',''), trend.get('summary_zh_html',''), 'trend-body')}
-        {_causes_html(trend.get("causes", []))}
-        {_trend_notes(trend, uid)}
-        {_actions_html(uid)}
-      </div>
-    </div>
-  </div>"""
-
-
 def build_trend_main_html(trends: list[dict]) -> str:
-    """Renders social trends as a full-width main-feed section."""
+    """All social trends (shown when the Trending topic is open). Full text loads from a/<id>.html."""
     if not trends:
         return ""
-    items_html = ""
-    for idx, trend in enumerate(trends):
-        uid = trend.get("id") or f"trend-{idx}"
-        plat_html = "".join(
-            f'<span class="platform-tag {_PLATFORM_META.get(p, ("pt-fb",""))[0]}">'
-            f'{_PLATFORM_META.get(p, ("pt-fb", p.upper()))[1]}</span>'
-            for p in trend.get("platforms", [])
-        )
-        causes_html = "".join(
-            f'<li><strong>{c.get("label","")}:</strong> {c.get("text","")}</li>'
-            for c in trend.get("causes", [])
-        )
-        items_html += f"""
-  <div class="trend-main-item article-card" data-cat="trends social pop">
-    <div class="trend-item-platforms">{plat_html}</div>
-    <h3 class="trend-main-headline clickable-headline" id="hl-{uid}" onclick="openFull('{uid}')">{trend.get('headline','')}</h3>
-    <div class="card-meta" id="meta-{uid}"><span>Social Trend</span>{f'<span class="card-dot">·</span><span class="card-pub">{_nice_date(trend.get("date",""))}</span>' if trend.get("date") else ''}</div>
-    <div id="body-{uid}">
-      {_bilingual_html(trend.get('summary_html',''), trend.get('summary_zh_html',''), 'trend-body')}
-      {_causes_html(trend.get("causes", []))}
-      {_trend_notes(trend, uid)}
-      {_actions_html(uid)}
-    </div>
-    <button class="read-more-btn" onclick="openFull('{uid}')">Read trend + 4 essay angles</button>
-  </div>"""
-    return f"""
-  <div class="main-section-head" data-cat="trends">
-    <h2>Social trends</h2>
-    <span class="section-see-all">Four essay angles for each trend</span>
-  </div>
-  <div class="articles-grid trends-grid" data-cat="trends">
-    {items_html}
-  </div>"""
+    items = ""
+    for t in trends:
+        uid = t.get("id")
+        _FRAGMENTS[uid] = (
+            _bilingual_html(t.get("summary_html", ""), t.get("summary_zh_html", ""), "trend-body")
+            + _causes_html(t.get("causes", []))
+            + _study_notes_html(t, uid)
+            + _actions_html(uid))
+        plats = ", ".join(_PLATFORM_META.get(p, ("", p.title()))[1] for p in t.get("platforms", []))
+        items += f"""
+    <article class="story trend-main-item c-trend" data-cat="trends">
+      <h3 class="story-t" id="hl-{uid}">{_open_link(uid, _strip_emoji(_plain(t.get('headline', ''))))}</h3>
+      <p class="excerpt">{_excerpt(t.get('summary_html', ''), 26)}</p>
+      <div class="meta" id="meta-{uid}"><span>{plats}</span><span>{_nice_date(t.get('date', ''))}</span></div>
+      <div id="body-{uid}" data-src="a/{uid}.html" hidden></div>
+    </article>"""
+    return f"""<section class="mag-section topic-only">
+      <div class="mag-head"><h2 class="mag-h2">Social trends</h2></div>
+      <div class="trends-grid">{items}
+      </div></section>"""
 
 
 def build_countdown_widget_html(exam_date: date, is_estimated: bool) -> str:
@@ -803,13 +556,9 @@ def build_countdown_widget_html(exam_date: date, is_estimated: bool) -> str:
     est_note = " (est.)" if is_estimated else ""
     return f"""
   <div class="countdown-widget">
-    <div class="countdown-widget-label">⏳ Paper 2{est_note}</div>
-    <div class="countdown-widget-date" id="exam-date-display">Loading…</div>
-    <div class="countdown-widget-ring">
-      <span class="countdown-days" id="countdown-days">--</span>
-      <span class="countdown-unit" id="countdown-unit">days</span>
-    </div>
-    <div class="countdown-widget-tip">One article a day. 加油！</div>
+    <span class="countdown-days" id="countdown-days">--</span>
+    <div class="countdown-text"><span><span id="countdown-unit" style="display:inline">days</span> to Paper 2{est_note}. 加油！</span>
+      <span class="countdown-date" id="exam-date-display"></span></div>
     <script>
     (function() {{
       var EXAM = new Date("{date_iso}T00:00:00+08:00");
@@ -819,10 +568,10 @@ def build_countdown_widget_html(exam_date: date, is_estimated: bool) -> str:
         var diff = Math.ceil((EXAM - new Date()) / 86400000);
         var dEl = document.getElementById('countdown-days');
         var uEl = document.getElementById('countdown-unit');
-        if (diff > 1)       {{ dEl.textContent = diff;    uEl.textContent = 'days to go'; }}
-        else if (diff === 1){{ dEl.textContent = '1';     uEl.textContent = 'day to go!'; }}
-        else if (diff === 0){{ dEl.textContent = 'TODAY'; uEl.textContent = 'Good luck!'; }}
-        else                {{ dEl.textContent = '✓';     uEl.textContent = 'complete'; }}
+        if (diff > 1)       {{ dEl.textContent = diff;    uEl.textContent = 'days'; }}
+        else if (diff === 1){{ dEl.textContent = '1';     uEl.textContent = 'day'; }}
+        else if (diff === 0){{ dEl.textContent = '0'; uEl.textContent = 'days'; }}
+        else                {{ dEl.closest('.countdown-widget').hidden = true; }}
       }}
       tick(); setInterval(tick, 60000);
     }})();
@@ -833,1618 +582,387 @@ def build_countdown_widget_html(exam_date: date, is_estimated: bool) -> str:
 # ── CSS ───────────────────────────────────────────────────────────────────────
 
 CSS = """
-    /* ── TOKENS — LIGHT (default) ── */
+    /* ══ HKDSE DAILY — design tokens ═══════════════════════════════════════
+       The look: Hong Kong news-cover type on flat topic colours, and one
+       highlighter that always means "this phrase is worth learning". */
     :root {
-      --bg:      #f7f8fa;
-      --surface: #ffffff;
-      --border:  #e8eaed;
-      --ink:     #111827;
-      --sub:     #374151;
-      --muted:   #6b7280;
-      --faint:   #f3f4f6;
-      --accent:  #1d4ed8;
-      --accent-hover: #1e40af;
-      --accent-light: #eff6ff;
-      --sidebar-active: #eff6ff;
-      --shadow-sm: 0 1px 3px rgba(0,0,0,0.07), 0 1px 2px rgba(0,0,0,0.04);
-      --shadow-md: 0 4px 16px rgba(0,0,0,0.09), 0 1px 4px rgba(0,0,0,0.05);
-
-      /* tag colors — text / bg */
-      --t-tech:   #1d4ed8; --tb-tech:   #eff6ff;
-      --t-school: #065f46; --tb-school: #ecfdf5;
-      --t-env:    #0f766e; --tb-env:    #f0fdfa;
-      --t-hk:     #92400e; --tb-hk:     #fffbeb;
-      --t-pop:    #9d174d; --tb-pop:    #fdf2f8;
-      --t-social: #5b21b6; --tb-social: #f5f3ff;
-      --t-econ:   #78350f; --tb-econ:   #fff7ed;
-      --t-health: #065f46; --tb-health: #ecfdf5;
-      --t-global: #164e63; --tb-global: #ecfeff;
-      --t-urban:  #374151; --tb-urban:  #f3f4f6;
-      --t-law:    #881337; --tb-law:    #fff1f2;
-      --t-career: #4c1d95; --tb-career: #faf5ff;
-      --t-sports: #9a3412; --tb-sports: #fff7ed;
-      --t-arts:   #831843; --tb-arts:   #fdf2f8;
-      --t-family: #713f12; --tb-family: #fefce8;
-    }
-
-    /* ── TOKENS — DARK (system preference, no explicit stamp) ── */
-    @media (prefers-color-scheme: dark) {
-      :root:not([data-theme="light"]) {
-        --bg:      #0e1117;
-        --surface: #161b27;
-        --border:  #252d3d;
-        --ink:     #f1f5f9;
-        --sub:     #cbd5e1;
-        --muted:   #64748b;
-        --faint:   #1a2035;
-        --accent:  #60a5fa;
-        --accent-hover: #93c5fd;
-        --accent-light: #1e3a5f;
-        --sidebar-active: #1e3a5f;
-        --shadow-sm: 0 1px 3px rgba(0,0,0,0.3);
-        --shadow-md: 0 4px 16px rgba(0,0,0,0.4);
-        --t-tech:   #93c5fd; --tb-tech:   #1e3a5f;
-        --t-school: #6ee7b7; --tb-school: #064e3b;
-        --t-env:    #5eead4; --tb-env:    #134e4a;
-        --t-hk:     #fcd34d; --tb-hk:     #451a03;
-        --t-pop:    #f9a8d4; --tb-pop:    #500724;
-        --t-social: #c4b5fd; --tb-social: #2e1065;
-        --t-econ:   #fdba74; --tb-econ:   #431407;
-        --t-health: #6ee7b7; --tb-health: #064e3b;
-        --t-global: #67e8f9; --tb-global: #083344;
-        --t-urban:  #94a3b8; --tb-urban:  #1e293b;
-        --t-law:    #fda4af; --tb-law:    #4c0519;
-        --t-career: #ddd6fe; --tb-career: #2e1065;
-        --t-sports: #fed7aa; --tb-sports: #431407;
-        --t-arts:   #fbcfe8; --tb-arts:   #500724;
-        --t-family: #fef08a; --tb-family: #422006;
-      }
-    }
-    /* ── explicit dark stamp ── */
-    :root[data-theme="dark"] {
-      --bg:      #0e1117;
-      --surface: #161b27;
-      --border:  #252d3d;
-      --ink:     #f1f5f9;
-      --sub:     #cbd5e1;
-      --muted:   #64748b;
-      --faint:   #1a2035;
-      --accent:  #60a5fa;
-      --accent-hover: #93c5fd;
-      --accent-light: #1e3a5f;
-      --sidebar-active: #1e3a5f;
-      --shadow-sm: 0 1px 3px rgba(0,0,0,0.3);
-      --shadow-md: 0 4px 16px rgba(0,0,0,0.4);
-      --t-tech:   #93c5fd; --tb-tech:   #1e3a5f;
-      --t-school: #6ee7b7; --tb-school: #064e3b;
-      --t-env:    #5eead4; --tb-env:    #134e4a;
-      --t-hk:     #fcd34d; --tb-hk:     #451a03;
-      --t-pop:    #f9a8d4; --tb-pop:    #500724;
-      --t-social: #c4b5fd; --tb-social: #2e1065;
-      --t-econ:   #fdba74; --tb-econ:   #431407;
-      --t-health: #6ee7b7; --tb-health: #064e3b;
-      --t-global: #67e8f9; --tb-global: #083344;
-      --t-urban:  #94a3b8; --tb-urban:  #1e293b;
-      --t-law:    #fda4af; --tb-law:    #4c0519;
-      --t-career: #ddd6fe; --tb-career: #2e1065;
-      --t-sports: #fed7aa; --tb-sports: #431407;
-      --t-arts:   #fbcfe8; --tb-arts:   #500724;
-      --t-family: #fef08a; --tb-family: #422006;
-    }
-
-    /* ── RESET ── */
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: 'DM Sans', 'Inter', sans-serif;
-      background: var(--bg);
-      color: var(--ink);
-      line-height: 1.6;
-      -webkit-font-smoothing: antialiased;
-    }
-    a { color: inherit; text-decoration: none; }
-    button { cursor: pointer; font-family: inherit; }
-
-    /* ── TOPBAR ── */
-    .topbar {
-      position: sticky; top: 0; z-index: 200;
-      background: var(--surface);
-      border-bottom: 1px solid var(--border);
-      box-shadow: var(--shadow-sm);
-    }
-    .topbar-inner {
-      max-width: 1280px; margin: 0 auto;
-      display: flex; align-items: center; gap: 0;
-      padding: 0 1.5rem; height: 54px;
-    }
-    .logo {
-      display: flex; align-items: center; gap: 0.55rem;
-      flex-shrink: 0; margin-right: 2rem;
-    }
-    .logo-mark {
-      width: 30px; height: 30px; border-radius: 7px;
-      background: var(--ink);
-      display: flex; align-items: center; justify-content: center;
-      font-size: 0.9rem;
-    }
-    .logo-name {
-      font-family: 'DM Serif Display', Georgia, serif;
-      font-size: 1.2rem; color: var(--ink); letter-spacing: -0.02em;
-    }
-    .topbar-nav {
-      display: flex; align-items: center; gap: 0; flex: 1;
-      overflow-x: auto; scrollbar-width: none;
-    }
-    .topbar-nav::-webkit-scrollbar { display: none; }
-    .nav-tab {
-      flex-shrink: 0; padding: 0 1rem; height: 54px;
-      display: flex; align-items: center;
-      font-size: 0.82rem; font-weight: 500; color: var(--muted);
-      border-bottom: 2px solid transparent;
-      background: none; border-top: none; border-left: none; border-right: none;
-      transition: color 0.15s, border-color 0.15s;
-      white-space: nowrap;
-    }
-    .nav-tab:hover { color: var(--ink); }
-    .nav-tab.active { color: var(--ink); border-bottom-color: var(--ink); font-weight: 600; }
-    .topbar-right {
-      display: flex; align-items: center; gap: 0.75rem;
-      margin-left: auto; flex-shrink: 0;
-    }
-    .topbar-date { font-size: 0.75rem; color: var(--muted); white-space: nowrap; }
-    .topbar-date strong { display: block; color: var(--ink); font-size: 0.82rem; }
-    .live-badge {
-      display: inline-flex; align-items: center; gap: 0.35rem;
-      background: #dcfce7; color: #15803d;
-      font-size: 0.67rem; font-weight: 700;
-      padding: 0.18rem 0.6rem; border-radius: 20px;
-    }
-    .live-dot {
-      width: 5px; height: 5px; background: #16a34a;
-      border-radius: 50%; animation: pulse 1.5s infinite;
-    }
-    @keyframes pulse { 0%,100%{opacity:1} 50%{opacity:0.3} }
-
-    /* ── 3-COLUMN LAYOUT ── */
-    .site-body {
-      max-width: 1280px; margin: 0 auto;
-      display: grid;
-      grid-template-columns: 200px 1fr 272px;
-      gap: 0;
-      min-height: calc(100vh - 54px);
-    }
-
-    /* ── LEFT SIDEBAR ── */
-    .left-sidebar {
-      border-right: 1px solid var(--border);
-      padding: 1.5rem 0;
-      position: sticky; top: 54px;
-      height: calc(100vh - 54px); overflow-y: auto;
-      scrollbar-width: thin;
-    }
-    .sidebar-section-label {
-      font-size: 0.65rem; font-weight: 700; text-transform: uppercase;
-      letter-spacing: 0.08em; color: var(--muted);
-      padding: 0 1rem 0.5rem; margin-top: 1rem;
-    }
-    .sidebar-link {
-      display: flex; align-items: center; gap: 0.55rem;
-      padding: 0.5rem 1rem; font-size: 0.82rem; color: var(--sub);
-      border-radius: 0; background: none; border: none; width: 100%;
-      text-align: left; transition: background 0.12s, color 0.12s;
-      cursor: pointer;
-    }
-    .sidebar-link:hover { background: var(--faint); color: var(--ink); }
-    .sidebar-link.active {
-      background: var(--sidebar-active);
-      color: var(--accent); font-weight: 600;
-    }
-    .sidebar-link .sl-icon { font-size: 0.9rem; width: 1.1rem; text-align: center; flex-shrink: 0; }
-    .sidebar-divider { height: 1px; background: var(--border); margin: 0.75rem 0; }
-
-    /* ── MAIN CONTENT ── */
-    .main-content {
-      padding: 1.5rem 1.75rem;
-      min-width: 0;
-    }
-    .main-section-head {
-      display: flex; align-items: center; justify-content: space-between;
-      margin-bottom: 1rem; padding-bottom: 0.6rem;
-      border-bottom: 1px solid var(--border);
-    }
-    .main-section-head h2 {
-      font-family: 'DM Serif Display', Georgia, serif;
-      font-size: 1.05rem; color: var(--ink); letter-spacing: -0.01em;
-    }
-    .section-see-all {
-      font-size: 0.75rem; color: var(--accent); font-weight: 600;
-    }
-
-    /* ── HERO CARD ── */
-    .hero-card {
-      border-radius: 12px; overflow: hidden;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      box-shadow: var(--shadow-sm);
-      margin-bottom: 1.5rem;
-      transition: box-shadow 0.2s;
-    }
-    .hero-card:hover { box-shadow: var(--shadow-md); }
-    .hero-media { position: relative; aspect-ratio: 16/7; overflow: hidden; background: #111; }
-    .hero-img {
-      width: 100%; height: 100%; object-fit: cover; display: block;
-      transition: transform 0.4s ease;
-    }
-    .hero-card:hover .hero-img { transform: scale(1.02); }
-    .hero-img-placeholder {
-      width: 100%; height: 100%;
-      background: linear-gradient(135deg, #1e293b, #0f172a);
-    }
-    .hero-overlay {
-      position: absolute; inset: 0;
-      background: linear-gradient(to top, rgba(0,0,0,0.82) 0%, rgba(0,0,0,0.3) 50%, transparent 100%);
-    }
-    .hero-overlay-text {
-      position: absolute; bottom: 0; left: 0; right: 0;
-      padding: 1.2rem 1.4rem;
-    }
-    .hero-headline {
-      font-family: 'DM Serif Display', Georgia, serif;
-      font-size: 1.45rem; color: #fff; line-height: 1.35;
-      text-wrap: balance; margin: 0.45rem 0 0.55rem;
-    }
-    .hero-byline {
-      display: flex; align-items: center; gap: 0.4rem;
-      font-size: 0.75rem; color: rgba(255,255,255,0.7);
-    }
-    .hero-source { color: #93c5fd; font-weight: 600; }
-    .hero-source:hover { color: #fff; }
-    .hero-dot { color: rgba(255,255,255,0.4); }
-    .hero-body { padding: 1.2rem 1.4rem; }
-
-    /* ── ARTICLE GRID ── */
-    .articles-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 1rem;
-      margin-bottom: 1.5rem;
-    }
-    .article-card {
-      background: var(--surface); border: 1px solid var(--border);
-      border-radius: 10px; overflow: hidden;
-      display: flex; flex-direction: column;
-      transition: box-shadow 0.2s, transform 0.2s;
-    }
-    .article-card:hover { box-shadow: var(--shadow-md); transform: translateY(-1px); }
-    .card-thumb-wrap { aspect-ratio: 3/2; overflow: hidden; background: var(--faint); }
-    .card-thumb { width: 100%; height: 100%; object-fit: cover; display: block; transition: transform 0.3s ease; }
-    .article-card:hover .card-thumb { transform: scale(1.04); }
-    .card-body { padding: 0.9rem 1rem; flex: 1; display: flex; flex-direction: column; gap: 0.45rem; }
-    .card-headline {
-      font-family: 'DM Serif Display', Georgia, serif;
-      font-size: 0.97rem; color: var(--ink); line-height: 1.4;
-      text-wrap: balance;
-    }
-    .card-meta { display: flex; align-items: center; gap: 0.35rem; flex-wrap: wrap; }
-    .card-source { font-size: 0.7rem; font-weight: 600; color: var(--accent); }
-    .card-source:hover { color: var(--accent-hover); }
-    .card-dot { color: var(--border); font-size: 0.7rem; }
-    .card-pub { font-size: 0.7rem; color: var(--muted); }
-    .card-summary { font-size: 0.83rem; color: var(--sub); line-height: 1.7; }
-    .card-summary p + p { margin-top: 0.6rem; }
-
-    /* ── CATEGORY CHIP ── */
-    .cat-chip {
-      display: inline-block; font-size: 0.65rem; font-weight: 700;
-      text-transform: uppercase; letter-spacing: 0.05em;
-      padding: 0.18rem 0.55rem; border-radius: 4px;
-    }
-    .tag-tech   { color: var(--t-tech);   background: var(--tb-tech); }
-    .tag-school { color: var(--t-school); background: var(--tb-school); }
-    .tag-env    { color: var(--t-env);    background: var(--tb-env); }
-    .tag-hk     { color: var(--t-hk);    background: var(--tb-hk); }
-    .tag-pop    { color: var(--t-pop);    background: var(--tb-pop); }
-    .tag-social { color: var(--t-social); background: var(--tb-social); }
-    .tag-econ   { color: var(--t-econ);   background: var(--tb-econ); }
-    .tag-health { color: var(--t-health); background: var(--tb-health); }
-    .tag-global { color: var(--t-global); background: var(--tb-global); }
-    .tag-urban  { color: var(--t-urban);  background: var(--tb-urban); }
-    .tag-law    { color: var(--t-law);    background: var(--tb-law); }
-    .tag-career { color: var(--t-career); background: var(--tb-career); }
-    .tag-sports { color: var(--t-sports); background: var(--tb-sports); }
-    .tag-arts   { color: var(--t-arts);   background: var(--tb-arts); }
-    .tag-family { color: var(--t-family); background: var(--tb-family); }
-
-    /* ── INSTAGRAM SOURCE BADGE ── */
-    .ig-source-badge {
-      display: inline-flex; align-items: center; gap: 0.2rem;
-      font-size: 0.62rem; font-weight: 700;
-      padding: 0.12rem 0.45rem; border-radius: 20px;
-      background: linear-gradient(135deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);
-      color: #fff; vertical-align: middle; margin-left: 0.2rem;
-      letter-spacing: 0.03em;
-    }
-
-    /* ── STUDY NOTES ACCORDION ── */
-    .study-toggle {
-      display: flex; align-items: center; justify-content: space-between;
-      margin-top: 0.8rem; padding: 0.55rem 0.8rem;
-      background: var(--faint); border: 1px solid var(--border);
-      border-radius: 7px; cursor: pointer;
-      transition: background 0.15s;
-    }
-    .study-toggle:hover { background: var(--accent-light); }
-    .study-toggle-label { font-size: 0.75rem; font-weight: 600; color: var(--accent); }
-    .study-toggle-icon { font-size: 0.75rem; color: var(--muted); transition: transform 0.2s; }
-    .study-toggle-icon.open { transform: rotate(180deg); }
-    .study-drawer { display: none; margin-top: 0.75rem; }
-    .study-drawer.open { display: block; }
-    .trend-study-toggle {
-      display: flex; align-items: center; justify-content: space-between;
-      margin-top: 0.5rem; font-size: 0.72rem; color: var(--accent);
-      cursor: pointer; font-weight: 600;
-    }
-    .trend-study-toggle:hover { color: var(--accent-hover); }
-    .vocab-section-label {
-      font-size: 0.67rem; font-weight: 700; text-transform: uppercase;
-      letter-spacing: 0.08em; color: var(--muted); margin-bottom: 0.6rem;
-    }
-    .vocab-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
-      gap: 0.6rem;
-    }
-    .vocab-item {
-      background: var(--accent-light); border: 1px solid rgba(29,78,216,0.1);
-      border-radius: 8px; padding: 0.7rem 0.85rem;
-    }
-    .vocab-phrase {
-      font-weight: 700; font-size: 0.82rem; color: var(--accent);
-      display: flex; align-items: center; gap: 0.3rem; flex-wrap: wrap;
-      margin-bottom: 0.2rem;
-    }
-    .vocab-num {
-      background: var(--accent); color: #fff;
-      font-size: 0.58rem; font-weight: 700;
-      width: 15px; height: 15px; border-radius: 50%;
-      display: inline-flex; align-items: center; justify-content: center;
-      flex-shrink: 0; font-variant-numeric: tabular-nums;
-    }
-    .vocab-zh { font-family: 'Noto Sans HK', sans-serif; font-size: 0.75rem; color: var(--sub); }
-    .vocab-sample {
-      font-size: 0.82rem; color: var(--muted); font-style: italic;
-      margin-top: 0.35rem; padding-top: 0.35rem;
-      border-top: 1px dashed var(--border); line-height: 1.6;
-    }
-    .phrase-table-wrap { overflow-x: auto; margin-top: 0.5rem; }
-    .phrase-table { width: 100%; border-collapse: collapse; font-size: 0.78rem; }
-    .phrase-table th {
-      background: var(--ink); color: rgba(255,255,255,0.75);
-      font-size: 0.63rem; text-transform: uppercase; letter-spacing: 0.07em;
-      padding: 0.45rem 0.8rem; text-align: left;
-    }
-    .phrase-table td { padding: 0.45rem 0.8rem; border-bottom: 1px solid var(--border); vertical-align: top; }
-    .phrase-table tr:last-child td { border-bottom: none; }
-    .phrase-table tr:nth-child(even) td { background: var(--faint); }
-    .phrase-table tr:hover td { background: var(--accent-light); }
-    .en-col { font-weight: 600; color: var(--ink); min-width: 160px; }
-    .zh-col { font-family: 'Noto Sans HK', sans-serif; color: var(--sub); min-width: 110px; }
-    .sample-col { font-size: 0.78rem; color: var(--muted); font-style: italic; line-height: 1.5; }
-
-    /* ── SAVE VOCAB BUTTONS ── */
-    .save-vocab-btn, .save-vocab-btn-sm {
-      background: none; border: 1px solid var(--border);
-      border-radius: 20px; cursor: pointer; color: var(--muted);
-      font-size: 0.65rem; padding: 0.08rem 0.4rem; margin-left: 0.2rem;
-      vertical-align: middle; transition: color 0.15s, border-color 0.15s, transform 0.15s;
-    }
-    .save-vocab-btn:hover, .save-vocab-btn-sm:hover { color: var(--accent); border-color: var(--accent); transform: scale(1.1); }
-    .save-vocab-btn.saved, .save-vocab-btn-sm.saved { color: #16a34a; border-color: #16a34a; }
-    .save-vocab-btn-sm { font-size: 0.58rem; padding: 0.05rem 0.3rem; }
-
-    /* ── SAVED VOCAB PANEL ── */
-    .saved-panel-overlay {
-      display: none; position: fixed; inset: 0; z-index: 500;
-      background: rgba(0,0,0,0.45); backdrop-filter: blur(2px);
-    }
-    .saved-panel-overlay.open { display: flex; align-items: flex-start; justify-content: flex-end; }
-    .saved-panel {
-      width: min(520px, 95vw); height: 100vh; overflow-y: auto;
-      background: var(--surface); border-left: 1px solid var(--border);
-      box-shadow: -4px 0 32px rgba(0,0,0,0.15);
-      display: flex; flex-direction: column;
-    }
-    .saved-panel-head {
-      padding: 1.1rem 1.3rem; border-bottom: 1px solid var(--border);
-      display: flex; align-items: center; justify-content: space-between;
-      position: sticky; top: 0; background: var(--surface); z-index: 10;
-    }
-    .saved-panel-title {
-      font-family: 'DM Serif Display', Georgia, serif;
-      font-size: 1.1rem; color: var(--ink);
-    }
-    .saved-panel-actions { display: flex; gap: 0.6rem; align-items: center; }
-    .saved-panel-close {
-      background: none; border: none; font-size: 1.2rem; color: var(--muted); cursor: pointer;
-      padding: 0.1rem 0.4rem;
-    }
-    .saved-panel-close:hover { color: var(--ink); }
-    .btn-print-saved {
-      display: inline-flex; align-items: center; gap: 0.35rem;
-      background: var(--accent); color: #fff;
-      border: none; border-radius: 7px; padding: 0.4rem 0.85rem;
-      font-size: 0.78rem; font-weight: 600; cursor: pointer;
-      transition: background 0.15s;
-    }
-    .btn-print-saved:hover { background: var(--accent-hover); }
-    .btn-clear-saved {
-      background: none; border: 1px solid var(--border); border-radius: 7px;
-      padding: 0.4rem 0.75rem; font-size: 0.75rem; color: var(--muted); cursor: pointer;
-    }
-    .btn-clear-saved:hover { border-color: #dc2626; color: #dc2626; }
-    .saved-panel-body { padding: 1rem 1.3rem; flex: 1; }
-    .saved-empty { text-align: center; padding: 3rem 1rem; color: var(--muted); font-size: 0.88rem; }
-    .saved-vocab-item {
-      border: 1px solid var(--border); border-radius: 9px; padding: 0.8rem 1rem;
-      margin-bottom: 0.7rem; background: var(--faint); position: relative;
-    }
-    .saved-vocab-phrase { font-weight: 700; font-size: 0.9rem; color: var(--accent); margin-bottom: 0.25rem; }
-    .saved-vocab-zh { font-family: 'Noto Sans HK', sans-serif; font-size: 0.78rem; color: var(--sub); margin-bottom: 0.3rem; }
-    .saved-vocab-sample { font-size: 0.82rem; color: var(--muted); font-style: italic; line-height: 1.55; }
-    .saved-vocab-remove {
-      position: absolute; top: 0.55rem; right: 0.7rem;
-      background: none; border: none; cursor: pointer; font-size: 0.8rem;
-      color: var(--muted); opacity: 0.6;
-    }
-    .saved-vocab-remove:hover { opacity: 1; color: #dc2626; }
-    .saved-count-badge {
-      display: inline-flex; align-items: center; justify-content: center;
-      background: var(--accent); color: #fff;
-      font-size: 0.6rem; font-weight: 700;
-      min-width: 16px; height: 16px; border-radius: 50%; padding: 0 3px;
-      margin-left: 0.3rem; vertical-align: middle;
-    }
-    .saved-count-badge:empty { display: none; }
-    .btn-open-saved {
-      display: inline-flex; align-items: center; gap: 0.3rem;
-      background: var(--faint); border: 1px solid var(--border); border-radius: 20px;
-      padding: 0.3rem 0.75rem; font-size: 0.75rem; font-weight: 600;
-      color: var(--sub); cursor: pointer; transition: background 0.15s, color 0.15s;
-    }
-    .btn-open-saved:hover { background: var(--accent-light); color: var(--accent); }
-    .btn-print-page {
-      display: inline-flex; align-items: center; gap: 0.3rem;
-      background: var(--faint); border: 1px solid var(--border); border-radius: 20px;
-      padding: 0.3rem 0.75rem; font-size: 0.75rem; font-weight: 600;
-      color: var(--sub); cursor: pointer; transition: background 0.15s, color 0.15s;
-    }
-    .btn-print-page:hover { background: var(--faint); color: var(--ink); }
-
-    /* ── TOOLTIP ── */
-    .bw {
-      font-weight: 700; color: var(--accent);
-      border-bottom: 2px dotted var(--accent);
-      cursor: help; position: relative; display: inline;
-    }
-    .bw .tip {
-      display: none; position: absolute;
-      bottom: calc(100% + 8px); left: 50%;
-      transform: translateX(-50%);
-      background: var(--ink); color: var(--surface);
-      border-radius: 8px; padding: 0.6rem 0.85rem; width: 230px;
-      font-size: 0.73rem; font-weight: 400; line-height: 1.6;
-      z-index: 999; pointer-events: none;
-      box-shadow: var(--shadow-md);
-    }
-    .bw .tip::after {
-      content: ''; position: absolute; top: 100%; left: 50%;
-      transform: translateX(-50%);
-      border: 6px solid transparent; border-top-color: var(--ink);
-    }
-    .bw:hover .tip { display: block; }
-    .tip-en { color: #93c5fd; font-style: italic; display: block; }
-    .tip-zh { font-family: 'Noto Sans HK', sans-serif; color: #6ee7b7; display: block; margin-top: 3px; }
-
-    /* ── SPEAK BUTTONS ── */
-    .speak-btn, .speak-btn-sm {
-      background: none; border: 1px solid var(--accent);
-      border-radius: 20px; cursor: pointer; color: var(--accent);
-      opacity: 0.6; vertical-align: middle; line-height: 1;
-      font-size: 0.68rem; padding: 0.1rem 0.45rem; margin-left: 0.25rem;
-      transition: opacity 0.15s, transform 0.15s;
-    }
-    .speak-btn-sm { font-size: 0.6rem; padding: 0.07rem 0.35rem; }
-    .speak-btn:hover, .speak-btn-sm:hover { opacity: 1; transform: scale(1.12); }
-
-    /* ── NEWS BODY (shared) ── */
-    .news-body { font-size: 0.88rem; color: var(--sub); line-height: 1.85; }
-    .news-body p + p { margin-top: 0.7rem; }
-
-    /* ── RIGHT SIDEBAR ── */
-    .right-sidebar {
-      border-left: 1px solid var(--border);
-      padding: 1.5rem 1rem;
-      position: sticky; top: 54px;
-      height: calc(100vh - 54px); overflow-y: auto;
-      scrollbar-width: thin;
-    }
-    .sidebar-widget-head {
-      display: flex; align-items: center; justify-content: space-between;
-      margin-bottom: 0.9rem; padding-bottom: 0.5rem;
-      border-bottom: 1px solid var(--border);
-    }
-    .sidebar-widget-head h3 {
-      font-family: 'DM Serif Display', Georgia, serif;
-      font-size: 0.95rem; color: var(--ink);
-    }
-    .sidebar-see-all { font-size: 0.72rem; color: var(--accent); font-weight: 600; }
-
-    /* ── TREND ITEMS ── */
-    .trend-item {
-      padding: 0.85rem 0;
-      border-bottom: 1px solid var(--border);
-    }
-    .trend-item:last-of-type { border-bottom: none; }
-    .trend-item-platforms { display: flex; gap: 0.3rem; flex-wrap: wrap; margin-bottom: 0.4rem; }
-    .platform-tag {
-      font-size: 0.6rem; font-weight: 700; padding: 0.15rem 0.5rem;
-      border-radius: 20px; text-transform: uppercase; letter-spacing: 0.05em;
-    }
-    .pt-tiktok  { background: #010101; color: #fff; }
-    .pt-ig      { background: linear-gradient(135deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888); color: #fff; }
-    .pt-threads { background: #000; color: #fff; }
-    .pt-fb      { background: #1877f2; color: #fff; }
-    .trend-item-headline {
-      font-family: 'DM Serif Display', Georgia, serif;
-      font-size: 0.88rem; color: var(--ink); line-height: 1.4;
-      text-wrap: balance;
-    }
-    .trend-body { font-size: 0.8rem; color: var(--sub); line-height: 1.7; margin-bottom: 0.7rem; }
-    .causes-block {
-      background: var(--faint); border-radius: 7px;
-      padding: 0.7rem 0.85rem; margin-top: 0.5rem;
-    }
-    .causes-title {
-      font-size: 0.62rem; font-weight: 700; text-transform: uppercase;
-      letter-spacing: 0.08em; color: var(--muted); margin-bottom: 0.45rem;
-    }
-    .causes-list { list-style: none; display: flex; flex-direction: column; gap: 0.3rem; }
-    .causes-list li {
-      font-size: 0.78rem; color: var(--sub); padding-left: 1.1rem;
-      position: relative; line-height: 1.5;
-    }
-    .causes-list li::before { content: '▸'; position: absolute; left: 0; color: var(--accent); }
-
-    /* ── COUNTDOWN WIDGET ── */
-    .countdown-widget {
-      margin-top: 1.4rem; padding-top: 1.4rem;
-      border-top: 1px solid var(--border); text-align: center;
-    }
-    .countdown-widget-label {
-      font-size: 0.65rem; font-weight: 700; text-transform: uppercase;
-      letter-spacing: 0.1em; color: var(--muted); margin-bottom: 0.4rem;
-    }
-    .countdown-widget-date { font-size: 0.78rem; color: var(--sub); margin-bottom: 1rem; }
-    .countdown-widget-ring {
-      display: inline-flex; flex-direction: column;
-      align-items: center; justify-content: center;
-      width: 110px; height: 110px; border-radius: 50%;
-      border: 2px solid var(--border);
-      background: var(--surface);
-      box-shadow: var(--shadow-sm);
-      margin-bottom: 0.7rem;
-    }
-    .countdown-days {
-      font-family: 'DM Serif Display', Georgia, serif;
-      font-size: 2.4rem; color: var(--ink); line-height: 1;
-      font-variant-numeric: tabular-nums;
-    }
-    .countdown-unit { font-size: 0.6rem; color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; margin-top: 0.2rem; }
-    .countdown-widget-tip { font-size: 0.72rem; color: var(--muted); font-style: italic; }
-
-    /* ── FOOTER ── */
-    footer {
-      grid-column: 1 / -1; text-align: center;
-      padding: 1.5rem; font-size: 0.72rem; color: var(--muted);
-      border-top: 1px solid var(--border); background: var(--surface);
-      font-family: 'Noto Sans HK', sans-serif;
-    }
-
-    /* ── WRITING ANGLES ── */
-    .writing-angles-list {
-      list-style: none; display: flex; flex-direction: column; gap: 0.6rem;
-      margin-top: 0.5rem;
-    }
-    .writing-angle-item {
-      background: var(--faint); border: 1px solid var(--border);
-      border-left: 3px solid var(--accent);
-      border-radius: 0 8px 8px 0; padding: 0.65rem 0.9rem;
-    }
-    .writing-angle-header {
-      display: flex; align-items: center; gap: 0.5rem;
-      flex-wrap: wrap; margin-bottom: 0.35rem;
-    }
-    .writing-angle-label {
-      font-weight: 700; font-size: 0.8rem; color: var(--accent);
-    }
-    .writing-angle-zh {
-      font-family: 'Noto Sans HK', sans-serif; font-size: 0.72rem;
-      color: var(--muted); border-left: 1px solid var(--border);
-      padding-left: 0.45rem; margin-left: 0.1rem;
-    }
-    .writing-angle-text {
-      font-size: 0.82rem; color: var(--sub); line-height: 1.75;
-    }
-
-    /* ── PRINT STYLES ── */
-    @media print {
-      .topbar, .left-sidebar, .right-sidebar, .study-toggle,
-      .speak-btn, .speak-btn-sm, .save-vocab-btn, .save-vocab-btn-sm,
-      .saved-panel-overlay, footer, .btn-print-page, .btn-open-saved { display: none !important; }
-      .site-body { display: block; max-width: 100%; }
-      .main-content { padding: 0; }
-      .hero-media { aspect-ratio: auto; max-height: 200px; }
-      .hero-overlay-text { position: static; padding: 0.5rem 0; }
-      .hero-headline { color: #000; font-size: 1.2rem; }
-      .hero-body { padding: 0.5rem 0; }
-      .articles-grid { display: block; }
-      .article-card { border: 1px solid #ddd; margin-bottom: 1rem; break-inside: avoid; }
-      .study-drawer { display: block !important; }
-      .vocab-grid { grid-template-columns: 1fr 1fr; }
-      .vocab-item { background: #f9f9f9; border: 1px solid #ddd; }
-      .bw { color: #000; border-bottom: 1px solid #999; }
-      .bw .tip { display: none !important; }
-      body { color: #000; background: #fff; font-size: 11pt; }
-      a { color: #000; }
-    }
-
-    /* Print: saved vocab list only */
-    body.print-saved-mode .site-body,
-    body.print-saved-mode footer { display: none !important; }
-    body.print-saved-mode .saved-panel-overlay { display: block !important; position: static !important; background: none !important; }
-    body.print-saved-mode .saved-panel { box-shadow: none; border: none; width: 100%; height: auto; }
-    body.print-saved-mode .saved-panel-head { position: static; }
-    body.print-saved-mode .saved-panel-actions { display: none; }
-    @media print {
-      body.print-saved-mode .topbar { display: none !important; }
-    }
-
-    /* ── RESPONSIVE ── */
-    @media (max-width: 1024px) {
-      .site-body { grid-template-columns: 180px 1fr; }
-      .right-sidebar { display: none; }
-    }
-    @media (max-width: 720px) {
-      .site-body { grid-template-columns: 1fr; }
-      .left-sidebar { display: none; }
-      .main-content { padding: 1rem; }
-      .articles-grid { grid-template-columns: 1fr; }
-      .hero-headline { font-size: 1.15rem; }
-      .vocab-grid { grid-template-columns: 1fr; }
-      .bw .tip { width: 190px; }
-    }
-    @media (max-width: 480px) {
-      .topbar-nav { display: none; }
-      .logo-name { font-size: 1rem; }
-    }
-
-    /* ── TRENDS MAIN FEED ── */
-    .trends-grid { margin-top: 0.5rem; }
-    .trend-main-item { padding: 1.25rem; }
-    .trend-main-headline {
-      font-family: 'DM Serif Display', serif; font-size: 1.05rem;
-      color: var(--ink); margin: 0.5rem 0 0.75rem; line-height: 1.35;
-    }
-
-    /* ── FULL-SCREEN OVERLAY ── */
-    .full-overlay {
-      display: none; position: fixed; inset: 0; z-index: 9999;
-      background: var(--bg); overflow-y: auto;
-    }
-    .full-overlay.open { display: block; }
-    .full-overlay-inner {
-      max-width: 860px; margin: 0 auto; padding: 2rem 1.5rem 4rem;
-    }
-    .full-overlay-topbar {
-      display: flex; align-items: center; gap: 0.75rem;
-      margin-bottom: 1.5rem;
-    }
-    .full-close-btn {
-      background: none; border: 1px solid var(--border); border-radius: 6px;
-      padding: 0.35rem 0.75rem; cursor: pointer; font-size: 0.85rem;
-      color: var(--ink); display: flex; align-items: center; gap: 0.4rem;
-    }
-    .full-close-btn:hover { background: var(--faint); }
-    .full-headline {
-      font-family: 'DM Serif Display', serif; font-size: clamp(1.4rem,3vw,2rem);
-      line-height: 1.25; color: var(--ink); margin: 0 0 0.5rem;
-    }
-    .full-meta {
-      font-size: 0.82rem; color: var(--muted); margin-bottom: 1.5rem;
-      display: flex; align-items: center; gap: 0.5rem; flex-wrap: wrap;
-    }
-    .full-body { color: var(--sub); }
-    .full-body .news-body,
-    .full-body .trend-body { font-size: 1rem; line-height: 1.85; margin-bottom: 1.5rem; }
-    .full-body .study-section,
-    .full-body .study-drawer { display: block !important; }
-    .full-body .study-toggle,
-    .full-body .trend-study-toggle { display: none !important; }
-    .full-body .vocab-grid { grid-template-columns: repeat(auto-fill, minmax(220px,1fr)); }
-    /* clickable headline style */
-    .clickable-headline {
-      cursor: pointer; transition: color 0.15s;
-    }
-    .clickable-headline:hover { color: var(--accent); }
-
-    /* ── GOOGLE AUTH ── */
-    .auth-login-btn {
-      display: flex; align-items: center; gap: 0.4rem;
-      background: var(--accent); color: #fff; border: none;
-      border-radius: 6px; padding: 0.35rem 0.85rem;
-      cursor: pointer; font-size: 0.82rem; font-weight: 600;
-      transition: opacity 0.15s; white-space: nowrap;
-    }
-    .auth-login-btn:hover { opacity: 0.88; }
-    .auth-user-pill {
-      display: none; align-items: center; gap: 0.4rem;
-      background: var(--faint); border: 1px solid var(--border);
-      border-radius: 20px; padding: 0.2rem 0.65rem 0.2rem 0.3rem;
-      cursor: pointer; transition: background 0.15s;
-    }
-    .auth-user-pill:hover { background: var(--border); }
-    .auth-avatar { width: 24px; height: 24px; border-radius: 50%; background: var(--ink); color: var(--surface);
-                   display: inline-flex; align-items: center; justify-content: center; font-size: 0.75rem; font-weight: 700; }
-    .auth-user-name { font-size: 0.78rem; color: var(--ink); max-width: 90px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-
-    /* ── ARTICLE NOTES ── */
-    .article-note-section { margin-top: 1.4rem; border-top: 1px solid var(--border); padding-top: 1rem; }
-    .note-label { font-size: 0.78rem; font-weight: 700; color: var(--muted); letter-spacing: 0.05em; margin-bottom: 0.5rem; text-transform: uppercase; }
-    .note-login-hint { font-size: 0.82rem; color: var(--muted); font-style: italic; }
-    .note-login-hint button { background: none; border: none; color: var(--accent); cursor: pointer; font-size: inherit; text-decoration: underline; padding: 0; }
-    .note-textarea {
-      width: 100%; min-height: 80px; padding: 0.55rem 0.7rem;
-      border: 1px solid var(--border); border-radius: 6px;
-      background: var(--bg); color: var(--ink);
-      font: 0.88rem/1.65 inherit; resize: vertical; box-sizing: border-box;
-      display: none;
-    }
-    .note-textarea:focus { outline: none; border-color: var(--accent); }
-    .note-save-row { display: none; align-items: center; gap: 0.6rem; margin-top: 0.4rem; }
-    .note-save-btn {
-      padding: 0.28rem 0.7rem; background: var(--accent); color: #fff;
-      border: none; border-radius: 5px; cursor: pointer; font-size: 0.8rem; font-weight: 600;
-    }
-    .note-save-btn:hover { opacity: 0.88; }
-    .note-status { font-size: 0.77rem; color: var(--accent); }
-
-    /* ── BILINGUAL ARTICLE (EN left / 中文 right) ── */
-    .bi-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-bottom: 1rem; }
-    .bi-col { min-width: 0; }
-    .bi-zh { border-left: 1px solid var(--border); padding-left: 1.5rem;
-             font-family: 'Noto Sans HK', sans-serif; font-size: 0.95rem; line-height: 1.95; color: var(--sub); }
-    .bi-zh p + p { margin-top: 0.8rem; }
-    .bi-label { font-size: 0.7rem; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
-                color: var(--muted); margin-bottom: 0.5rem; }
-    /* cards are previews: English only; the full view shows both columns */
-    .article-card .bi-grid { display: block; }
-    .article-card .bi-zh, .article-card .bi-label { display: none; }
-    .full-body .bi-grid { display: grid; }
-    .full-body .bi-zh, .full-body .bi-label { display: block; }
-    @media (max-width: 760px) {
-      .bi-grid, .full-body .bi-grid { grid-template-columns: 1fr; }
-      .bi-zh { border-left: 0; padding-left: 0; border-top: 1px solid var(--border); padding-top: 1rem; }
-    }
-
-    /* ── COVERS ── */
-    .hero-media, .card-thumb-wrap { position: relative; }
-    .cover-fallback { position: absolute; inset: 0; display: flex; flex-direction: column;
-                      align-items: center; justify-content: center; gap: 0.35rem; color: #fff; }
-    .cover-emoji { font-size: 2.6rem; filter: drop-shadow(0 2px 6px rgba(0,0,0,0.25)); }
-    .cover-hero .cover-emoji { font-size: 4rem; }
-    .cover-label { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; opacity: 0.9; }
-    .hero-img, .card-thumb { position: relative; z-index: 1; }
-    .hero-overlay, .hero-overlay-text { z-index: 2; }
-    .card-thumb-wrap { cursor: pointer; }
-
-    /* ── LIBRARY ── */
-    .library-intro { margin: 2.5rem 0 0.5rem; padding-top: 1.5rem; border-top: 2px solid var(--border); }
-    .library-intro h2 { font-family: 'DM Serif Display', serif; font-size: 1.6rem; color: var(--ink); margin: 0 0 0.25rem; }
-    .library-intro p { color: var(--muted); font-size: 0.88rem; margin: 0; }
-    .library-section { margin-top: 1.5rem; }
-    .full-overlay-inner { max-width: 1120px; }
-
-    /* ══ REDESIGN — "MTR lines" identity ═════════════════════════════════
-       Topics are MTR lines; vocabulary is marked like a highlighter pen.
-       Everything below overrides the original theme. */
-    :root {
-      --bg: #F5F6F8; --surface: #FFFFFF; --border: #DFE2E8; --faint: #ECEEF2;
-      --ink: #151922; --sub: #343B48; --muted: #687082;
-      --accent: #D7261E; --accent-hover: #B01E17; --accent-light: #FBE9E8;
-      --hl: #FFE45C; --hl-ink: #151922;
-      --sidebar-active: #ECEEF2;
-      --shadow-sm: 0 1px 2px rgba(21,25,34,0.06);
-      --shadow-md: 0 6px 20px rgba(21,25,34,0.10);
-      --f-ui: 'Archivo', 'Noto Sans HK', system-ui, sans-serif;
-      --f-read: 'Source Serif 4', Georgia, 'Noto Serif HK', serif;
-      --f-zh: 'Noto Serif HK', 'Noto Sans HK', 'PingFang HK', serif;
+      --bg: #ffffff; --soft: #f1f3f9; --line: #dcdfea; --ink: #15172b; --sub: #3c4059; --muted: #5f6480;
+      --brand: #2b4dff; --brand-ink: #ffffff; --brand-soft: #e7ebff;
+      --hl: #ffe45c; --hl-ink: #15172b;
+      --f-ui: 'Gabarito', 'Noto Sans HK', 'PingFang HK', 'Microsoft JhengHei', system-ui, sans-serif;
+      --f-read: 'Atkinson Hyperlegible Next', 'Atkinson Hyperlegible', 'Noto Sans HK', 'PingFang HK', system-ui, sans-serif;
+      --f-zh: 'Noto Sans HK', 'PingFang HK', 'Microsoft JhengHei', sans-serif;
+      --out: cubic-bezier(0.23, 1, 0.32, 1); --drawer: cubic-bezier(0.32, 0.72, 0, 1);
+      --gut: clamp(1rem, 3.2vw, 2rem); --r: 14px; --head: 64px;
+      color-scheme: light;
     }
     @media (prefers-color-scheme: dark) {
-      :root:not([data-theme="light"]) {
-        --bg: #0F1218; --surface: #171B23; --border: #2A303C; --faint: #1E232D;
-        --ink: #EEF0F4; --sub: #C5CAD4; --muted: #8A92A3;
-        --accent: #FF5A4F; --accent-hover: #FF7A71; --accent-light: #3A1A19;
-        --hl: #8A7414; --hl-ink: #FFF8D6;
-        --sidebar-active: #1E232D;
-      }
+      :root { --bg: #12131f; --soft: #1c1e2e; --line: #313449; --ink: #f3f4fb; --sub: #ced1e2; --muted: #a0a5bf;
+              --brand: #92a4ff; --brand-ink: #12131f; --brand-soft: #262b4d; --hl: #f5d63d; color-scheme: dark; }
     }
-    :root[data-theme="dark"] {
-      --bg: #0F1218; --surface: #171B23; --border: #2A303C; --faint: #1E232D;
-      --ink: #EEF0F4; --sub: #C5CAD4; --muted: #8A92A3;
-      --accent: #FF5A4F; --accent-hover: #FF7A71; --accent-light: #3A1A19;
-      --hl: #8A7414; --hl-ink: #FFF8D6;
-      --sidebar-active: #1E232D;
-    }
+    /* topic colours: field / type / marker / type on marker */
+    .c-tech   { --c: #2b4dff; --cf: #fff;    --cm: #ffe45c; }
+    .c-school { --c: #ffc93d; --cf: #15172b; --cm: #fff; }
+    .c-env    { --c: #0f7a48; --cf: #fff;    --cm: #c8f169; }
+    .c-hk     { --c: #d9272e; --cf: #fff;    --cm: #ffe45c; }
+    .c-pop    { --c: #ff93c9; --cf: #15172b; --cm: #fff; }
+    .c-social { --c: #6a3fd8; --cf: #fff;    --cm: #c8f169; }
+    .c-econ   { --c: #0d4344; --cf: #fff;    --cm: #ffc93d; }
+    .c-health { --c: #8ce3cf; --cf: #15172b; --cm: #fff; }
+    .c-global { --c: #82c9ff; --cf: #15172b; --cm: #fff; }
+    .c-urban  { --c: #ff8350; --cf: #15172b; --cm: #fff; }
+    .c-law    { --c: #1d2454; --cf: #fff;    --cm: #ff9f7d; }
+    .c-career { --c: #c9e265; --cf: #15172b; --cm: #fff; }
+    .c-sports { --c: #ffb199; --cf: #15172b; --cm: #fff; }
+    .c-arts   { --c: #a01c69; --cf: #fff;    --cm: #ffc4e2; }
+    .c-family { --c: #ffdcb8; --cf: #15172b; --cm: #ff9763; }
+    .c-trend  { --c: #15172b; --cf: #fff;    --cm: #ffe45c; }
 
-    body { background: var(--bg); color: var(--ink); font-family: var(--f-ui); }
-    :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+    /* ── base ── */
+    *, *::before, *::after { box-sizing: border-box; }
+    html { -webkit-text-size-adjust: 100%; scrollbar-gutter: stable; overflow-x: hidden; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font: 400 1rem/1.5 var(--f-ui); overflow-x: clip;
+           overflow-wrap: break-word; -webkit-font-smoothing: antialiased; -webkit-tap-highlight-color: transparent; }
+    ::selection { background: var(--hl); color: var(--hl-ink); }
+    h1, h2, h3, p, ul, ol { margin: 0; }
+    ul, ol { padding: 0; list-style: none; }
+    img { max-width: 100%; }
+    a { color: inherit; }
+    button { font: inherit; color: inherit; background: none; border: 0; padding: 0; cursor: pointer; touch-action: manipulation; }
+    :focus-visible { outline: 3px solid var(--brand); outline-offset: 3px; border-radius: 4px; }
+    [hidden] { display: none !important; }
+    .ico { width: 1.25em; height: 1.25em; flex: none; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; vertical-align: -0.25em; }
+    .wrap, .mag { width: 100%; max-width: 1240px; margin: 0 auto; padding-inline: max(var(--gut), env(safe-area-inset-left)); }
 
-    /* Top bar */
-    .topbar { background: var(--surface); border-bottom: 1px solid var(--border); box-shadow: none; }
-    .topbar-inner { max-width: 1320px; margin: 0 auto; gap: 1rem; }
-    .logo { gap: 0.6rem; }
-    .logo-mark { display: none; }
-    .logo-name { font-family: var(--f-ui); font-stretch: 125%; font-weight: 800; font-size: 1.15rem;
-                 letter-spacing: -0.01em; color: var(--ink); }
-    .logo-zh { font-family: var(--f-zh); font-weight: 600; font-size: 0.95rem; color: var(--accent); }
-    .topbar-right { margin-left: auto; gap: 0.6rem; }
-    .topbar-date strong { font-weight: 500; color: var(--muted); font-size: 0.8rem; }
-    .btn-open-saved, .btn-print-page {
-      font-family: var(--f-ui); background: var(--surface); color: var(--ink);
-      border: 1px solid var(--border); border-radius: 999px; padding: 0.38rem 0.85rem; font-weight: 600;
-    }
-    .btn-open-saved:hover, .btn-print-page:hover { border-color: var(--ink); }
-    .auth-login-btn { background: var(--ink); color: var(--surface); border-radius: 999px; font-family: var(--f-ui); }
-    .auth-login-btn svg path { fill: var(--surface); }
-
-    /* Route strip — the one bold element */
-    .route-strip {
-      position: sticky; top: 0; z-index: 90; background: var(--surface);
-      border-bottom: 1px solid var(--border);
-    }
-    .topbar { position: relative; }
-    .route-inner {
-      max-width: 1320px; margin: 0 auto; padding: 0.9rem 1.25rem 0.7rem;
-      display: flex; overflow-x: auto; scrollbar-width: none; position: relative;
-    }
-    .route-inner::-webkit-scrollbar { display: none; }
-    .line-stop {
-      --line: #151922;
-      flex: 0 0 auto; display: grid; grid-template-rows: auto auto; justify-items: center;
-      gap: 0.35rem; padding: 0 0.85rem; background: none; border: 0; cursor: pointer;
-      font-family: var(--f-ui); color: var(--sub); position: relative; min-width: 84px;
-    }
-    /* the track between stations */
-    .line-stop::before {
-      content: ""; position: absolute; top: 7px; left: 0; right: 0; height: 4px;
-      background: var(--line); opacity: 0.9;
-    }
-    .line-stop:first-child::before { left: 50%; }
-    .line-stop:last-child::before { right: 50%; }
-    .stop-dot {
-      width: 18px; height: 18px; border-radius: 50%; background: var(--surface);
-      border: 4px solid var(--line); position: relative; z-index: 1; box-sizing: border-box;
-      transition: transform 0.15s ease;
-    }
-    .stop-name { font-size: 0.78rem; font-weight: 600; white-space: nowrap; line-height: 1.1; }
-    .stop-count { font-size: 0.68rem; color: var(--muted); font-variant-numeric: tabular-nums; margin-top: -0.2rem; }
-    .line-stop:hover .stop-dot { transform: scale(1.15); }
-    .line-stop.active .stop-dot { background: var(--line); }
-    .line-stop.active .stop-name { color: var(--ink); }
-    .line-stop.empty { opacity: 0.45; }
-
-    /* Page grid: main + right rail (left sidebar removed) */
-    .site-body { max-width: 1320px; margin: 0 auto; display: grid;
-                 grid-template-columns: minmax(0, 1fr) 300px; gap: 2rem; padding: 1.5rem 1.25rem 3rem; }
-    .main-content { padding: 0; min-width: 0; }
-    .right-sidebar { position: sticky; top: 96px; align-self: start; }
-
-    /* Section heads */
-    .main-section-head { display: flex; align-items: baseline; justify-content: space-between;
-                         gap: 1rem; margin: 2.2rem 0 1rem; border: 0; padding: 0; }
-    .today-head { margin-top: 0.4rem; }
-    .main-section-head h2, .library-intro h2 {
-      font-family: var(--f-ui); font-stretch: 112%; font-weight: 800; font-size: 1.45rem;
-      letter-spacing: -0.015em; color: var(--ink); margin: 0;
-    }
-    .section-see-all { font-size: 0.82rem; color: var(--muted); font-weight: 500; }
-    .line-head { padding-left: 0.85rem; border-left: 6px solid var(--line); }
-    .library-intro { border-top: 1px solid var(--border); margin-top: 3rem; padding-top: 2rem; }
-    .library-intro p { font-size: 0.92rem; }
-
-    /* Category chip = line badge */
-    .cat-chip { --line: #151922; display: inline-flex; align-items: center; gap: 0.4rem;
-                background: none !important; color: var(--sub) !important; padding: 0;
-                font-family: var(--f-ui); font-size: 0.75rem; font-weight: 700; letter-spacing: 0.01em;
-                text-transform: none; }
-    .cat-chip::before { content: ""; width: 10px; height: 10px; border-radius: 50%;
-                        border: 3px solid var(--line); background: var(--surface); }
-    .hero-overlay-text .cat-chip { color: #fff !important; }
-    .hero-overlay-text .cat-chip::before { background: transparent; }
-
-    /* Hero */
-    .hero-card { border-radius: 14px; border: 1px solid var(--border); background: var(--surface);
-                 box-shadow: none; overflow: hidden; }
-    .hero-card:hover { box-shadow: none; }
-    .hero-media { aspect-ratio: 16 / 8; }
-    .hero-overlay { background: linear-gradient(to top, rgba(10,12,18,0.92) 0%, rgba(10,12,18,0.45) 45%, rgba(10,12,18,0) 75%); }
-    .hero-overlay-text { padding: 1.6rem 1.8rem; }
-    .hero-headline { font-family: var(--f-ui); font-stretch: 112%; font-weight: 800;
-                     font-size: clamp(1.5rem, 3.2vw, 2.4rem); line-height: 1.08; letter-spacing: -0.02em;
-                     max-width: 26ch; text-wrap: balance; color: #fff; margin: 0.5rem 0 0.6rem; }
-    .hero-source { color: #fff; text-decoration: underline; text-underline-offset: 3px; }
-    .hero-body { padding: 1.6rem 1.8rem 1.4rem; }
-
-    /* Reading text */
-    .news-body, .card-summary, .trend-body {
-      font-family: var(--f-read); font-size: 1.02rem; line-height: 1.78; color: var(--sub);
-    }
-    .news-body p, .trend-body p { max-width: 68ch; }
-    .bi-zh { font-family: var(--f-zh); font-size: 1rem; line-height: 2; }
-    .bi-label { font-family: var(--f-ui); letter-spacing: 0.02em; text-transform: none; font-size: 0.78rem;
-                color: var(--muted); font-weight: 700; }
-
-    /* Vocabulary = highlighter */
-    .bw { color: var(--hl-ink); font-weight: 600; border-bottom: 0; cursor: help;
-          background: linear-gradient(transparent 58%, var(--hl) 58%, var(--hl) 92%, transparent 92%);
-          padding: 0 1px; }
-    .bw .tip { font-family: var(--f-ui); }
-    .bwz { color: var(--hl-ink); font-weight: 600; cursor: pointer;
-           background: linear-gradient(transparent 55%, var(--hl) 55%, var(--hl) 95%, transparent 95%); }
-    .bw[data-k], .bwz { transition: background-color 0.12s ease, box-shadow 0.12s ease; border-radius: 2px; }
-    .bw.pair-on, .bwz.pair-on { background: var(--hl); box-shadow: 0 0 0 2px var(--accent); }
-    .article-card .bwz { background: none; font-weight: inherit; }
-
-    /* Cards */
-    .articles-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(260px, 1fr)); gap: 1.1rem; }
-    .article-card { border-radius: 12px; border: 1px solid var(--border); background: var(--surface);
-                    box-shadow: none; overflow: hidden; transition: border-color 0.15s ease; }
-    .article-card:hover { transform: none; box-shadow: none; border-color: var(--ink); }
-    .article-card:hover .card-thumb { transform: none; }
-    .card-thumb-wrap { aspect-ratio: 16 / 10; }
-    .card-body { padding: 0.95rem 1.05rem 1.1rem; gap: 0.5rem; }
-    .card-headline { font-family: var(--f-ui); font-weight: 700; font-size: 1.04rem; line-height: 1.3;
-                     letter-spacing: -0.005em; color: var(--ink); text-wrap: pretty; }
-    .card-source { color: var(--ink); font-weight: 600; }
-    .card-excerpt { font-size: 0.92rem; line-height: 1.6; display: -webkit-box; -webkit-line-clamp: 4;
-                    -webkit-box-orient: vertical; overflow: hidden; margin: 0; }
-    .read-more-btn { align-self: flex-start; margin-top: auto; background: none; border: 0; padding: 0.2rem 0;
-                     font-family: var(--f-ui); font-weight: 700; font-size: 0.85rem; color: var(--accent);
-                     cursor: pointer; text-decoration: underline; text-underline-offset: 3px; }
-    .read-more-btn:hover { color: var(--accent-hover); }
-    .loading .read-more-btn { opacity: 0.5; pointer-events: none; }
-    /* trend cards are previews; the full view shows everything */
-    .trends-grid .trend-main-item { display: flex; flex-direction: column; gap: 0.5rem; }
-    .trends-grid .bi-grid { display: block; }
-    .trends-grid .bi-zh, .trends-grid .bi-label, .trends-grid .causes-block { display: none; }
-    .trends-grid .trend-body { display: -webkit-box; -webkit-line-clamp: 5; -webkit-box-orient: vertical;
-                               overflow: hidden; font-size: 0.95rem; line-height: 1.6; }
-    .full-body .trend-body { display: block; -webkit-line-clamp: unset; }
-    .full-body .bi-grid .bi-zh, .full-body .bi-label, .full-body .causes-block { display: block; }
-    .full-body .bi-grid { display: grid; }
-    .full-body + .read-more-btn, .full-body .read-more-btn { display: none; }
-    .cover-label { text-transform: none; letter-spacing: 0.01em; font-family: var(--f-ui); font-size: 0.85rem; }
-
-    /* Trends */
-    .trend-main-item { border-radius: 12px; }
-    .trend-main-headline { font-family: var(--f-ui); font-weight: 700; font-size: 1.08rem; }
-    .causes-title { font-family: var(--f-ui); font-weight: 700; text-transform: none; letter-spacing: 0;
-                    font-size: 0.9rem; color: var(--ink); }
-    .causes-list li { line-height: 1.6; }
-    .causes-list strong { color: var(--ink); }
-
-    /* Study notes */
-    .study-toggle { border-radius: 8px; border: 1px solid var(--border); background: var(--faint); }
-    .study-toggle-label { font-family: var(--f-ui); color: var(--ink); font-size: 0.85rem; }
-    .vocab-section-label { font-family: var(--f-ui); text-transform: none; letter-spacing: 0;
-                           font-size: 0.95rem; font-weight: 700; color: var(--ink); }
-    .note-label { text-transform: none; letter-spacing: 0; font-size: 0.9rem; color: var(--ink); }
-    .note-save-btn { background: var(--ink); color: var(--surface); border-radius: 999px; padding: 0.35rem 0.9rem; }
-
-    /* Right rail */
-    .sidebar-widget-head h3 { font-family: var(--f-ui); font-weight: 800; font-size: 1rem; }
-    .countdown-widget { border-radius: 12px; }
-    .countdown-days { font-family: var(--f-ui); font-stretch: 125%; font-weight: 800; color: var(--accent); }
-
-    /* Full-screen reading view */
-    .full-overlay { background: var(--bg); }
-    .full-overlay-inner { max-width: 1180px; padding: 1.5rem 1.5rem 5rem; }
-    .full-headline { font-family: var(--f-ui); font-stretch: 112%; font-weight: 800; letter-spacing: -0.02em;
-                     line-height: 1.1; max-width: 30ch; text-wrap: balance; }
-    .full-body .bi-grid { gap: 2.5rem; background: var(--surface); border: 1px solid var(--border);
-                          border-radius: 14px; padding: 1.8rem 2rem; }
-    .full-body .bi-zh { padding-left: 2.5rem; }
-    .full-close-btn { border-radius: 999px; font-family: var(--f-ui); font-weight: 600; }
-
-    /* Portrait covers (4:5, Instagram-style, headline printed on the image) */
-    .hero-top { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 0; }
-    .hero-media { aspect-ratio: 4 / 5; cursor: pointer; background: var(--faint); }
-    .hero-media .hero-img { width: 100%; height: 100%; object-fit: cover; }
-    .hero-card:hover .hero-img { transform: none; }
-    .hero-head { padding: 2rem 2rem 1.6rem; display: flex; flex-direction: column; gap: 0.7rem; }
-    .hero-head .hero-headline { color: var(--ink); margin: 0.2rem 0 0; font-size: clamp(1.5rem, 2.6vw, 2.2rem); }
-    .hero-head .hero-byline { color: var(--muted); }
-    .hero-head .hero-source { color: var(--ink); }
-    .hero-head .hero-dot { color: var(--border); }
-    .hero-head .cat-chip { color: var(--sub) !important; }
-    .hero-head .cat-chip::before { background: var(--surface); }
-    .hero-excerpt { font-family: var(--f-read); font-size: 1.05rem; line-height: 1.7; color: var(--sub); margin: 0.4rem 0 0; }
-    .hero-read { margin-top: auto; font-size: 1rem; }
-    .hero-body { border-top: 1px solid var(--border); }
-    .card-thumb-wrap { aspect-ratio: 4 / 5; }
-    .hero-top.has-banner { grid-template-columns: 1fr; }
-    .hero-top.has-banner .hero-media { aspect-ratio: 21 / 9; }
-    .hero-top.has-banner .hero-head { padding-bottom: 1.4rem; }
-    @media (max-width: 760px) {
-      .hero-top { grid-template-columns: 1fr; }
-      .hero-head { padding: 1.2rem; }
+    /* buttons */
+    .btn, .act-btn, .note-save-btn, .full-close-btn, .share-opt, .share-close, .see-all {
+      display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; min-height: 44px; padding: 0.5rem 1.05rem;
+      border-radius: 10px; font-weight: 600; font-size: 1rem; line-height: 1.2; text-decoration: none; background: var(--soft); color: var(--ink);
+      transition: transform 160ms var(--out), background-color 160ms ease; }
+    .btn:active, .act-btn:active, .note-save-btn:active, .full-close-btn:active, .share-opt:active, .share-close:active, .see-all:active,
+    .topic-nav .line-stop:active, .tab:active, .mini:active { transform: scale(0.97); }
+    .btn-main, .act-share, .note-save-btn, .share-native { background: var(--brand); color: var(--brand-ink); }
+    .mini { display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: 10px; color: var(--muted); vertical-align: middle; flex: none;
+            transition: transform 160ms var(--out), background-color 160ms ease, color 160ms ease; }
+    .mini.saved { background: var(--hl); color: var(--hl-ink); }
+    .mini.saved .ico { fill: currentColor; }
+    @media (hover: hover) and (pointer: fine) {
+      .btn:hover, .act-btn:hover, .full-close-btn:hover, .share-opt:hover, .share-close:hover, .see-all:hover { background: var(--line); }
+      .btn-main:hover, .act-share:hover, .note-save-btn:hover, .share-native:hover { background: color-mix(in srgb, var(--brand) 86%, var(--ink)); }
+      .mini:not(.saved):hover { background: var(--soft); color: var(--ink); }
     }
 
-    /* Article view sits below the sticky top bar + topic strip */
-    .full-overlay { top: 150px; z-index: 80; }
-    .full-overlay-inner { padding-top: 1rem; }
+    /* ── header ── */
+    .site-header { position: sticky; top: 0; z-index: 90; background: var(--bg); border-bottom: 1px solid var(--line); }
+    .topbar-inner { display: flex; align-items: center; gap: 1rem; min-height: var(--head); }
+    .logo { display: flex; align-items: baseline; gap: 0.5rem; font-weight: 800; font-size: 1.45rem; letter-spacing: -0.02em; text-decoration: none; white-space: nowrap; }
+    .logo-zh { font: 700 0.9rem var(--f-zh); background: var(--hl); color: var(--hl-ink); padding: 0.1em 0.4em; border-radius: 4px; letter-spacing: 0; }
+    .topbar-right { margin-left: auto; display: flex; align-items: center; gap: 0.5rem; }
+    .topbar-date { color: var(--muted); font-size: 0.95rem; margin-right: 0.5rem; }
+    .topbar-date strong { font-weight: 500; }
+    .auth-user-pill { display: none; align-items: center; gap: 0.5rem; cursor: pointer; min-height: 44px; }
+    .auth-avatar { width: 34px; height: 34px; border-radius: 50%; display: grid; place-items: center; background: var(--brand); color: var(--brand-ink); font-weight: 700; }
+    .auth-user-name { max-width: 9rem; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+    .saved-count-badge:not(:empty) { background: var(--hl); color: var(--hl-ink); border-radius: 6px; padding: 0 0.4rem; font-size: 0.9rem; font-variant-numeric: tabular-nums; }
 
-    /* Easier-to-read study notes */
-    .vocab-phrase { font-size: 1.05rem; }
-    .vocab-zh { font-size: 0.98rem; }
-    .vocab-sample { font-size: 0.98rem; line-height: 1.6; }
-    .phrase-table { font-size: 0.98rem; }
-    .phrase-table td { padding: 0.6rem 0.8rem; }
-    .phrase-table .zh-col { font-family: var(--f-zh); }
-    .writing-angle-label { font-size: 1.05rem; }
-    .writing-angle-text { font-size: 1rem; line-height: 1.7; }
-    .note-textarea { font-size: 1rem; }
+    /* topics panel: drops out of the header, never scrolls sideways */
+    .topic-nav { position: absolute; inset: 100% 0 auto; background: var(--bg); border-bottom: 1px solid var(--line); box-shadow: 0 18px 30px -18px rgba(21, 23, 43, 0.35);
+                 max-height: calc(100dvh - var(--head)); overflow-y: auto; overscroll-behavior: contain;
+                 visibility: hidden; opacity: 0; transform: translateY(-10px); transition: opacity 150ms var(--out), transform 150ms var(--out), visibility 0s 150ms; }
+    .topic-nav.open { visibility: visible; opacity: 1; transform: none; transition: opacity 220ms var(--out), transform 220ms var(--out), visibility 0s; }
+    .topic-inner { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); gap: 0.5rem; padding-block: 1.1rem 1.4rem; }
+    .line-stop { display: flex; align-items: center; gap: 0.65rem; min-height: 48px; padding: 0.4rem 0.75rem; border-radius: 10px; text-align: left; font-weight: 600; font-size: 1.05rem;
+                 transition: transform 160ms var(--out), background-color 160ms ease; }
+    .line-stop::before { content: ""; width: 22px; height: 22px; border-radius: 6px; background: var(--c, var(--ink)); flex: none; }
+    .line-stop .n { margin-left: auto; font-weight: 500; font-size: 0.9rem; color: var(--muted); font-variant-numeric: tabular-nums; }
+    .line-stop.active { background: var(--brand-soft); }
+    @media (hover: hover) and (pointer: fine) { .line-stop:hover { background: var(--soft); } }
 
-    /* DSE writing angles: larger, bilingual */
-    .causes-block { margin-top: 1.4rem; }
-    .causes-title { font-size: 1.15rem !important; margin-bottom: 0.6rem; }
-    .causes-list { gap: 0.9rem; }
-    .causes-list li.angle { padding-left: 0; }
-    .causes-list li.angle::before { content: none; }
-    .angle { border-left: 4px solid var(--accent); padding: 0.2rem 0 0.2rem 0.9rem !important; }
-    .angle-head { display: flex; align-items: center; flex-wrap: wrap; gap: 0.45rem; font-size: 1.08rem; color: var(--ink); }
-    .angle-zh-label { font-family: var(--f-zh); font-weight: 600; color: var(--sub); font-size: 1rem; }
-    .angle-text { font-family: var(--f-read); font-size: 1.05rem; line-height: 1.7; color: var(--sub); margin-top: 0.25rem; }
-    .angle-zh { font-family: var(--f-zh); font-size: 1rem; line-height: 1.85; color: var(--muted); margin-top: 0.3rem; }
-    .trend-body { font-size: 1.02rem; }
+    /* ── cover tile: the article's own Chinese headline, set like a news cover ── */
+    .tile { position: relative; display: block; container-type: inline-size; aspect-ratio: 4 / 3; border-radius: var(--r); overflow: hidden; background: var(--c); color: var(--cf); }
+    .tile-type { position: absolute; inset: 0; display: flex; flex-direction: column; justify-content: center; padding: 6cqi 7cqi; font-family: var(--f-zh); }
+    .tile-l { display: block; font-weight: 900; line-height: 1.22; white-space: nowrap; letter-spacing: -0.02em; font-size: min(21cqi, calc(86cqi / var(--n, 6))); }
+    .tile-l mark { color: #15172b; background: var(--cm); padding: 0 0.06em; margin-inline: 0.04em; border-radius: 0.06em; }
+    .tile-l mark:first-child { margin-left: -0.06em; }
+    .tile-s { display: block; font-weight: 700; font-size: max(0.72rem, 5.4cqi); line-height: 1.35; margin-top: 4.5cqi; }
+    .tile img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
 
-    /* trend cards stay short previews; everything shows in the article view */
-    .trends-grid .study-toggle, .trends-grid .study-drawer, .trends-grid .article-actions { display: none; }
-    .full-body .study-drawer { display: block !important; }
-
-    /* Print + share bar at the bottom of each article */
-    .article-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.4rem;
-                       padding-top: 1.1rem; border-top: 1px solid var(--border); }
-    .act-btn { font-family: var(--f-ui); font-weight: 600; font-size: 0.88rem; cursor: pointer;
-               background: var(--surface); color: var(--ink); border: 1px solid var(--border);
-               border-radius: 999px; padding: 0.5rem 1rem; }
-    .act-btn:hover { border-color: var(--ink); }
-    .act-share { background: var(--ink); color: var(--surface); border-color: var(--ink); }
-    .act-share:hover { opacity: 0.88; }
-    .card-excerpt { cursor: pointer; }
-
-    /* Share menu */
-    .share-sheet { position: fixed; inset: 0; z-index: 10001; background: rgba(10, 12, 18, 0.55);
-                   display: flex; align-items: flex-end; justify-content: center; padding: 1rem; }
-    .share-sheet[hidden] { display: none !important; }
-    .share-box { background: var(--surface); color: var(--ink); width: 100%; max-width: 460px;
-                 border-radius: 16px; padding: 1.3rem 1.3rem 1rem; box-shadow: var(--shadow-md);
-                 margin-bottom: max(1rem, env(safe-area-inset-bottom)); }
-    @media (min-width: 700px) { .share-sheet { align-items: center; } }
-    .share-label { font-family: var(--f-ui); font-size: 0.8rem; color: var(--muted); font-weight: 600; }
-    .share-head { font-family: var(--f-ui); font-weight: 700; font-size: 1.02rem; line-height: 1.3;
-                  margin: 0.25rem 0 1rem; text-wrap: balance; }
-    .share-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 0.5rem; }
-    .share-opt { font-family: var(--f-ui); font-weight: 600; font-size: 0.9rem; text-align: center;
-                 text-decoration: none; color: var(--ink); background: var(--faint); border: 1px solid var(--border);
-                 border-radius: 10px; padding: 0.7rem 0.5rem; cursor: pointer; }
-    .share-opt:hover { border-color: var(--ink); }
-    .share-native { grid-column: 1 / -1; background: var(--ink); color: var(--surface); border-color: var(--ink); }
-    .share-status { min-height: 1.3em; font-size: 0.85rem; color: var(--accent); margin-top: 0.7rem; }
-    .share-close { width: 100%; margin-top: 0.4rem; font-family: var(--f-ui); font-weight: 600; cursor: pointer;
-                   background: none; border: 1px solid var(--border); border-radius: 999px; padding: 0.55rem;
-                   color: var(--ink); }
-
-    /* Mobile */
-    @media (max-width: 1080px) {
-      .site-body { grid-template-columns: 1fr; }
-      .right-sidebar { position: static; }
+    /* story blocks share: tile, headline link that covers the block, one meta line */
+    .story { position: relative; min-width: 0; }
+    .story-t { font-weight: 700; line-height: 1.25; letter-spacing: -0.01em; text-wrap: pretty; }
+    .story-t a { text-decoration: none; }
+    .story-t a::after { content: ""; position: absolute; inset: 0; z-index: 1; }
+    .story-t a:focus-visible { outline: 0; }
+    .story:has(a:focus-visible) { outline: 3px solid var(--brand); outline-offset: 5px; border-radius: 6px; }
+    @media (hover: hover) and (pointer: fine) {
+      .story:hover .story-t a { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 3px; }
     }
-    @media (max-width: 640px) {
-      .topbar-date { display: none; }
-      .auth-user-name { display: none; }
-      .hero-body { padding: 1.2rem; }
-      .full-body .bi-grid { padding: 1.2rem; gap: 1.2rem; }
-      .full-body .bi-zh { padding-left: 0; }
-      .line-stop { min-width: 72px; padding: 0 0.55rem; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      * { transition: none !important; scroll-behavior: auto !important; }
-    }
+    .story .tile { transition: transform 200ms var(--out); }
+    .story:active .tile { transform: scale(0.985); }
+    .meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0.15rem 0.9rem; color: var(--muted); font-size: 0.95rem; line-height: 1.4; }
+    .topic { display: inline-flex; align-items: center; gap: 0.4rem; color: var(--ink); font-weight: 600; }
+    .topic::before { content: ""; width: 0.75em; height: 0.75em; border-radius: 3px; background: var(--c); }
+    .excerpt { font-family: var(--f-read); color: var(--sub); line-height: 1.6; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
 
-    /* ══ MAGAZINE + APP LAYOUT ══════════════════════════════════════════════ */
-    :root {
-      --f-ui: 'Titillium Web', 'Noto Sans HK', system-ui, sans-serif;
-      --accent: #157A5B; --accent-hover: #0F5E45; --accent-light: #E3F2EC;
-      --bg: #F4F5F7; --radius: 16px;
-    }
-    @media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --accent: #4FC79C; --accent-hover: #7DDBB8; --accent-light: #12352A; } }
-    :root[data-theme="dark"] { --accent: #4FC79C; --accent-hover: #7DDBB8; --accent-light: #12352A; }
-    html { -webkit-text-size-adjust: 100%; }
-    body { font-family: var(--f-ui); }
+    /* ── home ── */
+    .mag { padding-block: clamp(1rem, 2.4vw, 1.75rem) 4rem; }
+    .mag-section { margin-top: clamp(2.75rem, 5vw, 4.25rem); }
+    .mag-head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; margin-bottom: 1.1rem; }
+    .mag-h2 { font-weight: 800; font-size: clamp(1.5rem, 2.6vw, 2rem); line-height: 1.15; letter-spacing: -0.02em; text-wrap: balance; }
+    .today { display: grid; grid-template-columns: minmax(0, 1fr) minmax(280px, 340px); gap: clamp(1.25rem, 2.4vw, 2rem); }
+    .lead { display: grid; grid-template-columns: minmax(0, 1.02fr) minmax(0, 1fr); border-radius: 20px; overflow: hidden; background: var(--c); color: var(--cf); }
+    .lead .tile { border-radius: 0; aspect-ratio: auto; min-height: 430px; height: 100%; }
+    .lead .tile-l mark { background: linear-gradient(var(--cm), var(--cm)) no-repeat 0 0 / 100% 100%; animation: swipe 700ms 180ms var(--out) backwards; }
+    @keyframes swipe { from { background-size: 0% 100%; color: var(--cf); } }
+    body.is-topic .lead .tile-l mark { animation: none; }
+    .lead-text { display: flex; flex-direction: column; justify-content: center; gap: 1.1rem; padding: clamp(1.25rem, 2.6vw, 2.25rem); }
+    .lead .story-t { font-weight: 800; font-size: clamp(1.7rem, 2.75vw, 2.5rem); line-height: 1.1; letter-spacing: -0.025em; text-wrap: balance; }
+    .lead .excerpt { color: inherit; font-size: 1.08rem; }
+    .lead .meta, .lead .topic { color: inherit; }
+    .lead .topic::before { background: var(--cm); }
+    .lead .btn { align-self: flex-start; background: var(--cf); color: var(--c); }
+    .today-side { display: flex; flex-direction: column; gap: 1.25rem; }
+    .also .story { display: grid; grid-template-columns: 104px minmax(0, 1fr); gap: 0.9rem; align-items: center; padding-block: 0.85rem; border-top: 1px solid var(--line); }
+    .also .story:first-child { border-top: 0; padding-top: 0; }
+    .also .tile { border-radius: 10px; aspect-ratio: 1; }
+    .also .tile-s, .mag-list-item .tile-s { display: none; }
+    .also .src { display: none; }
+    .also .story-t { font-size: 1.08rem; margin-bottom: 0.3rem; }
+    .countdown-widget { margin-top: auto; display: grid; grid-template-columns: auto minmax(0, 1fr); align-items: center; column-gap: 1rem; background: var(--hl); color: #15172b; border-radius: var(--r); padding: 0.9rem 1.15rem; }
+    .countdown-days { font-weight: 800; font-size: 3.1rem; line-height: 1; letter-spacing: -0.04em; font-variant-numeric: tabular-nums; }
+    .countdown-text { font-weight: 600; line-height: 1.35; }
+    .countdown-text span { display: block; }
+    .countdown-date { font-weight: 400; }
 
-    /* header: dark bar + topic pills */
-    .site-header { position: sticky; top: 0; z-index: 90; }
-    .route-strip { display: none !important; }
-    .topbar { background: #111418; border-bottom: 0; }
-    .topbar .logo-name { color: #fff; font-family: var(--f-ui); font-stretch: normal; font-weight: 700; font-size: 1.3rem; letter-spacing: -0.01em; }
-    .topbar .logo-zh { color: #FFD43B; font-family: var(--f-zh); }
-    .topbar .topbar-date strong { color: #A9B0BC; }
-    .topbar .btn-open-saved { background: transparent; color: #fff; border-color: #3A404B; }
-    .topbar .auth-login-btn { background: #fff; color: #111418; }
-    .topbar .auth-login-btn svg path { fill: #111418; }
-    .topbar .auth-user-pill { background: #22272F; border-color: #3A404B; }
-    .topbar .auth-user-name { color: #fff; }
-    .topic-nav { background: #111418; border-top: 1px solid #22272F; }
-    .topic-inner { max-width: 1240px; margin: 0 auto; display: flex; gap: 0.4rem; overflow-x: auto;
-                   padding: 0.55rem 1.25rem 0.7rem; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
-    .topic-inner::-webkit-scrollbar { display: none; }
-    .topic-nav .line-stop { flex: 0 0 auto; display: inline-block; min-width: 0; padding: 0.42rem 0.95rem; border-radius: 999px;
-                            border: 1px solid #3A404B; background: transparent; color: #D6DAE1; font-family: var(--f-ui);
-                            font-weight: 600; font-size: 0.92rem; cursor: pointer; white-space: nowrap; }
-    .topic-nav .line-stop::before { content: none; }
-    .topic-nav .line-stop:hover { border-color: #fff; color: #fff; }
-    .topic-nav .line-stop.active { background: var(--accent); border-color: var(--accent); color: #fff; }
+    .mag-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2rem clamp(1rem, 2vw, 1.5rem); }
+    .mag-card { display: flex; flex-direction: column; gap: 0.6rem; }
+    .mag-card .story-t { font-size: 1.15rem; margin-top: 0.15rem; }
+    .see-all { white-space: nowrap; }
+    body:not(.is-topic) .lib .mag-card:nth-child(n+5) { display: none; }
+    body:not(.is-topic) .topic-only, body.is-topic .home-only { display: none !important; }
 
-    /* news update ticker */
-    .news-update { display: flex; align-items: center; gap: 0.9rem; max-width: 1240px; margin: 1rem auto 0;
-                   padding: 0.55rem 1rem; background: var(--surface); border: 1px solid var(--border); border-radius: 12px; overflow: hidden; }
-    .nu-label { flex: 0 0 auto; color: #D7261E; font-weight: 700; font-size: 0.92rem; }
-    .tick-track { display: flex; overflow: hidden; flex: 1; min-width: 0; -webkit-mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent); }
-    .tick-run { display: flex; flex: 0 0 auto; gap: 2rem; padding-right: 2rem; animation: tick 70s linear infinite; }
-    .news-update:hover .tick-run { animation-play-state: paused; }
-    .tick-item { background: none; border: 0; padding: 0; font: 500 0.92rem var(--f-ui); color: var(--ink); white-space: nowrap; cursor: pointer; }
-    .tick-item::before { content: "●"; color: #D7261E; font-size: 0.55rem; margin-right: 0.6rem; vertical-align: middle; }
-    @keyframes tick { from { transform: translateX(0); } to { transform: translateX(-100%); } }
+    body.is-topic .mag { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2rem clamp(1rem, 2vw, 1.5rem); align-items: start; }
+    body.is-topic #topic-title, body.is-topic .mag-section.topic-only { grid-column: 1 / -1; margin-top: 0; }
+    body.is-topic :is(.today, .today-side, .also, .mag-split, .mag-section:not(.topic-only), .mag-grid) { display: contents; }
+    body.is-topic :is(.lead, .also .story, .mag-list-item) { display: flex; flex-direction: column; align-items: stretch; gap: 0.6rem; padding: 0; border: 0; border-radius: 0; background: none; color: var(--ink); overflow: visible; }
+    body.is-topic :is(.lead, .also, .mag-list-item) .tile { aspect-ratio: 4 / 3; min-height: 0; height: auto; border-radius: var(--r); }
+    body.is-topic .story .tile-s { display: block; }
+    body.is-topic :is(.lead-text, .mag-list-text) { display: grid; gap: 0.6rem; padding: 0; }
+    body.is-topic .mag-section:not(.topic-only) .story-t, body.is-topic .today .story-t { font-size: 1.15rem; font-weight: 700; line-height: 1.25; letter-spacing: -0.01em; text-wrap: pretty; }
+    body.is-topic .lead .meta { color: var(--muted); } body.is-topic .lead .topic { color: var(--ink); } body.is-topic .lead .topic::before { background: var(--c); }
+    body.is-topic :is(.lead, .mag-list-item) .excerpt, body.is-topic .lead .btn { display: none; }
 
-    /* page */
-    .mag { max-width: 1240px; margin: 0 auto; padding: 1.2rem 1.25rem 3rem; }
-    .mag-section { margin-top: 2.4rem; }
-    .mag-head { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1rem; }
-    .mag-h2 { --line: var(--accent); font-family: var(--f-ui); font-weight: 700; font-size: 1.45rem; color: var(--ink);
-              margin: 0; padding-left: 0.7rem; border-left: 4px solid var(--line); line-height: 1.15; }
-    .mag-dot { width: 3px; height: 3px; border-radius: 50%; background: currentColor; opacity: 0.5; display: inline-block; }
-    .mag-pill { --line: #151922; display: inline-block; font: 600 0.78rem var(--f-ui); color: #fff; background: var(--line);
-                padding: 0.25rem 0.7rem; border-radius: 999px; line-height: 1.3; }
-    .mag-pill-glass { background: rgba(255,255,255,0.18); backdrop-filter: blur(6px); border: 1px solid rgba(255,255,255,0.35); }
-    .mag-meta { display: flex; align-items: center; gap: 0.45rem; font-size: 0.86rem; color: var(--muted); }
-    .mag-src { font-weight: 600; color: var(--ink); }
-    .mag-excerpt { font-size: 0.98rem; line-height: 1.6; color: var(--sub); margin: 0; cursor: pointer;
-                   display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
-    .cover-mag { position: absolute; inset: 0; display: block; color: #fff; }
-    .cover-mag .cover-label { display: none; }
-    .cover-mag .cover-emoji { position: absolute; top: 14%; right: 9%; font-size: clamp(2.4rem, 9vw, 4.2rem); opacity: 0.9; }
-    .mag-list-thumb .cover-mag .cover-emoji, .mag-card-media .cover-mag .cover-emoji { top: 50%; left: 50%; right: auto;
-      transform: translate(-50%, -50%); font-size: 2.6rem; }
-
-    /* hero */
-    .mag-hero { position: relative; border-radius: 20px; overflow: hidden; background: #1b1f26; min-height: 520px; display: flex; flex-direction: column; justify-content: flex-end; }
-    .mag-hero-media { position: absolute; inset: 0; cursor: pointer; }
-    .mag-hero-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 1; }
-    .mag-hero-shade { position: absolute; inset: 0; z-index: 2; pointer-events: none;
-                      background: linear-gradient(90deg, rgba(8,10,14,0.85) 0%, rgba(8,10,14,0.55) 45%, rgba(8,10,14,0.1) 80%),
-                                  linear-gradient(0deg, rgba(8,10,14,0.7) 0%, rgba(8,10,14,0) 45%); }
-    .mag-hero-text { position: relative; z-index: 3; padding: 2.4rem 2.6rem 1.6rem; max-width: 760px; color: #fff; }
-    .mag-hero-pills { display: flex; gap: 0.5rem; flex-wrap: wrap; }
-    .mag-hero-title { font-family: var(--f-ui); font-weight: 700; color: #fff; font-size: clamp(1.9rem, 4.2vw, 3.3rem);
-                      line-height: 1.08; letter-spacing: -0.01em; margin: 0.9rem 0 1.1rem; text-wrap: balance; cursor: pointer; }
-    .mag-hero-read { display: flex; align-items: center; gap: 0.6rem; font-size: 0.95rem; }
-    .mag-read-btn { width: 42px; height: 42px; border-radius: 50%; border: 1.5px solid rgba(255,255,255,0.7); background: transparent;
-                    color: #fff; font-size: 1.1rem; cursor: pointer; }
-    .mag-read-btn:hover { background: #fff; color: #111; }
-    .mag-meta-hero { color: rgba(255,255,255,0.8); margin-top: 0.8rem; }
-    .mag-meta-hero .mag-src { color: #fff; }
-    .mag-hero-strip { position: relative; z-index: 3; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 0.7rem;
-                      padding: 1rem 2.6rem 1.6rem; border-top: 1px solid rgba(255,255,255,0.15); background: rgba(8,10,14,0.35); }
-    .hero-next { display: flex; align-items: center; gap: 0.7rem; text-align: left; background: rgba(255,255,255,0.1);
-                 border: 1px solid rgba(255,255,255,0.18); border-radius: 12px; padding: 0.6rem 0.8rem; color: #fff;
-                 font: 600 0.88rem/1.3 var(--f-ui); cursor: pointer; backdrop-filter: blur(6px); }
-    .hero-next:hover { background: rgba(255,255,255,0.2); }
-    .hero-next span:last-child { display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
-    .hero-next-num { flex: 0 0 auto; width: 30px; height: 30px; border-radius: 50%; border: 1.5px solid rgba(255,255,255,0.6);
-                     display: grid; place-items: center; font-size: 0.85rem; }
-
-    /* featured rail */
-    .mag-arrows { display: flex; gap: 0.4rem; }
-    .mag-arrow { width: 38px; height: 38px; border-radius: 50%; border: 1px solid var(--border); background: var(--surface);
-                 color: var(--ink); cursor: pointer; font-size: 1rem; }
-    .mag-arrow:hover { border-color: var(--ink); }
-    .mag-rail { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(220px, 1fr); gap: 1rem;
-                overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 0.4rem; scrollbar-width: none; }
-    .mag-rail::-webkit-scrollbar { display: none; }
-    @media (min-width: 1100px) { .mag-rail { grid-auto-columns: calc((100% - 4rem) / 5); } }
-    .mag-feature { position: relative; aspect-ratio: 4 / 5.4; border-radius: var(--radius); overflow: hidden; scroll-snap-align: start;
-                   cursor: pointer; background: #1b1f26; }
-    .mag-feature-media { position: absolute; inset: 0; }
-    .mag-feature-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 1; transition: transform 0.4s ease; }
-    .mag-feature:hover .mag-feature-img { transform: scale(1.04); }
-    .mag-feature-shade { position: absolute; inset: 0; z-index: 2; background: linear-gradient(0deg, rgba(8,10,14,0.9) 0%, rgba(8,10,14,0.25) 55%, rgba(8,10,14,0) 75%); }
-    .mag-feature > .mag-pill { position: absolute; top: 0.8rem; left: 0.8rem; z-index: 3; }
-    .mag-feature-text { position: absolute; left: 0; right: 0; bottom: 0; z-index: 3; padding: 1rem; }
-    .mag-feature-title { color: #fff; font: 700 1.08rem/1.25 var(--f-ui); margin: 0 0 0.45rem; text-wrap: pretty; }
-    .mag-meta-light { color: rgba(255,255,255,0.75); font-size: 0.8rem; }
-    .mag-meta-light .mag-src { color: #fff; }
-
-    /* latest + trending */
-    .mag-split { display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 2rem; align-items: start; }
-    .mag-split.topic-view { grid-template-columns: 1fr; }
-    .mag-list-item { display: grid; grid-template-columns: 170px minmax(0, 1fr); gap: 1.1rem; padding: 1rem 0; border-bottom: 1px solid var(--border); }
-    .mag-list-thumb { position: relative; aspect-ratio: 4 / 4.2; border-radius: 12px; overflow: hidden; cursor: pointer; background: var(--faint); }
-    .mag-list-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: 1; }
-    .mag-list-text { display: flex; flex-direction: column; gap: 0.45rem; min-width: 0; }
-    .mag-list-title { font: 700 1.15rem/1.3 var(--f-ui); color: var(--ink); margin: 0; cursor: pointer; }
-    .mag-list-foot { display: flex; align-items: center; flex-wrap: wrap; gap: 0.5rem; font-size: 0.84rem; color: var(--muted); margin-top: auto; }
-    .mag-side { position: sticky; top: 140px; display: flex; flex-direction: column; gap: 1.2rem; margin-top: 2.4rem; }
-    .trending-box { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.2rem 1.2rem 0.6rem; }
-    .trending-h { border-left-color: #F38B00; margin-bottom: 0.6rem; }
-    .trend-row { display: flex; gap: 0.8rem; width: 100%; text-align: left; background: none; border: 0; border-top: 1px solid var(--border);
-                 padding: 0.85rem 0; cursor: pointer; font-family: var(--f-ui); color: var(--ink); }
+    .mag-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(300px, 380px); gap: clamp(1.5rem, 4vw, 3.5rem); align-items: start; }
+    .mag-list-item { display: grid; grid-template-columns: 190px minmax(0, 1fr); gap: 1.25rem; padding-block: 1.15rem; border-top: 1px solid var(--line); align-items: center; }
+    .mag-head + .mag-list-item { border-top: 0; padding-top: 0; }
+    .mag-list-text { display: grid; gap: 0.5rem; }
+    .mag-list-item .story-t { font-size: 1.3rem; }
+    .trending-box { background: var(--soft); border-radius: 20px; padding: 1.4rem 1.4rem 1.2rem; margin-top: clamp(2.75rem, 5vw, 4.25rem); position: sticky; top: calc(var(--head) + 1rem); }
+    .trend-row { padding-block: 0.85rem; border-top: 1px solid var(--line); display: grid; gap: 0.25rem; }
     .trend-row:first-of-type { border-top: 0; }
-    .trend-num { font-weight: 700; font-size: 1.5rem; color: var(--border); line-height: 1; min-width: 2.2rem; }
-    .trend-row:hover .trend-num { color: #F38B00; }
-    .trend-row-text { display: flex; flex-direction: column; gap: 0.3rem; }
-    .trend-row-title { font-weight: 600; font-size: 1rem; line-height: 1.35; }
-    .trend-row-meta { display: flex; align-items: center; gap: 0.4rem; font-size: 0.8rem; color: var(--muted); }
+    .trend-row .story-t { font-size: 1.1rem; }
+    .trending-box .see-all { width: 100%; margin-top: 0.6rem; background: var(--bg); }
+    .trends-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
+    .trend-main-item { background: var(--soft); border-radius: var(--r); padding: 1.25rem; display: grid; gap: 0.6rem; align-content: start; }
+    .trend-main-item .story-t { font-size: 1.2rem; }
 
-    /* topic grids */
-    .mag-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); gap: 1.6rem 1.4rem; }
-    .mag-card { display: flex; flex-direction: column; gap: 0.55rem; }
-    .mag-card-media { position: relative; aspect-ratio: 4 / 3.3; border-radius: 14px; overflow: hidden; cursor: pointer; background: var(--faint); }
-    .mag-card-img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center 30%; z-index: 1; transition: transform 0.4s ease; }
-    .mag-card:hover .mag-card-img { transform: scale(1.03); }
-    .mag-card-title { font: 700 1.2rem/1.3 var(--f-ui); color: var(--ink); margin: 0; cursor: pointer; text-wrap: pretty; }
-    .mag-card-foot { display: flex; align-items: center; gap: 0.45rem; font-size: 0.85rem; color: var(--muted); }
-    .mag-cat-text { --line: var(--accent); color: var(--line); font-weight: 600; }
-    .mag-trends .main-section-head { margin: 0 0 1rem; }
-    .mag-trends .main-section-head h2 { font-family: var(--f-ui); font-weight: 700; font-size: 1.45rem; padding-left: 0.7rem; border-left: 4px solid #F38B00; }
+    /* ── footer ── */
+    .mag-footer { background: var(--soft); padding-block: 2.5rem 3rem; color: var(--sub); }
+    .mag-footer-inner { display: grid; grid-template-columns: 1.4fr 1fr; gap: 2rem; }
+    .mag-footer p { max-width: 50ch; margin-top: 0.6rem; }
+    .mag-footer-tips { display: grid; gap: 0.35rem; align-content: start; }
+    .mag-footer-tips b { color: var(--ink); }
+    .mag-footer-small { margin-top: 1.75rem; font-size: 0.95rem; color: var(--muted); }
 
-    /* footer */
-    .mag-footer { background: #111418; color: #A9B0BC; margin-top: 3rem; padding: 2.4rem 1.25rem 6rem; }
-    .mag-footer-inner { max-width: 1240px; margin: 0 auto; display: grid; grid-template-columns: 1.4fr 1fr; gap: 2rem; }
-    .mag-footer-brand { color: #fff; font-weight: 700; font-size: 1.3rem; }
-    .mag-footer-brand span { color: #FFD43B; font-family: var(--f-zh); }
-    .mag-footer p { max-width: 46ch; line-height: 1.6; }
-    .mag-footer-tips { display: flex; flex-direction: column; gap: 0.35rem; font-size: 0.92rem; }
-    .mag-footer-tips b { color: #fff; }
-    .mag-footer-small { max-width: 1240px; margin: 1.6rem auto 0; font-size: 0.8rem; border-top: 1px solid #22272F; padding-top: 1rem; }
-
-    /* article view */
-    .full-cover { position: relative; margin: 0 0 1.2rem; border-radius: var(--radius); overflow: hidden; max-height: 460px; }
-    .full-cover img { display: block; width: 100%; height: 100%; max-height: 460px; object-fit: cover; }
+    /* ── reading view ── */
+    .full-overlay { position: fixed; inset: var(--head) 0 0; z-index: 80; background: var(--bg); overflow-y: auto; overflow-x: clip; overscroll-behavior: contain;
+                    visibility: hidden; opacity: 0; transform: translateY(12px); transition: opacity 140ms var(--out), transform 140ms var(--out), visibility 0s 140ms; }
+    .full-overlay.open { visibility: visible; opacity: 1; transform: none; transition: opacity 240ms var(--out), transform 240ms var(--out), visibility 0s; }
+    .full-overlay-inner { max-width: 1120px; margin: 0 auto; padding: 0 var(--gut) 6rem; }
+    .full-overlay-topbar { position: sticky; top: 0; z-index: 4; display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; padding-block: 0.7rem; background: var(--bg); }
+    .lang-switch { display: inline-flex; background: var(--soft); border-radius: 10px; padding: 3px; }
+    .lang-switch button { min-height: 40px; padding: 0.3rem 0.95rem; border-radius: 8px; font-weight: 600; color: var(--sub); transition: background-color 160ms ease, color 160ms ease; }
+    .lang-switch button.on { background: var(--brand); color: var(--brand-ink); }
+    .full-head { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: clamp(1.25rem, 3vw, 2.5rem); align-items: center; margin-block: 0.75rem 2rem; }
+    .full-head:has(.full-cover:empty) { grid-template-columns: 1fr; }
     .full-cover:empty { display: none; }
-    .lang-switch { display: inline-flex; background: var(--faint); border: 1px solid var(--border); border-radius: 999px; padding: 3px; margin: 0 0 1rem; }
-    .lang-switch button { font: 600 0.92rem var(--f-ui); border: 0; background: transparent; color: var(--sub); padding: 0.4rem 0.95rem; border-radius: 999px; cursor: pointer; }
-    .lang-switch button.on { background: var(--surface); color: var(--ink); box-shadow: 0 1px 3px rgba(0,0,0,0.12); }
-    .full-body.lang-en .bi-zh, .full-body.lang-zh .bi-en { display: none !important; }
-    .full-body.lang-en .bi-grid, .full-body.lang-zh .bi-grid { grid-template-columns: 1fr !important; }
-    .full-body.lang-zh .bi-zh { border: 0 !important; padding: 0 !important; }
-    .full-body .news-body, .full-body .trend-body, .full-body .bi-en { font-size: 1.12rem; line-height: 1.8; }
-    .full-body .bi-zh { font-size: 1.08rem; line-height: 2; }
+    .full-cover { order: 2; }
+    .full-cover > img { display: block; width: 100%; height: auto; max-height: 520px; object-fit: contain; border-radius: var(--r); }
+    .full-headline { font-weight: 800; font-size: clamp(1.8rem, 3.9vw, 3rem); line-height: 1.08; letter-spacing: -0.025em; text-wrap: balance; }
+    .full-meta { margin-top: 1rem; }
 
-    /* bottom tab bar (phones) */
+    /* the story in brief */
+    .brief { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.5rem clamp(1.5rem, 4vw, 3rem); background: var(--soft); border-radius: 20px; padding: clamp(1.15rem, 2.8vw, 2rem); margin-bottom: 2.5rem; }
+    .brief h2, .think h2 { font-weight: 800; font-size: 1.25rem; line-height: 1.3; margin-bottom: 0.4rem; }
+    .brief h2 span, .think h2 span { font: 700 0.9em var(--f-zh); margin-left: 0.25rem; }
+    .brief p, .think p { font-family: var(--f-read); font-size: 1.1rem; line-height: 1.6; }
+    .brief .zh, .think .zh { font-family: var(--f-zh); font-size: 1.02rem; line-height: 1.8; color: var(--sub); margin-top: 0.4rem; }
+    .key { background: var(--hl); color: var(--hl-ink); font-weight: 700; padding: 0.05em 0.15em; border-radius: 3px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+    .brief-words { grid-column: 1 / -1; border-top: 1px solid var(--line); padding-top: 1.25rem; }
+    .brief-words ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr)); gap: 0.15rem 2rem; }
+    .brief-words li { padding-block: 0.3rem; line-height: 1.35; display: flex; align-items: center; justify-content: space-between; gap: 0.5rem; font-size: 1.1rem; font-weight: 600; }
+    .brief-words li i { display: block; font: 400 1rem var(--f-zh); color: var(--sub); }
+    .think { background: var(--brand); color: var(--brand-ink); border-radius: 20px; padding: clamp(1.25rem, 3vw, 2rem); margin-block: 2.5rem; }
+    .think p { font-family: var(--f-ui); font-weight: 700; font-size: clamp(1.3rem, 2.4vw, 1.65rem); line-height: 1.3; max-width: 42ch; text-wrap: pretty; }
+    .think .zh { color: inherit; font-weight: 400; font-size: 1.08rem; }
+
+    /* article text (Atkinson Hyperlegible: dyslexia-friendly, no italics) */
+    .bi-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(1.75rem, 4vw, 3.5rem); }
+    .bi-label { font-weight: 700; color: var(--muted); margin-bottom: 0.6rem; }
+    .news-body, .trend-body { font-family: var(--f-read); font-size: 1.15rem; line-height: 1.75; letter-spacing: 0.005em; }
+    .news-body p + p, .trend-body p + p, .bi-zh p + p { margin-top: 1.1em; }
+    .bi-zh { font-family: var(--f-zh); font-size: 1.08rem; line-height: 2; color: var(--sub); }
+    .lang-en .bi-grid, .lang-zh .bi-grid { grid-template-columns: minmax(0, 68ch); }
+    .lang-en .bi-label, .lang-zh .bi-label { display: none; }
+    .lang-en .bi-zh, .lang-zh .bi-en, .lang-en .brief .zh, .lang-en .think .zh, .lang-en .angle-zh { display: none; }
+    .lang-zh .brief .en, .lang-zh .think .en, .lang-zh .angle-text { display: none; }
+    .lang-zh .brief .zh, .lang-zh .think .zh { margin-top: 0; }
+    .bw, .bwz { background: linear-gradient(transparent 56%, color-mix(in srgb, var(--hl) 80%, transparent) 56%); cursor: pointer; font-weight: 600; border-radius: 2px;
+                -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+    .bw { padding-block: 0.15em; }
+    .bw.pair-on, .bwz.pair-on { background: var(--hl); color: var(--hl-ink); }
+    .tip { display: none; }
+    .wordpop { position: fixed; z-index: 200; width: min(320px, calc(100vw - 24px)); background: #15172b; color: #fff; border-radius: 12px; padding: 0.85rem 1rem; box-shadow: 0 14px 34px -10px rgba(0, 0, 0, 0.5);
+               font: 400 1.02rem/1.45 var(--f-read); visibility: hidden; opacity: 0; transform: scale(0.97); transition: opacity 125ms var(--out), transform 125ms var(--out), visibility 0s 125ms; pointer-events: none; }
+    .wordpop.open { visibility: visible; opacity: 1; transform: none; transition: opacity 150ms var(--out), transform 150ms var(--out), visibility 0s; }
+    .wordpop b { display: block; font: 400 1.08rem/1.5 var(--f-zh); color: #ffe45c; margin-top: 0.2rem; }
+
+    /* study notes */
+    .study-drawer { margin-top: 2.75rem; }
+    .vocab-section-label, .causes-title { font-weight: 800; font-size: clamp(1.4rem, 2.4vw, 1.75rem); line-height: 1.2; letter-spacing: -0.02em; margin: 2.75rem 0 0.9rem; }
+    .study-drawer > .vocab-section-label:first-child { margin-top: 0; }
+    .vocab-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: clamp(1.5rem, 4vw, 3rem); }
+    .vocab-item { border-top: 1px solid var(--line); padding-block: 1rem; }
+    .vocab-phrase { display: flex; align-items: center; gap: 0.15rem; font-weight: 700; font-size: 1.22rem; line-height: 1.3; }
+    .vocab-phrase > span:first-child { flex: 1; min-width: 0; }
+    .vocab-zh { font: 500 1.08rem/1.6 var(--f-zh); color: var(--sub); }
+    .vocab-sample { font-family: var(--f-read); font-size: 1.08rem; line-height: 1.6; margin-top: 0.35rem; }
+    .phrase-table, .phrase-table tbody { display: block; width: 100%; }
+    .phrase-table thead { display: none; }
+    .phrase-table tr { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.35fr); column-gap: clamp(1.5rem, 4vw, 3rem); border-top: 1px solid var(--line); padding-block: 1rem; }
+    .phrase-table td { display: block; padding: 0; min-width: 0; }
+    .phrase-table .en-col { display: flex; align-items: flex-start; justify-content: space-between; gap: 0.5rem; font-weight: 700; font-size: 1.15rem; line-height: 1.35; }
+    .phrase-table .zh-col { grid-column: 1; font: 500 1.05rem/1.6 var(--f-zh); color: var(--sub); }
+    .phrase-table .sample-col { grid-column: 2; grid-row: 1 / span 2; font-family: var(--f-read); font-size: 1.12rem; line-height: 1.65; }
+    .en-col > span:first-child { padding-top: 0.35rem; min-width: 0; }
+    .en-tools { display: flex; flex: none; }
+    .causes-list, .writing-angles-list { display: grid; }
+    .angle, .writing-angle-item { border-top: 1px solid var(--line); padding-block: 1.15rem; max-width: 80ch; }
+    .angle-head, .writing-angle-header { display: flex; flex-wrap: wrap; align-items: center; gap: 0.1rem 0.5rem; font-size: 1.22rem; line-height: 1.3; }
+    .writing-angle-label { font-weight: 700; }
+    .angle-zh-label, .writing-angle-zh { font: 700 1.05rem var(--f-zh); color: var(--sub); }
+    .angle-text, .writing-angle-text { font-family: var(--f-read); font-size: 1.12rem; line-height: 1.7; margin-top: 0.3rem; }
+    .angle-zh { font: 400 1.05rem/1.85 var(--f-zh); color: var(--sub); margin-top: 0.4rem; }
+    .article-note-section { background: var(--soft); border-radius: 20px; padding: clamp(1.15rem, 2.8vw, 1.75rem); margin-top: 2.75rem; }
+    .note-label { font-weight: 800; font-size: 1.25rem; margin-bottom: 0.5rem; }
+    .note-login-hint button { color: var(--brand); font-weight: 700; text-decoration: underline; text-underline-offset: 3px; min-height: 44px; }
+    .note-textarea { display: none; width: 100%; min-height: 9rem; resize: vertical; font: 400 1.08rem/1.6 var(--f-read); color: var(--ink); background: var(--bg); border: 1px solid var(--muted); border-radius: 10px; padding: 0.8rem; caret-color: var(--brand); }
+    .note-textarea::placeholder { color: var(--muted); }
+    .note-save-row { display: none; align-items: center; gap: 0.8rem; margin-top: 0.7rem; }
+    .article-actions { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 2rem; }
+
+    /* ── my words: side drawer on wide screens, bottom sheet on phones ── */
+    .saved-panel-overlay, .share-sheet { position: fixed; inset: 0; z-index: 150; background: rgba(12, 13, 26, 0.55); }
+    .saved-panel-overlay { visibility: hidden; opacity: 0; transition: opacity 200ms var(--out), visibility 0s 200ms; }
+    .saved-panel-overlay.open { visibility: visible; opacity: 1; transition: opacity 250ms var(--out), visibility 0s; }
+    .saved-panel { position: absolute; inset: 0 0 0 auto; width: min(460px, 100%); background: var(--bg); display: flex; flex-direction: column; transform: translateX(100%); transition: transform 240ms var(--drawer); }
+    .saved-panel-overlay.open .saved-panel { transform: none; transition-duration: 360ms; }
+    .saved-panel-head { padding: 1.1rem 1.25rem; border-bottom: 1px solid var(--line); display: grid; gap: 0.8rem; }
+    .saved-panel-top { display: flex; align-items: center; justify-content: space-between; }
+    .saved-panel-title { font-weight: 800; font-size: 1.5rem; letter-spacing: -0.02em; }
+    .saved-panel-actions { display: flex; flex-wrap: wrap; gap: 0.5rem; }
+    .saved-panel-body { overflow-y: auto; overscroll-behavior: contain; padding: 0 1.25rem calc(2rem + env(safe-area-inset-bottom)); flex: 1; }
+    .saved-empty { padding-top: 1.5rem; color: var(--sub); max-width: 34ch; }
+    .saved-empty p + p { margin-top: 0.75rem; }
+    .saved-vocab-item { position: relative; padding: 1rem 3rem 1rem 0; border-bottom: 1px solid var(--line); }
+    .saved-vocab-remove { position: absolute; top: 0.75rem; right: -0.5rem; }
+    .saved-vocab-phrase { font-weight: 700; font-size: 1.15rem; }
+    .saved-vocab-zh { font-family: var(--f-zh); color: var(--sub); }
+    .saved-vocab-sample { font-family: var(--f-read); margin-top: 0.25rem; }
+    .share-sheet { display: grid; place-items: center; padding: 1rem; }
+    .share-box { width: min(460px, 100%); max-height: 100%; overflow-y: auto; background: var(--bg); border-radius: 20px; padding: 1.4rem; }
+    .share-label { font-weight: 800; font-size: 1.35rem; }
+    .share-head { color: var(--sub); margin: 0.3rem 0 1rem; }
+    .share-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 0.5rem; }
+    .share-native { grid-column: 1 / -1; }
+    .share-status { min-height: 1.5em; margin: 0.6rem 0; color: var(--brand); }
+    .share-close { width: 100%; }
+
+    /* ── phone tab bar ── */
     .tabbar { display: none; }
 
-    /* ── PHONES & SMALL TABLETS ───────────────────────────────────────────── */
-    @media (max-width: 900px) {
-      .mag-split { grid-template-columns: 1fr; }
-      .mag-side { position: static; margin-top: 1.6rem; }
-      .mag-footer-inner { grid-template-columns: 1fr; }
+    /* ══ TABLET ═════════════════════════════════════════════════════════════ */
+    @media (max-width: 1080px) {
+      .today { grid-template-columns: minmax(0, 1fr); }
+      .today-side { display: grid; grid-template-columns: minmax(0, 1fr); }
+      .also { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.25rem; }
+      .also .story, .also .story:first-child { grid-template-columns: minmax(0, 1fr); align-content: start; border: 0; padding: 0; }
+      .also .tile { aspect-ratio: 4 / 3; }
+      .mag-grid, body.is-topic .mag { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      body:not(.is-topic) .lib .mag-card:nth-child(4), body:not(.is-topic) .feat .mag-card:nth-child(n+7) { display: none; }
+      .mag-split { grid-template-columns: minmax(0, 1fr); gap: 0; }
+      .trending-box { position: static; }
+      .trends-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .topbar-date { display: none; }
     }
+    @media (max-width: 860px) {
+      .bi-grid { grid-template-columns: minmax(0, 1fr); }
+      .bi-grid .bi-zh { border-top: 1px solid var(--line); padding-top: 1.75rem; }
+      .lang-zh .bi-grid .bi-zh { border: 0; padding: 0; }
+    }
+
+    /* ══ PHONE ══════════════════════════════════════════════════════════════ */
     @media (max-width: 640px) {
-      body { font-size: 17px; }
-      .topbar-inner { padding: 0.55rem 1rem; }
-      .topbar-right .btn-open-saved, .topbar-right .auth-login-btn, .topbar-right .auth-user-pill, .topbar-date { display: none !important; }
-      .topbar .logo-name { font-size: 1.2rem; }
-      .topic-inner { padding: 0.45rem 1rem 0.6rem; }
-      .topic-nav .line-stop { font-size: 0.95rem; padding: 0.45rem 1rem; }
-      .news-update { margin: 0.8rem 1rem 0; }
-      .mag { padding: 0.9rem 1rem 2rem; }
-      .mag-section { margin-top: 1.8rem; }
-      .mag-h2 { font-size: 1.3rem; }
-
-      .mag-hero { min-height: 0; border-radius: 18px; }
-      .mag-hero-media { position: relative; inset: auto; aspect-ratio: 4 / 4.6; }
-      .mag-hero-shade { background: linear-gradient(0deg, rgba(8,10,14,0.92) 0%, rgba(8,10,14,0.5) 40%, rgba(8,10,14,0) 62%); }
-      .mag-hero-text { position: absolute; left: 0; right: 0; bottom: 0; padding: 1.1rem 1.1rem 1rem; }
-      .mag-hero-title { font-size: clamp(1.5rem, 7vw, 2rem); margin: 0.6rem 0 0.7rem; }
-      .mag-hero-read { font-size: 0.9rem; }
-      .mag-read-btn { width: 36px; height: 36px; }
-      .mag-meta-hero { display: none; }
-      .mag-hero-strip { display: none; }
-
-      .mag-arrows { display: none; }
-      .mag-rail { grid-auto-columns: 76%; gap: 0.8rem; margin: 0 -1rem; padding: 0 1rem 0.3rem; scroll-padding: 0 1rem; }
-      .mag-feature-title { font-size: 1.12rem; }
-
-      .mag-list-item { grid-template-columns: 112px minmax(0, 1fr); gap: 0.85rem; padding: 0.85rem 0; }
-      .mag-list-thumb { aspect-ratio: 1 / 1.05; }
-      .mag-list-title { font-size: 1.05rem; }
-      .mag-list-item .mag-excerpt { display: none; }
-
-      .mag-grid { grid-template-columns: 1fr; gap: 1.4rem; }
-      .mag-card-title { font-size: 1.15rem; }
-
-      /* article view: cover on top, text on a rounded sheet, large type */
-      .full-overlay { z-index: 80; }   /* sits under the sticky top bar + topic line (top set in JS) */
-      .full-overlay-inner { padding: 0 0 7rem !important; }
-      .full-overlay-topbar { position: sticky; top: 0; z-index: 3; padding: 0.6rem 1rem; margin: 0;
-                             background: color-mix(in srgb, var(--bg) 88%, transparent); backdrop-filter: blur(10px); }
-      .full-close-btn { font-size: 1rem; padding: 0.45rem 0.9rem; }
-      .full-cover { border-radius: 0; margin: 0; max-height: none; }
-      .full-cover img { max-height: 62vh; }
-      .full-headline { font-size: 1.6rem !important; padding: 1.1rem 1.1rem 0; margin: -1.2rem 0 0; position: relative;
-                       background: var(--bg); border-radius: 22px 22px 0 0; }
-      .full-meta { padding: 0 1.1rem; }
-      .lang-switch { margin: 0 1.1rem 0.9rem; }
-      .full-body { padding: 0 1.1rem; }
-      .full-body .bi-grid { display: block !important; padding: 0 !important; border: 0 !important; background: none !important; }
-      .full-body .bi-zh { padding: 1rem 0 0 !important; margin-top: 1rem; border-left: 0 !important; border-top: 1px solid var(--border) !important; }
-      .full-body .news-body, .full-body .trend-body, .full-body .bi-en { font-size: 1.15rem; line-height: 1.8; }
-      .full-body .bi-zh { font-size: 1.12rem; line-height: 2; }
-      .bw .tip { width: min(260px, 80vw); }
-
-      /* study notes: stacked, larger */
-      .vocab-grid { grid-template-columns: 1fr !important; }
-      .vocab-phrase { font-size: 1.12rem; }
-      .vocab-zh, .vocab-sample { font-size: 1.02rem; }
-      .phrase-table thead { display: none; }
-      .phrase-table, .phrase-table tbody, .phrase-table tr, .phrase-table td { display: block; width: 100%; }
-      .phrase-table tr { border: 1px solid var(--border); border-radius: 12px; padding: 0.7rem 0.85rem; margin-bottom: 0.7rem; background: var(--surface); }
-      .phrase-table td { border: 0 !important; padding: 0.15rem 0 !important; font-size: 1.02rem; background: none !important; }
-      .phrase-table .en-col { font-weight: 700; }
-      .angle-head { font-size: 1.1rem; }
-      .angle-text { font-size: 1.08rem; }
-      .angle-zh { font-size: 1.04rem; }
-      .article-actions { display: grid; grid-template-columns: 1fr 1fr 1fr; }
-      .act-btn { padding: 0.75rem 0.4rem; font-size: 0.95rem; text-align: center; }
-      .speak-btn, .save-vocab-btn { min-width: 36px; min-height: 36px; }
-      .note-textarea { font-size: 16px; }   /* 16px+ stops iPhone zooming the page */
-
-      /* app-style bottom tab bar */
-      .tabbar { display: grid; grid-template-columns: repeat(4, 1fr); position: fixed; left: 0.7rem; right: 0.7rem;
-                bottom: calc(0.6rem + env(safe-area-inset-bottom)); z-index: 120; background: var(--surface);
-                border: 1px solid var(--border); border-radius: 22px; box-shadow: 0 8px 28px rgba(0,0,0,0.16); padding: 0.35rem; }
-      .tab { display: flex; flex-direction: column; align-items: center; gap: 0.1rem; border: 0; background: none; color: var(--muted);
-             font: 600 0.72rem var(--f-ui); padding: 0.35rem 0; border-radius: 16px; cursor: pointer; }
-      .tab-ico { font-size: 1.2rem; line-height: 1.2; }
-      .tab.on { background: var(--accent); color: #fff; }
-      .mag-footer { padding-bottom: 7rem; }
-      .saved-panel { width: 100% !important; }
+      :root { --head: 56px; }
+      .topbar-right .btn, .topbar-right .auth-user-pill { display: none !important; }
+      .lead { grid-template-columns: minmax(0, 1fr); border-radius: 18px; }
+      .lead .tile { aspect-ratio: 4 / 2.9; min-height: 0; height: auto; }
+      .lead-text { padding: 0.25rem 1.15rem 1.35rem; gap: 0.8rem; }
+      .lead .story-t { font-size: clamp(1.55rem, 7.4vw, 2rem); }
+      .lead .excerpt { display: none; }
+      .also { grid-template-columns: minmax(0, 1fr); gap: 0; }
+      .also .story, .also .story:first-child { grid-template-columns: 104px minmax(0, 1fr); align-items: center; padding-block: 0.85rem; border-top: 1px solid var(--line); }
+      .also .story:first-child { border-top: 0; padding-top: 0; }
+      .also .tile { aspect-ratio: 1; }
+      .mag-grid, body.is-topic .mag { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1.6rem 0.9rem; }
+      body:not(.is-topic) .lib .mag-card:nth-child(4) { display: flex; }
+      .mag-card .story-t { font-size: 1.08rem; }
+      .mag-card .meta .src, body.is-topic .story .src { display: none; }
+      .mag-list-item { grid-template-columns: 112px minmax(0, 1fr); gap: 0.9rem; padding-block: 0.95rem; }
+      .mag-list-item .tile { aspect-ratio: 1; border-radius: 10px; }
+      .mag-list-item .story-t { font-size: 1.12rem; }
+      .mag-list-item .excerpt { display: none; }
+      .trends-grid { grid-template-columns: minmax(0, 1fr); }
+      .topic-inner { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0.25rem; }
+      .topic-nav { max-height: calc(100dvh - var(--head) - 64px - env(safe-area-inset-bottom)); }
+      .line-stop { font-size: 1rem; padding-inline: 0.5rem; }
+      .full-overlay-inner { padding-bottom: calc(6.5rem + env(safe-area-inset-bottom)); }
+      .full-head { grid-template-columns: minmax(0, 1fr); gap: 1.1rem; margin-block: 0.25rem 1.5rem; }
+      .full-cover { order: 0; }
+      .full-close-btn { padding-inline: 0.8rem; }
+      .lang-switch button { padding-inline: 0.75rem; }
+      .brief { grid-template-columns: minmax(0, 1fr); margin-inline: calc(var(--gut) * -1); border-radius: 0; padding-inline: var(--gut); }
+      .vocab-grid { grid-template-columns: minmax(0, 1fr); }
+      .phrase-table tr { grid-template-columns: minmax(0, 1fr); }
+      .phrase-table .sample-col { grid-column: 1; grid-row: auto; margin-top: 0.4rem; }
+      .mini { width: 44px; height: 44px; }
+      .article-actions { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); }
+      .act-btn { padding-inline: 0.4rem; }
+      .mag-footer { padding-bottom: calc(6.5rem + env(safe-area-inset-bottom)); }
+      .mag-footer-inner { grid-template-columns: minmax(0, 1fr); }
+      .saved-panel { inset: auto 0 0; width: 100%; height: 88dvh; border-radius: 20px 20px 0 0; transform: translateY(100%); }
+      .share-sheet { place-items: end center; }
+      .tabbar { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); position: fixed; inset: auto 0 0; z-index: 120; background: var(--bg); border-top: 1px solid var(--line); padding: 0.3rem 0.4rem calc(0.3rem + env(safe-area-inset-bottom)); }
+      .tab { display: grid; justify-items: center; gap: 0.15rem; min-height: 52px; align-content: center; border-radius: 10px; font-weight: 600; font-size: 0.85rem; color: var(--muted); transition: transform 160ms var(--out); }
+      .tab .ico { width: 24px; height: 24px; }
+      .tab.on { color: var(--brand); }
     }
-    @media (max-width: 360px) {
-      .mag-hero-title { font-size: 1.4rem; }
-      .mag-list-item { grid-template-columns: 92px minmax(0, 1fr); }
-      .article-actions { grid-template-columns: 1fr 1fr; }
+    @media (max-width: 340px) { .logo-zh { display: none; } .also .story, .mag-list-item { grid-template-columns: 84px minmax(0, 1fr); } }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { animation: none !important; transform: none !important; transition-property: opacity, color, background-color, visibility !important; }
+      .saved-panel-overlay:not(.open) .saved-panel { visibility: hidden; }
     }
-    @media (prefers-reduced-motion: reduce) { .tick-run { animation: none; } .mag-feature-img, .mag-card-img { transition: none; } }
-
-    /* ══ ARTICLE SLIDES (Instagram-carousel style) ══════════════════════════ */
-    .slides { position: relative; max-width: 520px; margin: 0 auto 1.6rem; }
-    .sl-track { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; border-radius: 18px;
-                scrollbar-width: none; -webkit-overflow-scrolling: touch; box-shadow: 0 10px 30px rgba(0,0,0,0.14); }
-    .sl-track::-webkit-scrollbar { display: none; }
-    .sl { flex: 0 0 100%; scroll-snap-align: start; aspect-ratio: 4 / 5; position: relative; display: flex; flex-direction: column;
-          background: #EEF0F3; color: #111; overflow: hidden; }
-    .sl-cover img { width: 100%; height: 100%; object-fit: cover; display: block; }
-    .sl-band { position: relative; height: 30%; flex: 0 0 auto; background-size: cover; background-position: center 30%;
-               display: flex; flex-direction: column; justify-content: flex-end; padding: 0 7% 4%; }
-    .sl-band-tall { height: 46%; }
-    .sl-brand { position: absolute; top: 7%; left: 50%; transform: translateX(-50%); background: #fff; color: #111;
-                font: 800 clamp(0.6rem, 2.6vw, 0.82rem) var(--f-ui); letter-spacing: 0.08em; padding: 0.25em 1.1em; border-radius: 999px; white-space: nowrap; }
-    .sl-title { font-family: 'Oswald', 'Archivo', Impact, sans-serif; font-weight: 700; color: #fff; letter-spacing: 0.01em;
-                font-size: clamp(1.9rem, 9.5vw, 3.3rem); line-height: 0.95; text-shadow: 0 3px 14px rgba(0,0,0,0.35); }
-    .sl-paper { flex: 1 1 auto; position: relative; margin-top: -4%; border-radius: 6% 6% 0 0 / 4% 4% 0 0;
-                padding: 4.5% 7% 3%; overflow: hidden;
-                background: radial-gradient(circle at 20% 15%, #fff 0, transparent 55%), radial-gradient(circle at 85% 80%, #e4e7ec 0, transparent 50%), #EEF0F3; }
-    .sl-hz { display: inline-block; font-family: 'Noto Sans HK', var(--f-zh); font-weight: 700; font-size: clamp(1.25rem, 6vw, 2rem); line-height: 1.15;
-             background: linear-gradient(transparent 55%, #FFF3A0 55%); padding: 0 0.15em; margin: 0.3em 0 0.25em; }
-    .sl-sub { font-family: var(--f-ui); font-weight: 800; font-size: clamp(0.95rem, 4.3vw, 1.35rem); margin: 0.35em 0 0.1em; }
-    .sl-en { font-family: var(--f-ui); font-weight: 700; font-size: clamp(0.95rem, 4.3vw, 1.32rem); line-height: 1.3; margin: 0 0 0.45em; }
-    .sl-en-big { font-size: clamp(1.15rem, 5.4vw, 1.7rem); }
-    .sl-zh { font-family: 'Noto Sans HK', var(--f-zh); font-size: clamp(0.78rem, 3.4vw, 1rem); line-height: 1.6; color: #333; margin: 0 0 0.7em;
-             padding-left: 0.8em; border-left: 4px solid #3B5BDB; }
-    .sl-bar-red { border-left-color: #C92A2A; } .sl-bar-pink { border-left-color: #D6336C; }
-    .sl-zh-big { font-family: 'Noto Sans HK', var(--f-zh); font-weight: 700; font-size: clamp(1.05rem, 5vw, 1.55rem); line-height: 1.45; margin: 0.4em 0 0; }
-    .sl-blue { color: #3B5BDB; } .sl-red { color: #C92A2A; } .sl-pink { color: #D6336C; }
-    .sl-vocab { list-style: none; margin: 0.2em 0 0; padding: 0; display: flex; flex-direction: column; gap: 0.55em; }
-    .sl-vocab li { display: flex; gap: 0.6em; align-items: flex-start; }
-    .sl-vn { flex: 0 0 auto; width: 1.55em; height: 1.55em; border-radius: 50%; background: #3B5BDB; color: #fff;
-             display: grid; place-items: center; font: 700 clamp(0.75rem, 3.4vw, 0.95rem) var(--f-ui); margin-top: 0.15em; }
-    .sl-vw b { display: block; font-family: var(--f-ui); color: #3B5BDB; font-size: clamp(1rem, 4.7vw, 1.45rem); line-height: 1.15; }
-    .sl-vzh { font-family: var(--f-zh); font-size: clamp(0.85rem, 3.8vw, 1.1rem); letter-spacing: 0.2em; }
-    .sl-q { position: absolute; right: 6%; bottom: 4%; font: 900 clamp(5rem, 28vw, 9rem)/1 var(--f-ui); color: #3B5BDB; opacity: 0.25; }
-    .sl-foot { flex: 0 0 auto; display: flex; gap: 0.9em; align-items: center; background: #1F3A73; padding: 3% 6%; white-space: nowrap; overflow: hidden; }
-    .sl-foot-zh { font-family: 'Noto Sans HK', var(--f-zh); font-weight: 700; color: #fff; font-size: clamp(0.8rem, 3.6vw, 1.05rem); letter-spacing: 0.06em; }
-    .sl-foot-en { font-family: 'Oswald', var(--f-ui); font-weight: 600; color: #FFD43B; font-size: clamp(0.8rem, 3.6vw, 1.05rem);
-                  overflow: hidden; text-overflow: ellipsis; }
-    .sl-count { position: absolute; top: 3%; right: 4%; background: rgba(20,20,20,0.6); color: #fff; font: 600 0.85rem var(--f-ui);
-                padding: 0.25em 0.7em; border-radius: 999px; pointer-events: none; }
-    .sl-nav { position: absolute; top: 50%; transform: translateY(-50%); width: 36px; height: 36px; border-radius: 50%; border: 0;
-              background: rgba(255,255,255,0.9); color: #111; font-size: 1.4rem; line-height: 1; cursor: pointer; box-shadow: 0 2px 8px rgba(0,0,0,0.2); }
-    .sl-prev { left: -14px; } .sl-next { right: -14px; }
-    .sl-dots { display: flex; justify-content: center; gap: 6px; margin-top: 0.7rem; }
-    .sl-dot { width: 7px; height: 7px; border-radius: 50%; background: var(--border); transition: background 0.2s, transform 0.2s; }
-    .sl-dot.on { background: #3B5BDB; transform: scale(1.25); }
-    .full-cover.has-slides { display: none; }
-    @media (max-width: 640px) {
-      .slides { margin: 0 0 1.4rem; }
-      .sl-track { border-radius: 0; box-shadow: none; margin: 0 -1.1rem; }
-      .sl-nav { display: none; }
-    }
-    @media print { .slides { display: none !important; } }
-
-    /* ══ SLIDES v2 — wide, auto height (nothing cut off), per-article colour scheme ══ */
-    .slides-v2 { max-width: 900px; }
-    .slides-v2 .sl-track { align-items: stretch; border-radius: 16px; }
-    .slides-v2 .sl-dot.on { background: var(--s-b1); }
-    .s2 { flex: 0 0 100%; scroll-snap-align: start; display: flex; flex-direction: column; background: #F2F3F6; color: #121417; min-width: 0; }
-    .s2-band { position: relative; display: flex; align-items: center; justify-content: space-between; gap: 1rem;
-               padding: 1.1rem 2rem; min-height: 92px; background-color: var(--s-b1);
-               background-image: linear-gradient(90deg, var(--s-b1), var(--s-b2)); background-size: cover; background-position: center 35%; }
-    .s2-title { font-family: 'Oswald', 'Archivo', Impact, sans-serif; font-weight: 700; color: #fff; letter-spacing: 0.01em;
-                font-size: clamp(1.7rem, 4.2vw, 2.6rem); line-height: 1; text-shadow: 0 2px 10px rgba(0,0,0,0.25); }
-    .s2-brand { flex: 0 0 auto; background: #fff; color: #121417; font: 800 0.72rem var(--f-ui); letter-spacing: 0.08em;
-                padding: 0.3em 1em; border-radius: 999px; }
-    .s2-paper { flex: 1 1 auto; display: flex; flex-direction: column; justify-content: center; padding: 1.5rem 2rem 1.6rem;
-                background: radial-gradient(circle at 15% 10%, #fff 0, transparent 50%), radial-gradient(circle at 90% 90%, #E6E8ED 0, transparent 45%), #F2F3F6; }
-    .s2-hz { display: inline-block; font-family: 'Noto Sans HK', var(--f-zh); font-weight: 700; font-size: clamp(1.25rem, 2.6vw, 1.6rem);
-             line-height: 1.2; background: linear-gradient(transparent 55%, var(--s-hl) 55%); padding: 0 0.15em; margin: 0 0 0.55rem;
-             align-self: flex-start; width: fit-content; }
-    .s2-cover.no-img { grid-template-columns: 1fr; }
-    .s2-sub { font: 800 1.02rem var(--f-ui); margin: 0.1rem 0 0.35rem; letter-spacing: 0.02em; }
-    .s2-en { font: 700 clamp(1.05rem, 2.1vw, 1.28rem)/1.42 var(--f-ui); margin: 0 0 0.6rem; }
-    .s2-big { font-size: clamp(1.25rem, 2.7vw, 1.65rem); line-height: 1.3; }
-    .s2-zh { font-family: 'Noto Sans HK', var(--f-zh); font-size: clamp(0.95rem, 1.8vw, 1.05rem); line-height: 1.75; color: #3A3F47;
-             margin: 0; padding-left: 0.85em; border-left: 4px solid var(--s-c1); }
-    .s2-zh-big { font-family: 'Noto Sans HK', var(--f-zh); font-weight: 700; font-size: clamp(1.1rem, 2.3vw, 1.4rem); line-height: 1.5; margin: 0.3rem 0 0; max-width: 85%; }
-    .s2-c1 { color: var(--s-c1); } .s2-c2 { color: var(--s-c2); } .s2-c3 { color: var(--s-c3); }
-    .s2-cols { display: grid; grid-template-columns: 1fr 1fr; gap: 1.6rem 2rem; }
-    .s2-col { min-width: 0; }
-    .s2-vocab { list-style: none; margin: 0.2rem 0 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: 0.9rem 2rem; }
-    .s2-vocab li { display: flex; align-items: flex-start; gap: 0.65rem; }
-    .s2-vocab b { display: block; font: 700 clamp(1.05rem, 2.1vw, 1.25rem)/1.25 var(--f-ui); color: var(--s-c1); }
-    .s2-vzh { font-family: 'Noto Sans HK', var(--f-zh); font-size: 1rem; letter-spacing: 0.15em; color: #2B2F36; }
-    .s2-vn { flex: 0 0 auto; width: 1.7rem; height: 1.7rem; border-radius: 50%; background: var(--s-c1); color: #fff;
-             display: grid; place-items: center; font: 700 0.85rem var(--f-ui); margin-top: 0.1rem; }
-    .s2-vocab .speak-btn { margin-left: auto; }
-    .s2-q { position: absolute; right: 2rem; bottom: 3.2rem; font: 900 7rem/1 var(--f-ui); color: var(--s-c1); opacity: 0.18; pointer-events: none; }
-    .s2 { position: relative; }
-    .s2-cover { display: grid; grid-template-columns: minmax(0, 210px) minmax(0, 1fr); gap: 1.6rem; align-items: center; }
-    .s2-cover-img { width: 100%; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 12px; box-shadow: 0 6px 18px rgba(0,0,0,0.18); }
-    .s2-meta { font: 600 0.9rem var(--f-ui); color: #5A606B; margin: 0.4rem 0 0; }
-    .s2-foot { display: flex; gap: 1rem; align-items: center; background: var(--s-foot); padding: 0.7rem 2rem; flex-wrap: wrap; row-gap: 0.15rem; }
-    .s2-foot-zh { font-family: 'Noto Sans HK', var(--f-zh); font-weight: 700; color: #fff; font-size: 0.98rem; letter-spacing: 0.06em; }
-    .s2-foot-en { font: 600 0.98rem 'Oswald', var(--f-ui); color: var(--s-ft); line-height: 1.3; }
-    .slides-v2 .sl-count { top: 0.9rem; right: auto; left: 50%; transform: translateX(-50%); }
-    @media (max-width: 700px) {
-      .s2-band { min-height: 70px; padding: 0.8rem 1.1rem; }
-      .s2-brand { display: none; }
-      .s2-paper { padding: 1.1rem 1.1rem 1.2rem; }
-      .s2-cols, .s2-vocab { grid-template-columns: 1fr; }
-      .s2-cover { grid-template-columns: 1fr; }
-      .s2-cover-img { max-width: 240px; margin: 0 auto; }
-      .s2-foot { padding: 0.6rem 1.1rem; }
-      .s2-q { font-size: 5rem; right: 1rem; }
-      .slides-v2 .sl-count { left: auto; right: 0.8rem; transform: none; top: 0.7rem; }
-    }
-
-    /* slide band with a photo, and the article banner */
-    .s2-band.has-photo { min-height: 190px; align-items: flex-end; background-size: cover; background-position: center 40%; }
-    .s2-band.has-photo .s2-brand { position: absolute; top: 1rem; right: 1.4rem; }
-    .full-cover.is-banner { aspect-ratio: 21 / 7.5; max-height: none; }
-    .full-cover.is-banner img { width: 100%; height: 100%; max-height: none; object-fit: cover; }
-    @media (max-width: 700px) {
-      .s2-band.has-photo { min-height: 130px; }
-      .full-cover.is-banner { aspect-ratio: 16 / 8; }
-    }
-
-    /* cover slide without a poster: a clickable guide to the other slides */
-    .s2-guide { margin-top: 1.3rem; }
-    .s2-guide-h { display: block; font: 700 0.8rem var(--f-ui); letter-spacing: 0.08em; text-transform: uppercase; color: #5A606B; margin-bottom: 0.55rem; }
-    .s2-guide-row { display: flex; flex-wrap: wrap; gap: 0.5rem; }
-    .s2-chip { border: 1.5px solid var(--s-c1, #2F6B45); background: #fff; color: #121417; border-radius: 999px;
-               padding: 0.5rem 0.9rem; min-height: 40px; font: 500 0.95rem var(--f-ui); cursor: pointer; }
-    .s2-chip b { color: var(--s-c1, #2F6B45); }
-    .s2-chip:hover, .s2-chip:focus-visible { background: color-mix(in srgb, var(--s-c1, #2F6B45) 10%, #fff); }
-
-    /* ══ READABILITY (dyslexia-friendly) + PHONE/TABLET PASS ════════════════ */
-    /* Atkinson Hyperlegible Next: clear b/d, I/l/1 shapes; sans-serif Chinese; no italics in running text */
-    :root {
-      --f-read: 'Atkinson Hyperlegible Next', 'Atkinson Hyperlegible', 'Noto Sans HK', system-ui, sans-serif;
-      --f-zh: 'Noto Sans HK', 'PingFang HK', 'Microsoft JhengHei', sans-serif;
-    }
-    .full-body .news-body, .full-body .trend-body, .full-body .bi-en, .mag-excerpt,
-    .vocab-sample, .sample-col, .angle-text, .writing-angle-text, .s2-en { font-family: var(--f-read); }
-    .full-body .bi-en, .full-body .news-body, .full-body .trend-body { letter-spacing: 0.01em; word-spacing: 0.04em; text-align: left; }
-    .vocab-sample, .sample-col, .sample-col em, .saved-vocab-sample, .tip-en, .note-login-hint { font-style: normal; }
-    .bi-zh, .vocab-zh, .zh-col, .angle-zh, .angle-zh-label, .s2-zh, .s2-zh-big { font-family: var(--f-zh); }
-
-    /* Study notes, vocabulary and collocations: bigger and roomier on every screen */
-    .vocab-section-label { font-size: 1.15rem; letter-spacing: 0.02em; margin-bottom: 0.7rem; }
-    .vocab-item { padding: 0.95rem 1rem; }
-    .vocab-phrase { font-size: 1.22rem; line-height: 1.4; }
-    .vocab-num { font-size: 0.85rem; }
-    .vocab-zh { font-size: 1.12rem; line-height: 1.7; margin-top: 0.25rem; }
-    .vocab-sample { font-size: 1.1rem; line-height: 1.7; color: var(--sub); margin-top: 0.35rem; }
-    .phrase-table { font-size: 1.1rem; }
-    .phrase-table td { padding: 0.75rem 0.9rem; line-height: 1.6; }
-    .phrase-table th { font-size: 0.85rem; }
-    .en-col { font-size: 1.12rem; }
-    .zh-col { font-size: 1.08rem; }
-    .sample-col { font-size: 1.18rem; color: var(--ink); line-height: 1.7; }
-    /* collocations as cards on every screen: phrase + 釋義 on top, the DSE sample sentence full width below */
-    .phrase-table thead { display: none; }
-    .phrase-table, .phrase-table tbody { display: block; width: 100%; }
-    .phrase-table tr { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); column-gap: 1rem; row-gap: 0.35rem;
-                       border: 1px solid var(--border); border-radius: 12px; padding: 0.85rem 1rem; margin-bottom: 0.75rem; background: var(--surface); }
-    .phrase-table td { display: block; border: 0 !important; padding: 0 !important; background: none !important; min-width: 0; }
-    .phrase-table td.sample-col { grid-column: 1 / -1; padding-top: 0.5rem !important; border-top: 1px dashed var(--border) !important; }
-    .phrase-table td.sample-col::before { content: "DSE sample sentence"; display: block; font: 700 0.8rem var(--f-ui);
-                                          letter-spacing: 0.06em; text-transform: uppercase; color: var(--muted); margin-bottom: 0.2rem; }
-    .phrase-table tr:nth-child(even) td, .phrase-table tr:hover td { background: none !important; }
-    .angle-head { font-size: 1.2rem; }
-    .angle-zh-label { font-size: 1.08rem; }
-    .angle-text { font-size: 1.15rem; line-height: 1.75; }
-    .angle-zh { font-size: 1.1rem; line-height: 1.9; }
-    .writing-angle-label { font-size: 1.15rem; }
-    .writing-angle-text { font-size: 1.1rem; line-height: 1.75; }
-    .note-textarea { font-size: 1.08rem; line-height: 1.7; }
-    /* easier tap targets for 🔊 and 💾 */
-    .speak-btn, .save-vocab-btn { font-size: 0.95rem; min-width: 34px; min-height: 34px; }
-    .speak-btn-sm, .save-vocab-btn-sm { font-size: 0.85rem; min-width: 30px; min-height: 30px; padding: 0.1rem 0.4rem; }
-    .logo { cursor: pointer; }
-
-    /* Tablets and iPads (portrait and landscape) */
-    @media (min-width: 641px) and (max-width: 1180px) {
-      .topbar-inner, .topic-inner { padding-left: 1.4rem; padding-right: 1.4rem; }
-      .mag { padding-left: 1.4rem; padding-right: 1.4rem; }
-      .mag-rail { grid-auto-columns: calc((100% - 2rem) / 3); }
-      .mag-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-      .full-overlay-inner { padding: 1rem 1.4rem 4rem; }
-      .full-body .news-body, .full-body .trend-body, .full-body .bi-en { font-size: 1.18rem; }
-      .full-body .bi-zh { font-size: 1.14rem; }
-      .line-stop { min-height: 40px; }
-    }
-    @media (min-width: 641px) and (max-width: 860px) {
-      .mag-rail { grid-auto-columns: calc((100% - 1rem) / 2); }
-      .full-body .bi-grid { grid-template-columns: 1fr !important; }
-      .full-body .bi-zh { border-left: 0 !important; border-top: 1px solid var(--border) !important; padding-top: 1rem !important; }
-    }
-
-    /* Phones: keep the top banner + topic line visible while reading */
-    @media (max-width: 640px) {
-      .full-overlay { z-index: 80; }
-      .full-overlay-topbar { top: 0; }
-      .full-body .news-body, .full-body .trend-body, .full-body .bi-en { font-size: 1.16rem; line-height: 1.8; }
-      .vocab-phrase { font-size: 1.2rem; }
-      .vocab-zh, .vocab-sample, .phrase-table td { font-size: 1.08rem; }
-      .phrase-table td.sample-col { font-size: 1.15rem; }
-      .phrase-table tr { grid-template-columns: 1fr; }
-      .phrase-table .en-col { font-size: 1.14rem; }
-      .angle-text, .writing-angle-text { font-size: 1.12rem; }
-      .angle-zh { font-size: 1.08rem; }
-      .speak-btn, .save-vocab-btn, .speak-btn-sm, .save-vocab-btn-sm { min-width: 40px; min-height: 40px; }
-      .topic-nav .line-stop { min-height: 40px; }
-    }
+    @media print { .site-header, .tabbar, .mag-footer { display: none; } }
 """
 
 # ── JS ────────────────────────────────────────────────────────────────────────
@@ -2459,27 +977,37 @@ JS = """
     });
   })();
 
-  // Sidebar & tab filter
-  function filterCards(cat, el) {
-    if (typeof closeFull === 'function') closeFull();
-    document.querySelectorAll('.line-stop[data-cat]').forEach(function(b) {
-      b.classList.toggle('active', b.dataset.cat === cat);
-    });
+  // Topics: the panel in the header, and showing one topic at a time
+  function toggleTopics(open) {
+    var nav = document.getElementById('topic-nav');
+    var on = nav.classList.toggle('open', open);
+    document.getElementById('btn-topics').setAttribute('aria-expanded', on);
+    _syncTabs();
+  }
+  document.addEventListener('click', function(e) {
+    if (document.querySelector('.topic-nav.open') && !e.target.closest('.site-header, .tabbar')) toggleTopics(false);
+  });
+
+  function filterCards(cat) {
+    closeFull();
+    toggleTopics(false);
     var home = cat === 'all';
-    document.querySelectorAll('.home-only').forEach(function(x) { x.style.display = home ? '' : 'none'; });
-    document.querySelectorAll('[data-cat]').forEach(function(c) {
-      if (c.classList.contains('line-stop')) return;
-      c.style.display = (home || c.dataset.cat.split(' ').indexOf(cat) !== -1) ? '' : 'none';
+    document.body.classList.toggle('is-topic', !home);
+    document.querySelectorAll('.line-stop').forEach(function(b) {
+      b.classList.toggle('active', b.dataset.cat === cat);
+      if (b.dataset.cat === cat && !home) document.getElementById('topic-title').textContent = b.firstChild.textContent;
     });
-    document.querySelectorAll('.mag-section').forEach(function(sec) {
-      if (home) { sec.style.display = ''; return; }
-      var any = Array.prototype.some.call(sec.querySelectorAll('[data-cat]'), function(c) { return c.style.display !== 'none'; });
-      sec.style.display = any ? '' : 'none';
+    document.querySelectorAll('.mag [data-cat]').forEach(function(c) {
+      c.hidden = !(home || c.dataset.cat.split(' ').indexOf(cat) !== -1);
     });
-    document.querySelectorAll('.mag-split').forEach(function(x) {
-      x.classList.toggle('topic-view', !home);
+    document.querySelectorAll('.today, .mag-section').forEach(function(sec) {
+      sec.hidden = !home && !sec.querySelector('[data-cat]:not([hidden])');
+      // one topic = one continuous list, so the per-section headings step aside
+      var h = sec.classList.contains('mag-section') && sec.querySelector('.mag-head:not(.home-only)');
+      if (h) h.hidden = !home;
     });
-    window.scrollTo({ top: 0, behavior: 'smooth' });
+    _syncTabs();
+    window.scrollTo(0, 0);
   }
 
   var _lang = 'both';
@@ -2492,32 +1020,17 @@ JS = """
     document.querySelectorAll('.lang-switch button').forEach(function(b) { b.classList.toggle('on', b.dataset.lang === lang); });
   }
 
-  function tabTo(where, btn) {
-    document.querySelectorAll('.tab').forEach(function(t) { t.classList.toggle('on', t === btn); });
-    if (where === 'home') { filterCards('all'); }
-    else if (where === 'topics') { closeFull(); window.scrollTo({ top: 0, behavior: 'smooth' });
-      var nav = document.querySelector('.topic-inner'); if (nav) { nav.scrollLeft = 0; nav.classList.add('pulse'); setTimeout(function(){ nav.classList.remove('pulse'); }, 900); } }
-    else if (where === 'vocab') { toggleSavedPanel(); setTimeout(function(){ document.querySelectorAll('.tab').forEach(function(t){ t.classList.toggle('on', t.id === 'tab-home'); }); }, 400); }
-    else if (where === 'me') {
-      if (window._fb && window._fb.auth.currentUser) signOutGoogle(); else signInWithGoogle();
-      setTimeout(function(){ document.querySelectorAll('.tab').forEach(function(t){ t.classList.toggle('on', t.id === 'tab-home'); }); }, 400);
-    }
+  function _syncTabs() {
+    var t = document.querySelector('.topic-nav.open') || document.body.classList.contains('is-topic');
+    document.getElementById('tab-home').classList.toggle('on', !t);
+    document.getElementById('tab-topics').classList.toggle('on', !!t);
   }
-
-  function slideScroll(track) {
-    var box = track.parentNode, n = track.children.length;
-    var i = Math.round(track.scrollLeft / Math.max(1, track.clientWidth));
-    var c = box.querySelector('.sl-count'); if (c) c.textContent = (i + 1) + '/' + n;
-    box.querySelectorAll('.sl-dot').forEach(function(d, k) { d.classList.toggle('on', k === i); });
-  }
-  function slideTo(el, i) {
-    var t = el.closest('.slides').querySelector('.sl-track');
-    if (t) t.scrollTo({ left: i * t.clientWidth, behavior: 'smooth' });
-  }
-
-  function slideGo(btn, dir) {
-    var t = btn.parentNode.querySelector('.sl-track');
-    if (t) t.scrollBy({ left: dir * t.clientWidth, behavior: 'smooth' });
+  function tabTo(where) {
+    if (where === 'home') filterCards('all');
+    else if (where === 'topics') toggleTopics();
+    else if (where === 'vocab') toggleSavedPanel();
+    else if (window._fb && window._fb.auth.currentUser) signOutGoogle();
+    else signInWithGoogle();
   }
 
   // Phones keep an old copy of the page for a while; reload when a newer version is published
@@ -2533,20 +1046,6 @@ JS = """
     }).catch(function() {});
   })();
 
-  function scrollRail(dir) {
-    var r = document.getElementById('mag-rail');
-    if (r) r.scrollBy({ left: dir * r.clientWidth * 0.8, behavior: 'smooth' });
-  }
-
-  // Study notes accordion
-  function toggleStudy(uid) {
-    var drawer = document.getElementById('drawer-' + uid);
-    var icon   = document.getElementById('icon-' + uid);
-    if (!drawer) return;
-    var open = drawer.classList.toggle('open');
-    if (icon) icon.classList.toggle('open', open);
-  }
-
   // Text-to-speech
   function speak(text) {
     if (!window.speechSynthesis) { alert('Your browser does not support text-to-speech.'); return; }
@@ -2557,6 +1056,8 @@ JS = """
   }
 
   // ── SAVED VOCAB (localStorage, no account needed) ─────────────────────────
+  var ICO = function(n) { return '<svg class="ico" aria-hidden="true"><use href="#i-' + n + '"/></svg>'; };
+  var SAVED_EMPTY = '<div class="saved-empty"><p>No words yet. Tap the bookmark ' + ICO('save') + ' beside any word or phrase to keep it here.</p><p>Your list is stored in this browser. Sign in to see it on your other devices.</p></div>';
   var STORAGE_KEY = 'hkdse_saved_vocab';
 
   function _loadSaved() {
@@ -2620,18 +1121,18 @@ JS = """
     var body = document.getElementById('saved-panel-body');
     if (!body) return;
     if (list.length === 0) {
-      body.innerHTML = '<div class="saved-empty">💡 Tap 💾 on any vocab or phrase to save it here for revision.<br><br>Your saved list is stored in this browser — no account needed.</div>';
+      body.innerHTML = SAVED_EMPTY;
       return;
     }
     body.innerHTML = list.map(function(item) {
       var ph = item.phrase.replace(/</g,'&lt;').replace(/>/g,'&gt;');
       var zh = item.zh.replace(/</g,'&lt;').replace(/>/g,'&gt;');
       var sm = item.sample.replace(/</g,'&lt;').replace(/>/g,'&gt;');
-      var phEsc = item.phrase.replace(/'/g,"\\'");
+      var phEsc = item.phrase.replace(/'/g,"\\'").replace(/"/g,'&quot;');
       return '<div class="saved-vocab-item">' +
-        '<button class="saved-vocab-remove" onclick="removeSaved(\\'' + phEsc + '\\')" title="Remove">✕</button>' +
+        '<button class="mini saved-vocab-remove" onclick="removeSaved(\\'' + phEsc + '\\')" title="Remove" aria-label="Remove">' + ICO('close') + '</button>' +
         '<div class="saved-vocab-phrase">' + ph +
-          ' <button class="speak-btn" onclick="speak(\\'' + phEsc + '\\')">🔊</button></div>' +
+          ' <button class="mini speak-btn" onclick="speak(\\'' + phEsc + '\\')" aria-label="Listen">' + ICO('sound') + '</button></div>' +
         '<div class="saved-vocab-zh">' + zh + '</div>' +
         (sm ? '<div class="saved-vocab-sample">\\"' + sm + '\\"</div>' : '') +
         '</div>';
@@ -2778,7 +1279,7 @@ JS = """
 
   function printSavedVocab() {
     var list = _loadSaved();
-    if (!list.length) { alert('Your saved list is empty. Tap 💾 next to any word or phrase to save it.'); return; }
+    if (!list.length) { alert('Your saved list is empty. Tap the bookmark next to any word or phrase to save it.'); return; }
     var w = _openPrintWindow();
     if (!w) return;
     var rows = list.map(function(it, i) {
@@ -2797,7 +1298,7 @@ JS = """
     if (_listenBtn) {  // second tap stops
       var was = _listenBtn;
       window.speechSynthesis.cancel();
-      _listenBtn.textContent = '🔊 Listen';
+      _listenBtn.lastElementChild.textContent = 'Listen';
       _listenBtn = null;
       if (was === btn) return;
     }
@@ -2808,11 +1309,11 @@ JS = """
       c.querySelectorAll('.tip, .bi-label').forEach(function(x) { x.remove(); });
       var u = new SpeechSynthesisUtterance(c.innerText);
       u.lang = 'en-GB'; u.rate = 0.9;
-      u.onend = function() { if (_listenBtn) { _listenBtn.textContent = '🔊 Listen'; _listenBtn = null; } };
+      u.onend = function() { if (_listenBtn) { _listenBtn.lastElementChild.textContent = 'Listen'; _listenBtn = null; } };
       window.speechSynthesis.cancel();
       window.speechSynthesis.speak(u);
       _listenBtn = btn;
-      btn.textContent = '⏹ Stop';
+      btn.lastElementChild.textContent = 'Stop';
     });
   }
 
@@ -2921,81 +1422,69 @@ JS = """
   }
 
   var _scrollBeforeFull = 0;
+  function openLink(e, uid) {
+    if (e.metaKey || e.ctrlKey || e.shiftKey) return true;   // let "open in new tab" work
+    openFull(uid);
+    return false;
+  }
+
+  if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+  var _lastFocus = null;
   function _openFullNow(uid) {
     var overlay = document.getElementById('full-overlay');
-    if (overlay && !overlay.classList.contains('open')) {
-      _scrollBeforeFull = window.scrollY;
-      window.scrollTo(0, 0);
-    }
-    var strip = document.querySelector('.site-header');
-    if (overlay && strip) overlay.style.top = Math.round(strip.getBoundingClientRect().bottom) + 'px';
-    var headEl  = document.getElementById('full-headline');
-    var metaEl  = document.getElementById('full-meta');
-    var bodyEl  = document.getElementById('full-body');
-    if (!overlay) return;
-
-    // Source elements
     var srcHead = document.getElementById('hl-'   + uid);
     var srcMeta = document.getElementById('meta-' + uid);
     var srcBody = document.getElementById('body-' + uid);
-
-    headEl.textContent = srcHead ? srcHead.textContent : '';
-    var coverEl = document.getElementById('full-cover');
-    if (coverEl) {
-      coverEl.innerHTML = '';
-      var holder = srcHead && srcHead.closest('article, section');
-      var img = holder && holder.querySelector('img');
-      var bsrc = srcBody && srcBody.dataset.banner;
-      if (bsrc) {   // the article's own wide banner photo
-        var bi = document.createElement('img'); bi.src = bsrc; bi.alt = '';
-        coverEl.appendChild(bi); coverEl.classList.add('is-banner');
-      } else if (img && img.getAttribute('src')) {
-        coverEl.classList.remove('is-banner');
-        var im = document.createElement('img'); im.src = img.getAttribute('src'); im.alt = '';
-        coverEl.appendChild(im);
-      }
+    if (!overlay || !srcBody) return;
+    if (!overlay.classList.contains('open')) {
+      _scrollBeforeFull = window.scrollY;
+      _lastFocus = document.activeElement;
+      // the phone's own Back button closes the article instead of leaving the site
+      history.pushState({ full: uid }, '', '#' + uid);
     }
-    metaEl.innerHTML   = srcMeta ? srcMeta.innerHTML   : '';
+    toggleTopics(false);
+    document.getElementById('full-headline').textContent = srcHead ? srcHead.textContent : '';
+    document.getElementById('full-meta').innerHTML = srcMeta ? srcMeta.innerHTML : '';
 
-    if (srcBody) {
-      var clone = srcBody.cloneNode(true);
-      // Force all study drawers open
-      clone.querySelectorAll('.study-drawer').forEach(function(d){ d.style.display = 'block'; });
-      // Hide toggle buttons — content is always visible in full view
-      clone.querySelectorAll('.study-toggle, .trend-study-toggle').forEach(function(t){ t.style.display = 'none'; });
-      // The stored copy is hidden on the homepage; the reading view must show it
-      clone.hidden = false;
-      clone.removeAttribute('hidden');
-      // Avoid duplicate IDs: the overlay copy gets its own
-      clone.removeAttribute('id');
-      clone.querySelectorAll('[id]').forEach(function(el){ el.id = 'full-' + el.id; });
-      bodyEl.innerHTML = '';
-      bodyEl.appendChild(clone);
-      setLang(_lang);
-      var cov = document.getElementById('full-cover');
-      if (cov) cov.classList.toggle('has-slides', !!clone.querySelector('.slides') && !cov.classList.contains('is-banner'));
-      if (window._applyUserState) window._applyUserState(clone);
+    var cover = document.getElementById('full-cover');
+    cover.innerHTML = '';
+    if (srcBody.dataset.photo) {
+      var im = document.createElement('img'); im.src = srcBody.dataset.photo; im.alt = '';
+      cover.appendChild(im);
+    } else {
+      var holder = srcBody.closest('.story'), tile = holder && holder.querySelector('.tile');
+      if (tile) cover.appendChild(tile.cloneNode(true));
     }
 
+    var bodyEl = document.getElementById('full-body');
+    var clone = srcBody.cloneNode(true);
+    clone.hidden = false;
+    clone.removeAttribute('id');
+    clone.querySelectorAll('[id]').forEach(function(el) { el.id = 'full-' + el.id; });
+    clone.querySelectorAll('.bw').forEach(function(el) { el.tabIndex = 0; el.setAttribute('role', 'button'); });
+    bodyEl.innerHTML = '';
+    bodyEl.appendChild(clone);
+    setLang(_lang);
+    if (window._applyUserState) window._applyUserState(clone);
+
+    overlay.scrollTop = 0;
     overlay.classList.add('open');
-    document.body.style.overflow = 'hidden';
+    document.documentElement.style.overflow = 'hidden';
+    overlay.focus({ preventScroll: true });
   }
 
-  // keep the article view tucked under the top bar + topic line when the screen size changes (rotate, resize)
-  window.addEventListener('resize', function() {
-    var overlay = document.getElementById('full-overlay'), strip = document.querySelector('.site-header');
-    if (overlay && strip && overlay.classList.contains('open'))
-      overlay.style.top = Math.round(strip.getBoundingClientRect().bottom) + 'px';
-  });
-
-  function closeFull() {
+  function closeFull(fromBack) {
     var overlay = document.getElementById('full-overlay');
-    var wasOpen = overlay && overlay.classList.contains('open');
-    if (overlay) overlay.classList.remove('open');
-    document.body.style.overflow = '';
-    if (wasOpen) window.scrollTo(0, _scrollBeforeFull);
-    if (window.speechSynthesis && _listenBtn) { window.speechSynthesis.cancel(); _listenBtn.textContent = '🔊 Listen'; _listenBtn = null; }
+    if (!overlay || !overlay.classList.contains('open')) return;
+    overlay.classList.remove('open');
+    _wpHide();
+    document.documentElement.style.overflow = '';
+    window.scrollTo(0, _scrollBeforeFull);
+    if (_lastFocus && _lastFocus.focus) _lastFocus.focus({ preventScroll: true });
+    if (fromBack !== true && history.state && history.state.full) history.back();
+    if (window.speechSynthesis && _listenBtn) { window.speechSynthesis.cancel(); _listenBtn.lastElementChild.textContent = 'Listen'; _listenBtn = null; }
   }
+  window.addEventListener('popstate', function() { closeFull(true); });
 
   // Paired highlights: English phrase N <-> Chinese phrase N within the same article
   function _pairToggle(el, on) {
@@ -3023,9 +1512,46 @@ JS = """
     if (!wasOn) { _pairToggle(el, true); el.dataset.tapped = '1'; }
   });
 
+  // Word meanings: one pop-up, always kept inside the screen
+  var _wp = document.getElementById('wordpop'), _wpFor = null;
+  function _wpShow(el) {
+    var en = el.querySelector('.tip-en'), zh = el.querySelector('.tip-zh');
+    if (!en) return;
+    _wpFor = el;
+    _wp.innerHTML = '<span></span><b lang="zh-Hant"></b>';
+    _wp.firstChild.textContent = en.textContent;
+    _wp.lastChild.textContent = zh ? zh.textContent : '';
+    var r = el.getClientRects()[0], w = _wp.offsetWidth, h = _wp.offsetHeight, vw = document.documentElement.clientWidth;
+    var x = Math.max(12, Math.min(vw - w - 12, r.left + r.width / 2 - w / 2));
+    var head = document.querySelector('.site-header').offsetHeight, below = el.getBoundingClientRect().bottom + 10;
+    var above = r.top - h - 10 > head;
+    var y = above ? r.top - h - 10 : Math.max(8, Math.min(below, window.innerHeight - h - 8));
+    _wp.style.left = x + 'px';
+    _wp.style.top = y + 'px';
+    _wp.style.transformOrigin = (r.left + r.width / 2 - x) + 'px ' + (above ? '100%' : '0');
+    _wp.classList.add('open');
+  }
+  function _wpHide() { _wp.classList.remove('open'); _wpFor = null; }
+  if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) {
+    document.addEventListener('mouseover', function(e) { var b = e.target.closest('.bw'); if (b) { if (b !== _wpFor) _wpShow(b); } else if (_wpFor) _wpHide(); });
+  }
+  document.addEventListener('click', function(e) {
+    var b = e.target.closest('.bw');
+    if (b && (b !== _wpFor || e.detail === 0)) _wpShow(b); else if (!b && _wpFor) _wpHide();
+  });
+  document.addEventListener('keydown', function(e) {
+    if ((e.key === 'Enter' || e.key === ' ') && e.target.classList && e.target.classList.contains('bw')) { e.preventDefault(); e.target.click(); }
+  });
+  document.getElementById('full-overlay').addEventListener('scroll', function() { if (_wpFor) _wpHide(); }, { passive: true });
+
   // Close on Escape key
   document.addEventListener('keydown', function(e) {
-    if (e.key === 'Escape') closeFull();
+    if (e.key !== 'Escape') return;
+    if (_wp.classList.contains('open')) { _wpHide(); return; }
+    if (!document.getElementById('share-sheet').hidden) { closeShare(); return; }
+    if (document.getElementById('saved-panel-overlay').classList.contains('open')) { toggleSavedPanel(); return; }
+    if (document.querySelector('.topic-nav.open')) { toggleTopics(false); return; }
+    closeFull();
   });
 
   // ── FIREBASE: GOOGLE AUTH + FIRESTORE SYNC ───────────────────────────────
@@ -3059,7 +1585,7 @@ JS = """
             if (nm) nm.textContent = user.displayName || user.email;
           }
           var tm = document.getElementById('tab-me');
-          if (tm) tm.lastChild.textContent = 'Sign out';
+          if (tm) tm.lastElementChild.textContent = 'Sign out';
           _loadCloudVocab(user.uid);
           _loadCloudNotes(user.uid);
         } else {
@@ -3188,7 +1714,7 @@ JS = """
       window._fb.db.collection('users').doc(user.uid).collection('notes').doc(noteKey)
         .set({ text: area.value, updated: firebase.firestore.FieldValue.serverTimestamp() })
         .then(function() {
-          if (status) { status.textContent = 'Saved ✓'; setTimeout(function(){ status.textContent = ''; }, 2000); }
+          if (status) { status.textContent = 'Saved'; setTimeout(function(){ status.textContent = ''; }, 2000); }
         }).catch(function() {
           if (status) status.textContent = 'Could not save. Check your connection and try again.';
         });
@@ -3204,66 +1730,65 @@ HTML_TEMPLATE = """\
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-  <meta name="theme-color" content="#111418" />
+  <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)" />
+  <meta name="theme-color" content="#12131f" media="(prefers-color-scheme: dark)" />
+  <meta name="description" content="Real Hong Kong news in English and 中文, written for HKDSE English Paper 2." />
   <meta name="build" content="{build}" />
-  <title>HKDSE Daily Brief</title>
+  <title>HKDSE Daily 每日英語</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Titillium+Web:wght@400;600;700&family=Oswald:wght@600;700&family=Archivo:wdth,wght@100..125,400..800&family=Source+Serif+4:ital,opsz,wght@0,8..60,400..700;1,8..60,400&family=Noto+Serif+HK:wght@400;600&family=Noto+Sans+HK:wght@400;500;700&display=swap" rel="stylesheet" />
-  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible+Next:wght@400;600;700&family=Gabarito:wght@400..800&family=Noto+Sans+HK:wght@400;500;700;900&display=swap" rel="stylesheet" />
   <style>{css}</style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+  <symbol id="i-sound" viewBox="0 0 24 24"><path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5zM15.5 9a4.2 4.2 0 0 1 0 6M18 6.5a7.8 7.8 0 0 1 0 11"/></symbol>
+  <symbol id="i-save" viewBox="0 0 24 24"><path d="M7 4h10a1 1 0 0 1 1 1v15l-6-4.2L6 20V5a1 1 0 0 1 1-1z"/></symbol>
+  <symbol id="i-print" viewBox="0 0 24 24"><path d="M7 9V4h10v5M7 17H5a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1h-2M7 14h10v6H7z"/></symbol>
+  <symbol id="i-share" viewBox="0 0 24 24"><path d="M12 15V4M8 7.5 12 4l4 3.5M6 11.5H5V20h14v-8.500h-1"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M4 11.500 12 4.500l8 7V20h-5.500v-5.500h-5V20H4z"/></symbol>
+  <symbol id="i-grid" viewBox="0 0 24 24"><path d="M4.500 4.500h6v6h-6zM13.500 4.500h6v6h-6zM4.500 13.500h6v6h-6zM13.500 13.500h6v6h-6z"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><path d="M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4.500 20.500c.8-3.700 3.800-5.500 7.500-5.500s6.700 1.800 7.500 5.500"/></symbol>
+</defs></svg>
 
-<div class="site-header">
-<!-- TOP BAR -->
-<header class="topbar">
-  <div class="topbar-inner">
-    <div class="logo" role="link" tabindex="0" aria-label="Home" onclick="filterCards('all')" onkeydown="if(event.key==='Enter')filterCards('all')">
-      <div class="logo-mark">📰</div>
-      <span class="logo-name">HKDSE Daily</span><span class="logo-zh">每日英語</span>
-    </div>
+<header class="site-header">
+  <div class="wrap topbar-inner">
+    <a class="logo" href="./" onclick="filterCards('all'); return false" aria-label="HKDSE Daily, home">HKDSE Daily<span class="logo-zh" lang="zh-Hant">每日英語</span></a>
     <div class="topbar-right">
-      <div class="topbar-date"><strong id="today-date">Loading…</strong></div>
-      <button id="auth-login-btn" class="auth-login-btn" onclick="signInWithGoogle()" title="Sign in to sync vocab & notes across devices">
-        <svg width="16" height="16" viewBox="0 0 18 18" fill="none"><path d="M17.64 9.2c0-.637-.057-1.251-.164-1.84H9v3.481h4.844c-.209 1.125-.843 2.078-1.796 2.716v2.259h2.908c1.702-1.567 2.684-3.875 2.684-6.615z" fill="#fff"/><path d="M9 18c2.43 0 4.467-.806 5.956-2.18l-2.908-2.259c-.806.54-1.837.86-3.048.86-2.344 0-4.328-1.584-5.036-3.711H.957v2.332A8.997 8.997 0 0 0 9 18z" fill="#fff" opacity=".85"/><path d="M3.964 10.71A5.41 5.41 0 0 1 3.682 9c0-.593.102-1.17.282-1.71V4.958H.957A8.996 8.996 0 0 0 0 9c0 1.452.348 2.827.957 4.042l3.007-2.332z" fill="#fff" opacity=".7"/><path d="M9 3.58c1.321 0 2.508.454 3.44 1.345l2.582-2.58C13.463.891 11.426 0 9 0A8.997 8.997 0 0 0 .957 4.958L3.964 7.29C4.672 5.163 6.656 3.58 9 3.58z" fill="#fff" opacity=".55"/></svg>
-        Sign in
-      </button>
-      <div id="auth-user-pill" class="auth-user-pill" onclick="signOutGoogle()" title="Click to sign out">
+      <div class="topbar-date"><strong id="today-date"></strong></div>
+      <button class="btn" id="btn-topics" aria-expanded="false" aria-controls="topic-nav" onclick="toggleTopics()"><svg class="ico" aria-hidden="true"><use href="#i-grid"/></svg>Topics</button>
+      <button class="btn" onclick="toggleSavedPanel()"><svg class="ico" aria-hidden="true"><use href="#i-save"/></svg>My Words <span class="saved-count-badge" id="saved-count-badge"></span></button>
+      <button id="auth-login-btn" class="btn btn-main" onclick="signInWithGoogle()" title="Sign in with Google to keep your words and notes on every device">Sign in</button>
+      <div id="auth-user-pill" class="auth-user-pill" role="button" tabindex="0" onclick="signOutGoogle()" title="Sign out">
         <span class="auth-avatar" aria-hidden="true"></span>
         <span class="auth-user-name"></span>
       </div>
-      <button class="btn-open-saved" onclick="toggleSavedPanel()" title="My saved vocab list">
-        💾 My Vocab <span class="saved-count-badge" id="saved-count-badge"></span>
-      </button>
     </div>
   </div>
+  <nav class="topic-nav" id="topic-nav" aria-label="Topics"><div class="wrap topic-inner">{topic_nav}</div></nav>
 </header>
 
-<nav class="topic-nav" aria-label="Topics"><div class="topic-inner">{topic_nav}</div></nav>
-</div>
-<div class="news-update"><span class="nu-label">News update</span>{ticker}</div>
-
-<!-- SAVED VOCAB PANEL -->
+<!-- MY WORDS -->
 <div class="saved-panel-overlay" id="saved-panel-overlay" onclick="if(event.target===this)toggleSavedPanel()">
-  <div class="saved-panel">
+  <div class="saved-panel" role="dialog" aria-modal="true" aria-labelledby="saved-title">
     <div class="saved-panel-head">
-      <span class="saved-panel-title">💾 My Saved Vocab</span>
+      <div class="saved-panel-top"><span class="saved-panel-title" id="saved-title">My Words</span>
+        <button class="mini saved-panel-close" onclick="toggleSavedPanel()" aria-label="Close"><svg class="ico" aria-hidden="true"><use href="#i-close"/></svg></button></div>
       <div class="saved-panel-actions">
-        <button class="btn-clear-saved" onclick="clearSaved()">Clear All</button>
-        <button class="btn-print-saved" onclick="printSavedVocab()">🖨️ Print / Save PDF</button>
-        <button class="saved-panel-close" onclick="toggleSavedPanel()">✕</button>
+        <button class="btn" onclick="printSavedVocab()"><svg class="ico" aria-hidden="true"><use href="#i-print"/></svg>Print or save PDF</button>
+        <button class="btn" onclick="clearSaved()">Clear all</button>
       </div>
     </div>
-    <div class="saved-panel-body" id="saved-panel-body">
-      <div class="saved-empty">💡 Tap 💾 on any vocab or phrase to save it here for revision.<br><br>Your saved list is stored in this browser — no account needed.</div>
-    </div>
+    <div class="saved-panel-body" id="saved-panel-body"></div>
   </div>
 </div>
 
-<!-- SHARE MENU -->
+<!-- SHARE -->
 <div class="share-sheet" id="share-sheet" hidden onclick="if(event.target===this)closeShare()">
-  <div class="share-box" role="dialog" aria-labelledby="share-head">
+  <div class="share-box" role="dialog" aria-modal="true" aria-labelledby="share-head">
     <div class="share-label">Share this article</div>
     <div class="share-head" id="share-head"></div>
     <div class="share-grid" id="share-grid"></div>
@@ -3272,73 +1797,68 @@ HTML_TEMPLATE = """\
   </div>
 </div>
 
-<!-- FULL-SCREEN ARTICLE OVERLAY -->
-<div class="full-overlay" id="full-overlay" onclick="if(event.target===this)closeFull()">
+<!-- READING VIEW -->
+<div class="full-overlay" id="full-overlay" role="dialog" aria-modal="true" aria-labelledby="full-headline" tabindex="-1">
   <div class="full-overlay-inner">
     <div class="full-overlay-topbar">
-      <button class="full-close-btn" onclick="closeFull()">← Back</button>
+      <button class="full-close-btn" onclick="closeFull()"><svg class="ico" aria-hidden="true"><use href="#i-left"/></svg>Back</button>
+      <div class="lang-switch" role="group" aria-label="Language">
+        <button class="on" data-lang="both" onclick="setLang('both', this)">Both</button>
+        <button data-lang="en" onclick="setLang('en', this)">English</button>
+        <button data-lang="zh" onclick="setLang('zh', this)" lang="zh-Hant">中文</button>
+      </div>
     </div>
-    <div class="full-cover" id="full-cover"></div>
-    <h2 class="full-headline" id="full-headline"></h2>
-    <div class="full-meta" id="full-meta"></div>
-    <div class="lang-switch" role="group" aria-label="Language">
-      <button class="on" data-lang="both" onclick="setLang('both', this)">Both</button>
-      <button data-lang="en" onclick="setLang('en', this)">English</button>
-      <button data-lang="zh" onclick="setLang('zh', this)">中文</button>
+    <div class="full-head">
+      <div class="full-cover" id="full-cover"></div>
+      <div><h1 class="full-headline" id="full-headline"></h1>
+        <div class="full-meta meta" id="full-meta"></div></div>
     </div>
     <div class="full-body" id="full-body"></div>
   </div>
 </div>
+<div class="wordpop" id="wordpop" role="tooltip"></div>
 
 <main class="mag">
+  <h1 class="mag-h2 topic-only" id="topic-title"></h1>
   {hero}
 
-  <section class="mag-section">
-    <div class="mag-head">
-      <h2 class="mag-h2">Featured stories</h2>
-      <div class="mag-arrows home-only">
-        <button class="mag-arrow" onclick="scrollRail(-1)" aria-label="Previous stories">←</button>
-        <button class="mag-arrow" onclick="scrollRail(1)" aria-label="Next stories">→</button>
-      </div>
-    </div>
-    <div class="mag-rail" id="mag-rail">{featured}
+  <section class="mag-section feat">
+    <div class="mag-head home-only"><h2 class="mag-h2">Featured stories</h2></div>
+    <div class="mag-grid">{featured}
     </div>
   </section>
 
   <div class="mag-split">
-    <section class="mag-section mag-latest">
-      <div class="mag-head"><h2 class="mag-h2">The latest</h2></div>
+    <section class="mag-section">
+      <div class="mag-head home-only"><h2 class="mag-h2">The latest</h2></div>
       {latest}
     </section>
-    <aside class="mag-side home-only">
-      {trending}
-      {countdown_sidebar}
-    </aside>
+    <aside class="home-only">{trending}</aside>
   </div>
 
-  <div class="mag-section mag-trends">{trends_main}</div>
+  {trends_main}
   {library}
 </main>
 
 <nav class="tabbar" aria-label="App navigation">
-  <button class="tab on" id="tab-home" onclick="tabTo('home', this)"><span class="tab-ico">⌂</span>Home</button>
-  <button class="tab" onclick="tabTo('topics', this)"><span class="tab-ico">☰</span>Topics</button>
-  <button class="tab" onclick="tabTo('vocab', this)"><span class="tab-ico">💾</span>My Vocab</button>
-  <button class="tab" id="tab-me" onclick="tabTo('me', this)"><span class="tab-ico">👤</span>Sign in</button>
+  <button class="tab on" id="tab-home" onclick="tabTo('home')"><svg class="ico" aria-hidden="true"><use href="#i-home"/></svg><span>Home</span></button>
+  <button class="tab" id="tab-topics" onclick="tabTo('topics')"><svg class="ico" aria-hidden="true"><use href="#i-grid"/></svg><span>Topics</span></button>
+  <button class="tab" onclick="tabTo('vocab')"><svg class="ico" aria-hidden="true"><use href="#i-save"/></svg><span>My Words</span></button>
+  <button class="tab" id="tab-me" onclick="tabTo('me')"><svg class="ico" aria-hidden="true"><use href="#i-user"/></svg><span>Sign in</span></button>
 </nav>
 <footer class="mag-footer">
-  <div class="mag-footer-inner">
-    <div><div class="mag-footer-brand">HKDSE Daily <span>每日英語</span></div>
+  <div class="wrap mag-footer-inner">
+    <div><span class="logo">HKDSE Daily<span class="logo-zh" lang="zh-Hant">每日英語</span></span>
       <p>Real Hong Kong news, written for HKDSE English Paper 2. Every article in English and 中文, with vocabulary, phrases and essay angles.</p></div>
-    <div class="mag-footer-tips"><b>How to use</b><span>Hover or tap highlighted words for meanings</span><span>🔊 to hear pronunciation · 💾 to save words</span><span>🖨 Print any article for revision</span></div>
+    <div class="mag-footer-tips"><b>How to use</b><span>Tap a highlighted phrase to see what it means.</span><span>Tap the speaker to hear it, the bookmark to save it.</span><span>Print any article for revision.</span></div>
   </div>
-  <div class="mag-footer-small">For educational use only</div>
+  <div class="wrap mag-footer-small">For educational use only</div>
 </footer>
 
 <!-- Firebase SDKs (compat version — works without bundler) -->
-<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js"></script>
-<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js"></script>
-<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-app-compat.js" defer></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-auth-compat.js" defer></script>
+<script src="https://www.gstatic.com/firebasejs/10.12.2/firebase-firestore-compat.js" defer></script>
 <script>{js}</script>
 </body>
 </html>"""
@@ -3411,300 +1931,135 @@ def _slide_data(a: dict) -> dict:
     return s
 
 
-def _slides_html(a: dict, uid: str) -> str:
-    s = _slide_data(a)
-    cat = _first_cat(a)
-    c1, c2 = _COVER_GRADIENTS.get(cat, ("#1e293b", "#475569"))
-    photo = a.get("cover")
-    # the band uses the text-free version of the AI photo, so titles stay readable
-    bg_rel = f"covers/bg/{a.get('id')}.jpg"
-    band_photo = bg_rel if os.path.exists(bg_rel) else None
-    band_bg = (f"background-image:linear-gradient(180deg,rgba(10,20,60,0.1),rgba(10,20,60,0.55)),url('{band_photo}');"
-               if band_photo else f"background-image:linear-gradient(135deg,{c1},{c2});")
-    foot = (f'<div class="sl-foot"><span class="sl-foot-zh">DSE英文時事議題</span>'
-            f'<span class="sl-foot-en">{_h_esc(s.get("topic_en", ""))}</span></div>')
-
-    def frame(title_en: str, inner: str, tall_band: bool = False) -> str:
-        return f"""
-        <div class="sl">
-          <div class="sl-band{' sl-band-tall' if tall_band else ''}" style="{band_bg}">
-            <span class="sl-brand">HKDSE DAILY 每日英語</span>
-            <div class="sl-title">{title_en}</div>
-          </div>
-          <div class="sl-paper">{inner}</div>
-          {foot}
-        </div>"""
-
-    slides = []
-    # 1 · cover
-    if photo:
-        slides.append(f'<div class="sl sl-cover"><img src="{photo}" alt="" loading="lazy"></div>')
-    else:
-        ct = a.get("cover_text") or {}
-        slides.append(frame("TODAY'S STORY", f"""
-            <div class="sl-hz">{_h_esc(' '.join(ct.get('zh_title', [])) or _cat_label(a))}</div>
-            <p class="sl-en sl-en-big">{_h_esc(a.get('headline', ''))}</p>""", tall_band=True))
-    # 2 · background + analysis
-    if s.get("background_en"):
-        inner = f"""
-            <div class="sl-hz">事件背景</div>
-            <p class="sl-en">{_mark(s['background_en'], s.get('background_hl', ''), 'sl-blue')}</p>
-            {f'<p class="sl-zh sl-bar-blue">{_h_esc(s.get("background_zh", ""))}</p>' if s.get('background_zh') else ''}"""
-        if s.get("analysis_en"):
-            inner += f"""
-            <div class="sl-hz">事件分析</div>
-            <p class="sl-en">{_mark(s['analysis_en'], s.get('analysis_hl', ''), 'sl-red')}</p>
-            {f'<p class="sl-zh sl-bar-red">{_h_esc(s.get("analysis_zh", ""))}</p>' if s.get('analysis_zh') else ''}"""
-        slides.append(frame("BACKGROUND", inner))
-    # 3 · both sides
-    if s.get("support_en") and s.get("oppose_en"):
-        slides.append(frame("BOTH SIDES", f"""
-            <div class="sl-hz">支持及反對原因</div>
-            <div class="sl-sub">SUPPORT 支持原因</div>
-            <p class="sl-en">{_mark(s['support_en'], s.get('support_hl', ''), 'sl-blue')}</p>
-            <p class="sl-zh sl-bar-blue">{_h_esc(s.get('support_zh', ''))}</p>
-            <div class="sl-sub">OPPOSITION 反對原因</div>
-            <p class="sl-en">{_mark(s['oppose_en'], s.get('oppose_hl', ''), 'sl-pink')}</p>
-            <p class="sl-zh sl-bar-pink">{_h_esc(s.get('oppose_zh', ''))}</p>"""))
-    # 4 · vocabulary
-    if s.get("vocab5"):
-        items = "".join(
-            f'<li><span class="sl-vn">{i}</span><span class="sl-vw"><b>{_h_esc(v.get("en", ""))}</b>'
-            f'<span class="sl-vzh">{_h_esc(v.get("zh", ""))}</span></span></li>'
-            for i, v in enumerate(s["vocab5"][:5], 1))
-        slides.append(frame("VOCABULARY", f'<div class="sl-hz">必學高分詞彙</div><ol class="sl-vocab">{items}</ol>'))
-    # 5 · further thought
-    if s.get("question_en"):
-        slides.append(frame("FURTHER THOUGHT", f"""
-            <div class="sl-hz">延伸思考</div>
-            <p class="sl-en sl-en-big">{_mark(s['question_en'], s.get('question_hl', ''), 'sl-red')}</p>
-            <p class="sl-zh-big">{_h_esc(s.get('question_zh', ''))}</p>
-            <div class="sl-q" aria-hidden="true">?</div>""", tall_band=True))
-
-    n = len(slides)
-    dots = "".join(f'<span class="sl-dot{" on" if i == 0 else ""}"></span>' for i in range(n))
-    return f"""
-      <div class="slides" data-n="{n}">
-        <div class="sl-track" onscroll="slideScroll(this)">{''.join(slides)}</div>
-        <span class="sl-count">1/{n}</span>
-        <button class="sl-nav sl-prev" onclick="slideGo(this,-1)" aria-label="Previous slide">‹</button>
-        <button class="sl-nav sl-next" onclick="slideGo(this,1)" aria-label="Next slide">›</button>
-        <div class="sl-dots">{dots}</div>
-      </div>"""
-
-
 def _h_esc(t: str) -> str:
     import html as _h
     return _h.escape(t or "")
 
 
-# ── SLIDES v2: website-friendly (wide, auto height so nothing is cut off) ────
-# Colour schemes: the user's pastel palette + the five earlier schemes.
-# Each: band gradient (b1→b2), footer bar, footer text, highlighter, and three
-# phrase colours (dark enough to read on the light "paper").
-SLIDE_SCHEMES = [
-    {"name": "Zibbet",          "b1": "#1BAAA0", "b2": "#7DDDF5", "foot": "#0F5F59", "ft": "#FFD275", "hl": "#FFD275", "c1": "#12807A", "c2": "#C9475A", "c3": "#3767C9"},
-    {"name": "Cornflower",      "b1": "#669DEC", "b2": "#B6C1FF", "foot": "#2E4C8F", "ft": "#FFD275", "hl": "#FFD275", "c1": "#3767C9", "c2": "#C9475A", "c3": "#12807A"},
-    {"name": "Peach sunset",    "b1": "#FF9F7A", "b2": "#FBC396", "foot": "#7A3B2A", "ft": "#FFE3A0", "hl": "#FFD275", "c1": "#2B6F96", "c2": "#C2414F", "c3": "#8A5A12"},
-    {"name": "Mauve flamingo",  "b1": "#AEA0E8", "b2": "#FC91AD", "foot": "#4E3A7A", "ft": "#FFE3A0", "hl": "#FFD8E4", "c1": "#5B47C2", "c2": "#C2416A", "c3": "#2B6F96"},
-    {"name": "Café tan",        "b1": "#9A745F", "b2": "#D9AE9D", "foot": "#5F4C41", "ft": "#FFD275", "hl": "#FFD275", "c1": "#12807A", "c2": "#C9473F", "c3": "#5B47C2"},
-    {"name": "Aqua aero",       "b1": "#79D2B8", "b2": "#72C2E2", "foot": "#1E5F57", "ft": "#FFD275", "hl": "#FFD275", "c1": "#1F6F9A", "c2": "#C9475A", "c3": "#12807A"},
-    {"name": "Electric study",  "b1": "#1F3A73", "b2": "#3B5BDB", "foot": "#1F3A73", "ft": "#FFD43B", "hl": "#FFF3A0", "c1": "#3B5BDB", "c2": "#C92A2A", "c3": "#D6336C"},
-    {"name": "Fresh mint",      "b1": "#111418", "b2": "#157A5B", "foot": "#111418", "ft": "#FFD43B", "hl": "#FFE45C", "c1": "#157A5B", "c2": "#D9480F", "c3": "#3B5BDB"},
-    {"name": "Sunset pop",      "b1": "#2B1A3F", "b2": "#E8479A", "foot": "#2B1A3F", "ft": "#FF8A3D", "hl": "#FFD0A8", "c1": "#B8247A", "c2": "#D9480F", "c3": "#15807A"},
-    {"name": "Matcha latte",    "b1": "#1E3D32", "b2": "#7BAE7F", "foot": "#1E3D32", "ft": "#E9DCC9", "hl": "#E9DCC9", "c1": "#2F6B45", "c2": "#B85C38", "c3": "#4B5D9E"},
-    {"name": "Midnight neon",   "b1": "#0E1020", "b2": "#7C5CFF", "foot": "#0E1020", "ft": "#C6F432", "hl": "#E4F98F", "c1": "#5B3FE0", "c2": "#C2416A", "c3": "#0F7C99"},
-]
-
+# ── COVER TILES + PAGE BLOCKS ────────────────────────────────────────────────
 
 def _banner_photo(a: dict):
-    """Text-free wide photo for this article: covers/banner/<id>.jpg (preferred) or the AI cover's photo."""
+    """Text-free photo for this article: covers/banner/<id>.jpg (preferred) or the AI cover's photo."""
     for rel in (f"covers/banner/{a.get('id')}.jpg", f"covers/bg/{a.get('id')}.jpg"):
         if os.path.exists(rel):
             return rel
     return None
 
 
-def _scheme_for(a: dict) -> dict:
-    k = int(a.get("id", "a0")[1:], 16) if a.get("id", "a0")[1:] else 0
-    return SLIDE_SCHEMES[k % len(SLIDE_SCHEMES)]
-
-
-def _slides_v2(a: dict, uid: str, scheme: dict | None = None) -> str:
-    s = _slide_data(a)
-    sc = scheme or _scheme_for(a)
-    style = (f"--s-b1:{sc['b1']};--s-b2:{sc['b2']};--s-foot:{sc['foot']};--s-ft:{sc['ft']};"
-             f"--s-hl:{sc['hl']};--s-c1:{sc['c1']};--s-c2:{sc['c2']};--s-c3:{sc['c3']};")
+def _tile(a: dict, eager: bool = False) -> str:
+    """Cover: the article's photo if it has one, otherwise its Chinese cover headline
+    (cover_text) set in large type on the topic colour, with zh_hl highlighted."""
     photo = _banner_photo(a)
-    band_img = (f"background-image:linear-gradient(0deg,rgba(8,12,24,0.78) 0%,rgba(8,12,24,0.15) 55%,rgba(8,12,24,0) 75%),url('{photo}');"
-                if photo else "")
-    foot = (f'<div class="s2-foot"><span class="s2-foot-zh">DSE英文時事議題</span>'
-            f'<span class="s2-foot-en">{_h_esc(s.get("topic_en", ""))}</span></div>')
-
-    titles = []
-
-    def frame(title: str, inner: str, extra: str = "") -> str:
-        if title != "TODAY'S STORY":
-            titles.append(title)
-        return f"""
-        <div class="s2 {extra}">
-          <div class="s2-band{' has-photo' if photo else ''}" style="{band_img}"><div class="s2-title">{title}</div><span class="s2-brand">HKDSE DAILY 每日英語</span></div>
-          <div class="s2-paper">{inner}</div>
-          {foot}
-        </div>"""
-
-    def pair(en_key: str, cls: str, bar: str) -> str:
-        zh = s.get(en_key.replace("_en", "_zh"), "")
-        hl = s.get(en_key.replace("_en", "_hl"), "")
-        return (f'<p class="s2-en">{_mark(s.get(en_key, ""), hl, cls)}</p>'
-                + (f'<p class="s2-zh" style="border-color:var({bar})">{_h_esc(zh)}</p>' if zh else ""))
-
-    slides = []
-    # 2 · background + analysis (two columns on wide screens)
-    if s.get("background_en"):
-        cols = f'<div class="s2-col"><div class="s2-hz">事件背景</div>{pair("background_en", "s2-c1", "--s-c1")}</div>'
-        if s.get("analysis_en"):
-            cols += f'<div class="s2-col"><div class="s2-hz">事件分析</div>{pair("analysis_en", "s2-c2", "--s-c2")}</div>'
-        slides.append(frame("BACKGROUND", f'<div class="s2-cols">{cols}</div>'))
-    # 3 · both sides
-    if s.get("support_en") and s.get("oppose_en"):
-        slides.append(frame("BOTH SIDES", f"""
-          <div class="s2-hz">支持及反對原因</div>
-          <div class="s2-cols">
-            <div class="s2-col"><div class="s2-sub" style="color:var(--s-c1)">SUPPORT 支持原因</div>{pair("support_en", "s2-c1", "--s-c1")}</div>
-            <div class="s2-col"><div class="s2-sub" style="color:var(--s-c2)">OPPOSITION 反對原因</div>{pair("oppose_en", "s2-c2", "--s-c2")}</div>
-          </div>"""))
-    # 4 · vocabulary (two columns)
-    if s.get("vocab5"):
-        items = "".join(
-            f'<li><span class="s2-vn">{i}</span><span><b>{_h_esc(v.get("en", ""))}</b>'
-            f'<span class="s2-vzh">{_h_esc(v.get("zh", ""))}</span></span>'
-            f'<button class="speak-btn" onclick="speak(\'{_speak(v.get("en", ""))}\')" aria-label="Listen">🔊</button></li>'
-            for i, v in enumerate(s["vocab5"][:5], 1))
-        slides.append(frame("VOCABULARY", f'<div class="s2-hz">必學高分詞彙</div><ol class="s2-vocab">{items}</ol>'))
-    # 5 · further thought
-    if s.get("question_en"):
-        slides.append(frame("FURTHER THOUGHT", f"""
-          <div class="s2-hz">延伸思考</div>
-          <p class="s2-en s2-big">{_mark(s['question_en'], s.get('question_hl', ''), 's2-c2')}</p>
-          <p class="s2-zh-big">{_h_esc(s.get('question_zh', ''))}</p>
-          <div class="s2-q" aria-hidden="true">?</div>"""))
-
-    # 1 · cover: image + bilingual headline side by side (added first, built last so it can list the slides)
+    cls = f"tile c-{_first_cat(a)}"
+    if photo:
+        return f'<div class="{cls}"><img src="{photo}" alt="" loading="{"eager" if eager else "lazy"}"></div>'
     ct = a.get("cover_text") or {}
-    cover_img = f'<img class="s2-cover-img" src="{a["cover"]}" alt="">' if a.get("cover") else ""
-    zh_names = {"BACKGROUND": "事件背景", "BOTH SIDES": "支持及反對", "VOCABULARY": "必學詞彙", "FURTHER THOUGHT": "延伸思考"}
-    guide = "" if cover_img else (
-        '<div class="s2-guide"><span class="s2-guide-h">In this post 本篇內容</span><div class="s2-guide-row">'
-        + "".join(f'<button class="s2-chip" onclick="slideTo(this,{i})"><b>{t.title()}</b> {zh_names.get(t, "")} →</button>'
-                  for i, t in enumerate(titles, 1))
-        + '</div></div>')
-    slides.insert(0, frame("TODAY'S STORY", f"""
-        <div class="s2-cover{'' if cover_img else ' no-img'}">{cover_img}
-          <div class="s2-cover-text">
-            <div class="s2-hz">{_h_esc(' '.join(ct.get('zh_title', [])) or _cat_label(a))}</div>
-            <p class="s2-en s2-big">{_h_esc(a.get('headline', ''))}</p>
-            <p class="s2-meta">{_h_esc(a.get('source_name', ''))} · {_nice_date(a.get('date', ''))} · {_cat_label(a)}</p>
-            {guide}
-          </div>
-        </div>""", "s2-first"))
+    lines = [l for l in ct.get("zh_title", []) if l] or [_cat_label(a)]
+    width = max(sum(1 if ord(c) > 0x2E80 else 0.6 for c in l) for l in lines)
+    hl, done, rows = ct.get("zh_hl", ""), False, ""
+    for l in lines:
+        if hl and not done and hl in l:
+            i, done = l.index(hl), True
+            row = f"{_h_esc(l[:i])}<mark>{_h_esc(hl)}</mark>{_h_esc(l[i + len(hl):])}"
+        else:
+            row = _h_esc(l)
+        rows += f'<span class="tile-l">{row}</span>'
+    small = f'<span class="tile-s">{_h_esc(ct["zh_sub"])}</span>' if ct.get("zh_sub") else ""
+    return f'<div class="{cls}" lang="zh-Hant"><div class="tile-type" style="--n:{max(width, 4) + 0.45:.2f}">{rows}{small}</div></div>'
 
-    n = len(slides)
-    dots = "".join(f'<span class="sl-dot{" on" if i == 0 else ""}"></span>' for i in range(n))
-    return f"""
-      <div class="slides slides-v2" data-n="{n}" style="{style}">
-        <div class="sl-track" onscroll="slideScroll(this)">{''.join(slides)}</div>
-        <span class="sl-count">1/{n}</span>
-        <button class="sl-nav sl-prev" onclick="slideGo(this,-1)" aria-label="Previous slide">‹</button>
-        <button class="sl-nav sl-next" onclick="slideGo(this,1)" aria-label="Next slide">›</button>
-        <div class="sl-dots">{dots}</div>
-      </div>"""
+
+def _brief_html(a: dict) -> str:
+    """The story in brief: what happened, why it matters, both sides, five words."""
+    s = _slide_data(a)
+
+    def part(key: str, en: str, zh: str) -> str:
+        if not s.get(f"{key}_en"):
+            return ""
+        z = s.get(f"{key}_zh", "")
+        return (f'<div><h2>{en} <span lang="zh-Hant">{zh}</span></h2>'
+                f'<p class="en">{_mark(s[f"{key}_en"], s.get(f"{key}_hl", ""), "key")}</p>'
+                + (f'<p class="zh" lang="zh-Hant">{_h_esc(z)}</p>' if z else "") + "</div>")
+
+    words = "".join(f'<li><span>{_h_esc(v.get("en", ""))}<i lang="zh-Hant">{_h_esc(v.get("zh", ""))}</i></span>{_say_btn(v.get("en", ""))}</li>'
+                    for v in s.get("vocab5", [])[:5])
+    return ('<div class="brief">'
+            + part("background", "What happened", "事件背景") + part("analysis", "Why it matters", "事件分析")
+            + part("support", "For", "支持") + part("oppose", "Against", "反對")
+            + (f'<div class="brief-words"><h2>Five words to know first <span lang="zh-Hant">必學詞彙</span></h2><ul>{words}</ul></div>' if words else "")
+            + "</div>")
+
+
+def _think_html(a: dict) -> str:
+    s = _slide_data(a)
+    if not s.get("question_en"):
+        return ""
+    return (f'<div class="think"><h2>Think about it <span lang="zh-Hant">延伸思考</span></h2>'
+            f'<p class="en">{_h_esc(s["question_en"])}</p><p class="zh" lang="zh-Hant">{_h_esc(s.get("question_zh", ""))}</p></div>')
 
 
 def _hidden_body(a: dict, uid: str) -> str:
     """Full article (EN + 中文 + notes + actions) loads on demand from a/<uid>.html."""
     _FRAGMENTS[uid] = (
-        _slides_v2(a, uid)
+        _brief_html(a)
         + _bilingual_html(a.get("summary_html", ""), a.get("summary_zh_html", ""), "news-body")
+        + _think_html(a)
         + _study_notes_html(a, uid)
         + _actions_html(uid)
     )
-    bphoto = f"covers/banner/{a.get('id')}.jpg"
-    banner_attr = f' data-banner="{bphoto}"' if os.path.exists(bphoto) else ""
-    return f'<div id="body-{uid}" data-src="a/{uid}.html"{banner_attr} hidden></div>'
+    photo = a.get("cover") or _banner_photo(a)      # the finished poster is shown whole in the article
+    attr = f' data-photo="{photo}"' if photo and os.path.exists(photo) else ""
+    return f'<div id="body-{uid}" data-src="a/{uid}.html"{attr} hidden></div>'
 
 
-def _meta_html(a: dict, uid: str, cls: str = "mag-meta") -> str:
-    src = a.get("source_name", "")
-    day = _nice_date(a.get("date", "")) or a.get("published_date", "")
-    return (f'<div class="{cls}" id="meta-{uid}"><span class="mag-src">{src}</span>'
-            f'<span class="mag-dot"></span><span>{day}</span></div>')
+def _open_link(uid: str, text: str) -> str:
+    return f'<a href="#{uid}" onclick="return openLink(event,\'{uid}\')">{text}</a>'
 
 
-def _pill(a: dict) -> str:
-    col = _LINE_COLOURS.get(_first_cat(a), "#151922")
-    return f'<span class="mag-pill" style="--line:{col}">{_cat_label(a)}</span>'
+def _cats(a: dict) -> str:
+    return " ".join((a.get("category") or "social").split())
 
 
-def _img(a: dict, cls: str) -> str:
-    return _cover_html(a, None, cls, "cover-mag")
+def _meta_html(a: dict, uid: str) -> str:
+    return (f'<div class="meta" id="meta-{uid}"><span class="topic c-{_first_cat(a)}">{_cat_label(a)}</span>'
+            f'<span class="src">{a.get("source_name", "")}</span><span>{_nice_date(a.get("date", ""))}</span></div>')
 
 
-def build_hero_mag(a: dict, others: list[dict]) -> str:
-    uid = a.get("id") or "hero"
-    hl = a.get("headline", "")
-    strip = "".join(
-        f'<button class="hero-next" onclick="openFull(\'{o.get("id")}\')">'
-        f'<span class="hero-next-num">{i}</span><span>{o.get("headline", "")}</span></button>'
-        for i, o in enumerate(others[:4], 2)
-    )
-    bphoto = f"covers/banner/{a.get('id')}.jpg"
-    media = (f'<img class="mag-hero-img" src="{bphoto}" alt="" onerror="this.remove()">' if os.path.exists(bphoto)
-             else f'<img class="mag-hero-img" src="{a["banner"]}" alt="" onerror="this.remove()">' if a.get("banner")
-             else _img(a, "mag-hero-img"))
+def build_today(today: list[dict], countdown: str) -> str:
+    """Top of the homepage: the lead story, the day's other stories and the exam countdown."""
+    a, uid = today[0], today[0].get("id")
+    also = "".join(f"""
+        <article class="story" data-cat="{_cats(o)}">{_tile(o)}
+          <div><h3 class="story-t" id="hl-{o.get('id')}">{_open_link(o.get('id'), o.get('headline', ''))}</h3>
+          {_meta_html(o, o.get('id'))}</div>
+          {_hidden_body(o, o.get('id'))}
+        </article>""" for o in today[1:4])
     return f"""
-  <section class="mag-hero" data-cat="{' '.join((a.get('category') or 'social').split())}">
-    <div class="mag-hero-media" onclick="openFull('{uid}')">{media}</div>
-    <div class="mag-hero-shade"></div>
-    <div class="mag-hero-text">
-      <div class="mag-hero-pills"><span class="mag-pill mag-pill-glass">Today's top story</span>{_pill(a)}</div>
-      <h1 class="mag-hero-title clickable-headline" id="hl-{uid}" onclick="openFull('{uid}')">{hl}</h1>
-      <div class="mag-hero-read">
-        <button class="mag-read-btn" onclick="openFull('{uid}')" aria-label="Read story">→</button>
-        <span>Read story</span><span class="mag-dot"></span><span>{_read_time(a)}</span>
+  <section class="today" aria-label="Today's stories">
+    <article class="story lead c-{_first_cat(a)}" data-cat="{_cats(a)}">{_tile(a, True)}
+      <div class="lead-text">
+        <h1 class="story-t" id="hl-{uid}">{_open_link(uid, a.get('headline', ''))}</h1>
+        <p class="excerpt">{_excerpt(a.get('summary_html', ''), 30)}</p>
+        {_meta_html(a, uid)}
+        <span class="btn" aria-hidden="true">Read the story{_ico('right')}</span>
       </div>
-      {_meta_html(a, uid, "mag-meta mag-meta-hero")}
+      {_hidden_body(a, uid)}
+    </article>
+    <div class="today-side">
+      <div class="also">{also}
+      </div>
+      <div class="home-only">{countdown}</div>
     </div>
-    {f'<div class="mag-hero-strip home-only">{strip}</div>' if strip else ''}
-    {_hidden_body(a, uid)}
   </section>"""
-
-
-def _feature_card(a: dict) -> str:
-    uid = a.get("id")
-    return f"""
-      <article class="mag-feature" data-cat="{' '.join((a.get('category') or 'social').split())}" onclick="openFull('{uid}')">
-        <div class="mag-feature-media">{_img(a, "mag-feature-img")}</div>
-        <div class="mag-feature-shade"></div>
-        {_pill(a)}
-        <div class="mag-feature-text">
-          <h3 class="mag-feature-title" id="hl-{uid}">{a.get('headline', '')}</h3>
-          {_meta_html(a, uid, "mag-meta mag-meta-light")}
-        </div>
-        {_hidden_body(a, uid)}
-      </article>"""
 
 
 def _list_item(a: dict) -> str:
     uid = a.get("id")
     return f"""
-      <article class="mag-list-item" data-cat="{' '.join((a.get('category') or 'social').split())}">
-        <div class="mag-list-thumb" onclick="openFull('{uid}')">{_img(a, "mag-list-img")}</div>
+      <article class="story mag-list-item" data-cat="{_cats(a)}">{_tile(a)}
         <div class="mag-list-text">
-          <h3 class="mag-list-title clickable-headline" id="hl-{uid}" onclick="openFull('{uid}')">{a.get('headline', '')}</h3>
-          <p class="mag-excerpt" onclick="openFull('{uid}')">{_excerpt(a.get('summary_html', ''), 26)}</p>
-          <div class="mag-list-foot">{_pill(a)}<span>{_nice_date(a.get('date', ''))}</span><span class="mag-dot"></span><span>{_read_time(a)}</span></div>
-          <div hidden>{_meta_html(a, uid)}</div>
+          <h3 class="story-t" id="hl-{uid}">{_open_link(uid, a.get('headline', ''))}</h3>
+          <p class="excerpt">{_excerpt(a.get('summary_html', ''), 26)}</p>
+          {_meta_html(a, uid)}
         </div>
         {_hidden_body(a, uid)}
       </article>"""
@@ -3713,44 +2068,36 @@ def _list_item(a: dict) -> str:
 def _grid_card(a: dict) -> str:
     uid = a.get("id")
     return f"""
-      <article class="mag-card" data-cat="{' '.join((a.get('category') or 'social').split())}">
-        <div class="mag-card-media" onclick="openFull('{uid}')">{_img(a, "mag-card-img")}</div>
+      <article class="story mag-card" data-cat="{_cats(a)}">{_tile(a)}
+        <h3 class="story-t" id="hl-{uid}">{_open_link(uid, a.get('headline', ''))}</h3>
         {_meta_html(a, uid)}
-        <h3 class="mag-card-title clickable-headline" id="hl-{uid}" onclick="openFull('{uid}')">{a.get('headline', '')}</h3>
-        <p class="mag-excerpt" onclick="openFull('{uid}')">{_excerpt(a.get('summary_html', ''), 30)}</p>
-        <div class="mag-card-foot"><span class="mag-cat-text" style="--line:{_LINE_COLOURS.get(_first_cat(a), '#151922')}">{_cat_label(a)}</span><span class="mag-dot"></span><span>{_read_time(a)}</span></div>
         {_hidden_body(a, uid)}
       </article>"""
 
 
 def build_topic_nav(articles: list[dict], trends: list[dict]) -> str:
-    have = {_first_cat(a) for a in articles}
-    items = ['<button class="line-stop active" data-cat="all" onclick="filterCards(\'all\',this)">Home</button>']
+    counts: dict[str, int] = {}
+    for a in articles:
+        for c in set(_cats(a).split()):
+            counts[c] = counts.get(c, 0) + 1
+    items = ['<button class="line-stop active" data-cat="all" onclick="filterCards(\'all\')">Home</button>']
     if trends:
-        items.append('<button class="line-stop" data-cat="trends" onclick="filterCards(\'trends\',this)">Trending 🔥</button>')
+        items.append(f'<button class="line-stop" style="--c:#e0a800" data-cat="trends" onclick="filterCards(\'trends\')">Trending<span class="n">{len(trends)}</span></button>')
     for cat in _CAT_ORDER:
-        if cat in have:
-            items.append(f'<button class="line-stop" data-cat="{cat}" onclick="filterCards(\'{cat}\',this)" '
-                         f'style="--line:{_LINE_COLOURS[cat]}">{_TAG_META.get(cat, ("", cat))[1]}</button>')
+        if counts.get(cat):
+            items.append(f'<button class="line-stop c-{cat}" data-cat="{cat}" onclick="filterCards(\'{cat}\')">'
+                         f'{_TAG_META.get(cat, ("", cat))[1]}<span class="n">{counts[cat]}</span></button>')
     return "".join(items)
-
-
-def build_ticker(articles: list[dict]) -> str:
-    items = "".join(
-        f'<button class="tick-item" onclick="openFull(\'{a.get("id")}\')">{a.get("headline", "")}</button>'
-        for a in articles[:8]
-    )
-    return f'<div class="tick-track"><div class="tick-run">{items}</div><div class="tick-run" aria-hidden="true">{items}</div></div>'
 
 
 def build_trending(trends: list[dict]) -> str:
     rows = "".join(
-        f'<button class="trend-row" onclick="openFull(\'{t.get("id")}\')"><span class="trend-num">#{i}</span>'
-        f'<span class="trend-row-text"><span class="trend-row-title">{t.get("headline", "")}</span>'
-        f'<span class="trend-row-meta">{_nice_date(t.get("date", ""))}<span class="mag-dot"></span>4 essay angles</span></span></button>'
-        for i, t in enumerate(trends[:6], 1)
+        f'<div class="story trend-row"><h3 class="story-t">{_open_link(t.get("id"), _strip_emoji(_plain(t.get("headline", ""))))}</h3>'
+        f'<div class="meta"><span>{_nice_date(t.get("date", ""))}</span><span>4 essay angles</span></div></div>'
+        for t in trends[:5]
     )
-    return f'<div class="trending-box"><h2 class="mag-h2 trending-h">On trending 🔥</h2>{rows}</div>'
+    return (f'<div class="trending-box"><div class="mag-head"><h2 class="mag-h2">Trending</h2></div>{rows}'
+            f'<button class="see-all" onclick="filterCards(\'trends\')">See all trends{_ico("right")}</button></div>')
 
 
 ARCHIVE_FILE = "archive.json"
@@ -3841,13 +2188,11 @@ def build_page(data: dict) -> str:
     today = [a for a in articles if a.get("date", "") == latest]
     older = [a for a in newest if a.get("date", "") != latest]
 
-    hero = build_hero_mag(today[0], today[1:]) if today else ""
-    featured = today[1:] + older[:8]
-    latest_list = older[8:14]
-    rest = older[14:]
-
-    featured_html = "".join(_feature_card(a) for a in featured)
-    latest_html = "".join(_list_item(a) for a in latest_list)
+    hero = build_today(today, build_countdown_widget_html(exam_date, is_estimated)) if today else ""
+    extra = today[4:]                      # a normal day has 4 stories; any more join the featured grid
+    featured = (extra + older)[:8]
+    latest_list = (extra + older)[8:14]
+    rest = (extra + older)[14:]
 
     library_html = ""
     for cat in _CAT_ORDER:
@@ -3856,27 +2201,25 @@ def build_page(data: dict) -> str:
             continue
         lbl = _TAG_META.get(cat, ("", cat))[1]
         library_html += f"""
-  <section class="mag-section">
-    <div class="mag-head"><h2 class="mag-h2" style="--line:{_LINE_COLOURS.get(cat, '#151922')}">{lbl}</h2></div>
+  <section class="mag-section lib">
+    <div class="mag-head"><h2 class="mag-h2">{lbl}</h2>
+      <button class="see-all home-only" onclick="filterCards('{cat}')">See all<span class="ico-r">{_ico('right')}</span></button></div>
     <div class="mag-grid">{''.join(_grid_card(a) for a in items)}
     </div>
   </section>"""
 
     trends = _sorted_newest(data.get("trends", []))
-    countdown_html = build_countdown_widget_html(exam_date, is_estimated)
 
     return HTML_TEMPLATE.format(
         css=CSS,
         js=JS,
         topic_nav=build_topic_nav(articles, trends),
-        ticker=build_ticker(newest),
         hero=hero,
-        featured=featured_html,
-        latest=latest_html,
+        featured="".join(_grid_card(a) for a in featured),
+        latest="".join(_list_item(a) for a in latest_list),
         trending=build_trending(trends),
         trends_main=build_trend_main_html(trends),
         library=library_html,
-        countdown_sidebar=countdown_html,
         build=str(int(time.time())),
     )
 

@@ -1,0 +1,476 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DSE Idea Tank 21 Dec 2026</title>
+<meta name="description" content="Five Hong Kong news stories turned into ideas, examples and phrases for DSE English writing and speaking.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&family=Space+Grotesk:wght@500;700&family=Caveat:wght@700&display=swap">
+<style>
+:root{color-scheme:light;--ink:#1B2A4A;--muted:#475569;--indigo:#4F46E5;--mango:#FFB020;--e-out:cubic-bezier(0.23,1,0.32,1)}
+:root[data-theme=dark],:root[data-theme=light]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:#F7F8FC;color:var(--ink);font:16px/1.6 'Plus Jakarta Sans','Noto Sans TC',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;margin:0}
+p{margin:0}
+a{color:inherit}
+img{max-width:100%;display:block}
+.band{padding-block:clamp(28px,5vw,64px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin-inline:auto}
+button{font:inherit;cursor:pointer;transition:transform 160ms var(--e-out)}
+button:active{transform:scale(0.97)}
+button:focus-visible,a:focus-visible{outline:3px solid var(--indigo);outline-offset:3px}
+
+/* cover: gig poster. One hero object from the week's lead story, three flat inks */
+.cover{background:#FF4A2B;color:#0D0D0D;overflow:clip;padding:clamp(16px,2.4vw,28px) max(4vw,16px) clamp(24px,3vw,40px)}
+.cover>*{max-width:1240px;margin-inline:auto}
+.brand{display:flex;flex-wrap:wrap;gap:4px 12px;font-weight:800;font-size:15px}
+.brand span{font-weight:600}
+.brand .wk{margin-left:auto}
+.cover h1{font:400 clamp(54px,8.7vw,120px)/.95 'Dela Gothic One','Noto Sans TC',sans-serif;letter-spacing:-.03em;margin-block:clamp(14px,2vw,22px) 0}
+.shades{display:block;width:100%;height:auto;overflow:visible;margin-block:clamp(4px,1vw,12px) clamp(10px,1.6vw,20px)}
+.hud{font-family:'Dela Gothic One','Noto Sans TC',sans-serif;fill:#0D0D0D;opacity:0;filter:blur(3px);transition:opacity 220ms var(--e-out),filter 220ms var(--e-out)}
+.hud text+text{font-family:'Noto Sans TC',sans-serif;font-weight:900}
+.hud.on{opacity:1;filter:none}
+.low{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:start}
+.chips{display:grid}
+.chip{display:block;padding:7px 0;border-bottom:3px solid #0D0D0D;text-decoration:none;font:900 clamp(22px,2.5vw,32px)/1.25 'Noto Sans TC',sans-serif;transition:transform 160ms var(--e-out),background-color 160ms ease,color 160ms ease}
+.chip:active{transform:scale(.98)}
+.cover a:focus-visible,.cover button:focus-visible{outline-color:#0D0D0D}
+@media(hover:hover) and (pointer:fine){.chip:hover{background:#0D0D0D;color:#BFE0FF;box-shadow:-10px 0 0 #0D0D0D}}
+.say{font:900 clamp(24px,2.7vw,34px)/1.3 'Noto Sans TC',sans-serif;margin-bottom:10px;text-wrap:balance}
+.cover .sub{font-size:17px;font-weight:600;max-width:32em}
+.meta{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:14px;font-size:14px;font-weight:700}
+@media(max-width:760px){.cover h1{font-size:clamp(50px,16.2vw,112px)}.shades{width:178%;max-width:none;margin-left:-3%}.low{grid-template-columns:minmax(0,1fr)}.brand .wk{margin-left:0}}
+
+/* nav */
+.nav{background:#0D0D0D;padding:10px max(5vw,16px)}
+.nav .scroll{display:flex;gap:8px;overflow-x:auto;max-width:1180px;margin-inline:auto;scrollbar-width:none}
+.nav a{flex:none;color:#fff;text-decoration:none;font-weight:700;font-size:14px;padding:8px 14px;border-radius:999px;background:#2B2B2B}
+.nav a:hover{background:var(--indigo)}
+@media(min-width:900px){.nav{position:sticky;top:0;z-index:5}}
+
+/* entry common */
+.entry .wrap{display:grid;gap:22px}
+.tag{font-weight:800;font-size:14px}
+.entry h2{font-size:clamp(30px,5vw,48px);font-weight:900}
+.entry h2 .zh{display:block;font-family:'Noto Sans TC',sans-serif;font-size:.62em;margin-bottom:6px}
+.tldr{font-size:clamp(19px,2.6vw,24px);font-weight:700;font-family:'Noto Sans TC',sans-serif;padding:16px 20px;border-radius:18px}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px}
+.num{padding:16px 18px;border-radius:18px}
+.num b{display:block;font-size:clamp(30px,4.5vw,42px);line-height:1;font-weight:900}
+.num span{font-size:14px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:18px}
+.panel{padding:20px 22px;border-radius:18px}
+.panel h3{font-size:19px;margin-bottom:10px;font-weight:800}
+.panel p{font-size:16px}
+.panel ul{margin:0;padding-left:20px;display:grid;gap:8px}
+.zhp{font-family:'Noto Sans TC',sans-serif;font-size:16px;line-height:1.8}
+.k{font-weight:700}
+.wl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
+.wl div{padding:14px 16px;border-radius:14px}
+.wl h4{margin:0 0 6px;font-size:15px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:12px}
+.card{text-align:left;border:0;border-radius:16px;padding:14px 16px;display:grid;gap:6px;align-content:start;min-height:150px}
+.card .en{font-weight:800;font-size:17px;line-height:1.25}
+.card .zh{font-family:'Noto Sans TC',sans-serif;font-weight:700;font-size:16px;opacity:0;transition:opacity 200ms var(--e-out)}
+.card[aria-pressed=true] .zh{opacity:1}
+.card .ex{font-size:14px;line-height:1.5}
+.card .hint{font-size:12px;font-weight:700;opacity:.75}
+.card[aria-pressed=true] .hint{display:none}
+.stance{display:grid;gap:10px}
+.stance div{display:grid;grid-template-columns:7.5em 1fr;gap:12px;padding:14px 16px;border-radius:14px;align-items:start}
+.stance b{font-size:14px}
+@media(max-width:520px){.stance div{grid-template-columns:1fr;gap:4px}}
+.turn{padding:20px 22px;border-radius:22px 22px 22px 6px;font-size:17px;line-height:1.65}
+.turn .who{font-size:13px;font-weight:800;margin-bottom:6px;display:block}
+.src{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 16px;border-radius:12px;font-weight:800;font-size:14px;text-decoration:none}
+.small{font-size:13px}
+.toggle{border:0;border-radius:12px;min-height:44px;padding:8px 16px;font-weight:800;font-size:14px}
+
+/* skin 1: neo-brutalist */
+.s1{background:#FFE14D;color:#111}
+.s1 .tldr,.s1 .num,.s1 .panel,.s1 .wl div,.s1 .card,.s1 .stance div,.s1 .turn{background:#fff;border:3px solid #111;box-shadow:5px 5px 0 #111}
+.s1 .num b,.s1 .k{color:#C2185B}
+.s1 .card{color:#111}
+.s1 .tag{background:#FF5FA2;border:3px solid #111;padding:4px 12px;justify-self:start}
+.s1 h2{font-family:'Space Grotesk','Noto Sans TC',sans-serif}
+.s1 .btn,.s1 .toggle{background:#111;color:#FFE14D;border:3px solid #111}
+
+/* skin 2: HK neon */
+.s2{background:#14121F;color:#F1EEFF}
+.s2 h2{font-family:'Noto Serif TC',serif;color:#FFE0F0;text-shadow:0 0 14px #FF4FA3}
+.s2 .tag{color:#4FE3FF}
+.s2 .tldr{border:2px solid #FF4FA3;box-shadow:0 0 16px #FF4FA355}
+.s2 .num{border:2px solid #4FE3FF}
+.s2 .num b{color:#FFD54F}
+.s2 .panel,.s2 .wl div,.s2 .stance div{background:#221E35}
+.s2 .k{color:#FF8CC6}
+.s2 .card{background:#221E35;color:#F1EEFF;border:1.5px solid #3B3557}
+.s2 .card[aria-pressed=true]{border-color:#FFD54F}
+.s2 .card .zh{color:#FFD54F}
+.s2 .turn{background:#2A1F3D;border:2px solid #FF4FA3}
+.s2 .btn,.s2 .toggle{background:#FF4FA3;color:#1A0A14}
+.s2 a{color:#9FEFFF}
+
+/* skin 3: notebook */
+.s3{background-color:#fff;background-image:linear-gradient(#E8ECF2 1px,transparent 1px),linear-gradient(90deg,#E8ECF2 1px,transparent 1px);background-size:24px 24px;color:#1B2A4A}
+.s3 h2{font-family:'Noto Sans TC',sans-serif}
+.s3 .tag{font-family:'Caveat',cursive;font-size:28px;color:#C2185B}
+.s3 .tldr{background:#FFF08A;transform:rotate(-0.6deg)}
+.s3 .num{background:#fff;border:2px solid #1B2A4A}
+.s3 .num b{color:#4F46E5}
+.s3 .panel,.s3 .wl div,.s3 .stance div{background:#ffffffee;border:2px solid #CBD5E1}
+.s3 .k{background:#FFF08A;padding:0 3px}
+.s3 .card{background:#FFF8D6;color:#1B2A4A}
+.s3 .card:nth-child(3n+2){background:#E3F6FA}
+.s3 .card:nth-child(3n){background:#FFE8F0}
+.s3 .turn{background:#ECE5F7}
+.s3 .btn,.s3 .toggle{background:#4F46E5;color:#fff}
+
+/* skin 4: cha chaan teng */
+.s4{background:#F3EEDC;color:#1F3B2C}
+.s4 h2{font-family:'Noto Serif TC',serif;color:#1F3B2C}
+.s4 .tag{color:#B3261E;font-family:'Noto Serif TC',serif}
+.s4 .tldr{background:#1F3B2C;color:#F3EEDC}
+.s4 .num,.s4 .panel,.s4 .wl div,.s4 .stance div,.s4 .turn{background:#FFFDF5;border:4px double #1F3B2C}
+.s4 .num b,.s4 .k{color:#B3261E}
+.s4 .card{background:#FFFDF5;color:#1F3B2C;border:2px dashed #1F3B2C}
+.s4 .card .zh{color:#B3261E}
+.s4 .btn,.s4 .toggle{background:#B3261E;color:#fff}
+
+/* skin 5: swiss bold */
+.s5{background:#2E5BFF;color:#fff}
+.s5 h2{font-size:clamp(34px,6vw,60px);letter-spacing:-1.5px}
+.s5 .tag{color:#C9D6FF}
+.s5 .tldr{background:#fff;color:#0B1E66}
+.s5 .num{background:#0B1E66}
+.s5 .num b{color:#fff}
+.s5 .panel,.s5 .wl div,.s5 .stance div,.s5 .turn{background:#fff;color:#0B1E66}
+.s5 .k{color:#2E5BFF}
+.s5 .card{background:#fff;color:#0B1E66}
+.s5 .card .zh{color:#2E5BFF}
+.s5 .btn,.s5 .toggle{background:#0B1E66;color:#fff}
+.s5 a{color:#fff}
+.s5 .panel a,.s5 .turn a{color:#0B1E66}
+
+/* end sections */
+.bank{background:#fff}
+.bank h2,.time h2,.quiz h2{font-size:clamp(28px,4.5vw,42px);font-weight:900;margin-bottom:18px}
+.ex-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:12px}
+.ex-list li{padding:14px 16px;border-radius:14px;background:#F2F2F7;display:grid;gap:4px}
+.ex-list .g{font-size:12px;font-weight:800;color:#4F46E5}
+.time{background:#ECE5F7}
+.steps{display:grid;gap:10px}
+.step{display:grid;grid-template-columns:8.5em 1fr;gap:14px;background:#fff;border-radius:14px;padding:12px 16px}
+.step b{color:#7B5CF5}
+@media(max-width:520px){.step{grid-template-columns:1fr;gap:2px}}
+.quiz{background:#1B2A4A;color:#fff}
+.quiz .wrap{display:grid;gap:18px}
+.q{background:#24365C;border-radius:18px;padding:18px}
+.q p{font-weight:700;font-size:17px;margin-bottom:12px}
+.opts{display:flex;flex-wrap:wrap;gap:10px}
+.opt{border:2px solid #5A6C94;background:transparent;color:#fff;border-radius:12px;min-height:44px;padding:8px 16px;font-weight:700;font-size:15px;transition:transform 160ms var(--e-out),background-color 200ms ease,border-color 200ms ease}
+.opt.ok{background:#10B981;border-color:#10B981;color:#04281C}
+.opt.no{background:#F43F5E;border-color:#F43F5E;color:#2A0510}
+.fb{font-size:14px;margin-top:10px;min-height:1.5em;color:#C7F9DA}
+.score{display:flex;gap:18px;align-items:center;flex-wrap:wrap;background:#fff;color:var(--ink);border-radius:20px;padding:16px}
+.score b{display:block;font:900 clamp(26px,4vw,40px)/1.2 'Noto Sans TC',sans-serif}
+footer{background:#111827;color:#CBD5E1;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.pdf{min-height:48px;padding:10px 22px;border-radius:0;border:0;font-weight:800;font-size:16px;margin-top:18px;background:#0D0D0D;color:#fff}
+.pdfmsg{font-size:14px;margin-top:8px;color:#0D0D0D}
+.ans{display:none}
+@media (prefers-reduced-motion:reduce){*{transition:none !important}}
+@media print{
+ h2{break-after:avoid}
+ .bank{break-before:page}
+ .entry .wrap{gap:14px}
+ .panel,.turn{padding-block:14px}
+ h3{break-after:avoid}
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .nav,.toggle,.pdf,.pdfmsg,.card .hint,.score{display:none !important}
+ .card .zh{opacity:1 !important}
+ .entry{break-before:page}
+ .card,.panel,.num,.stance div,.turn,.step,.q,.ex-list li{break-inside:avoid}
+ .band{padding-block:24px}
+ .entry.band{padding-block:18px}
+ .entry.s1 .wrap{gap:9px}
+ .s1 .card{min-height:134px}
+ .cover{min-height:100vh;display:flex;flex-direction:column;justify-content:space-between;padding:44px 40px;break-after:page}
+ .cover>*{width:100%;margin-inline:0}
+ .cover h1{font-size:126px;white-space:normal}
+ .shades{width:122%;max-width:none;margin-left:-11%}
+ .low{grid-template-columns:1fr 1fr}
+ .ans{display:block;font-size:14px;margin-top:8px;color:#C7F9DA}
+}
+
+/* on HKDSE Daily */
+.home-bar{background:#fff;color:#15172b;padding:0 max(4vw,16px);font-weight:800;font-size:16px}
+.home-bar a{display:inline-flex;align-items:center;gap:8px;min-height:48px;text-decoration:none}
+.home-bar svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.nav .scroll{flex-wrap:wrap;overflow:visible}
+.nav a{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:899px){.nav a{padding:6px 12px}}
+a.pdf{display:inline-flex;align-items:center;text-decoration:none}
+@media print{.home-bar{display:none !important}}
+</style>
+</head>
+<body>
+<div class="home-bar"><a href="../../#weekly"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>HKDSE Daily</a></div>
+
+<header class="cover">
+  <div class="brand">DSE Lexi 5** <span>by Buddy Gogo Education</span><span class="wk">本週論點庫 · 21–27 Dec 2026</span></div>
+  <h1>DSE Idea Tank</h1>
+  <svg class="shades" viewBox="0 0 1200 440" role="img" aria-label="一副大型智能眼鏡，鏡片映住維港夜景、摩天輪同過山車">
+<defs><clipPath id="lens"><path d="M70 90C300 42 900 42 1130 90C1168 98 1178 140 1166 190C1144 306 1050 374 900 376C762 378 692 334 656 264C640 234 622 222 600 222C578 222 560 234 544 264C508 334 438 378 300 376C150 374 56 306 34 190C22 140 32 98 70 90Z"/></clipPath></defs>
+<g transform="rotate(-3 600 220)">
+<path fill="#0D0D0D" d="M52 74C10 70 -20 84 -40 104V176C-14 156 14 160 34 190ZM1148 74C1190 70 1220 84 1240 104V176C1214 156 1186 160 1166 190Z"/>
+<g clip-path="url(#lens)"><path fill="#BFE0FF" d="M0 0h1200v440H0z"/><path fill="#7FA9F2" d="M20 410V267h38V410z"/><path fill="#7FA9F2" d="M65 410V285h38V410z"/><path fill="#7FA9F2" d="M103 410V262h29V410z"/><path fill="#7FA9F2" d="M132 410V283h27V410z"/><path fill="#7FA9F2" d="M159 410V257h41V410z"/><path fill="#7FA9F2" d="M200 410V280h43V410z"/><path fill="#7FA9F2" d="M243 410V302h43V410z"/><path fill="#7FA9F2" d="M286 410V297h25V410z"/><path stroke="#7FA9F2" stroke-width="4" d="M298 297v-24"/><path fill="#7FA9F2" d="M311 410V297h43V410z"/><path fill="#7FA9F2" d="M357 410V259h38V410z"/><path fill="#7FA9F2" d="M395 410V276h44V410z"/><path fill="#7FA9F2" d="M439 410V251h38V410z"/><path stroke="#7FA9F2" stroke-width="4" d="M458 251v-24"/><path fill="#7FA9F2" d="M477 410V275h46V410z"/><path fill="#7FA9F2" d="M523 410V273h40V410z"/><path stroke="#7FA9F2" stroke-width="4" d="M543 273v-24"/><path fill="#7FA9F2" d="M563 410V284h36V410z"/><path fill="#7FA9F2" d="M606 410V289h26V410z"/><path fill="#7FA9F2" d="M632 410V277h30V410z"/><path fill="#7FA9F2" d="M662 410V266h39V410z"/><path fill="#7FA9F2" d="M708 410V287h37V410z"/><path fill="#7FA9F2" d="M745 410V249h48V410z"/><path stroke="#7FA9F2" stroke-width="4" d="M769 249v-24"/><path fill="#7FA9F2" d="M793 410V273h33V410z"/><path stroke="#7FA9F2" stroke-width="4" d="M810 273v-24"/><path fill="#7FA9F2" d="M833 410V288h48V410z"/><path stroke="#7FA9F2" stroke-width="4" d="M857 288v-24"/><path fill="#7FA9F2" d="M881 410V294h24V410z"/><path fill="#7FA9F2" d="M912 410V256h29V410z"/><path fill="#7FA9F2" d="M948 410V289h40V410z"/><path fill="#7FA9F2" d="M988 410V263h37V410z"/><path fill="#7FA9F2" d="M1032 410V295h37V410z"/><path stroke="#7FA9F2" stroke-width="4" d="M1050 295v-24"/><path fill="#7FA9F2" d="M1072 410V298h24V410z"/><path stroke="#7FA9F2" stroke-width="4" d="M1084 298v-24"/><path fill="#7FA9F2" d="M1096 410V304h25V410z"/><path stroke="#7FA9F2" stroke-width="4" d="M1108 304v-24"/><path fill="#7FA9F2" d="M1124 410V267h24V410z"/><path fill="#7FA9F2" d="M1151 410V315h36V410z"/><path stroke="#7FA9F2" stroke-width="4" d="M1169 315v-24"/><path fill="#7FA9F2" d="M1187 410V283h42V410z"/><path stroke="#7FA9F2" stroke-width="4" d="M1208 283v-24"/><path fill="#1C35C9" d="M20 452V306h35V452z"/><path stroke="#1C35C9" stroke-width="4" d="M38 306v-24"/><path fill="#fff" d="M26 332h5v7h-5z"/><path fill="#fff" d="M26 347h5v7h-5z"/><path fill="#fff" d="M37 362h5v7h-5z"/><path fill="#fff" d="M26 392h5v7h-5z"/><path fill="#fff" d="M37 392h5v7h-5z"/><path fill="#fff" d="M26 407h5v7h-5z"/><path fill="#fff" d="M37 407h5v7h-5z"/><path fill="#fff" d="M26 422h5v7h-5z"/><path fill="#1C35C9" d="M62 452V337h33V452z"/><path fill="#fff" d="M79 349h5v7h-5z"/><path fill="#fff" d="M68 379h5v7h-5z"/><path fill="#fff" d="M79 394h5v7h-5z"/><path fill="#fff" d="M68 409h5v7h-5z"/><path fill="#fff" d="M79 409h5v7h-5z"/><path fill="#fff" d="M79 424h5v7h-5z"/><path fill="#1C35C9" d="M102 452V338h34V452z"/><path fill="#fff" d="M108 365h5v7h-5z"/><path fill="#fff" d="M119 365h5v7h-5z"/><path fill="#fff" d="M108 380h5v7h-5z"/><path fill="#fff" d="M119 380h5v7h-5z"/><path fill="#fff" d="M108 395h5v7h-5z"/><path fill="#fff" d="M119 395h5v7h-5z"/><path fill="#FF4A2B" d="M108 425h5v7h-5z"/><path fill="#fff" d="M119 425h5v7h-5z"/><path fill="#1C35C9" d="M143 452V299h26V452z"/><path fill="#fff" d="M149 310h5v7h-5z"/><path fill="#fff" d="M160 310h5v7h-5z"/><path fill="#fff" d="M149 325h5v7h-5z"/><path fill="#fff" d="M160 325h5v7h-5z"/><path fill="#fff" d="M149 340h5v7h-5z"/><path fill="#fff" d="M160 340h5v7h-5z"/><path fill="#fff" d="M160 400h5v7h-5z"/><path fill="#FF4A2B" d="M149 415h5v7h-5z"/><path fill="#FF4A2B" d="M160 415h5v7h-5z"/><path fill="#1C35C9" d="M169 452V312h35V452z"/><path stroke="#1C35C9" stroke-width="4" d="M186 312v-24"/><path fill="#FF4A2B" d="M186 338h5v7h-5z"/><path fill="#fff" d="M186 353h5v7h-5z"/><path fill="#fff" d="M175 368h5v7h-5z"/><path fill="#fff" d="M186 383h5v7h-5z"/><path fill="#FF4A2B" d="M175 398h5v7h-5z"/><path fill="#fff" d="M186 398h5v7h-5z"/><path fill="#FF4A2B" d="M175 413h5v7h-5z"/><path fill="#fff" d="M186 413h5v7h-5z"/><path fill="#1C35C9" d="M204 452V287h38V452z"/><path stroke="#1C35C9" stroke-width="4" d="M223 287v-24"/><path fill="#fff" d="M210 298h5v7h-5z"/><path fill="#FF4A2B" d="M210 313h5v7h-5z"/><path fill="#fff" d="M210 328h5v7h-5z"/><path fill="#fff" d="M232 328h5v7h-5z"/><path fill="#FF4A2B" d="M221 343h5v7h-5z"/><path fill="#fff" d="M232 343h5v7h-5z"/><path fill="#FF4A2B" d="M221 358h5v7h-5z"/><path fill="#fff" d="M232 358h5v7h-5z"/><path fill="#fff" d="M210 373h5v7h-5z"/><path fill="#fff" d="M221 403h5v7h-5z"/><path fill="#fff" d="M232 403h5v7h-5z"/><path fill="#fff" d="M232 418h5v7h-5z"/><path fill="#1C35C9" d="M245 452V280h41V452z"/><path fill="#FF4A2B" d="M262 291h5v7h-5z"/><path fill="#FF4A2B" d="M251 306h5v7h-5z"/><path fill="#fff" d="M273 306h5v7h-5z"/><path fill="#fff" d="M273 321h5v7h-5z"/><path fill="#fff" d="M273 351h5v7h-5z"/><path fill="#FF4A2B" d="M251 381h5v7h-5z"/><path fill="#FF4A2B" d="M273 396h5v7h-5z"/><path fill="#fff" d="M262 411h5v7h-5z"/><path fill="#1C35C9" d="M286 452V333h30V452z"/><path fill="#fff" d="M292 345h5v7h-5z"/><path fill="#1C35C9" d="M316 452V303h38V452z"/><path fill="#fff" d="M333 314h5v7h-5z"/><path fill="#fff" d="M322 329h5v7h-5z"/><path fill="#fff" d="M333 344h5v7h-5z"/><path fill="#fff" d="M322 359h5v7h-5z"/><path fill="#fff" d="M333 359h5v7h-5z"/><path fill="#fff" d="M344 359h5v7h-5z"/><path fill="#FF4A2B" d="M333 374h5v7h-5z"/><path fill="#fff" d="M333 389h5v7h-5z"/><path fill="#FF4A2B" d="M344 389h5v7h-5z"/><path fill="#fff" d="M322 419h5v7h-5z"/><path fill="#FF4A2B" d="M344 419h5v7h-5z"/><path fill="#1C35C9" d="M361 452V297h40V452z"/><path stroke="#1C35C9" stroke-width="4" d="M381 297v-24"/><path fill="#fff" d="M367 309h5v7h-5z"/><path fill="#fff" d="M378 309h5v7h-5z"/><path fill="#fff" d="M367 324h5v7h-5z"/><path fill="#fff" d="M378 324h5v7h-5z"/><path fill="#fff" d="M367 339h5v7h-5z"/><path fill="#fff" d="M389 369h5v7h-5z"/><path fill="#fff" d="M389 399h5v7h-5z"/><path fill="#FF4A2B" d="M389 414h5v7h-5z"/><path fill="#fff" d="M378 429h5v7h-5z"/><path fill="#1C35C9" d="M401 452V312h30V452z"/><path fill="#fff" d="M407 323h5v7h-5z"/><path fill="#fff" d="M407 338h5v7h-5z"/><path fill="#fff" d="M407 368h5v7h-5z"/><path fill="#fff" d="M407 383h5v7h-5z"/><path fill="#fff" d="M407 413h5v7h-5z"/><path fill="#1C35C9" d="M431 452V326h49V452z"/><path fill="#FF4A2B" d="M437 337h5v7h-5z"/><path fill="#fff" d="M437 352h5v7h-5z"/><path fill="#fff" d="M448 352h5v7h-5z"/><path fill="#fff" d="M459 352h5v7h-5z"/><path fill="#fff" d="M437 367h5v7h-5z"/><path fill="#fff" d="M448 367h5v7h-5z"/><path fill="#fff" d="M459 367h5v7h-5z"/><path fill="#fff" d="M470 367h5v7h-5z"/><path fill="#fff" d="M437 382h5v7h-5z"/><path fill="#fff" d="M448 382h5v7h-5z"/><path fill="#fff" d="M459 382h5v7h-5z"/><path fill="#FF4A2B" d="M470 382h5v7h-5z"/><path fill="#FF4A2B" d="M448 397h5v7h-5z"/><path fill="#fff" d="M459 397h5v7h-5z"/><path fill="#fff" d="M437 427h5v7h-5z"/><path fill="#FF4A2B" d="M448 427h5v7h-5z"/><path fill="#fff" d="M459 427h5v7h-5z"/><path fill="#1C35C9" d="M480 452V282h50V452z"/><path stroke="#1C35C9" stroke-width="4" d="M505 282v-24"/><path fill="#fff" d="M486 294h5v7h-5z"/><path fill="#fff" d="M497 294h5v7h-5z"/><path fill="#fff" d="M508 294h5v7h-5z"/><path fill="#FF4A2B" d="M519 294h5v7h-5z"/><path fill="#fff" d="M486 309h5v7h-5z"/><path fill="#fff" d="M486 324h5v7h-5z"/><path fill="#fff" d="M508 324h5v7h-5z"/><path fill="#fff" d="M519 324h5v7h-5z"/><path fill="#fff" d="M486 339h5v7h-5z"/><path fill="#fff" d="M508 339h5v7h-5z"/><path fill="#fff" d="M519 339h5v7h-5z"/><path fill="#fff" d="M486 354h5v7h-5z"/><path fill="#fff" d="M497 354h5v7h-5z"/><path fill="#fff" d="M497 369h5v7h-5z"/><path fill="#fff" d="M508 369h5v7h-5z"/><path fill="#fff" d="M486 384h5v7h-5z"/><path fill="#fff" d="M508 384h5v7h-5z"/><path fill="#FF4A2B" d="M519 399h5v7h-5z"/><path fill="#FF4A2B" d="M486 414h5v7h-5z"/><path fill="#fff" d="M508 429h5v7h-5z"/><path fill="#fff" d="M519 429h5v7h-5z"/><path fill="#1C35C9" d="M537 452V298h44V452z"/><path fill="#fff" d="M543 310h5v7h-5z"/><path fill="#fff" d="M554 310h5v7h-5z"/><path fill="#fff" d="M565 310h5v7h-5z"/><path fill="#FF4A2B" d="M543 325h5v7h-5z"/><path fill="#FF4A2B" d="M554 325h5v7h-5z"/><path fill="#FF4A2B" d="M543 340h5v7h-5z"/><path fill="#FF4A2B" d="M565 340h5v7h-5z"/><path fill="#fff" d="M543 370h5v7h-5z"/><path fill="#fff" d="M554 400h5v7h-5z"/><path fill="#fff" d="M543 415h5v7h-5z"/><path fill="#fff" d="M565 415h5v7h-5z"/><path fill="#fff" d="M565 430h5v7h-5z"/><path fill="#1C35C9" d="M588 452V315h35V452z"/><path fill="#fff" d="M605 327h5v7h-5z"/><path fill="#fff" d="M605 357h5v7h-5z"/><path fill="#fff" d="M605 402h5v7h-5z"/><path fill="#1C35C9" d="M623 452V325h44V452z"/><path stroke="#1C35C9" stroke-width="4" d="M645 325v-24"/><path fill="#fff" d="M629 337h5v7h-5z"/><path fill="#fff" d="M640 337h5v7h-5z"/><path fill="#FF4A2B" d="M651 337h5v7h-5z"/><path fill="#fff" d="M640 352h5v7h-5z"/><path fill="#fff" d="M640 367h5v7h-5z"/><path fill="#FF4A2B" d="M629 382h5v7h-5z"/><path fill="#fff" d="M651 412h5v7h-5z"/><path fill="#FF4A2B" d="M629 427h5v7h-5z"/><path fill="#FF4A2B" d="M651 427h5v7h-5z"/><path fill="#1C35C9" d="M1010 440V233h37V440z"/><path fill="#FF4A2B" d="M1016 244h5v7h-5z"/><path fill="#fff" d="M1027 244h5v7h-5z"/><path fill="#FF4A2B" d="M1038 259h5v7h-5z"/><path fill="#fff" d="M1016 274h5v7h-5z"/><path fill="#fff" d="M1038 274h5v7h-5z"/><path fill="#fff" d="M1038 289h5v7h-5z"/><path fill="#fff" d="M1016 304h5v7h-5z"/><path fill="#fff" d="M1027 304h5v7h-5z"/><path fill="#fff" d="M1016 349h5v7h-5z"/><path fill="#FF4A2B" d="M1027 349h5v7h-5z"/><path fill="#fff" d="M1016 364h5v7h-5z"/><path fill="#fff" d="M1027 364h5v7h-5z"/><path fill="#fff" d="M1038 364h5v7h-5z"/><path fill="#fff" d="M1016 379h5v7h-5z"/><path fill="#FF4A2B" d="M1038 394h5v7h-5z"/><path fill="#fff" d="M1027 409h5v7h-5z"/><path fill="#1C35C9" d="M1047 440V282h42V440z"/><path fill="#fff" d="M1075 293h5v7h-5z"/><path fill="#fff" d="M1064 308h5v7h-5z"/><path fill="#fff" d="M1064 323h5v7h-5z"/><path fill="#fff" d="M1075 323h5v7h-5z"/><path fill="#fff" d="M1064 338h5v7h-5z"/><path fill="#fff" d="M1075 353h5v7h-5z"/><path fill="#FF4A2B" d="M1064 398h5v7h-5z"/><path fill="#1C35C9" d="M1096 440V242h41V440z"/><path stroke="#1C35C9" stroke-width="4" d="M1116 242v-24"/><path fill="#fff" d="M1102 254h5v7h-5z"/><path fill="#FF4A2B" d="M1113 254h5v7h-5z"/><path fill="#fff" d="M1102 269h5v7h-5z"/><path fill="#fff" d="M1102 284h5v7h-5z"/><path fill="#FF4A2B" d="M1124 284h5v7h-5z"/><path fill="#fff" d="M1124 299h5v7h-5z"/><path fill="#fff" d="M1102 329h5v7h-5z"/><path fill="#fff" d="M1124 329h5v7h-5z"/><path fill="#fff" d="M1102 344h5v7h-5z"/><path fill="#FF4A2B" d="M1102 374h5v7h-5z"/><path fill="#FF4A2B" d="M1113 404h5v7h-5z"/><path fill="#FF4A2B" d="M1113 419h5v7h-5z"/><path fill="#fff" d="M1124 419h5v7h-5z"/><path fill="#1C35C9" d="M1137 440V278h49V440z"/><path fill="#FF4A2B" d="M1176 290h5v7h-5z"/><path fill="#fff" d="M1143 320h5v7h-5z"/><path fill="#FF4A2B" d="M1165 320h5v7h-5z"/><path fill="#FF4A2B" d="M1176 320h5v7h-5z"/><path fill="#fff" d="M1154 335h5v7h-5z"/><path fill="#fff" d="M1143 350h5v7h-5z"/><path fill="#fff" d="M1154 350h5v7h-5z"/><path fill="#fff" d="M1176 350h5v7h-5z"/><path fill="#fff" d="M1143 365h5v7h-5z"/><path fill="#fff" d="M1143 380h5v7h-5z"/><path fill="#fff" d="M1176 380h5v7h-5z"/><path fill="#fff" d="M1143 395h5v7h-5z"/><path fill="#fff" d="M1176 395h5v7h-5z"/><path fill="#fff" d="M1176 410h5v7h-5z"/><path fill="#1C35C9" d="M1189 440V248h38V440z"/><path fill="#fff" d="M1195 259h5v7h-5z"/><path fill="#fff" d="M1206 259h5v7h-5z"/><path fill="#fff" d="M1195 289h5v7h-5z"/><path fill="#fff" d="M1217 289h5v7h-5z"/><path fill="#FF4A2B" d="M1206 304h5v7h-5z"/><path fill="#fff" d="M1195 319h5v7h-5z"/><path fill="#fff" d="M1206 319h5v7h-5z"/><path fill="#fff" d="M1195 334h5v7h-5z"/><path fill="#fff" d="M1206 334h5v7h-5z"/><path fill="#fff" d="M1217 334h5v7h-5z"/><path fill="#FF4A2B" d="M1206 349h5v7h-5z"/><path fill="#FF4A2B" d="M1206 364h5v7h-5z"/><path fill="#fff" d="M1217 364h5v7h-5z"/><path fill="#fff" d="M1195 379h5v7h-5z"/><path fill="#fff" d="M1217 379h5v7h-5z"/><path fill="#fff" d="M1217 394h5v7h-5z"/><path fill="#fff" d="M1195 409h5v7h-5z"/><path fill="#fff" d="M1206 409h5v7h-5z"/><g fill="none" stroke="#1C35C9" stroke-width="5"><circle cx="752" cy="196" r="76" stroke-width="7"/><circle cx="752" cy="196" r="63" stroke-width="3"/><path stroke-width="3" d="M752 196L828 196"/><path stroke-width="3" d="M752 196L818 234"/><path stroke-width="3" d="M752 196L790 262"/><path stroke-width="3" d="M752 196L752 272"/><path stroke-width="3" d="M752 196L714 262"/><path stroke-width="3" d="M752 196L686 234"/><path stroke-width="3" d="M752 196L676 196"/><path stroke-width="3" d="M752 196L686 158"/><path stroke-width="3" d="M752 196L714 130"/><path stroke-width="3" d="M752 196L752 120"/><path stroke-width="3" d="M752 196L790 130"/><path stroke-width="3" d="M752 196L818 158"/><path stroke-width="8" d="M700 360L752 196L804 360"/></g><circle cx="834" cy="196" r="8" fill="#FF4A2B" stroke="#1C35C9" stroke-width="3"/><circle cx="823" cy="237" r="8" fill="#fff" stroke="#1C35C9" stroke-width="3"/><circle cx="793" cy="267" r="8" fill="#fff" stroke="#1C35C9" stroke-width="3"/><circle cx="752" cy="278" r="8" fill="#FF4A2B" stroke="#1C35C9" stroke-width="3"/><circle cx="711" cy="267" r="8" fill="#fff" stroke="#1C35C9" stroke-width="3"/><circle cx="681" cy="237" r="8" fill="#fff" stroke="#1C35C9" stroke-width="3"/><circle cx="670" cy="196" r="8" fill="#FF4A2B" stroke="#1C35C9" stroke-width="3"/><circle cx="681" cy="155" r="8" fill="#fff" stroke="#1C35C9" stroke-width="3"/><circle cx="711" cy="125" r="8" fill="#fff" stroke="#1C35C9" stroke-width="3"/><circle cx="752" cy="114" r="8" fill="#FF4A2B" stroke="#1C35C9" stroke-width="3"/><circle cx="793" cy="125" r="8" fill="#fff" stroke="#1C35C9" stroke-width="3"/><circle cx="823" cy="155" r="8" fill="#fff" stroke="#1C35C9" stroke-width="3"/><path stroke="#1C35C9" stroke-width="3" d="M834 249V380M834 275L860 274"/><path stroke="#1C35C9" stroke-width="3" d="M860 214V380M860 240L886 242"/><path stroke="#1C35C9" stroke-width="3" d="M886 182V380M886 208L912 218"/><path stroke="#1C35C9" stroke-width="3" d="M912 158V380M912 184L938 205"/><path stroke="#1C35C9" stroke-width="3" d="M938 145V380M938 171L964 206"/><path stroke="#1C35C9" stroke-width="3" d="M964 146V380M964 172L990 219"/><path stroke="#1C35C9" stroke-width="3" d="M990 159V380M990 185L1016 244"/><path stroke="#1C35C9" stroke-width="3" d="M1016 184V380M1016 210L1042 276"/><path stroke="#1C35C9" stroke-width="3" d="M1042 216V380M1042 242L1068 311"/><path stroke="#1C35C9" stroke-width="3" d="M1068 251V380M1068 277L1094 344"/><path stroke="#1C35C9" stroke-width="3" d="M1094 284V380M1094 310L1120 370"/><path stroke="#1C35C9" stroke-width="3" d="M1120 310V380M1120 336L1146 385"/><path stroke="#1C35C9" stroke-width="3" d="M1146 325V380M1146 351L1172 387"/><path fill="none" stroke="#1C35C9" stroke-width="12" d="M822 265L828 257L834 249L840 241L846 233L852 225L858 217L864 209L870 201L876 194L882 187L888 180L894 174L900 168L906 163L912 158L918 154L924 151L930 148L936 146L942 145L948 144L954 144L960 145L966 146L972 149L978 152L984 155L990 159L996 164L1002 170L1008 176L1014 182L1020 189L1026 196L1032 203L1038 211L1044 219L1050 227L1056 235L1062 243L1068 251L1074 259L1080 267L1086 275L1092 282L1098 289L1104 295L1110 301L1116 307L1122 312L1128 316L1134 320L1140 323L1146 325L1152 327L1158 328L1164 328"/><path fill="none" stroke="#fff" stroke-width="3" d="M822 265L828 257L834 249L840 241L846 233L852 225L858 217L864 209L870 201L876 194L882 187L888 180L894 174L900 168L906 163L912 158L918 154L924 151L930 148L936 146L942 145L948 144L954 144L960 145L966 146L972 149L978 152L984 155L990 159L996 164L1002 170L1008 176L1014 182L1020 189L1026 196L1032 203L1038 211L1044 219L1050 227L1056 235L1062 243L1068 251L1074 259L1080 267L1086 275L1092 282L1098 289L1104 295L1110 301L1116 307L1122 312L1128 316L1134 320L1140 323L1146 325L1152 327L1158 328L1164 328"/><g transform="translate(882 187) rotate(-49)"><path fill="#FF4A2B" stroke="#0D0D0D" stroke-width="3" d="M-13 -20h26v15h-26z"/><circle cx="-5" cy="-25" r="5" fill="#0D0D0D"/><circle cx="7" cy="-25" r="5" fill="#0D0D0D"/></g><g transform="translate(911 159) rotate(-37)"><path fill="#FF4A2B" stroke="#0D0D0D" stroke-width="3" d="M-13 -20h26v15h-26z"/><circle cx="-5" cy="-25" r="5" fill="#0D0D0D"/><circle cx="7" cy="-25" r="5" fill="#0D0D0D"/></g><g transform="translate(940 145) rotate(-11)"><path fill="#FF4A2B" stroke="#0D0D0D" stroke-width="3" d="M-13 -20h26v15h-26z"/><circle cx="-5" cy="-25" r="5" fill="#0D0D0D"/><circle cx="7" cy="-25" r="5" fill="#0D0D0D"/></g><g transform="translate(969 148) rotate(20)"><path fill="#FF4A2B" stroke="#0D0D0D" stroke-width="3" d="M-13 -20h26v15h-26z"/><circle cx="-5" cy="-25" r="5" fill="#0D0D0D"/><circle cx="7" cy="-25" r="5" fill="#0D0D0D"/></g>
+<path fill="#fff" opacity=".5" d="M452 0h54L386 440h-54zM524 0h16L420 440h-16zM1120 0h34L1034 440h-34z"/></g>
+<path fill="none" stroke="#0D0D0D" stroke-width="22" stroke-linejoin="round" d="M70 90C300 42 900 42 1130 90C1168 98 1178 140 1166 190C1144 306 1050 374 900 376C762 378 692 334 656 264C640 234 622 222 600 222C578 222 560 234 544 264C508 334 438 378 300 376C150 374 56 306 34 190C22 140 32 98 70 90Z"/>
+<path fill="#0D0D0D" d="M52 84C300 26 900 26 1148 84L1140 116C900 66 300 66 60 116Z"/>
+<path fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" d="M150 66C300 44 440 38 560 37"/>
+<circle cx="86" cy="98" r="13" fill="#BFE0FF" stroke="#fff" stroke-width="4"/><circle cx="1112" cy="98" r="7" fill="#FF4A2B"/>
+<g class="hud on"><text x="104" y="208" font-size="92">48 小時</text><text x="108" y="256" font-size="31">資料外洩，要通報</text></g><g class="hud"><text x="104" y="208" font-size="92">4 部機</text><text x="108" y="256" font-size="31">嘉年華開幕，20 部得 4 部</text></g><g class="hud"><text x="104" y="208" font-size="92">2027</text><text x="108" y="256" font-size="31">DSE 試場禁智能眼鏡</text></g><g class="hud"><text x="104" y="208" font-size="92">48%</text><text x="108" y="256" font-size="31">男性預期聖誕少使</text></g><g class="hud"><text x="104" y="208" font-size="92">68%</text><text x="108" y="256" font-size="31">僱主預期請唔到人才</text></g></g></svg>
+  <div class="low">
+    <div class="chips" id="chips"></div>
+    <div>
+      <p class="say">今個禮拜嘅時事，講得出，寫得落。</p>
+      <p class="sub">五單本週香港新聞，變成作文同口試用得着嘅論點、例子同詞彙。撳詞彙卡睇中文，最尾有小測驗。</p>
+      <a class="pdf" href="DSE-Idea-Tank-2026-12-21.pdf" download>下載 PDF 筆記</a>
+      <div class="meta"><span>As of 24 Dec 2026</span><span>5 stories · 60 phrase cards</span><span>收藏 / Share 俾同學</span></div>
+    </div>
+  </div>
+</header>
+
+<nav class="nav" aria-label="Sections"><div class="scroll" id="nav"></div></nav>
+
+<main id="entries"></main>
+
+<section class="band bank" id="bank">
+  <div class="wrap">
+    <h2>例子庫 · Example bank</h2>
+    <ul class="ex-list" id="exlist"></ul>
+  </div>
+</section>
+
+<section class="band time" id="timeline">
+  <div class="wrap">
+    <h2>時間線 · This week in order</h2>
+    <div class="steps" id="steps"></div>
+  </div>
+</section>
+
+<section class="band quiz" id="quiz">
+  <div class="wrap">
+    <h2>自我挑戰 · 5-question quiz</h2>
+    <div id="qs"></div>
+    <div class="score" id="score" hidden>
+      <div><b id="scoreText"></b><p>記得 Share 俾老 best。</p></div>
+    </div>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap"><span>DSE Idea Tank · Week of 21 Dec 2026 · Buddy Gogo Education</span><span>@buddy.gogo.dse</span></div>
+</footer>
+
+<script>
+{
+const E = [
+{id:'privacy',skin:'s1',group:'科技與社交媒體 Tech & social media',
+ zh:'私隱條例擬強制 48 小時通報資料外洩',en:'Hong Kong plans a 48-hour rule for reporting data leaks',
+ tldr:'機構資料外洩，48 小時內要通報，唔報最高罰 800 萬。',
+ nums:[['48 hrs','to report a leak (EU and Singapore: 72)'],['HK$8M','top fine, or 10% of local turnover for big firms'],['~50','schools hit by the eClass attack']],
+ bgzh:'12月14日，校園管理平台 eClass 發現遭惡意攻擊，翌日雲端服務全日暫停，約50間學校出現未經授權存取資料。同日，環保署公布一個電器回收設施承辦商的捐贈系統被入侵，涉及約5,400名申請人的資料。12月21日，政制及內地事務局與私隱專員到立法會講解修例方向：機構察覺資料外洩後須於48小時內通知私隱專員公署及受影響人士，否則最高罰800萬元，或本地年營業額超過8,000萬元的機構罰營業額10%。當局目標2027年上半年提交條例草案。',
+ bgen:'On 14 December, the school platform eClass was attacked, and about 50 schools had their data <span class=k>accessed without permission (未經授權存取)</span>. On 21 December, officials and the Privacy Commissioner told lawmakers that organisations would have to report a <span class=k>data breach (資料外洩)</span> within 48 hours. Failing to report could bring <span class=k>administrative fines (行政罰款)</span> of up to HK$8 million. A bill is planned for the first half of 2027.',
+ deep:['Most eClass users are children, yet they never chose the platform. One vendor for many schools is a <span class=k>single point of failure (單點故障)</span>.','48 hours is stricter than the EU and Singapore. It helps victims act fast, but schools and small firms rarely have IT staff.','A fine linked to turnover hurts big companies, but a school has little turnover. Its real cost is lost trust from parents.'],
+ wins:[['得益 Wins','Victims, who hear about a leak sooner; the commissioner, who gains power to fine.','受影響人士更快知道資料外洩；私隱專員獲得罰款權力。'],['受壓 Under pressure','Small firms and schools without IT staff; platform companies that serve many clients.','沒有資訊科技人員的中小企和學校；服務大量客戶的平台公司。']],
+ use:['寫作：致編輯信（學生資料點保護）、建議書（學校網絡安全）、議論文「資料外洩應否罰款？」','口試：學校應如何保護學生資料；學生應否少啲喺網上分享個人資料','角度：私隱 vs 方便；懲罰 vs 支援小機構；快 vs 準'],
+ cross:'網上私隱 · 科技與學校 · 網絡詐騙',
+ v:[['data breach','資料外洩','The school wrote to parents within a day of the data breach.'],['unauthorised access','未經授權存取','Hackers gained unauthorised access to records at about 50 schools.'],['mandatory notification','強制通報','Mandatory notification would stop firms hiding a leak for weeks.'],['within 48 hours of becoming aware','察覺後48小時內','Firms would have to report within 48 hours of becoming aware of a breach.'],['administrative fine','行政罰款','An administrative fine is quicker to impose than a criminal charge.'],['local annual turnover','本地年度營業額','The fine could reach 10% of a firm\u2019s local annual turnover.'],['data processor','資料處理者','The school is the data user; the platform company is the data processor.'],['retention period','保留期限','Schools should not keep old records beyond a clear retention period.'],['take the system offline','將系統暫時下線','Schools were told to take the system offline until checks were done.'],['patch a security loophole','堵塞保安漏洞','The operator was urged to patch every loophole before reopening.'],['single point of failure','單點故障','One platform for every school creates a single point of failure.'],['cyber hygiene','網絡安全習慣','Good cyber hygiene starts with not reusing passwords.']],
+ st:[['For 支持','A 48-hour deadline puts victims first: every hour of silence gives scammers more time.'],['Against 反對','A tight deadline with heavy fines may push small firms to report half-checked facts and cause panic.'],['中間派 Balanced','Keep the rule, but give schools and small firms templates and free technical help.']],
+ turn:'When eClass went down last week, my mum couldn\u2019t check my school notices, and she worried our home address had leaked. So I think the 48-hour rule makes sense. If a company knows our data is out, we deserve to know fast. But schools aren\u2019t tech companies, so maybe the government should help them before fining them. Karen, do you think fines are the best way to make organisations take this seriously?',
+ src:[['SCMP, 15 Dec 2026','https://www.scmp.com/news/hong-kong/education/article/3378098/hong-kong-school-intranet-city-electronic-recycling-system-hit-new-cyberattacks'],['JD Supra (Hogan Lovells), 23 Dec 2026','https://www.jdsupra.com/legalnews/hong-kong-pushing-for-a-48-hour-data-4023491/'],['YSK summary of the eClass notice, 15 Dec 2026','https://ysk.hk/en/news/2386/eclass-school-platform-hit-by-malicious-attack-on-14-december-cloud-service-suspended-all-day-on-15-december-provider-advises-schools-with-on-premises-servers-to-take-eclass-offlin']]},
+
+{id:'carnival',skin:'s2',group:'推廣本地文化 Local culture',
+ zh:'友邦嘉年華開幕只得四部機動遊戲',en:'Harbourfront carnival opens with only four rides',
+ tldr:'嘉年華開幕得 4 部機，安全檢查冇錯，錯在通知太遲。',
+ nums:[['4 of 20+','rides open on the first night'],['45 min','notice before opening that most rides were shut'],['4','new harbourfront snack kiosks on trial']],
+ bgzh:'友邦嘉年華12月22日下午5時於中環海濱活動空間開幕，但20多部機動遊戲中只有4部及時取得機電工程署的使用許可證，過山車和跳樓機未能開放。機電署指部分組件12月17日才運抵，未有足夠時間完成安全測試。主辦方開幕前約45分鐘才在社交媒體公布，不少專程來玩刺激機動遊戲的學生失望。馬戲表演押後至12月28日，22至24日持票人可改期或退款。同日，海濱四個輕食亭試業，中環十號碼頭有蛋撻等地道小食。',
+ bgen:'The annual AIA Carnival opened at the <span class=k>Central Harbourfront Event Space (中環海濱活動空間)</span> on 22 December, but only four of more than 20 rides had <span class=k>operating permits (使用許可證)</span>. Parts arrived late because of <span class=k>shipping delays (船運延誤)</span>, leaving no time for safety tests. The news came on social media about 45 minutes before opening. On the same day, four <span class=k>harbourfront kiosks (海濱輕食亭)</span> began a trial, including one selling egg tarts at Central Pier 10.',
+ deep:['The safety system worked: no rushed permits. What failed was <span class=k>communication (溝通)</span>, and angry posts spread faster than the fix.','Imported rides vs local egg tarts: the cheaper kiosks may <span class=k>promote local culture (推廣本地文化)</span> better.','Families with small kids found short queues; teens and one-off tourists lost the most.'],
+ wins:[['得益 Wins','Families with young children (short queues); the new snack kiosks.','帶小朋友的家庭（排隊時間短）；新開的海濱輕食亭。'],['受壓 Under pressure','Teens who came for thrill rides; tourists who can\u2019t come back; the organiser\u2019s image.','專程來玩刺激機動遊戲的青少年；不能再來的遊客；主辦方的形象。']],
+ use:['寫作：致編輯信（開幕日安排）、雜誌文章（海濱好唔好玩）、建議書（旅發局搞本地特色活動）','口試：點樣吸引年輕人同遊客去海濱；點樣向遊客推廣本地美食','角度：安全 vs 顧客滿意度；外來娛樂 vs 本地特色；管理期望'],
+ cross:'推廣本地文化 · 旅遊 · 公共安全',
+ v:[['harbourfront event space','海濱活動空間','The harbourfront event space was packed by 6pm.'],['operating permit','使用許可證','No ride can open without an operating permit.'],['shipping delay','船運延誤','A shipping delay left the roller coaster in pieces.'],['safety inspection','安全檢查','Every ride must pass a safety inspection.'],['thrill ride','刺激機動遊戲','Most teenagers came for the thrill rides.'],['game stall','攤位遊戲','We spent forty minutes at a game stall.'],['reschedule or request a refund','改期或退款','Ticket holders could reschedule or request a refund.'],['last-minute announcement','臨時公布','A last-minute announcement gave families no time to change plans.'],['manage visitors\u2019 expectations','管理遊客期望','Organisers must manage visitors\u2019 expectations early.'],['trial run','試業','The egg tart kiosk is on a trial run.'],['harbourfront enhancement','海濱優化','Harbourfront enhancement should mean more than extra shops.'],['local delicacies','地道小食','Tourists can try local delicacies by the harbour.']],
+ st:[['For 支持','Keeping the roller coasters shut was right: no disappointment is worth a safety risk.'],['Against 反對','The public heard on 19 Dec that rides might be missing, but the full news came 45 minutes before opening.'],['中間派 Balanced','Never rush safety checks, but tell people early so families can decide.']],
+ turn:'My cousin and I went on opening night for the roller coaster, and we ended up winning a plush toy at a stall instead. Honestly, I wasn\u2019t angry about the safety checks. What annoyed me was finding out on Instagram just as we left home. I also think the egg tart kiosks at Pier 10 show local culture better than rides shipped from overseas. Jason, if you planned a harbourfront event, would you put your money into rides or food?',
+ src:[['SCMP, 19 Dec 2026','https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3378697/some-rides-aia-carnival-not-available-after-late-shipments-delay-safety-tests'],['SCMP, 22 Dec 2026','https://www.scmp.com/news/hong-kong/hong-kong-economy/article/3379032/crowds-flock-hong-kongs-aia-carnival-only-4-rides-run-after-shipping-delays'],['Dimsum Daily, 23 Dec 2026','https://www.dimsumdaily.hk/aia-carnival-opens-at-central-harbourfront-with-only-four-rides-operating-after-shipping-delays/']]},
+
+{id:'glasses',skin:'s3',group:'校園生活 School life',
+ zh:'文憑試禁智能眼鏡入場',en:'DSE bans smart glasses from 2027',
+ tldr:'2027 DSE 起，帶智能眼鏡入試場，就算關咗機都取消全部成績。',
+ nums:[['2027','first DSE with the ban'],['ALL','results cancelled if caught, even switched off'],['45 min','arrive before the first written paper']],
+ bgzh:'考評局12月18日宣布，由2027年文憑試起，所有本地及內地試場禁止佩戴或攜帶智能眼鏡及其他智能穿戴裝置，即使放在桌面、抽屜、衣袋內或已關機，一經發現即取消全部考試成績。手機在試場內開機、拍照或錄音，可被扣分、降級，以至取消成績。考評局亦停用「Check-in Smart」自助登記，部分較短試卷不得提早離場。',
+ bgen:'The <span class=k>Hong Kong Examinations and Assessment Authority (香港考試及評核局)</span> said on 18 December that <span class=k>smart glasses (智能眼鏡)</span> and other <span class=k>smart wearable devices (智能穿戴裝置)</span> will be banned in all DSE exam centres from 2027. A candidate found with one, even switched off, will have <span class=k>all results cancelled (取消全部成績)</span>. Penalties for phone misuse also rise.',
+ deep:['The rule punishes <span class=k>possession, not intent (管有而非意圖)</span>. A student who forgets new AI glasses could lose a whole year.','South Korea checked glasses at all 1,312 test sites. Hong Kong relies on <span class=k>deterrence (阻嚇)</span> and invigilators instead.','If AI can look up answers, should exams test more thinking and less memory?'],
+ wins:[['得益 Wins','Honest candidates; the exam\u2019s fairness and reputation.','誠實應考的考生；考試的公平性和聲譽。'],['受壓 Under pressure','Careless candidates; anyone who needs special glasses, whose voice is missing from the debate.','粗心大意的考生；需要特殊眼鏡的人，他們的聲音在討論中被忽略。']],
+ use:['寫作：議論文「學校應否禁止測驗時用智能裝置？」、致編輯信（新考試規則）、演講（向中六同學講考試日規則）','口試：學校應否容許功課同測驗用 AI；科技進步下點保持考試公平','角度：公平 vs 罰則是否相稱；懲罰 vs 教育；傳統考核 vs 科技'],
+ cross:'考試壓力 · AI 與學習 · 校規',
+ v:[['anti-cheating measures','防作弊措施','The HKEAA announced new anti-cheating measures.'],['smart wearable device','智能穿戴裝置','A smart wearable device can look like an ordinary watch.'],['augmented reality (AR)','擴增實境','Some glasses use augmented reality to show text.'],['have all results cancelled','取消全部成績','Breaking the rule means having all results cancelled.'],['invigilator','監考員','An alert invigilator may notice unusual eye movements.'],['mark deduction','扣分','Using a phone in the hall can lead to a mark deduction.'],['switched off or not','無論是否關機','The device is banned, switched off or not.'],['leave the exam room early','提早離場','You can no longer leave the exam room early in some short papers.'],['act as a deterrent','起阻嚇作用','A strict penalty can act as a deterrent.'],['unfair advantage','不公平優勢','A hidden device gives one candidate an unfair advantage.'],['candidate handbook','考生手冊','Every rule is in the candidate handbook.'],['out of proportion','罰則過重','Some feel the penalty is out of proportion to a simple mistake.']],
+ st:[['For 支持','A strict rule protects the honest majority: one cheat can push a hard-working student out of a university place.'],['Against 反對','Cancelling every result for a switched-off device treats carelessness as cheating.'],['中間派 Balanced','Keep the ban, but send reminders and let candidates hand in devices at the door.']],
+ turn:'I\u2019m sitting the DSE next year, so this rule affects me directly. My uncle bought AI glasses last month, and they look almost like normal frames, so I understand why invigilators are worried. Still, losing every result because of a switched-off device in my pocket feels harsh. Maybe each centre could have a box at the door for devices. Ivy, do you think the punishment fits the mistake?',
+ src:[['Dimsum Daily, 18 Dec 2026','https://www.dimsumdaily.hk/hkeaa-bans-smart-glasses-from-2027-dse-exams-with-violators-facing-full-disqualification/'],['The Standard, 22 Dec 2026','https://www.thestandard.com.hk/news/article/352058/Lawmaker-backs-DSE-smart-glasses-ban-as-precaution-against-cheating'],['Kyunghyang Shinmun, 16 Nov 2026','https://www.khan.co.kr/en/article/202611161359007/']]},
+
+{id:'xmas',skin:'s4',group:'消費與理財 Spending & money',
+ zh:'情侶聖誕消費轉趨保守',en:'Couples tighten their Christmas budgets',
+ tldr:'經濟淡，情侶聖誕慳啲，唔送禮嘅人多咗。',
+ nums:[['616','people in relationships polled'],['48%','of men expect to spend less (women: 33%)'],['9% → 17%','men planning no gift at all']],
+ bgzh:'交友約會公司 HK Romance Dating 於11月底至12月初訪問616名拍拖或已婚人士，12月22日公布調查。外出食聖誕大餐仍最受歡迎，近七成受訪者預算控制在1,000元或以下。48%男性和33%女性預期整體聖誕開支比去年少，主因是擔心經濟不景、想儲錢應急。不打算送禮的男性由9%升至17%，女性由19%升至26%。創辦人黃嘉如指，有人擔心工作被人工智能取代，加上餐廳「90分鐘限時」及最低消費，令情侶減少外出。',
+ bgen:'A dating agency survey released on 22 December found that nearly seven in ten respondents keep their <span class=k>Christmas dinner budget (聖誕大餐預算)</span> at HK$1,000 or less. 48% of men and 33% of women expect to spend less, mostly because of the <span class=k>weak economy (經濟不景)</span> and a wish to <span class=k>save for emergencies (儲錢以備不時之需)</span>. The founder also pointed to <span class=k>90-minute time limits (90分鐘限時)</span> and <span class=k>minimum spending (最低消費)</span> at restaurants.',
+ deep:['It is one poll of 616 people, not <span class=k>official data (官方數據)</span>. Official figures show retail sales up 7.4% in Jan to Oct 2026, so say "one survey suggests".','Time limits and minimum charges may push couples to celebrate at home, costing restaurants <span class=k>goodwill (好感)</span>.','The money is moving, not vanishing: trips are still the top wish. Couples choose <span class=k>experiences over possessions (重體驗多於物質)</span>.'],
+ wins:[['得益 Wins','Savers; travel agencies, since trips are still the top wish.','懂得儲錢的人；旅行社，因為旅遊仍是最想收到的禮物。'],['受壓 Under pressure','Restaurants that rely on festive minimum spends; gift shops.','依賴節日最低消費的餐廳；禮品店。']],
+ use:['寫作：校報文章「貴禮物係咪代表更有心？」、致編輯信（節日餐廳規則）、議論文（年輕人應該儲錢定享受）','口試：年輕人點樣用有限預算過節；送禮係咪變得太商業化','角度：物質 vs 心意；個人儲蓄 vs 支持本地生意；體驗 vs 物品'],
+ cross:'消費主義 · 節日 · 經濟',
+ v:[['tighten one\u2019s belt','節衣縮食','Many couples are tightening their belts this Christmas.'],['spending intention','消費意欲','Spending intention has dipped compared with last year.'],['keep the budget under','預算控制喺……以下','We kept the budget under HK$1,000.'],['save for a rainy day','儲錢以備不時之需','My parents always say to save for a rainy day.'],['economic uncertainty','經濟前景不明朗','Economic uncertainty makes people think twice.'],['minimum spend','最低消費','The restaurant set a minimum spend on Christmas Eve.'],['90-minute seating limit','90分鐘限時','A 90-minute seating limit makes dinner feel rushed.'],['skip gifts altogether','乾脆唔送禮','More couples skip gifts altogether.'],['experiences over possessions','重體驗多於物質','A trip instead of a handbag is about experiences over possessions.'],['festive set menu','節日套餐','Check what the festive set menu includes.'],['consumer sentiment','消費氣氛','Weak consumer sentiment worries small restaurants.'],['splash out on','大灑金錢','Few students can splash out on designer gifts.']],
+ st:[['For 支持','Spending less is sensible: a gift bought with rent money brings more stress than joy.'],['Against 反對','If everyone cuts back at once, local restaurants lose their busiest week, and workers feel it first.'],['中間派 Balanced','Keep budgets small but choose a neighbourhood restaurant over a pricey hotel buffet.']],
+ turn:'My sister and her boyfriend agreed not to swap gifts this year. They\u2019re saving for a short trip in spring, which I think is smarter than a present you forget by January. But I see the restaurants\u2019 side too: if every couple stays home, the small places in our district lose their busiest week. Maybe the answer is to spend a bit, just more carefully. Sam, what\u2019s the most meaningful present you\u2019ve ever received?',
+ src:[['The Standard, 22 Dec 2026','https://www.thestandard.com.hk/news/article/352073/Hong-Kong-couples-trim-Christmas-spending-amid-economic-jitters-survey-finds'],['香港商報, 22 Dec 2026','https://www.hkcd.com/hkcdweb/content/2026/12/22/content_8791949.html'],['Dimsum Daily, 23 Dec 2026 (retail sales figure)','https://www.dimsumdaily.hk/23-of-hong-kong-employers-plan-to-hire-in-first-quarter-of-2027-as-average-pay-rise-forecast-at-2-6/']]},
+
+{id:'jobs',skin:'s5',group:'新興職業 Career trends',
+ zh:'首季招聘意欲放緩　AI 技能最搶手',en:'Hiring cools, but AI skills are in demand',
+ tldr:'請人意欲跌，但識 AI 嘅人同技術工種仲係搵唔到人。',
+ nums:[['23%','of employers plan to hire in Q1 2027 (18% plan cuts)'],['68%','expect a talent shortage'],['2.6%','average pay rise forecast for 2027']],
+ bgzh:'萬寶盛華12月22日公布2027年第一季香港僱傭前景調查，訪問501名僱主。23%計劃增聘，18%預計裁員，淨就業前景指數由上季14%跌至5%。服務業最樂觀（25%），醫療及社會服務（-18%）和建造及地產（-9%）則為負數。68%僱主預期面對人才短缺，最難請的技能是人工智能應用、資訊科技及AI開發，其次是電工、木工等技術工種。25%公司計劃提升員工技能，預計2027年平均加薪約2.6%。',
+ bgen:'ManpowerGroup\u2019s survey of 501 employers, released on 22 December, found 23% plan to hire in early 2027 while 18% expect cuts, pulling the <span class=k>net employment outlook (淨就業前景指數)</span> down to 5%. 68% expect a <span class=k>talent shortage (人才短缺)</span>. The hardest skills to find are <span class=k>AI application skills (人工智能應用能力)</span>, IT and <span class=k>skilled trades (技術工種)</span> such as electrical work. Pay rises are forecast at about 2.6%.',
+ deep:['Careful hiring plus a shortage means a <span class=k>skills mismatch (技能錯配)</span>: firms want <span class=k>hybrid talent (跨界人才)</span> who know tech and the business.','Electricians sit on the same list as AI developers, yet many parents still see <span class=k>vocational training (職業教育)</span> as second best.','Only a quarter of firms will retrain staff. Who should pay for <span class=k>reskilling (再培訓)</span>?'],
+ wins:[['得益 Wins','People with AI plus industry skills; electricians and carpenters; finance staff (3.5% rise forecast).','同時具備人工智能和行業知識的人；電工和木工；金融業員工（預計加薪3.5%）。'],['受壓 Under pressure','Job seekers in healthcare and construction; staff whose firms won\u2019t retrain them.','醫療和建造業的求職者；公司不提供再培訓的員工。']],
+ use:['寫作：生涯規劃日演講（點樣準備 AI 職場）、文章（DSE 後點揀路）、致編輯信（重視職業教育）、建議書（課程加入 AI 技能）','口試：離校前應該培養咩技能；學校應否教 AI 工具；大學定職業路線','角度：學術 vs 職業；專才 vs 通才；僱主 vs 僱員責任'],
+ cross:'選科 · 職業教育 · AI 與工作',
+ v:[['hiring outlook','招聘前景','The hiring outlook for early 2027 is weaker.'],['net employment outlook','淨就業前景指數','The net employment outlook fell from 14% to 5%.'],['talent shortage','人才短缺','Almost seven in ten employers expect a talent shortage.'],['skills mismatch','技能錯配','A skills mismatch leaves jobs empty while people look for work.'],['hybrid talent','跨界人才','Banks want hybrid talent who understand finance and coding.'],['AI application skills','人工智能應用能力','AI application skills top many wish lists.'],['skilled trades','技術工種','Skilled trades are hard to automate.'],['upskill / reskill','提升技能／再培訓','Older staff may need to reskill.'],['in-house training','內部培訓','In-house training is cheaper than hiring from outside.'],['cut headcount','裁減人手','Some property firms plan to cut headcount.'],['pay rise','加薪','The average pay rise is forecast at about 2.6%.'],['future-proof your career','為事業做好準備','Learning to work with AI helps future-proof your career.']],
+ st:[['For 支持','Schools should teach AI tools well, because employers rank AI skills as the hardest to find.'],['Against 反對','Chasing the latest skill is risky: today\u2019s hot tool may be out of date by graduation.'],['中間派 Balanced','Build reading, maths and teamwork first, add AI skills on top, and respect skilled trades.']],
+ turn:'This survey surprised me, because electricians and carpenters are on the same shortage list as AI developers. My dad\u2019s friend runs a small renovation company in Kwun Tong and can\u2019t find young workers at all. So not everyone has to aim for a degree. At the same time, almost every job will need some AI skills. Maybe schools should present both routes more equally. Michelle, would you ever consider a vocational path?',
+ src:[['The Standard, 22 Dec 2026','https://www.thestandard.com.hk/news/article/352031/HK-hiring-outlook-positive-for-Q1-2027'],['Dimsum Daily, 23 Dec 2026','https://www.dimsumdaily.hk/23-of-hong-kong-employers-plan-to-hire-in-first-quarter-of-2027-as-average-pay-rise-forecast-at-2-6/']]}
+];
+
+const EX = [
+['Tech · 14–15 Dec 2026','A cyberattack on eClass exposed data at about 50 Hong Kong schools (校園平台遭網絡攻擊).'],
+['Tech · 21 Dec 2026','Hong Kong plans a 48-hour rule for reporting data leaks (強制48小時通報), stricter than the EU\u2019s 72 hours.'],
+['Tech · 21 Dec 2026','Failing to report a leak could cost up to HK$8 million or 10% of local turnover (行政罰款).'],
+['Culture · 22 Dec 2026','Only 4 of 20+ rides opened on the AIA Carnival\u2019s first night after late parts delayed safety tests (安全測試).'],
+['Culture · 22 Dec 2026','A new kiosk at Central Pier 10 sells egg tarts on a trial basis (海濱輕食亭試業).'],
+['School · 18 Dec 2026','From the 2027 DSE, smart glasses found in an exam centre mean all results are cancelled (取消全部成績).'],
+['School · Nov 2026','South Korea checked glasses at all 1,312 test sites for its university entrance exam (大學入學試).'],
+['Money · 22 Dec 2026','One survey: 48% of men and 33% of women expect to spend less this Christmas (消費意欲下降).'],
+['Money · 22 Dec 2026','Men planning no Christmas gift rose from 9% to 17% in a year (唔送禮).'],
+['Career · 22 Dec 2026','68% of Hong Kong employers expect a talent shortage in 2027 (人才短缺).']
+];
+
+const TL = [
+['14–15 Dec 2026','eClass 遭惡意攻擊，約 50 間學校資料被存取'],
+['18 Dec 2026','考評局公布 2027 文憑試禁智能眼鏡'],
+['19 Dec 2026','機電署指嘉年華部分組件 17 Dec 先到，未及測試'],
+['21 Dec 2026','立法會討論私隱條例：48 小時通報、最高罰 800 萬'],
+['22 Dec 2026','嘉年華開幕只得 4 部機；海濱輕食亭試業'],
+['22 Dec 2026','聖誕消費調查：48% 男性預期少使'],
+['22 Dec 2026','萬寶盛華調查：淨就業前景 5%，68% 僱主預期人才短缺'],
+['First half of 2027','私隱條例修訂草案擬提交立法會']
+];
+
+const Q = [
+['How long would firms have to report a data leak under the plan?',['24 hours','48 hours','72 hours'],1,'48 hours. The EU and Singapore use 72.'],
+['How many rides opened on the AIA Carnival\u2019s first night?',['4','10','20'],0,'Only 4 of more than 20 had permits.'],
+['From the 2027 DSE, what happens if switched-off smart glasses are found on you?',['A warning','A mark deduction','All results cancelled'],2,'All results are cancelled, even if the device is off.'],
+['Which phrase means 儲錢以備不時之需?',['splash out on','save for a rainy day','tighten one\u2019s belt'],1,'"Save for a rainy day" = keep money for emergencies.'],
+['"Skills mismatch" means…',['技能錯配','人才短缺','加薪'],0,'技能錯配: jobs are open but people lack the right skills.']
+];
+
+const $ = (id) => document.getElementById(id);
+const short = ['私隱 48 小時','嘉年華 4 部機','DSE 禁智能眼鏡','聖誕慳家','AI 人才荒'];
+$('chips').innerHTML = E.map((e,i) => `<a class="chip" href="#${e.id}">${short[i]}</a>`).join('');
+$('nav').innerHTML = E.map((e,i) => `<a href="#${e.id}">${i+1} · ${short[i]}</a>`).join('') + '<a href="#bank">例子庫</a><a href="#timeline">時間線</a><a href="#quiz">小測驗</a>';
+
+$('entries').innerHTML = E.map((e,i) => `
+<section class="band entry ${e.skin}" id="${e.id}">
+ <div class="wrap">
+  <span class="tag">Story ${i+1} · ${e.group}</span>
+  <h2><span class="zh">${e.zh}</span>${e.en}</h2>
+  <p class="tldr">一句講晒：${e.tldr}</p>
+  <div class="nums">${e.nums.map(n => `<div class="num"><b>${n[0]}</b><span>${n[1]}</span></div>`).join('')}</div>
+  <div class="grid2">
+   <div class="panel"><h3>背景</h3><p class="zhp">${e.bgzh}</p></div>
+   <div class="panel"><h3>Background</h3><p>${e.bgen}</p></div>
+  </div>
+  <div class="grid2">
+   <div class="panel"><h3>睇深一層 · Why it matters</h3><ul>${e.deep.map(d => `<li>${d}</li>`).join('')}</ul></div>
+   <div class="panel"><h3>點用落作文同口試</h3><ul>${e.use.map(u => `<li>${u}</li>`).join('')}</ul><p class="small" style="margin-top:10px"><b>一題多用：</b>${e.cross}</p></div>
+  </div>
+  <div class="wl">${e.wins.map(w => `<div><h4>${w[0]}</h4><p>${w[1]}</p><p class="zhp" style="margin-top:6px">${w[2]}</p></div>`).join('')}</div>
+  <div>
+   <div class="src" style="justify-content:space-between;margin-bottom:12px"><h3 style="font-size:22px">詞彙卡 · Phrase cards <span class="small">（撳張卡睇中文）</span></h3><button class="toggle" data-all="${e.id}" aria-pressed="false">全部顯示中文</button></div>
+   <div class="cards">${e.v.map(v => `<button class="card" aria-pressed="false"><span class="en">${v[0]}</span><span class="zh">${v[1]}</span><span class="hint">撳一下睇中文</span><span class="ex">${v[2]}</span></button>`).join('')}</div>
+  </div>
+  <div class="grid2">
+   <div><h3 style="font-size:22px;margin-bottom:12px">企邊邊？ · Pick a side</h3><div class="stance">${e.st.map(s => `<div><b>${s[0]}</b><span>${s[1]}</span></div>`).join('')}</div></div>
+   <div><h3 style="font-size:22px;margin-bottom:12px">口試一分鐘 · One-minute turn</h3><p class="turn"><span class="who">Model turn · about 80 words</span>${e.turn}</p></div>
+  </div>
+  <div class="src">
+   <a class="btn" href="${e.src[0][1]}" target="_blank" rel="noopener">睇原文同新聞圖片 ↗</a>
+   <span class="small">Sources: ${e.src.map(s => `<a href="${s[1]}" target="_blank" rel="noopener">${s[0]}</a>`).join(' · ')}</span>
+  </div>
+ </div>
+</section>`).join('');
+
+$('exlist').innerHTML = EX.map(x => `<li><span class="g">${x[0]}</span><span>${x[1]}</span></li>`).join('');
+$('steps').innerHTML = TL.map(t => `<div class="step"><b>${t[0]}</b><span>${t[1]}</span></div>`).join('');
+$('qs').innerHTML = Q.map((q,i) => `<div class="q" data-q="${i}"><p>${i+1}. ${q[0]}</p><div class="opts">${q[1].map((o,j) => `<button class="opt" data-o="${j}">${o}</button>`).join('')}</div><div class="fb" aria-live="polite"></div><p class="ans">答案：${q[1][q[2]]} · ${q[3]}</p></div>`).join('');
+
+// Smart-glasses display: runs through the five stories once, then follows hover / focus
+{
+  const hud = [...document.querySelectorAll('.hud')], links = [...document.querySelectorAll('.chip')];
+  let timer = 0;
+  const show = (n) => hud.forEach((g,i) => g.classList.toggle('on', i === n));
+  links.forEach((a,i) => ['pointerenter','focus'].forEach(t => a.addEventListener(t, () => { clearInterval(timer); show(i); })));
+  if (!matchMedia('(prefers-reduced-motion:reduce)').matches) {
+    let n = 0;
+    timer = setInterval(() => { n++; show(n % hud.length); if (n === hud.length) clearInterval(timer); }, 1700);
+  }
+}
+
+
+document.addEventListener('click', (ev) => {
+  const card = ev.target.closest('.card');
+  if (card) { card.setAttribute('aria-pressed', card.getAttribute('aria-pressed') === 'true' ? 'false' : 'true'); return; }
+  const all = ev.target.closest('[data-all]');
+  if (all) {
+    const on = all.getAttribute('aria-pressed') !== 'true';
+    all.setAttribute('aria-pressed', on);
+    all.textContent = on ? '隱藏中文，自己估' : '全部顯示中文';
+    document.querySelectorAll(`#${all.dataset.all} .card`).forEach(c => c.setAttribute('aria-pressed', on));
+    return;
+  }
+  const opt = ev.target.closest('.opt');
+  if (opt) {
+    const box = opt.closest('.q');
+    if (box.dataset.done) return;
+    const q = Q[+box.dataset.q], pick = +opt.dataset.o;
+    box.dataset.done = pick === q[2] ? 'ok' : 'no';
+    box.querySelectorAll('.opt').forEach((b,j) => { if (j === q[2]) b.classList.add('ok'); else if (j === pick) b.classList.add('no'); });
+    box.querySelector('.fb').textContent = (pick === q[2] ? '啱晒，dope！ ' : '差少少！ ') + q[3];
+    const done = document.querySelectorAll('.q[data-done]');
+    if (done.length === Q.length) {
+      const right = document.querySelectorAll('.q[data-done=ok]').length;
+      $('scoreText').textContent = `${right} / ${Q.length} · ${right === Q.length ? '大癲！全中' : right >= 3 ? '世一記性，差少少就滿分' : '唔緊要，笑一個，再睇多次'}`;
+      $('score').hidden = false;
+    }
+  }
+});
+}
+</script>
+</body>
+</html>

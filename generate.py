@@ -680,6 +680,24 @@ CSS = """
     .plain summary { min-height: 44px; display: flex; align-items: center; cursor: pointer; font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
     .plain ol { padding-left: 1.25rem; font-family: var(--f-read); font-size: 1.05rem; line-height: 1.65; }
     .plain li { padding-block: 0.75rem; }
+    /* Weekly Idea Tank: one row per week, cover beside its five stories */
+    .weeks { display: grid; gap: clamp(2rem, 4vw, 3.25rem); }
+    .week { display: grid; grid-template-columns: minmax(0, 340px) minmax(0, 1fr); gap: clamp(1.25rem, 3.5vw, 3rem); align-items: start; }
+    .week-cover { display: block; border-radius: 14px; overflow: hidden; transition: transform 160ms var(--out); }
+    .week-cover:active { transform: scale(0.98); }
+    .week-cover img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; }
+    .week h3 { font-weight: 800; font-size: clamp(1.5rem, 2.6vw, 2rem); line-height: 1.15; letter-spacing: -0.02em; margin-bottom: 0.6rem; }
+    .week-stories { list-style: none; }
+    .week a { text-decoration: none; color: inherit; }
+    .week .btn-main { color: var(--brand-ink); }
+    .week-stories a { display: block; padding-block: 0.8rem; border-top: 1px solid var(--line); }
+    .week-stories b { display: block; font-size: 1.15rem; line-height: 1.3; font-weight: 700; text-wrap: pretty; }
+    .week-stories span { font: 500 1rem/1.6 var(--f-zh); color: var(--sub); }
+    .week-acts { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-top: 1.1rem; }
+    .week-acts a { display: inline-flex; align-items: center; }
+    @media (hover: hover) and (pointer: fine) { .week-stories a:hover b { text-decoration: underline; text-underline-offset: 4px; } }
+    @media (max-width: 1000px) { .week { grid-template-columns: minmax(0, 260px) minmax(0, 1fr); } }
+    @media (max-width: 640px) { .week { grid-template-columns: minmax(0, 1fr); } }
     @media (hover: hover) and (pointer: fine) { .kind:not(.on):hover { border-color: var(--ink); } .related a:hover, .theme-ph summary:hover span { text-decoration: underline; text-underline-offset: 4px; } }
     @media (max-width: 1000px) {
       .idea-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -1203,6 +1221,7 @@ JS = """
   // Shared links (…/#<article id>) open that article directly
   window.addEventListener('load', function() {
     var id = decodeURIComponent(location.hash.replace(/^#/, ''));
+    if (id === 'weekly' && document.querySelector('.weekly-main')) { filterCards('weekly'); return; }
     if (id && document.getElementById('body-' + id)) openFull(id);
   });
 
@@ -1667,10 +1686,12 @@ HTML_TEMPLATE = """\
     <aside class="home-only">{trending}</aside>
   </div>
 
+  {weekly_strip}
   {ideas_strip}
   {trends_main}
   {library}
   {ideas_main}
+  {weekly_main}
 </main>
 
 <nav class="tabbar" aria-label="App navigation">
@@ -1958,6 +1979,8 @@ def build_theme_row(articles: list[dict], trends: list[dict]) -> str:
             items.append(f'<button class="theme c-{cat}" data-cat="{cat}" onclick="filterCards(\'{cat}\')">{_TAG_META.get(cat, ("", cat))[1]}</button>')
     if IDEAS:
         items.insert(1, '<button class="theme theme-ideas" style="--c:#15172b" data-cat="ideas" onclick="filterCards(\'ideas\')">Idea Bank</button>')
+    if WEEKS:
+        items.insert(2, '<button class="theme theme-ideas" style="--c:#15172b" data-cat="weekly" onclick="filterCards(\'weekly\')">Weekly Idea Tank</button>')
     if trends:
         items.insert(4, '<button class="theme" style="--c:#e0a800;--cf:#15172b" data-cat="trends" onclick="filterCards(\'trends\')">Trending</button>')
     return "".join(items)
@@ -1971,6 +1994,8 @@ def build_topic_nav(articles: list[dict], trends: list[dict]) -> str:
     items = ['<button class="line-stop active" data-cat="all" onclick="filterCards(\'all\')">Home</button>']
     if IDEAS:
         items.append(f'<button class="line-stop" style="--c:#15172b" data-cat="ideas" onclick="filterCards(\'ideas\')">Idea Bank<span class="n">{len(IDEAS)}</span></button>')
+    if WEEKS:
+        items.append(f'<button class="line-stop" style="--c:#15172b" data-cat="weekly" onclick="filterCards(\'weekly\')">Weekly Idea Tank<span class="n">{len(WEEKS)}</span></button>')
     if trends:
         items.append(f'<button class="line-stop" style="--c:#e0a800" data-cat="trends" onclick="filterCards(\'trends\')">Trending<span class="n">{len(trends)}</span></button>')
     for cat in _CAT_ORDER:
@@ -2101,6 +2126,52 @@ def build_ideas_strip() -> str:
     <div class="mag-grid">{cards}</div></section>"""
 
 
+# ── WEEKLY IDEA TANK (whole-week sets with their own page, brought in by weekly_tank.py) ──
+WEEKS: list[dict] = []
+
+
+def load_weeks(path: str = "weekly.json") -> None:
+    WEEKS.clear()
+    if os.path.exists(path):
+        with open(path, encoding="utf-8") as f:
+            WEEKS.extend(sorted(json.load(f), key=lambda w: w["date"], reverse=True))
+
+
+def _week_name(w: dict) -> str:
+    a, b = date.fromisoformat(w["date"]), date.fromisoformat(w["end"])
+    first = f"{a.day}" if a.month == b.month else f"{a.day} {a:%b}" + (f" {a.year}" if a.year != b.year else "")
+    return f"{first} – {b.day} {b:%b} {b.year}"
+
+
+def _week_html(w: dict) -> str:
+    url, name = f"weekly/{w['date']}/", _week_name(w)
+    rows = "".join(f'<li><a href="{url}#{_h_esc(s["id"])}"><b>{_h_esc(s["en"])}</b><span lang="zh-Hant">{_h_esc(s["zh"])}</span></a></li>'
+                   for s in w["stories"])
+    return (f'<article class="week" data-cat="weekly"><a class="week-cover" href="{url}" aria-label="Open the week of {name}">'
+            f'<img src="{url}cover.webp" width="864" height="1080" loading="lazy" decoding="async" alt="DSE Idea Tank cover, {name}"></a>'
+            f'<div><h3>{name}</h3><ul class="week-stories">{rows}</ul>'
+            f'<div class="week-acts"><a class="btn btn-main" href="{url}">Open this week</a>'
+            f'<a class="btn" href="{url}DSE-Idea-Tank-{w["date"]}.pdf" download>PDF notes</a></div></div></article>')
+
+
+def build_weekly_main() -> str:
+    if not WEEKS:
+        return ""
+    return f"""<section class="mag-section topic-only weekly-main">
+      <div class="mag-head"><h2 class="mag-h2">Weekly Idea Tank</h2></div>
+      <div class="weeks">{"".join(_week_html(w) for w in WEEKS)}</div></section>"""
+
+
+def build_weekly_strip() -> str:
+    """Homepage: the newest week."""
+    if not WEEKS:
+        return ""
+    return f"""<section class="mag-section home-only weekly-strip">
+    <div class="mag-head"><h2 class="mag-h2">Weekly Idea Tank</h2>
+      <button class="see-all" onclick="filterCards('weekly')">See all<span class="ico-r">{_ico('right')}</span></button></div>
+    {_week_html(WEEKS[0])}</section>"""
+
+
 ARCHIVE_FILE = "archive.json"
 # Order of the theme row; anything left out (Environment) is still under "More topics"
 _ROW_ORDER = ["school", "tech", "health", "social", "pop", "global", "career", "sports", "hk", "econ",
@@ -2178,6 +2249,7 @@ def build_page(data: dict) -> str:
     newest = _sorted_newest(articles)
     assign_cover_colours(newest)
     load_ideas()
+    load_weeks()
     latest = newest[0].get("date", "") if newest else ""
     today = [a for a in newest if a.get("date", "") == latest]
     older = [a for a in newest if a.get("date", "") != latest]
@@ -2217,6 +2289,8 @@ def build_page(data: dict) -> str:
         trending=build_trending(trends),
         trends_main=build_trend_main_html(trends),
         library=library_html,
+        weekly_strip=build_weekly_strip(),
+        weekly_main=build_weekly_main(),
         ideas_strip=build_ideas_strip(),
         ideas_main=build_ideas_main(newest),
         build=str(int(time.time())),

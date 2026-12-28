@@ -1,0 +1,376 @@
+<!DOCTYPE html>
+<html lang="zh-Hant-HK">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DSE Idea Tank 28 Dec 2026</title>
+<meta name="description" content="Five Hong Kong news stories turned into ideas, examples and phrases for DSE English writing and speaking.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@800;900&family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@700;900&family=Nunito:wght@700;800;900&family=Press+Start+2P&family=Caveat:wght@700&display=swap">
+<style>
+:root{color-scheme:light;--ink:#1B2A4A;--muted:#475569;--indigo:#4F46E5;--e-out:cubic-bezier(0.23,1,0.32,1)}
+:root[data-theme=dark],:root[data-theme=light]{color-scheme:light}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:#F7F8FC;color:var(--ink);font:16px/1.6 'Plus Jakarta Sans','Noto Sans TC',system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.08;margin:0}
+p{margin:0}
+a{color:inherit}
+img{max-width:100%;display:block}
+.band{padding-block:clamp(28px,5vw,64px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1180px;margin-inline:auto}
+button{font:inherit;cursor:pointer;transition:transform 160ms var(--e-out)}
+button:active{transform:scale(0.97)}
+button:focus-visible,a:focus-visible{outline:3px solid var(--indigo);outline-offset:3px}
+
+/* cover: travel poster. Po Pin Chau sea stack, four flat inks */
+.cover{background:#FFD94A;color:#101A3C;position:relative;overflow:clip}
+.sky{position:relative;min-height:clamp(600px,52vw,760px);padding:clamp(16px,2.4vw,28px) max(4vw,16px)}
+.sea{position:absolute;inset:0;width:100%;height:100%}
+.in{position:relative;max-width:1240px;margin-inline:auto}
+.brand{display:flex;flex-wrap:wrap;gap:4px 12px;font-weight:800;font-size:15px}
+.brand span{font-weight:600}
+.cover h1{font:900 clamp(46px,7.4vw,104px)/.98 'Unbounded','Noto Sans TC',sans-serif;letter-spacing:-.04em;margin-block:clamp(18px,3vw,36px) 14px;max-width:6em}
+.wk{font:900 clamp(19px,2vw,25px)/1.35 'Noto Sans TC',sans-serif}
+.dock{background:#1547D6;color:#fff;padding:clamp(18px,2.6vw,32px) max(4vw,16px) clamp(26px,3.4vw,44px)}
+.dock>div{max-width:1240px;margin-inline:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px)}
+.chips{display:grid;align-content:start}
+.chip{display:block;padding:7px 0;border-bottom:2px solid #8FB0FF;text-decoration:none;font:900 clamp(21px,2.3vw,29px)/1.3 'Noto Sans TC',sans-serif;transition:transform 160ms var(--e-out),color 160ms ease}
+.chip:active{transform:scale(.98)}
+.cover a:focus-visible,.cover button:focus-visible{outline-color:#FFD94A}
+@media(hover:hover) and (pointer:fine){.chip:hover{color:#FFD94A;transform:translateX(8px)}}
+.say{font:900 clamp(24px,2.7vw,34px)/1.3 'Noto Sans TC',sans-serif;margin-bottom:10px;text-wrap:balance}
+.cover .sub{font-size:17px;font-weight:500;max-width:34em}
+.meta{display:flex;flex-wrap:wrap;gap:4px 18px;margin-top:14px;font-size:14px;font-weight:700}
+@media(max-width:760px){.sky{min-height:0;padding-bottom:0}.cover h1{font-size:clamp(46px,14.4vw,92px)}.sea{position:static;display:block;width:calc(100% + 2*max(4vw,16px));margin-inline:calc(-1*max(4vw,16px));height:92vw;max-height:520px;margin-top:-10px}.dock>div{grid-template-columns:minmax(0,1fr)}}
+
+/* nav */
+.nav{background:#101A3C;padding:10px max(5vw,16px)}
+.nav .scroll{display:flex;gap:8px;overflow-x:auto;max-width:1180px;margin-inline:auto;scrollbar-width:none}
+.nav a{flex:none;color:#fff;text-decoration:none;font-weight:700;font-size:14px;padding:8px 14px;border-radius:999px;background:#26335F}
+@media (hover:hover){.nav a:hover{background:var(--indigo)}}
+@media(min-width:900px){.nav{position:sticky;top:0;z-index:5}}
+
+/* entry common */
+.entry .wrap{display:grid;gap:22px}
+.tag{font-weight:800;font-size:14px}
+.entry h2{font-size:clamp(30px,5vw,48px);font-weight:900}
+.entry h2 .zh{display:block;font-family:'Noto Sans TC',sans-serif;font-size:.62em;margin-bottom:6px}
+.upd{font-size:15px;padding:12px 16px;border-radius:14px}
+.tldr{font-size:clamp(19px,2.6vw,24px);font-weight:700;font-family:'Noto Sans TC',sans-serif;padding:16px 20px;border-radius:18px}
+.nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:14px}
+.num{padding:16px 18px;border-radius:18px}
+.num b{display:block;font-size:clamp(30px,4.5vw,42px);line-height:1;font-weight:900;overflow-wrap:anywhere}
+.num span{font-size:14px}
+.grid2{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,440px),1fr));gap:18px}
+.panel{padding:20px 22px;border-radius:18px}
+.panel h3{font-size:19px;margin-bottom:10px;font-weight:800}
+.panel p{font-size:16px}
+.panel ul{margin:0;padding-left:20px;display:grid;gap:8px}
+.zhp{font-family:'Noto Sans TC',sans-serif;font-size:16px;line-height:1.8}
+.k{font-weight:700}
+.wl{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:12px}
+.wl div{padding:14px 16px;border-radius:14px}
+.wl h4{margin:0 0 6px;font-size:15px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:12px}
+.card{text-align:left;border:0;border-radius:16px;padding:14px 16px;display:grid;gap:6px;align-content:start;min-height:150px}
+.card .en{font-weight:800;font-size:17px;line-height:1.25}
+.card .zh{font-family:'Noto Sans TC',sans-serif;font-weight:700;font-size:16px;opacity:0;transition:opacity 200ms var(--e-out)}
+.card[aria-pressed=true] .zh{opacity:1}
+.card .ex{font-size:14px;line-height:1.5}
+.card .hint{font-size:12px;font-weight:700;opacity:.8}
+.card[aria-pressed=true] .hint{display:none}
+.stance{display:grid;gap:10px}
+.stance div{display:grid;grid-template-columns:7.5em 1fr;gap:12px;padding:14px 16px;border-radius:14px;align-items:start}
+.stance b{font-size:14px}
+@media(max-width:520px){.stance div{grid-template-columns:1fr;gap:4px}}
+.turn{padding:20px 22px;border-radius:22px 22px 22px 6px;font-size:17px;line-height:1.65}
+.turn .who{font-size:13px;font-weight:800;margin-bottom:6px;display:block}
+.xtra{display:grid;gap:8px}
+.xtra div{padding:12px 16px;border-radius:14px;font-size:16px}
+.src{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 16px;border-radius:12px;font-weight:800;font-size:14px;text-decoration:none}
+.small{font-size:13px}
+.toggle{border:0;border-radius:12px;min-height:44px;padding:8px 16px;font-weight:800;font-size:14px}
+
+/* skin 1: chat bubbles */
+.s1{background:#ECE5F7;color:#22183F}
+.s1 .tag{background:#5B3FD6;color:#fff;padding:5px 14px;border-radius:999px;justify-self:start}
+.s1 .tldr{background:#5B3FD6;color:#fff;border-radius:22px 22px 6px 22px;justify-self:end;max-width:46em}
+.s1 .upd{background:#fff;border:2px dashed #7B5CF5}
+.s1 .num,.s1 .panel,.s1 .wl div,.s1 .stance div,.s1 .xtra div{background:#fff;border-radius:22px 22px 22px 6px;box-shadow:0 2px 0 #D3C6F0}
+.s1 .num b,.s1 .k{color:#4B2FC4}
+.s1 .card{background:#fff;color:#22183F;border-radius:20px 20px 20px 6px;box-shadow:0 2px 0 #D3C6F0}
+.s1 .card:nth-child(even){background:#DDD2F7;border-radius:20px 20px 6px 20px}
+.s1 .card .zh{color:#4B2FC4}
+.s1 .turn{background:#fff;border:2px solid #7B5CF5}
+.s1 .btn,.s1 .toggle{background:#5B3FD6;color:#fff}
+
+/* skin 2: felt craft */
+.s2{background:#F6ECDD;color:#22355F}
+.s2 h2,.s2 .panel h3{font-family:'Nunito','Noto Sans TC',sans-serif}
+.s2 .tag{color:#A33F1C;font-family:'Nunito',sans-serif;font-size:15px}
+.s2 .tldr{background:#22355F;color:#F6ECDD;outline:2px dashed #C9B49A;outline-offset:-8px}
+.s2 .num,.s2 .panel,.s2 .wl div,.s2 .stance div,.s2 .turn,.s2 .upd,.s2 .xtra div{background:#FFF8EE;border:2px dashed #C9B49A;box-shadow:0 4px 0 #E2D3BC}
+.s2 .num b{color:#A33F1C}
+.s2 .k{color:#22355F;text-decoration:underline 2px dashed #C24F26;text-underline-offset:3px}
+.s2 .card{background:#FFF8EE;color:#22355F;border:2px dashed #C9B49A}
+.s2 .card:nth-child(3n+2){background:#F3DCCB}
+.s2 .card .zh{color:#A33F1C}
+.s2 .btn,.s2 .toggle{background:#C24F26;color:#fff}
+
+/* skin 3: retro pixel */
+.s3{background:#1B1F3B;color:#EEF1FF}
+.s3 .tag{font-family:'Press Start 2P',monospace;font-size:11px;color:#7CFFB2;line-height:1.8}
+.s3 h2{color:#FFD84D}
+.s3 h2 .zh{color:#fff}
+.s3 .tldr{background:#262B52;border:3px solid #7CFFB2;box-shadow:4px 4px 0 #7CFFB2;border-radius:4px}
+.s3 .upd,.s3 .panel,.s3 .wl div,.s3 .stance div,.s3 .xtra div{background:#262B52;border:3px solid #3C4380;border-radius:4px}
+.s3 .num{background:#262B52;border:3px solid #FFD84D;border-radius:4px}
+.s3 .num b{color:#FFD84D;font-family:'Press Start 2P',monospace;font-size:clamp(18px,2.6vw,24px);line-height:1.4}
+.s3 .k{color:#7CFFB2}
+.s3 .panel h3{color:#FFD84D}
+.s3 .card{background:#262B52;color:#EEF1FF;border:3px solid #3C4380;border-radius:4px}
+.s3 .card[aria-pressed=true]{border-color:#7CFFB2}
+.s3 .card .zh{color:#7CFFB2}
+.s3 .turn{background:#2E2A5E;border:3px solid #FFD84D;border-radius:4px}
+.s3 .btn,.s3 .toggle{background:#7CFFB2;color:#0E1230;border-radius:4px}
+.s3 a{color:#B9FFD6}
+
+/* skin 4: minibus / transit signage */
+.s4{background:#FFD23F;color:#1A1A1A}
+.s4 .tag{background:#1A1A1A;color:#FFD23F;padding:6px 14px;justify-self:start;border-radius:6px}
+.s4 h2 .zh{background:#E4002B;color:#fff;display:inline-block;padding:4px 12px;border-radius:6px}
+.s4 .tldr{background:#1A1A1A;color:#FFD23F;border-radius:10px}
+.s4 .num,.s4 .panel,.s4 .wl div,.s4 .stance div,.s4 .turn,.s4 .upd,.s4 .xtra div{background:#fff;border:3px solid #1A1A1A;border-radius:10px}
+.s4 .panel h3{background:#1A1A1A;color:#fff;margin:-20px -22px 12px;padding:10px 22px;border-radius:6px 6px 0 0}
+.s4 .num b{color:#1A1A1A}
+.s4 .num{border-left:12px solid #E4002B}
+.s4 .k{background:#FFE99A;padding:0 3px}
+.s4 .card{background:#fff;color:#1A1A1A;border:3px solid #1A1A1A}
+.s4 .card .zh{color:#B8001F}
+.s4 .btn,.s4 .toggle{background:#E4002B;color:#fff}
+
+/* skin 5: bento grid */
+.s5{background:#F2F2F7;color:#1C1C1E}
+.s5 h2{letter-spacing:-1px}
+.s5 .tag{color:#3A3A3C}
+.s5 .tldr{background:#1C1C1E;color:#fff;border-radius:28px}
+.s5 .num{border-radius:28px}
+.s5 .num:nth-child(1){background:#C7F0D8}.s5 .num:nth-child(2){background:#FFD6D1}.s5 .num:nth-child(3){background:#D6E4FF}
+.s5 .panel,.s5 .wl div,.s5 .stance div,.s5 .xtra div,.s5 .upd{background:#fff;border-radius:24px}
+.s5 .k{color:#0A5C36}
+.s5 .card{background:#fff;color:#1C1C1E;border-radius:22px}
+.s5 .card:nth-child(4n+2){background:#C7F0D8}.s5 .card:nth-child(4n+3){background:#FFD6D1}.s5 .card:nth-child(4n){background:#D6E4FF}
+.s5 .card .zh{color:#3A2C9E}
+.s5 .turn{background:#1C1C1E;color:#fff;border-radius:28px 28px 28px 8px}
+.s5 .btn,.s5 .toggle{background:#1C1C1E;color:#fff}
+
+.s3 .num b{font-size:clamp(17px,2.1vw,24px);line-height:1.3;white-space:nowrap}
+/* end sections */
+.bank{background:#fff}
+.bank h2,.time h2,.quiz h2{font-size:clamp(28px,4.5vw,42px);font-weight:900;margin-bottom:18px}
+.ex-list{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:12px}
+.ex-list li{padding:14px 16px;border-radius:14px;background:#F2F2F7;display:grid;gap:4px}
+.ex-list .g{font-size:12px;font-weight:800;color:#4338CA}
+.time{background:#FFF4F7}
+.steps{display:grid;gap:10px}
+.step{display:grid;grid-template-columns:8.5em 1fr;gap:14px;background:#fff;border-radius:14px;padding:12px 16px}
+.step b{color:#B4235F}
+.step small{display:block;color:#475569;font-size:14px}
+@media(max-width:520px){.step{grid-template-columns:1fr;gap:2px}}
+.quiz{background:#1B2A4A;color:#fff}
+.quiz .wrap{display:grid;gap:18px}
+.q{background:#24365C;border-radius:18px;padding:18px}
+.q p{font-weight:700;font-size:17px;margin-bottom:12px}
+.opts{display:flex;flex-wrap:wrap;gap:10px}
+.opt{border:2px solid #5A6C94;background:transparent;color:#fff;border-radius:12px;min-height:44px;padding:8px 16px;font-weight:700;font-size:15px;transition:transform 160ms var(--e-out),background-color 200ms ease,border-color 200ms ease}
+.opt.ok{background:#10B981;border-color:#10B981;color:#04281C}
+.opt.no{background:#F43F5E;border-color:#F43F5E;color:#2A0510}
+.fb{font-size:14px;margin-top:10px;min-height:1.5em;color:#C7F9DA}
+.score{display:flex;gap:18px;align-items:center;flex-wrap:wrap;background:#fff;color:var(--ink);border-radius:20px;padding:16px}
+.score b{display:block;font:900 clamp(26px,4vw,40px)/1.2 'Noto Sans TC',sans-serif}
+.score[hidden]{display:none}
+footer{background:#111827;color:#CBD5E1;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:10px}
+.pdf{min-height:48px;padding:10px 22px;border-radius:0;border:0;font-weight:800;font-size:16px;margin-top:18px;background:#FFD94A;color:#101A3C}
+.pdfmsg{font-size:14px;margin-top:8px;color:#fff}
+.ans{display:none}
+@media (prefers-reduced-motion:reduce){*{transition:none !important}}
+@media print{
+ h2{break-after:avoid}
+ .bank{break-before:page}
+ .entry .wrap{gap:14px}
+ .panel,.turn{padding-block:14px}
+ *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+ .nav,.toggle,.pdf,.pdfmsg,.card .hint,.score{display:none !important}
+ .card .zh{opacity:1 !important}
+ .entry{break-before:page}
+ .card,.panel,.num,.stance div,.turn,.step,.q,.ex-list li,.wl div,.xtra div{break-inside:avoid}
+ .band{padding-block:24px}
+ .entry.band{padding-block:18px}
+ .cover{height:100vh;display:flex;flex-direction:column;break-after:page}
+ .sky{flex:1;padding:44px 40px}
+ .cover h1{font-size:112px}
+ .sky{display:flex;flex-direction:column;padding-bottom:0}
+ .sea{position:static;flex:1;height:0;min-height:0;max-height:none;width:calc(100% + 80px);margin:24px -40px 0}
+ .dock{padding:28px 40px 44px}
+ .ans{display:block;font-size:14px;margin-top:8px;color:#C7F9DA}
+ h3{break-after:avoid}
+ .entry .wrap>div:has(>.wl),.entry .wrap>div:has(>.xtra),.entry .wrap>div:has(>.nums){break-inside:avoid}
+}
+
+/* on HKDSE Daily */
+.home-bar{background:#fff;color:#15172b;padding:0 max(4vw,16px);font-weight:800;font-size:16px}
+.home-bar a{display:inline-flex;align-items:center;gap:8px;min-height:48px;text-decoration:none}
+.home-bar svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.nav .scroll{flex-wrap:wrap;overflow:visible}
+.nav a{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:899px){.nav a{padding:6px 12px}}
+a.pdf{display:inline-flex;align-items:center;text-decoration:none}
+@media print{.home-bar{display:none !important}}
+</style>
+</head>
+<body>
+<div class="home-bar"><a href="../../#weekly"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg>HKDSE Daily</a></div>
+
+<header class="cover">
+  <div class="sky">
+    <div class="in">
+      <div class="brand">DSE Lexi 5** <span>by Buddy Gogo Education</span></div>
+      <h1>DSE Idea Tank</h1>
+      <p class="wk">本週論點庫<br>28 Dec 2026 – 3 Jan 2027</p>
+    </div>
+    <svg class="sea" viewBox="0 0 1440 700" preserveAspectRatio="xMaxYMax slice" role="img" aria-label="破邊洲六角柱石海蝕柱，海面有一隻獨木舟">
+<circle cx="700" cy="300" r="118" fill="#FF6B57"/>
+<path fill="#5C86F2" d="M0 566C120 520 210 536 330 508C470 476 560 540 760 566z"/>
+<path fill="#101A3C" d="M1236 145h39V640h-39z"/><path fill="#5C86F2" d="M1236 145h14V640h-14z"/><path fill="#1547D6" d="M1250 145h12V640h-12z"/><path fill="#fff" d="M1236 145l10 -12h20l10 12l-10 12h-20z"/><path stroke="#101A3C" stroke-width="3" d="M1236 563h39"/><path stroke="#101A3C" stroke-width="3" d="M1236 367h39"/><path stroke="#101A3C" stroke-width="3" d="M1236 591h39"/><path fill="#101A3C" d="M1275 140h41V640h-41z"/><path fill="#5C86F2" d="M1275 140h15V640h-15z"/><path fill="#1547D6" d="M1290 140h12V640h-12z"/><path fill="#fff" d="M1275 140l10 -12h20l10 12l-10 12h-20z"/><path stroke="#101A3C" stroke-width="3" d="M1275 557h41"/><path stroke="#101A3C" stroke-width="3" d="M1275 512h41"/><path stroke="#101A3C" stroke-width="3" d="M1275 450h41"/><path fill="#101A3C" d="M1316 123h30V640h-30z"/><path fill="#5C86F2" d="M1316 123h11V640h-11z"/><path fill="#1547D6" d="M1327 123h9V640h-9z"/><path fill="#fff" d="M1316 123l8 -9h15l8 9l-8 9h-15z"/><path stroke="#101A3C" stroke-width="3" d="M1316 401h30"/><path stroke="#101A3C" stroke-width="3" d="M1316 560h30"/><path stroke="#101A3C" stroke-width="3" d="M1316 290h30"/><path fill="#101A3C" d="M1346 84h40V640h-40z"/><path fill="#5C86F2" d="M1346 84h14V640h-14z"/><path fill="#1547D6" d="M1360 84h12V640h-12z"/><path fill="#fff" d="M1346 84l10 -12h20l10 12l-10 12h-20z"/><path stroke="#101A3C" stroke-width="3" d="M1346 584h40"/><path stroke="#101A3C" stroke-width="3" d="M1346 203h40"/><path stroke="#101A3C" stroke-width="3" d="M1346 180h40"/><path fill="#101A3C" d="M1386 84h35V640h-35z"/><path fill="#5C86F2" d="M1386 84h13V640h-13z"/><path fill="#1547D6" d="M1399 84h10V640h-10z"/><path fill="#fff" d="M1386 84l9 -10h18l9 10l-9 10h-18z"/><path stroke="#101A3C" stroke-width="3" d="M1386 567h35"/><path stroke="#101A3C" stroke-width="3" d="M1386 249h35"/><path stroke="#101A3C" stroke-width="3" d="M1386 317h35"/><path fill="#101A3C" d="M1421 59h38V640h-38z"/><path fill="#5C86F2" d="M1421 59h14V640h-14z"/><path fill="#1547D6" d="M1435 59h11V640h-11z"/><path fill="#fff" d="M1421 59l10 -11h19l10 11l-10 11h-19z"/><path stroke="#101A3C" stroke-width="3" d="M1421 391h38"/><path stroke="#101A3C" stroke-width="3" d="M1421 225h38"/><path stroke="#101A3C" stroke-width="3" d="M1421 104h38"/><path fill="#101A3C" d="M1459 49h41V640h-41z"/><path fill="#5C86F2" d="M1459 49h15V640h-15z"/><path fill="#1547D6" d="M1474 49h12V640h-12z"/><path fill="#fff" d="M1459 49l10 -12h20l10 12l-10 12h-20z"/><path stroke="#101A3C" stroke-width="3" d="M1459 505h41"/><path stroke="#101A3C" stroke-width="3" d="M1459 374h41"/><path stroke="#101A3C" stroke-width="3" d="M1459 274h41"/><path fill="#101A3C" d="M1130 384h30V640h-30z"/><path fill="#5C86F2" d="M1130 384h11V640h-11z"/><path fill="#1547D6" d="M1141 384h9V640h-9z"/><path fill="#fff" d="M1130 384l8 -9h15l8 9l-8 9h-15z"/><path stroke="#101A3C" stroke-width="3" d="M1130 442h30"/><path stroke="#101A3C" stroke-width="3" d="M1130 459h30"/><path stroke="#101A3C" stroke-width="3" d="M1130 582h30"/><path fill="#101A3C" d="M1160 328h31V640h-31z"/><path fill="#5C86F2" d="M1160 328h11V640h-11z"/><path fill="#1547D6" d="M1171 328h9V640h-9z"/><path fill="#fff" d="M1160 328l8 -9h16l8 9l-8 9h-16z"/><path stroke="#101A3C" stroke-width="3" d="M1160 401h31"/><path stroke="#101A3C" stroke-width="3" d="M1160 368h31"/><path stroke="#101A3C" stroke-width="3" d="M1160 591h31"/><path fill="#101A3C" d="M1191 281h24V640h-24z"/><path fill="#5C86F2" d="M1191 281h9V640h-9z"/><path fill="#1547D6" d="M1200 281h7V640h-7z"/><path fill="#fff" d="M1191 281l6 -7h12l6 7l-6 7h-12z"/><path stroke="#101A3C" stroke-width="3" d="M1191 431h24"/><path stroke="#101A3C" stroke-width="3" d="M1191 405h24"/><path stroke="#101A3C" stroke-width="3" d="M1191 406h24"/><path fill="#101A3C" d="M1215 239h28V640h-28z"/><path fill="#5C86F2" d="M1215 239h10V640h-10z"/><path fill="#1547D6" d="M1225 239h8V640h-8z"/><path fill="#fff" d="M1215 239l7 -8h14l7 8l-7 8h-14z"/><path stroke="#101A3C" stroke-width="3" d="M1215 379h28"/><path stroke="#101A3C" stroke-width="3" d="M1215 554h28"/><path stroke="#101A3C" stroke-width="3" d="M1215 598h28"/><path fill="#101A3C" d="M800 285h29V640h-29z"/><path fill="#5C86F2" d="M800 285h10V640h-10z"/><path fill="#1547D6" d="M810 285h9V640h-9z"/><path fill="#fff" d="M800 285l7 -9h14l7 9l-7 9h-14z"/><path stroke="#101A3C" stroke-width="3" d="M800 424h29"/><path stroke="#101A3C" stroke-width="3" d="M800 520h29"/><path stroke="#101A3C" stroke-width="3" d="M800 476h29"/><path fill="#101A3C" d="M829 225h26V640h-26z"/><path fill="#5C86F2" d="M829 225h9V640h-9z"/><path fill="#1547D6" d="M838 225h8V640h-8z"/><path fill="#fff" d="M829 225l6 -8h13l6 8l-6 8h-13z"/><path stroke="#101A3C" stroke-width="3" d="M829 476h26"/><path stroke="#101A3C" stroke-width="3" d="M829 348h26"/><path stroke="#101A3C" stroke-width="3" d="M829 338h26"/><path fill="#101A3C" d="M855 156h30V640h-30z"/><path fill="#5C86F2" d="M855 156h11V640h-11z"/><path fill="#1547D6" d="M866 156h9V640h-9z"/><path fill="#fff" d="M855 156l8 -9h15l8 9l-8 9h-15z"/><path stroke="#101A3C" stroke-width="3" d="M855 365h30"/><path stroke="#101A3C" stroke-width="3" d="M855 350h30"/><path stroke="#101A3C" stroke-width="3" d="M855 504h30"/><path fill="#101A3C" d="M885 102h35V640h-35z"/><path fill="#5C86F2" d="M885 102h13V640h-13z"/><path fill="#1547D6" d="M898 102h10V640h-10z"/><path fill="#fff" d="M885 102l9 -10h18l9 10l-9 10h-18z"/><path stroke="#101A3C" stroke-width="3" d="M885 446h35"/><path stroke="#101A3C" stroke-width="3" d="M885 488h35"/><path stroke="#101A3C" stroke-width="3" d="M885 503h35"/><path fill="#101A3C" d="M920 74h31V640h-31z"/><path fill="#5C86F2" d="M920 74h11V640h-11z"/><path fill="#1547D6" d="M931 74h9V640h-9z"/><path fill="#fff" d="M920 74l8 -9h16l8 9l-8 9h-16z"/><path stroke="#101A3C" stroke-width="3" d="M920 271h31"/><path stroke="#101A3C" stroke-width="3" d="M920 294h31"/><path stroke="#101A3C" stroke-width="3" d="M920 532h31"/><path fill="#101A3C" d="M951 81h30V640h-30z"/><path fill="#5C86F2" d="M951 81h11V640h-11z"/><path fill="#1547D6" d="M962 81h9V640h-9z"/><path fill="#fff" d="M951 81l8 -9h15l8 9l-8 9h-15z"/><path stroke="#101A3C" stroke-width="3" d="M951 477h30"/><path stroke="#101A3C" stroke-width="3" d="M951 282h30"/><path stroke="#101A3C" stroke-width="3" d="M951 215h30"/><path fill="#101A3C" d="M981 119h33V640h-33z"/><path fill="#5C86F2" d="M981 119h12V640h-12z"/><path fill="#1547D6" d="M993 119h10V640h-10z"/><path fill="#fff" d="M981 119l8 -10h16l8 10l-8 10h-16z"/><path stroke="#101A3C" stroke-width="3" d="M981 518h33"/><path stroke="#101A3C" stroke-width="3" d="M981 248h33"/><path stroke="#101A3C" stroke-width="3" d="M981 187h33"/><path fill="#101A3C" d="M1014 186h30V640h-30z"/><path fill="#5C86F2" d="M1014 186h11V640h-11z"/><path fill="#1547D6" d="M1025 186h9V640h-9z"/><path fill="#fff" d="M1014 186l8 -9h15l8 9l-8 9h-15z"/><path stroke="#101A3C" stroke-width="3" d="M1014 408h30"/><path stroke="#101A3C" stroke-width="3" d="M1014 431h30"/><path stroke="#101A3C" stroke-width="3" d="M1014 234h30"/><path fill="#101A3C" d="M1044 330h34V640h-34z"/><path fill="#5C86F2" d="M1044 330h12V640h-12z"/><path fill="#1547D6" d="M1056 330h10V640h-10z"/><path fill="#fff" d="M1044 330l8 -10h17l8 10l-8 10h-17z"/><path stroke="#101A3C" stroke-width="3" d="M1044 476h34"/><path stroke="#101A3C" stroke-width="3" d="M1044 462h34"/><path stroke="#101A3C" stroke-width="3" d="M1044 465h34"/><path fill="#101A3C" d="M736 503h20V640h-20z"/><path fill="#5C86F2" d="M736 503h7V640h-7z"/><path fill="#1547D6" d="M743 503h6V640h-6z"/><path fill="#fff" d="M736 503l5 -6h10l5 6l-5 6h-10z"/><path stroke="#101A3C" stroke-width="3" d="M736 544h20"/><path stroke="#101A3C" stroke-width="3" d="M736 587h20"/><path stroke="#101A3C" stroke-width="3" d="M736 553h20"/><path fill="#101A3C" d="M756 455h23V640h-23z"/><path fill="#5C86F2" d="M756 455h8V640h-8z"/><path fill="#1547D6" d="M764 455h7V640h-7z"/><path fill="#fff" d="M756 455l6 -7h12l6 7l-6 7h-12z"/><path stroke="#101A3C" stroke-width="3" d="M756 590h23"/><path stroke="#101A3C" stroke-width="3" d="M756 525h23"/><path stroke="#101A3C" stroke-width="3" d="M756 598h23"/><path fill="#101A3C" d="M779 420h27V640h-27z"/><path fill="#5C86F2" d="M779 420h10V640h-10z"/><path fill="#1547D6" d="M789 420h8V640h-8z"/><path fill="#fff" d="M779 420l7 -8h14l7 8l-7 8h-14z"/><path stroke="#101A3C" stroke-width="3" d="M779 590h27"/><path stroke="#101A3C" stroke-width="3" d="M779 549h27"/><path stroke="#101A3C" stroke-width="3" d="M779 593h27"/>
+<path fill="#1547D6" d="M0 566h1440v140H0z"/><path stroke="#5C86F2" stroke-width="4" stroke-linecap="round" d="M513 683h158"/><path stroke="#fff" stroke-width="5" stroke-linecap="round" d="M752 621h49"/><path stroke="#5C86F2" stroke-width="6" stroke-linecap="round" d="M426 627h171"/><path stroke="#5C86F2" stroke-width="6" stroke-linecap="round" d="M303 627h110"/><path stroke="#fff" stroke-width="5" stroke-linecap="round" d="M188 623h121"/><path stroke="#5C86F2" stroke-width="6" stroke-linecap="round" d="M160 664h78"/><path stroke="#fff" stroke-width="6" stroke-linecap="round" d="M633 645h81"/><path stroke="#fff" stroke-width="5" stroke-linecap="round" d="M165 660h176"/><path stroke="#5C86F2" stroke-width="5" stroke-linecap="round" d="M486 678h128"/><path stroke="#5C86F2" stroke-width="4" stroke-linecap="round" d="M1333 637h77"/><path stroke="#fff" stroke-width="5" stroke-linecap="round" d="M67 686h166"/><path stroke="#5C86F2" stroke-width="4" stroke-linecap="round" d="M267 677h184"/><path stroke="#5C86F2" stroke-width="5" stroke-linecap="round" d="M847 597h83"/><path stroke="#fff" stroke-width="5" stroke-linecap="round" d="M305 591h147"/><path stroke="#5C86F2" stroke-width="6" stroke-linecap="round" d="M928 663h83"/><path stroke="#5C86F2" stroke-width="5" stroke-linecap="round" d="M999 672h121"/><path stroke="#fff" stroke-width="4" stroke-linecap="round" d="M596 644h143"/><path stroke="#5C86F2" stroke-width="4" stroke-linecap="round" d="M772 689h176"/><path stroke="#5C86F2" stroke-width="4" stroke-linecap="round" d="M1022 627h86"/><path stroke="#5C86F2" stroke-width="6" stroke-linecap="round" d="M557 649h180"/><path stroke="#5C86F2" stroke-width="6" stroke-linecap="round" d="M129 684h131"/><path stroke="#5C86F2" stroke-width="5" stroke-linecap="round" d="M1359 588h118"/><path stroke="#5C86F2" stroke-width="5" stroke-linecap="round" d="M1368 619h164"/><path stroke="#fff" stroke-width="6" stroke-linecap="round" d="M601 627h85"/><path stroke="#5C86F2" stroke-width="5" stroke-linecap="round" d="M971 654h104"/><path stroke="#5C86F2" stroke-width="6" stroke-linecap="round" d="M560 643h113"/><path stroke="#5C86F2" stroke-width="5" stroke-linecap="round" d="M1379 686h131"/><path stroke="#fff" stroke-width="5" stroke-linecap="round" d="M1319 628h144"/><path stroke="#fff" stroke-width="6" stroke-linecap="round" d="M921 630h125"/><path stroke="#5C86F2" stroke-width="5" stroke-linecap="round" d="M1084 605h90"/><path stroke="#5C86F2" stroke-width="6" stroke-linecap="round" d="M579 672h60"/><path stroke="#5C86F2" stroke-width="6" stroke-linecap="round" d="M853 605h188"/><path stroke="#5C86F2" stroke-width="6" stroke-linecap="round" d="M861 622h181"/><path stroke="#5C86F2" stroke-width="6" stroke-linecap="round" d="M56 609h80"/><path stroke="#5C86F2" stroke-width="4" stroke-linecap="round" d="M1278 667h86"/><path stroke="#fff" stroke-width="5" stroke-linecap="round" d="M369 664h50"/><path stroke="#5C86F2" stroke-width="4" stroke-linecap="round" d="M339 590h74"/><path stroke="#fff" stroke-width="6" stroke-linecap="round" d="M371 645h89"/><path stroke="#5C86F2" stroke-width="5" stroke-linecap="round" d="M850 643h129"/><path stroke="#5C86F2" stroke-width="4" stroke-linecap="round" d="M1252 593h92"/><path stroke="#5C86F2" stroke-width="5" stroke-linecap="round" d="M765 584h129"/><path stroke="#fff" stroke-width="5" stroke-linecap="round" d="M839 598h180"/><path stroke="#5C86F2" stroke-width="4" stroke-linecap="round" d="M1126 662h117"/><path stroke="#5C86F2" stroke-width="6" stroke-linecap="round" d="M1116 649h126"/><path stroke="#5C86F2" stroke-width="5" stroke-linecap="round" d="M720 688h73"/><path stroke="#5C86F2" stroke-width="5" stroke-linecap="round" d="M1154 666h177"/>
+<path fill="#FF6B57" d="M600 566h200v9H600zM622 584h150v8H622zM650 602h98v7h-98zM674 620h50v6h-50z"/>
+<g transform="translate(880 640)"><path fill="#101A3C" d="M-6 -4L22 -48h20l22 44z"/><circle cx="33" cy="-60" r="13" fill="#101A3C"/><path stroke="#fff" stroke-width="6" stroke-linecap="round" d="M-34 -56L92 6"/><path fill="#FF6B57" stroke="#101A3C" stroke-width="5" stroke-linejoin="round" d="M-90 -12C-40 0 100 0 152 -12C120 26 -56 26 -90 -12z"/></g>
+</svg>
+  </div>
+  <div class="dock"><div>
+    <div class="chips" id="chips"></div>
+    <div>
+      <p class="say">新一年，論點都要升級。</p>
+      <p class="sub">五單上星期香港新聞，變成作文同口試用得着嘅論點、例子同詞彙。撳詞彙卡睇中文，最尾有小測驗。</p>
+      <a class="pdf" href="DSE-Idea-Tank-2026-12-28.pdf" download>下載 PDF 筆記</a>
+      <div class="meta"><span>As of 27 Dec 2026</span><span>Stories from 20–27 Dec 2026</span><span>5 stories · 60 phrase cards</span><span>收藏 / Share 俾同學</span></div>
+    </div>
+  </div></div>
+</header>
+
+<nav class="nav" aria-label="Sections"><div class="scroll" id="nav"></div></nav>
+
+<main id="entries"></main>
+
+<section class="band bank" id="bank">
+  <div class="wrap">
+    <h2>例子庫 · Example bank</h2>
+    <ul class="ex-list" id="exlist"></ul>
+  </div>
+</section>
+
+<section class="band time" id="timeline">
+  <div class="wrap">
+    <h2>時間線 · This week in order</h2>
+    <div class="steps" id="steps"></div>
+  </div>
+</section>
+
+<section class="band quiz" id="quiz">
+  <div class="wrap">
+    <h2>自我挑戰 · 5-question quiz</h2>
+    <div id="qs"></div>
+    <div class="score" id="score" hidden>
+      <div><b id="scoreText"></b><p>記得 Share 俾老 best。</p></div>
+    </div>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="wrap"><span>DSE Idea Tank · Week of 28 Dec 2026 · Buddy Gogo Education</span><span>@buddy.gogo.dse</span></div>
+</footer>
+
+<script>
+{
+const D = {"E": [{"id": "scams", "skin": "s1", "group": "科技與社交媒體 Tech & social media", "group_short": "Tech", "theme": "Technology and online safety", "zh": "資料外洩之後：精準詐騙兩個半月 173 宗投訴", "en": "After the leaks: 173 complaints about targeted scams", "short": "精準詐騙", "update": "Follow-up to last week's Entry 1 (proposed 48-hour data-breach rule). New this week: the privacy watchdog's complaint figures and a holiday warning about AI-written scam messages.", "tldr": "騙徒拎住你嘅真名、訂單同身份證號碼打嚟，AI 仲幫佢寫得似真人，聽到「退款」先停一停。", "nums": [["173", "complaints about targeted scams, 1 Oct–18 Dec 2026"], ["141", "enquiries in the same period"], ["HK$1.5M+", "the biggest single loss reported (smallest: about HK$2,000)"]], "bgzh": "個人資料私隱專員公署12月23日公布，由2026年10月1日至12月18日，共接獲173宗與「精準詐騙」有關的投訴及141宗查詢，涉款由約2,000元至超過150萬元不等。重災區包括電器、家品、航空及超市等行業的資料外洩。公署初步分析，10月以來的外洩主要源於三方面：應用程式介面（API）保安漏洞、密碼及權限管理薄弱（例如沒有多重認證），以及員工或用戶誤墮釣魚連結。12月24日，香港電腦保安事故協調中心（HKCERT）在電台節目提醒市民，聖誕及新年網購高峰期間，騙徒會利用外洩的身份證號碼和訂單紀錄度身訂造「劇本」，假冒客服以退款、缺貨或「重新核實身份」為名，騙取銀行資料和一次性驗證碼；騙徒更用人工智能寫出似真人的訊息，串錯字已不再是識破騙局的線索。中心呼籲市民「停一停、諗一諗」，經官方應用程式或網站核實，亦可用「防騙視伏器」查證可疑電話或網址。", "bgen": "On 23 Dec 2026, the [[Office of the Privacy Commissioner for Personal Data|個人資料私隱專員公署]] said it had received 173 complaints and 141 enquiries about [[targeted scams|精準詐騙]] between 1 Oct and 18 Dec 2026, with losses from about HK$2,000 to over HK$1.5 million. Badly hit sectors included electrical appliances, home furnishing, airlines and supermarkets. Scammers use leaked ID numbers and [[order histories|訂單紀錄]] to pose as customer service staff offering a refund, then ask for bank details and a [[one-time password|一次性驗證碼]]. On 24 Dec 2026, [[HKCERT|香港電腦保安事故協調中心]] warned that criminals now use AI to write [[phishing messages|釣魚訊息]] that sound human, so spelling mistakes no longer give a scam away. It urged people to check through official apps or websites, and the [[Scameter|防騙視伏器]] tool, before acting.", "deep": ["A leak and a scam are two different problems, but the victim pays for both. The company lost the data, yet the customer loses the money. The proposed [[48-hour notification rule|48小時通報規定]] will help only if people actually read the warning and act on it.", "Scam advice used to say \"look for bad spelling\". AI has made that advice out of date. The new defence is a habit, not a skill: [[verify through an official channel|經官方渠道核實]] every time, even when the caller knows your name.", "Whose voice is missing? Older shoppers who have just started buying online may not follow radio warnings or know what an [[OTP|一次性驗證碼]] is. Teens who help their grandparents shop online are part of the defence."], "wins": [["得益 Wins", "People who stop and check before they click; anti-scam tools such as Scameter.", "懂得停一停、先核實才回應的市民；「防騙視伏器」等防騙工具。"], ["受壓 Under pressure", "Shoppers whose data has leaked; companies that collect more data than they need.", "資料已外洩的網購人士；收集過多個人資料的公司。"]], "use": ["寫作：致編輯信（公司資料外洩後應負咩責任）、校報文章（教同學識破 AI 詐騙）、演講（向長者講網購防騙）", "口試：年輕人點樣幫屋企長輩防騙；網購平台應否少收集個人資料", "角度：個人警覺 vs 企業責任；方便 vs 私隱；科技令騙案更易定更難"], "cross": "網上購物 · 長者與科技 · AI 的好與壞", "v": [["targeted scam", "精準詐騙", "A targeted scam feels real because the caller already knows your order number."], ["leaked personal data", "外洩的個人資料", "Scammers build their stories from leaked personal data."], ["pose as customer service", "假冒客服", "The fraudster posed as customer service and offered a refund."], ["one-time password (OTP)", "一次性驗證碼", "Never read out a one-time password to someone who called you."], ["phishing link", "釣魚連結", "One click on a phishing link can hand over your login."], ["fraud script", "詐騙劇本", "Each fraud script is written around the victim's real purchase."], ["multi-factor authentication", "多重認證", "Multi-factor authentication stops many stolen passwords from working."], ["verify through official channels", "經官方渠道核實", "Hang up and verify through official channels."], ["fall victim to", "墮入（騙局）", "My aunt nearly fell victim to a fake refund call."], ["stop and think", "停一停、諗一諗", "Stop and think before you share any code."], ["security loophole", "保安漏洞", "The leak came from a security loophole in a shopping app."], ["lose money to fraudsters", "被騙去金錢", "Losses to fraudsters ranged from HK$2,000 to over HK$1.5 million."]], "st": [["For 支持", "Companies that leak data should pay, because customers cannot fix a loophole they never saw."], ["Against 反對", "Fines alone won't stop scams; many losses happen only when a victim hands over a code, so public education matters more."], ["中間派 Balanced", "Make firms collect less data and report leaks fast, and teach every family one rule: verify before you act."]], "turn": "Last month my grandma got a call from someone who knew exactly which rice cooker she had bought online. He said there was a refund and asked for a code from her phone. Luckily she called me first. What scares me is that these callers sound so real now, maybe because of AI. So I think shops should store less of our data, but we also need to teach older people to hang up and check. Kelvin, have you ever helped your family spot a scam?", "src": [["The Standard, 23 Dec 2026", "https://www.thestandard.com.hk/news/article/352175/Hong-Kong-logs-173-targeted-scam-complaints-with-losses-up-to-15m"], ["星島頭條, 23 Dec 2026", "https://www.stheadline.com/society/3651116"], ["Dimsum Daily, 24 Dec 2026", "https://www.dimsumdaily.hk/hk-cybersecurity-chief-warns-of-ai-driven-targeted-scams-as-christmas-and-new-year-online-shopping-rises/"]], "extra": null}, {"id": "poppinchau", "skin": "s2", "group": "推廣本地文化 Local culture & tourism", "group_short": "Culture", "theme": "Tourism and the countryside; environment", "zh": "破邊洲預約「放飛機」罰停訂半年", "en": "Book a slot at Po Pin Chau, skip it, and lose booking rights for six months", "short": "破邊洲禁放飛機", "update": null, "tldr": "訂咗位唔去，以後半年都冇得訂；聖誕首日已經有 550 人放飛機。", "nums": [["2,000", "daily visitor quota on peak days"], ["~550", "booked visitors who didn't turn up on 25 Dec 2026"], ["50–60%", "no-show rate in the first trial, Sep–Oct 2026"]], "bgzh": "漁農自然護理署為西貢萬宜地質步道破邊洲段推出第二階段實名預約，由2026年12月25日起至2027年4月，在周末、公眾假期及農曆新年假期實施，每日名額維持2,000個，暫時免費。首階段試行（2026年9月5日至10月7日）錄得五至六成「放飛機」，因此新階段規定：預約後無故缺席者半年內不得再預約；取消限期由48小時縮短至24小時；如當日懸掛三號或以上颱風信號則不會罰。12月25日首日約有1,740人預約，約730人在限期前取消，約550人缺席，連同即場入場者約1,200人到訪。破邊洲以約1.4億年前形成的六角形火山岩柱聞名，屬聯合國教科文組織世界地質公園一部分；當局擔心人潮造成步道侵蝕、踐踏植物、垃圾及懸崖安全問題。漁護署表示，政府擬於2027年中前完成修例，在高峰期收取低於100元的預約費。", "bgen": "From 25 Dec 2026 to April 2027, visitors to the Po Pin Chau section of the [[High Island Geo Trail|萬宜地質步道]] in Sai Kung must book a free slot on weekends and holidays, with a [[daily quota|每日名額]] of 2,000. The first trial in Sep–Oct 2026 had a [[no-show rate|缺席率]] of 50–60%, so anyone who misses a booking now faces a six-month [[booking ban|停止預約]], and the [[cancellation deadline|取消限期]] has been cut from 48 to 24 hours. On the first day, about 1,740 people booked, about 730 cancelled in time and about 550 did not turn up. The site is famous for 140-million-year-old [[hexagonal volcanic rock columns|六角形火山岩柱]] in a [[UNESCO Global Geopark|聯合國教科文組織世界地質公園]], and officials worry about [[trail erosion|步道侵蝕]], litter and cliff safety. The government plans a fee of under HK$100 during peak periods, with the law changed by mid-2027.", "deep": ["A free slot feels worth nothing, so people book \"just in case\". Each empty slot blocks someone else. This is a [[tragedy of the commons|公地悲劇]] problem: the scheme works by giving a free resource a small cost.", "Hong Kong spent years asking tourists to visit. Now one coastal spot needs a quota. [[Overtourism|過度旅遊]] is no longer only a Venice or Kyoto story, and the trade-off is access for many versus protection of a rock formation that cannot regrow.", "Hikers asked for more flexibility in bad weather. A rule that punishes someone for staying home on a wet, windy day may feel unfair, and fairness affects whether people [[comply|遵守]] at all."], "wins": [["得益 Wins", "The rocks and plants, which face fewer crowds; hikers who actually turn up, who get more slots.", "岩石和植物承受的人流減少；真正到訪的遠足人士有更多名額。"], ["受壓 Under pressure", "Visitors who book far ahead and then face bad weather; taxi drivers and shops that rely on big crowds.", "太早預約卻遇上惡劣天氣的遊客；依賴大量人流的的士司機和商戶。"]], "use": ["寫作：建議書（郊野公園點樣管理人流）、致編輯信（應唔應該收預約費）、旅遊雜誌文章（介紹香港地質公園）", "口試：香港應唔應該喺熱門景點限人數；點樣平衡推廣旅遊同保育", "角度：開放 vs 保育；免費 vs 收費；遊客體驗 vs 本地居民"], "cross": "旅遊業 · 環境保育 · 公德心", "v": [["real-name reservation", "實名預約", "Po Pin Chau uses real-name reservation on busy days."], ["daily quota", "每日名額", "The daily quota is 2,000 visitors on holidays."], ["no-show", "預約缺席（放飛機）", "About 550 no-shows left empty slots on Christmas Day."], ["booking ban", "停止預約", "A six-month booking ban should make people think twice."], ["cancellation deadline", "取消限期", "The cancellation deadline is now 24 hours before your slot."], ["crowd control", "人流管理", "Crowd control protects both hikers and the rocks."], ["overtourism", "過度旅遊", "Overtourism can damage the very sights tourists come to see."], ["trail erosion", "步道侵蝕", "Thousands of boots a day speed up trail erosion."], ["geopark", "地質公園", "Hong Kong's geopark holds rocks formed 140 million years ago."], ["hexagonal rock columns", "六角形岩柱", "The hexagonal rock columns look almost man-made."], ["reservation fee", "預約費", "A small reservation fee could cut no-shows."], ["leave no trace", "不留痕跡", "Leave no trace: take your rubbish home."]], "st": [["For 支持", "A booking ban is fair: an empty slot means someone else was turned away for nothing."], ["Against 反對", "Punishing people who stay home in bad weather may make hikers ignore the system altogether."], ["中間派 Balanced", "Keep the ban, but allow free cancellation when the Observatory issues a rainstorm warning."]], "turn": "I went to Po Pin Chau in October with my scout group, and honestly, the rocks look unreal, like giant pencils standing in the sea. But the path was so crowded that we had to queue to take a photo. So I support the booking ban. If you book and don't show up, you take a place from someone else. I'd just add one thing: people shouldn't be punished for staying home when the weather is dangerous. Chloe, would a fee stop you from going?", "src": [["SCMP, 25 Dec 2026", "https://scmp.com/news/hong-kong/society/article/3379328/hong-kong-hikers-welcome-po-pin-chau-no-show-ban-urge-weather-flexibility"], ["China Daily HK, 7 Dec 2026", "https://www.chinadailyhk.com/article/643851"], ["SCMP, 7 Dec 2026", "https://www.scmp.com/news/hong-kong/health-environment/article/3377086/hong-kong-penalise-po-pin-chau-no-shows-paid-reservation-plan-nears"]], "extra": null}, {"id": "ailm", "skin": "s3", "group": "校園生活 School life", "group_short": "School", "theme": "School life; technology in education", "zh": "教育局 2027 年推出學校專用 AI 語言模型", "en": "Hong Kong schools to get their own AI language model in 2027", "short": "學校專用 AI", "update": null, "tldr": "2027 年起學校有自家 AI 助教，問題係：佢幫你學，定幫你做晒？", "nums": [["2027", "launch of the schools' AI language model"], ["220+", "publicly funded schools piloting AI-assisted science lessons"], ["HK$500,000", "AI grant given to each publicly funded school in June 2026"]], "bgzh": "教育局12月23日回顧數字教育進展，表示正與香港教育城合作開發供中小學使用的大型語言模型，預計2027年推出，為不同學科提供可靠和安全的人工智能教學支援。由2026年4月起試行的科學科 AI 教學助理已獲參與學校正面評價，現時有超過220所公營學校為初中學生試行 AI 輔助科學教學。政府在優質教育基金預留20億元推動數字教育，其中約5億元撥作「AI 賦能學與教資助計劃」；每所公營中小學已於2026年6月獲50萬元津貼購買 AI 教學工具。教師須每三年完成最少30小時數字教育培訓，教育局承諾未來三年每年提供最少5萬個培訓名額。小學「資訊及創新科技」新科目將於2028/29學年在全港小學推行，第三屆數字教育周則定於2027年6月21日至26日舉行。", "bgen": "On 23 Dec 2026, the [[Education Bureau|教育局]] said it and [[Hong Kong Education City|香港教育城]] are building a [[large language model|大型語言模型]] for primary and secondary schools, to launch in 2027. It aims to give [[reliable and secure AI teaching support|可靠和安全的AI教學支援]] across subjects. A science [[AI teaching assistant|AI教學助理]] has been piloted since April 2026, and more than 220 publicly funded schools are trying AI-assisted science lessons for junior forms. Each publicly funded school received a HK$500,000 grant in June 2026 for AI tools, and teachers must complete at least 30 hours of [[digital education training|數字教育培訓]] every three years. A new primary subject, [[Information and Innovation Technology|資訊及創新科技]], will reach all primary schools from the 2028/29 school year.", "deep": ["A school-built model can be set up to filter content and follow school rules on student data, which is harder to control with public chatbots. The catch is [[data privacy|資料私隱]]: the eClass attack on 14 December showed that one shared platform can become one shared risk.", "The tool is only as good as the teacher using it. Training of 30 hours every three years sounds a lot, but AI tools change every few months. [[Teacher readiness|教師準備程度]] may matter more than the model itself.", "Whose voice is missing? Students. They will use the tool most, yet the plans talk about teachers, schools and funding. A student panel could say where AI helps learning and where it becomes [[a shortcut that skips thinking|跳過思考的捷徑]]."], "wins": [["得益 Wins", "Students who need extra help after class; teachers who can save time on routine tasks.", "放學後需要額外輔導的學生；可以減少重複工作的老師。"], ["受壓 Under pressure", "Teachers who must learn new tools quickly; students who may lean on AI instead of thinking.", "需要快速掌握新工具的老師；可能過度依賴 AI 而少了思考的學生。"]], "use": ["寫作：建議書（學校點樣善用 AI 助教）、議論文「AI 會令學生更聰明定更懶？」、致校長信（AI 使用守則）", "口試：學校應唔應該准學生用 AI 做功課；AI 可以取代補習嗎", "角度：效率 vs 獨立思考；公平（人人有 AI）vs 依賴；私隱 vs 方便"], "cross": "AI 與學習 · 補習文化 · 學生私隱", "v": [["large language model (LLM)", "大型語言模型", "A large language model can explain a topic in many ways."], ["AI teaching assistant", "AI教學助理", "The AI teaching assistant answers questions after school."], ["pilot scheme", "試行計劃", "Over 220 schools joined the pilot scheme."], ["digital literacy", "數碼素養", "Digital literacy now includes knowing when not to trust AI."], ["over-reliance on AI", "過度依賴AI", "Over-reliance on AI can weaken our writing skills."], ["academic integrity", "學術誠信", "Clear rules protect academic integrity."], ["personalised learning", "個人化學習", "Personalised learning lets each student work at their own pace."], ["professional development", "專業發展", "Teachers need regular professional development on AI."], ["safeguard student data", "保障學生資料", "The model must safeguard student data."], ["bridge the digital divide", "收窄數碼鴻溝", "A free school model could bridge the digital divide."], ["roll out", "推行", "The new subject will be rolled out from 2028/29."], ["think for yourself", "獨立思考", "AI should help us think for ourselves, not think for us."]], "st": [["For 支持", "A school AI gives every student the same help, not only those whose parents pay for tutors."], ["Against 反對", "If AI explains everything instantly, students may stop struggling with problems, and struggle is how we learn."], ["中間派 Balanced", "Use the model for feedback and practice, but keep tests and first drafts AI-free."]], "turn": "Our school joined the AI science pilot this year, and I used the chatbot to revise for my test on acids. It explained the same idea three different ways until I got it, which my textbook never does. But a few classmates just copied its answers into their worksheets. So I think the new school model is a good idea, as long as teachers set clear rules on when we can use it. Marcus, would you trust an AI to mark your essays?", "src": [["The Standard, 23 Dec 2026", "https://www.thestandard.com.hk/news/article/352171/Hong-Kong-to-launch-AI-language-model-for-schools-in-2027"]], "extra": {"label": "升級句 Level up", "lv3": "AI is good for students because it can help them study.", "lv5": "A school-built AI tutor could narrow the gap between students who can afford private tuition and those who cannot, provided it gives feedback rather than finished answers."}}, {"id": "northbound", "skin": "s4", "group": "消費與理財 Spending & money", "group_short": "Money", "theme": "Spending, travel and the local economy", "zh": "聖誕北上潮：平安夜 56 萬人次出境", "en": "Christmas exodus: half a million trips out on Christmas Eve", "short": "聖誕北上潮", "update": null, "tldr": "港人北上過節，旅客南下影相，香港變咗中轉站。", "nums": [["10.38M", "border trips expected over Christmas and New Year"], ["562,892", "residents' outbound trips on Christmas Eve, 24 Dec 2026"], ["169,986", "inbound trips by 9pm the same day"]], "bgzh": "政府節日安排跨部門工作小組及入境處12月23日估計，2026年12月24日至27日及12月31日至2027年1月3日兩段假期，海陸空口岸共有約1,038萬人次出入境，約883萬人次經陸路口岸，即約85%。12月25日聖誕節是陸路出境高峰，預計約76.9萬人次；入境高峰為12月27日，約74.4萬人次。入境處數字顯示，平安夜（12月24日）共有562,892人次香港居民出境；截至晚上9時入境人次為169,986，其中124,200人次為內地旅客。旅遊業議會表示，12月20日至29日約有1,900個旅行團出發，與去年相若，以大灣區短線團為主，附送演唱會門票等主題團尤其受歡迎；超過65%旅行團因燃油附加費高企而改乘高鐵。南下旅客則多到尖沙咀、中環及西九文化區看聖誕燈飾，有深圳旅客表示只打算花約500元，不會購物。", "bgen": "Hong Kong expected 10.38 million [[border crossings|出入境人次]] over the Christmas and New Year breaks (24–27 Dec 2026 and 31 Dec 2026–3 Jan 2027), about 85% through [[land control points|陸路口岸]]. On Christmas Eve alone, residents made 562,892 outbound trips, while 169,986 people had arrived by 9pm, including 124,200 mainland visitors. The Travel Industry Council said about 1,900 tour groups would leave between 20 and 29 Dec 2026, mostly [[short-haul tours|短線團]] to the [[Greater Bay Area|大灣區]], and over 65% would use the [[high-speed rail|高鐵]] because of high [[fuel surcharges|燃油附加費]]. Visitors coming south mainly wanted festive lights and harbour views; one day-tripper from Shenzhen planned to spend about HK$500 and do no shopping.", "deep": ["The numbers flow both ways, but the money may not. Residents spend their holiday cash in Shenzhen malls and restaurants, while many visitors come for photos rather than shopping. That gap is the heart of the [[northbound consumption|北上消費]] debate.", "Short holidays shape choices. A three-day break, high air fares and a fast train make the Greater Bay Area the easy option. This is about [[convenience and price|方便和價錢]], not only taste.", "Hong Kong now sells \"experiences\": lights, drone shows, the harbour. Free experiences draw crowds but bring less income for shops, so the city has to turn [[footfall into spending|人流轉化為消費]]."], "wins": [["得益 Wins", "Cross-border rail and coach operators; Shenzhen shops and restaurants; families who want a cheap, short trip.", "跨境鐵路和巴士營辦商；深圳商戶和食肆；想來一個平價短途旅行的家庭。"], ["受壓 Under pressure", "Local restaurants and shops in Hong Kong during a festive week; border staff and travellers stuck in long queues.", "節日期間香港本地的食肆和商店；人龍中的口岸人員和旅客。"]], "use": ["寫作：致編輯信（點樣令港人留港消費）、雜誌文章（北上過節攻略同反思）、建議書（向旅發局建議吸引旅客留港消費）", "口試：年輕人應唔應該北上消費；香港點樣吸引旅客多啲花錢", "角度：個人慳錢 vs 本地經濟；方便 vs 支持本地；體驗經濟 vs 購物經濟"], "cross": "本地經濟 · 大灣區生活圈 · 旅遊業", "v": [["head north", "北上", "Thousands of families headed north for Christmas."], ["northbound consumption", "北上消費", "Northbound consumption hurts some local restaurants."], ["border crossing", "過關／出入境人次", "Officials expected 10.38 million border crossings over the two breaks."], ["control point", "管制站／口岸", "The Shenzhen Bay control point was packed early on Christmas morning."], ["peak travel day", "出行高峰日", "Christmas Day was expected to be the peak travel day for leaving by land."], ["short-haul tour", "短線團", "Short-haul tours to the Greater Bay Area sold well."], ["fuel surcharge", "燃油附加費", "High fuel surcharges pushed tour groups onto the train."], ["day-tripper", "即日來回旅客", "One day-tripper from Shenzhen planned to spend only HK$500."], ["festive atmosphere", "節日氣氛", "Visitors came to soak up the festive atmosphere."], ["value for money", "物有所值", "Many people go north because meals feel better value for money."], ["keep spending local", "留港消費", "Small shops hope people will keep spending local over the holidays."], ["queue for ages", "排好耐隊", "Some travellers queued for about an hour at the border."]], "st": [["For 支持", "Going north is a sensible choice: families get more for their money on a short break."], ["Against 反對", "If every holiday dollar leaves the city, local shops and their staff lose out first."], ["中間派 Balanced", "People will always travel, so Hong Kong should compete on service and experiences, not complain."]], "turn": "On Christmas Day my family took the train to Shenzhen for hotpot and a movie, and the queue at the border took almost an hour. My dad says it's still cheaper than eating out in Mong Kok. I get that, but my aunt runs a small café in Sham Shui Po, and she said the holiday was really quiet. Maybe Hong Kong can't win on price, but it can win on experiences that you can only get here. Angela, what would make you stay in Hong Kong for a holiday?", "src": [["SCMP, 23 Dec 2026", "https://www.scmp.com/news/hong-kong/society/article/3379089/hong-kong-braces-1038-million-border-crossings-over-christmas-and-new-year"], ["SCMP, 24 Dec 2026", "https://www.scmp.com/news/hong-kong/society/article/3379230/christmas-best-time-hong-kong-visitors-revel-citys-festive-vibes"], ["RTHK, 24 Dec 2026", "https://news.rthk.hk/rthk/en/component/k2/1882700-20261224.htm"], ["The Standard, 25 Dec 2026", "https://www.thestandard.com.hk/news/article/352312/Massive-crowds-pack-Hong-Kong-land-borders-as-Christmas-travelers-head-north"]], "extra": null}, {"id": "flu", "skin": "s5", "group": "健康生活 Healthy living", "group_short": "Health", "theme": "Health and lifestyle", "zh": "冬季流感季開始　高峰或延至農曆新年", "en": "Winter flu season arrives and may last until Lunar New Year", "short": "冬季流感", "update": null, "tldr": "流感又嚟，打針、戴口罩、瞓夠覺，唔好病住溫書。", "nums": [["9.18%", "of respiratory samples positive for flu, week ending 19 Dec 2026 (baseline 4.94%)"], ["1.88M", "flu jabs given under the 2026/27 programmes"], ["~20%", "vaccine uptake for children aged 6 months to under 2"]], "bgzh": "衞生署衞生防護中心12月23日表示，本港流感活躍程度自11月下旬起連續四星期上升，已進入冬季流感季節，預計會持續高企至農曆新年。截至12月19日的一星期，呼吸道樣本流感病毒陽性比率為9.18%，高於基線水平4.94%；公立醫院流感入院率為每1萬人0.49宗，高於基線的0.27宗。今年夏季流感季於6月下旬開始，9月初見頂後一度回落，11月下旬再迅速上升。2026/27年度疫苗計劃至今已接種約188萬劑，學校外展接種已在約2,260所學校完成，比去年早約兩星期；但6個月至未滿2歲幼兒的接種率只有約兩成，較去年同期跌2.6個百分點。全港約270個公營服務點及3,300多個地點提供流感疫苗，中心呼籲所有6個月或以上人士盡快接種，有呼吸道徵狀應戴口罩及早求醫。", "bgen": "On 23 Dec 2026, the [[Centre for Health Protection|衞生防護中心]] said Hong Kong had entered the [[winter flu season|冬季流感季節]] after four weeks of rising activity, and that it may stay high until [[Lunar New Year|農曆新年]]. In the week ending 19 Dec 2026, 9.18% of [[respiratory samples|呼吸道樣本]] tested positive for flu, almost double the [[baseline level|基線水平]] of 4.94%, and hospital flu admissions also rose above baseline. About 1.88 million flu jabs have been given this season, and the [[school outreach vaccination|學校外展接種]] programme finished at about 2,260 schools, two weeks earlier than last year. However, only about one in five children aged six months to under two has been vaccinated. The centre urged everyone aged six months or above to get a [[flu jab|流感疫苗]] and to wear a mask when they have symptoms.", "deep": ["Hong Kong usually has a summer and a winter flu season. This year the summer season began in late June, so the winter wave arrives with little break, and back-to-back seasons put steady pressure on [[public hospitals|公立醫院]].", "School outreach worked well, but toddlers' uptake fell. The people most at risk depend on adults to decide for them, so [[vaccine hesitancy|疫苗猶豫]] among parents matters more than among teens.", "For DSE students, the flu season overlaps with mock exams. Sleep, hand washing and staying home when sick are part of [[exam preparation|應試準備]], not a distraction from it."], "wins": [["得益 Wins", "People who get vaccinated early; schools that finished outreach jabs before the peak.", "及早接種疫苗的人；在高峰前完成外展接種的學校。"], ["受壓 Under pressure", "Older people and young children; public hospital staff; students sitting mock exams.", "長者和幼兒；公立醫院醫護人員；正在應付模擬試的學生。"]], "use": ["寫作：校報文章（流感季點樣保持健康溫書）、演講（早會呼籲同學接種疫苗）、致編輯信（應否強制學童接種）", "口試：學校點樣減少流感傳播；學生壓力大時點樣照顧身體", "角度：個人選擇 vs 公共衞生；預防 vs 治療；溫書 vs 休息"], "cross": "學生健康 · 公共衞生 · 考試壓力", "v": [["flu season", "流感季節", "The winter flu season may last until Lunar New Year."], ["above baseline", "高於基線", "Flu activity is well above baseline."], ["seasonal flu jab", "季節性流感疫苗", "I got my seasonal flu jab at school in November."], ["vaccine uptake", "疫苗接種率", "Vaccine uptake among toddlers has fallen."], ["high-risk groups", "高風險群組", "Older people are among the high-risk groups."], ["respiratory symptoms", "呼吸道徵狀", "Wear a mask if you have respiratory symptoms."], ["outreach programme", "外展計劃", "The outreach programme brought nurses into 2,260 schools."], ["hospital admission rate", "入院率", "The hospital admission rate rose above normal levels."], ["build up immunity", "建立免疫力", "The vaccine takes about two weeks to build up immunity."], ["take sick leave", "請病假", "Take sick leave instead of spreading the virus in class."], ["hand hygiene", "手部衞生", "Good hand hygiene is cheap and works."], ["run-down", "身體虛弱、透支", "Pulling all-nighters before mocks leaves you run-down."]], "st": [["For 支持", "Schools should push flu jabs hard, because one sick student can spread the virus to a whole class."], ["Against 反對", "Vaccination should stay a family choice; pressure from schools can make hesitant parents more resistant."], ["中間派 Balanced", "Make jabs easy and free at school, and explain the facts clearly, but leave the final choice to families."]], "turn": "Our mock exams start in January, and last year I caught the flu right before my English paper. I could barely concentrate. So this year I got the jab at school, and I'm trying to sleep before midnight. I also think students shouldn't feel guilty about staying home when they're sick. Coming to school with a fever just spreads it around. Jasmine, do you think schools should give us a bit more flexibility during flu season?", "src": [["China Daily HK, 24 Dec 2026", "https://www.chinadailyasia.com/hk/article/644770"], ["The HK HUB, 24 Dec 2026", "https://thehkhub.com/hong-kong-winter-flu-season-2026/"]], "extra": {"label": "常犯錯誤 Common mistakes", "pairs": [["I caught a flu last week.", "I caught (the) flu last week."], ["The vaccine can protect us not to get sick.", "The vaccine can protect us from getting sick."], ["I am very sick, so I take a sick leave.", "I am ill, so I am taking sick leave."]]}}], "EX": [["Tech · 1 Oct–18 Dec 2026", "Hong Kong's privacy watchdog received 173 complaints about targeted scams (精準詐騙) in about 11 weeks."], ["Tech · 24 Dec 2026", "HKCERT warned that AI-written scam messages (AI撰寫的詐騙訊息) no longer contain the spelling mistakes people used to look for."], ["Culture · 25 Dec 2026", "On the first day of Po Pin Chau's no-show ban, about 550 booked hikers did not turn up (預約缺席)."], ["Culture · Sep–Oct 2026", "Po Pin Chau's first booking trial had a no-show rate of 50–60% (缺席率)."], ["Culture · 7 Dec 2026", "Officials plan a reservation fee (預約費) of under HK$100 for Po Pin Chau by mid-2027."], ["School · 23 Dec 2026", "The Education Bureau will launch a large language model for schools (學校專用大型語言模型) in 2027."], ["School · Jun 2026", "Each publicly funded school received HK$500,000 to buy AI teaching tools (AI教學工具)."], ["Money · 24 Dec 2026", "Residents made 562,892 outbound trips on Christmas Eve, while 169,986 inbound trips had been logged by 9pm (北上過節)."], ["Money · 20–29 Dec 2026", "Over 65% of outbound tour groups chose the high-speed rail because of high fuel surcharges (燃油附加費)."], ["Health · week ending 19 Dec 2026", "9.18% of respiratory samples tested positive for flu, almost double the baseline (高於基線)."]], "TL": [["7 Dec 2026", "漁護署公布破邊洲第二階段預約安排，缺席者停訂半年", "No-shows face a six-month booking ban; fee under HK$100 planned by mid-2027."], ["19 Dec 2026", "流感陽性比率升至 9.18%（截至當週）", "Almost double the baseline of 4.94%."], ["23 Dec 2026", "私隱專員公署公布精準詐騙投訴數字", "173 complaints and 141 enquiries since 1 Oct 2026."], ["23 Dec 2026", "衞生防護中心宣布進入冬季流感季節", "Flu activity expected to stay high until Lunar New Year."], ["23 Dec 2026", "教育局公布 2027 年推出學校 AI 語言模型", "220+ schools piloting AI-assisted science lessons."], ["23 Dec 2026", "入境處預計聖誕新年假期 1,038 萬人次出入境", "About 85% through land control points."], ["24 Dec 2026", "HKCERT 提醒網購高峰慎防 AI 精準詐騙", "AI makes scam messages sound human."], ["24 Dec 2026", "平安夜 562,892 人次香港居民出境", "169,986 inbound trips by 9pm."], ["25 Dec 2026", "破邊洲「放飛機」罰則首日，約 550 人缺席", "About 1,740 booked; about 1,200 visited."], ["21–26 Jun 2027", "第三屆數字教育周", "Third Digital Education Week."]], "Q": [["How many targeted-scam complaints did the privacy watchdog receive from 1 Oct to 18 Dec 2026?", ["73", "173", "1,730"], 1, "173 complaints, plus 141 enquiries."], ["What happens if you book a Po Pin Chau slot and don't turn up?", ["A HK$100 fine", "A six-month booking ban", "Nothing"], 1, "A six-month ban, unless a No. 3 typhoon signal or higher is in force."], ["Which phrase means 過度依賴AI?", ["over-reliance on AI", "digital literacy", "academic integrity"], 0, "\"Over-reliance\" means depending on something too much."], ["Why did over 65% of tour groups choose the high-speed rail this Christmas?", ["It was free", "High fuel surcharges on flights", "Airports were closed"], 1, "Travel agents pointed to high fuel surcharges."], ["\"Above baseline\" in a flu report means…", ["低於正常水平", "高於基線水平", "已經見頂"], 1, "Flu activity is higher than its normal level."]]};
+const E = D.E, EX = D.EX, TL = D.TL, Q = D.Q;
+const mk = (t) => t.replace(/\[\[(.+?)\|(.+?)\]\]/g, '<span class=k>$1 ($2)</span>');
+const $ = (id) => document.getElementById(id);
+const short = E.map(e => e.short);
+$('chips').innerHTML = E.map((e,i) => `<a class="chip" href="#${e.id}">${short[i]}</a>`).join('');
+$('nav').innerHTML = E.map((e,i) => `<a href="#${e.id}">${i+1} · ${short[i]}</a>`).join('') + '<a href="#bank">例子庫</a><a href="#timeline">時間線</a><a href="#quiz">小測驗</a>';
+
+const extra = (x) => !x ? '' : `<div><h3 style="font-size:22px;margin-bottom:12px">${x.label}</h3><div class="xtra">${x.lv3 ? `<div><b>Level 3：</b>${x.lv3}</div><div><b>Level 5**：</b>${x.lv5}</div>` : x.pairs.map(p => `<div><b>✗</b> ${p[0]}<br><b>✓</b> ${p[1]}</div>`).join('')}</div></div>`;
+
+$('entries').innerHTML = E.map((e,i) => `
+<section class="band entry ${e.skin}" id="${e.id}">
+ <div class="wrap">
+  <span class="tag">Story ${i+1} · ${e.group}</span>
+  <h2><span class="zh">${e.zh}</span>${e.en}</h2>
+  ${e.update ? `<p class="upd"><b>有咩新：</b>${e.update}</p>` : ''}
+  <p class="tldr">一句講晒：${e.tldr}</p>
+  <div><h3 style="font-size:22px;margin-bottom:12px">數字會說話</h3><div class="nums">${e.nums.map(n => `<div class="num"><b>${n[0]}</b><span>${n[1]}</span></div>`).join('')}</div></div>
+  <div class="grid2">
+   <div class="panel"><h3>背景</h3><p class="zhp">${e.bgzh}</p></div>
+   <div class="panel"><h3>Background</h3><p>${mk(e.bgen)}</p></div>
+  </div>
+  <div class="grid2">
+   <div class="panel"><h3>睇深一層 · Why it matters</h3><ul>${e.deep.map(d => `<li>${mk(d)}</li>`).join('')}</ul></div>
+   <div class="panel"><h3>點用落作文同口試</h3><ul>${e.use.map(u => `<li>${u}</li>`).join('')}</ul><p class="small" style="margin-top:10px"><b>一題多用：</b>${e.cross}</p></div>
+  </div>
+  <div><h3 style="font-size:22px;margin-bottom:12px">誰得誰失</h3><div class="wl">${e.wins.map(w => `<div><h4>${w[0]}</h4><p>${w[1]}</p><p class="zhp" style="margin-top:6px">${w[2]}</p></div>`).join('')}</div></div>
+  <div>
+   <div class="src" style="justify-content:space-between;margin-bottom:12px"><h3 style="font-size:22px">詞彙卡 · Phrase cards <span class="small">（撳張卡睇中文）</span></h3><button class="toggle" data-all="${e.id}" aria-pressed="false">全部顯示中文</button></div>
+   <div class="cards">${e.v.map(v => `<button class="card" aria-pressed="false"><span class="en">${v[0]}</span><span class="zh">${v[1]}</span><span class="hint">撳一下睇中文</span><span class="ex">${v[2]}</span></button>`).join('')}</div>
+  </div>
+  <div class="grid2">
+   <div><h3 style="font-size:22px;margin-bottom:12px">企邊邊？ · Pick a side</h3><div class="stance">${e.st.map(s => `<div><b>${s[0]}</b><span>${s[1]}</span></div>`).join('')}</div></div>
+   <div><h3 style="font-size:22px;margin-bottom:12px">口試一分鐘 · One-minute turn</h3><p class="turn"><span class="who">Model turn · about 80 words</span>${e.turn}</p></div>
+  </div>
+  ${extra(e.extra)}
+  <div class="src">
+   <a class="btn" href="${e.src[0][1]}" target="_blank" rel="noopener">睇原文同新聞圖片 ↗</a>
+   <span class="small">Sources: ${e.src.map(s => `<a href="${s[1]}" target="_blank" rel="noopener">${s[0]}</a>`).join(' · ')}</span>
+  </div>
+ </div>
+</section>`).join('');
+
+$('exlist').innerHTML = EX.map(x => `<li><span class="g">${x[0]}</span><span>${x[1]}</span></li>`).join('');
+$('steps').innerHTML = TL.map(t => `<div class="step"><b>${t[0]}</b><span>${t[1]}<small>${t[2]}</small></span></div>`).join('');
+$('qs').innerHTML = Q.map((q,i) => `<div class="q" data-q="${i}"><p>${i+1}. ${q[0]}</p><div class="opts">${q[1].map((o,j) => `<button class="opt" data-o="${j}">${o}</button>`).join('')}</div><div class="fb" aria-live="polite"></div><p class="ans">答案：${q[1][q[2]]} · ${q[3]}</p></div>`).join('');
+
+
+document.addEventListener('click', (ev) => {
+  const card = ev.target.closest('.card');
+  if (card) { card.setAttribute('aria-pressed', card.getAttribute('aria-pressed') === 'true' ? 'false' : 'true'); return; }
+  const all = ev.target.closest('[data-all]');
+  if (all) {
+    const on = all.getAttribute('aria-pressed') !== 'true';
+    all.setAttribute('aria-pressed', on);
+    all.textContent = on ? '隱藏中文，自己估' : '全部顯示中文';
+    document.querySelectorAll(`#${all.dataset.all} .card`).forEach(c => c.setAttribute('aria-pressed', on));
+    return;
+  }
+  const opt = ev.target.closest('.opt');
+  if (opt) {
+    const box = opt.closest('.q');
+    if (box.dataset.done) return;
+    const q = Q[+box.dataset.q], pick = +opt.dataset.o;
+    box.dataset.done = pick === q[2] ? 'ok' : 'no';
+    box.querySelectorAll('.opt').forEach((b,j) => { if (j === q[2]) b.classList.add('ok'); else if (j === pick) b.classList.add('no'); });
+    box.querySelector('.fb').textContent = (pick === q[2] ? '啱晒，dope！ ' : '差少少！ ') + q[3];
+    const done = document.querySelectorAll('.q[data-done]');
+    if (done.length === Q.length) {
+      const right = document.querySelectorAll('.q[data-done=ok]').length;
+      $('scoreText').textContent = `${right} / ${Q.length} · ${right === Q.length ? '大癲！全中' : right >= 3 ? '世一記性，差少少就滿分' : '唔緊要，笑一個，再睇多次'}`;
+      $('score').hidden = false;
+    }
+  }
+});
+}
+</script>
+</body>
+</html>

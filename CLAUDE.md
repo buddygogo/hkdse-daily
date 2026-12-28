@@ -21,6 +21,8 @@ Stories taken down are remembered as fingerprints under `removed` in `archive.js
 - `archive.json`: every article and trend; `index.html` and `a/` are generated from it, so never edit those by hand
 - `python3 generate.py --build` rebuilds the site; `python3 check_data.py data.json` runs the quality gate
 - `idea_bank.py` + `idea_bank.json` + `ideas/`: the Idea Bank, brought in from the Buddy Gogo Instagram carousels
+- `weekly_tank.py` + `weekly.json` + `weekly/<Monday>/`: the Weekly Idea Tank, a full page and PDF for each week in its own section
+  (`#weekly`). Separate from the Idea Bank. Each week keeps its own poster cover and colours; how to add one is in `routine/weekly.md`
 - `make_carousel.py`: turns chosen stories into 7-slide Instagram carousels with Gemini cover prompts
 - `routine/carousels.md`: how both run every day
 - `.github/workflows/`: makes AI covers when `archive.json` changes on `main`. Never use news-site photos.

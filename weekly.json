@@ -1,0 +1,74 @@
+[
+ {
+  "date": "2026-12-28",
+  "end": "2027-01-03",
+  "stories": [
+   {
+    "id": "scams",
+    "short": "精準詐騙",
+    "zh": "資料外洩之後：精準詐騙兩個半月 173 宗投訴",
+    "en": "After the leaks: 173 complaints about targeted scams"
+   },
+   {
+    "id": "poppinchau",
+    "short": "破邊洲禁放飛機",
+    "zh": "破邊洲預約「放飛機」罰停訂半年",
+    "en": "Book a slot at Po Pin Chau, skip it, and lose booking rights for six months"
+   },
+   {
+    "id": "ailm",
+    "short": "學校專用 AI",
+    "zh": "教育局 2027 年推出學校專用 AI 語言模型",
+    "en": "Hong Kong schools to get their own AI language model in 2027"
+   },
+   {
+    "id": "northbound",
+    "short": "聖誕北上潮",
+    "zh": "聖誕北上潮：平安夜 56 萬人次出境",
+    "en": "Christmas exodus: half a million trips out on Christmas Eve"
+   },
+   {
+    "id": "flu",
+    "short": "冬季流感",
+    "zh": "冬季流感季開始　高峰或延至農曆新年",
+    "en": "Winter flu season arrives and may last until Lunar New Year"
+   }
+  ]
+ },
+ {
+  "date": "2026-12-21",
+  "end": "2026-12-27",
+  "stories": [
+   {
+    "id": "privacy",
+    "short": "私隱 48 小時",
+    "zh": "私隱條例擬強制 48 小時通報資料外洩",
+    "en": "Hong Kong plans a 48-hour rule for reporting data leaks"
+   },
+   {
+    "id": "carnival",
+    "short": "嘉年華 4 部機",
+    "zh": "友邦嘉年華開幕只得四部機動遊戲",
+    "en": "Harbourfront carnival opens with only four rides"
+   },
+   {
+    "id": "glasses",
+    "short": "DSE 禁智能眼鏡",
+    "zh": "文憑試禁智能眼鏡入場",
+    "en": "DSE bans smart glasses from 2027"
+   },
+   {
+    "id": "xmas",
+    "short": "聖誕慳家",
+    "zh": "情侶聖誕消費轉趨保守",
+    "en": "Couples tighten their Christmas budgets"
+   },
+   {
+    "id": "jobs",
+    "short": "AI 人才荒",
+    "zh": "首季招聘意欲放緩　AI 技能最搶手",
+    "en": "Hiring cools, but AI skills are in demand"
+   }
+  ]
+ }
+]

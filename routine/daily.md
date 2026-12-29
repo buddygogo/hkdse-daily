@@ -55,6 +55,7 @@ Exact structure (valid JSON, no comments):
     {
       "platforms": ["tiktok", "ig"],
       "headline": "Emoji + trend headline",
+      "headline_zh": "Traditional Chinese translation of the headline, no emoji (shown under it in the Trending box)",
       "summary_html": "<p>...</p>",
       "summary_zh_html": "<p>...</p>",
       "causes": [ {"label": "...", "label_zh": "...", "text": "...", "text_zh": "..."} ],

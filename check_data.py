@@ -197,6 +197,8 @@ def check(articles, trends, archive, skip_ids=()):
         name = t.get("headline", t.get("id", "?"))[:60]
         if len(CJK.findall(t.get("summary_zh_html", ""))) < 80:
             errs.append(f"[trend {name}] summary_zh_html missing or too short")
+        if len(CJK.findall(t.get("headline_zh", ""))) < 4:
+            errs.append(f"[trend {name}] headline_zh missing (the Chinese headline shown in the Trending box)")
         errs += pair_errors(t, "trend " + name)
         if len(t.get("vocab", [])) < 8 or len(t.get("phrases", [])) < 8:
             errs.append(f"[trend {name}] needs 8+ vocab and 8+ phrases (same toolkit as articles)")

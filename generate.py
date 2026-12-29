@@ -229,6 +229,12 @@ def _excerpt(html: str, words: int = 38) -> str:
     return " ".join(parts[:words]) + ("…" if len(parts) > words else "")
 
 
+def _trend_zh(t: dict) -> str:
+    """The Chinese headline under a trend's English one."""
+    zh = t.get("headline_zh", "")
+    return f'<p class="trend-zh" lang="zh-Hant">{_h_esc(zh)}</p>' if zh and zh != _strip_emoji(_plain(t.get("headline", ""))).strip() else ""
+
+
 def build_trend_main_html(trends: list[dict]) -> str:
     """All social trends (shown when the Trending topic is open). Full text loads from a/<id>.html."""
     if not trends:
@@ -245,6 +251,7 @@ def build_trend_main_html(trends: list[dict]) -> str:
         items += f"""
     <article class="story trend-main-item c-trend" data-cat="trends">
       <h3 class="story-t" id="hl-{uid}">{_open_link(uid, _strip_emoji(_plain(t.get('headline', ''))))}</h3>
+      {_trend_zh(t)}
       <p class="excerpt">{_excerpt(t.get('summary_html', ''), 26)}</p>
       <div class="meta" id="meta-{uid}"><span>{plats}</span><span>{_nice_date(t.get('date', ''))}</span></div>
       <div id="body-{uid}" data-src="a/{uid}.html" hidden></div>
@@ -494,6 +501,7 @@ CSS = """
     .trend-row:first-of-type { border-top: 0; }
     .trend-row .story-t { font-size: 1.1rem; }
     .trending-box .see-all { width: 100%; margin-top: 0.6rem; background: var(--bg); }
+    .trend-zh { font-family: var(--f-zh, "Noto Sans HK", sans-serif); font-size: 1.05rem; line-height: 1.6; text-wrap: balance; }
     .trends-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
     .trend-main-item { background: var(--soft); border-radius: var(--r); padding: 1.25rem; display: grid; gap: 0.6rem; align-content: start; }
     .trend-main-item .story-t { font-size: 1.2rem; }
@@ -2007,7 +2015,7 @@ def build_topic_nav(articles: list[dict], trends: list[dict]) -> str:
 
 def build_trending(trends: list[dict]) -> str:
     rows = "".join(
-        f'<div class="story trend-row"><h3 class="story-t">{_open_link(t.get("id"), _strip_emoji(_plain(t.get("headline", ""))))}</h3>'
+        f'<div class="story trend-row"><h3 class="story-t">{_open_link(t.get("id"), _strip_emoji(_plain(t.get("headline", ""))))}</h3>{_trend_zh(t)}'
         f'<div class="meta"><span>{_nice_date(t.get("date", ""))}</span><span>4 essay angles</span></div></div>'
         for t in trends[:5]
     )
@@ -2018,7 +2026,7 @@ def build_trending(trends: list[dict]) -> str:
 # ── IDEA BANK (the Buddy Gogo Instagram carousels, brought in by idea_bank.py) ─────────
 
 _KIND = {"ideas": "Topic ideas", "phrases": "Phrase bank", "examples": "Example bank", "speaking": "Speaking",
-         "upgrade": "Better words", "notes": "Notes", "quiz": "Quiz"}
+         "angles": "Angle bank", "upgrade": "Better words", "notes": "Notes", "quiz": "Quiz"}
 IDEAS: list[dict] = []
 
 

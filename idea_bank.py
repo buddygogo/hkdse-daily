@@ -6,7 +6,7 @@
         ideas/<no>/, collects the phrases, and writes a draft to idea_draft.json.
     python3 idea_bank.py --covers FOLDER
         Draws the cover (slide 1) of every draft, in its own design, once the draft has its English line (cover_en). A Gemini
-        picture is used when FOLDER holds it as <asset id>.png/.webp/.jpg; an empty picture space shows the English line.
+        picture is used when FOLDER holds it as <asset id>.png/.webp/.jpg, or as cover-<no>.webp for an empty space; an empty picture space shows the English line.
     python3 idea_bank.py --publish
         Adds the drafts that idea_review.json passed to idea_bank.json. Then run: python3 generate.py --build
 
@@ -15,20 +15,27 @@ import glob
 import json
 import os
 import re
+import shutil
 import subprocess
 import sys
 from datetime import date
+from pathlib import Path
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 BANK, DRAFT, REVIEW = (os.path.join(HERE, f) for f in ("idea_bank.json", "idea_draft.json", "idea_review.json"))
 FONTS = os.path.expanduser("~/.cache/hkdse-fonts")
 KINDS = {"idea bank": "ideas", "phrase bank": "phrases", "example bank": "examples", "speaking": "speaking",
-         "upgrade room": "upgrade", "freebie": "notes", "quiz": "quiz"}
+         "upgrade room": "upgrade", "angle bank": "angles", "角度庫": "angles", "freebie": "notes", "quiz": "quiz"}
 CJK = "\u3400-\u9fff"
 # Lines that only make sense inside Instagram
 SWAPS = [(r"留言「[^」]*」[^<]*", "完整詞組喺下面"), (r"留言一句，我幫你升級", "試吓自己升級一句"), (r"，?tag 同學一齊挑戰", "，同學一齊挑戰"), (r"(\d\d / \d\d) →", r"\1 ↓"), (r"swipe 落去([^<→]*)→?", r"碌落去\1"), (r"SWIPE →", "↓"), (r"完整版喺免費筆記[^<]*", ""),
          (r"文末留言[^<]*", ""), (r"答案喺最後一頁", "答案喺後面"), (r" · PAPER 2", ""),
-         (r"<p[^>]*>Gemini cover prompt.*?</p>", "")]
+         (r"<p[^>]*>Gemini cover prompt.*?</p>", ""),
+         (r"向左滑 →", "向下睇 ↓"), (r"6/6 全中？留言 “5\*\*”[^<]*", "6/6 全中？你已經係 5** 級"), (r"留言你嘅答案，再揭答案 →", "諗好答案，再向下睇 ↓"),
+         (r"YOUR TURN · 留言話我知", "YOUR TURN"), (r"(你會揀邊 3 個角度寫？)留言[^<]*", r"\1"), (r"答案喺第 4–5 頁", "答案喺後面"),
+         (r"留言用其中一個(造句|詞組造句)", r"試用其中一個\1"), (r"留言你會揀邊個", "諗吓你會揀邊個"), (r"留言寫低你嘅預測", "寫低你嘅預測"),
+         (r"留言你答啱幾多題", "你答啱幾多題"), (r"留言你(拎到幾多分|嘅分數)", r"你\1"), (r"留言你嘅改寫", "寫低你嘅改寫"), (r"留言你嘅提議", "講出你嘅提議"), (r" · @dse\.buddy\.english", ""),
+         (r"Share 俾", "分享俾")]
 ASKS = re.compile(r"Comment\s*(?:<[^>]+>|\s)*[\"“]|留言\s*[A-Z]{3,}")       # a slide that only asks for comments is left out
 
 COLLECT = """()=>{
@@ -66,7 +73,8 @@ COVER = """([line, keys])=>{
   slot.style.boxSizing='border-box'; slot.style.padding='40px 52px'; slot.style.overflow='hidden';
   const d=slot.firstElementChild; let z=148; do{d.style.fontSize=z+'px';z-=4}while(z>60&&(d.scrollHeight>slot.clientHeight-80||d.scrollWidth>d.clientWidth));
  } else if(img){
-  if(getComputedStyle(img).marginTop==='0px')img.style.cssText='margin-top:7px;width:100%;height:500px;min-height:500px;display:block;object-fit:cover';
+  if(getComputedStyle(img).position==='absolute')return true;   // a small picture in the corner: the design keeps its own English title
+  if(getComputedStyle(img).marginTop==='0px'&&getComputedStyle(img).flexGrow==='0')img.style.cssText='margin-top:7px;width:100%;height:500px;min-height:500px;display:block;object-fit:cover';
   const b=img.getBoundingClientRect(), d=document.createElement('div');
   let t=esc(line);
   keys.forEach(k=>{const i=t.toLowerCase().indexOf(esc(k).toLowerCase()), n=esc(k).length; if(i>=0)t=t.slice(0,i)+`<b style="background:linear-gradient(transparent 9%,${fg} 9%);color:${bg};font-weight:inherit;padding:0 .16em;-webkit-box-decoration-break:clone;box-decoration-break:clone">`+t.slice(i,i+n)+'</b>'+t.slice(i+n)});
@@ -78,6 +86,13 @@ COVER = """([line, keys])=>{
  return !!(slot||img);}"""
 
 
+def _browser(p):
+    try:
+        return p.chromium.launch()
+    except Exception:                       # no Playwright browser on this computer: use Microsoft Edge
+        return p.chromium.launch(channel="msedge")
+
+
 def _font_links(head: str) -> str:
     """Local copies (npm @fontsource) of the Google fonts a slide asks for."""
     links = ""
@@ -86,11 +101,11 @@ def _font_links(head: str) -> str:
         pkg = os.path.join(FONTS, "node_modules", "@fontsource", slug)
         if not os.path.isdir(pkg):
             os.makedirs(FONTS, exist_ok=True)
-            subprocess.run(["npm", "i", "--silent", "--no-audit", "--prefix", FONTS, f"@fontsource/{slug}"], check=True)
+            subprocess.run([shutil.which("npm") or "npm", "i", "--silent", "--no-audit", "--prefix", FONTS, f"@fontsource/{slug}"], check=True)
         for w in sorted(set(re.findall(r"\b([1-9]00)\b", spec)) or {"400"}):
             for f in (f"{w}.css", f"{w}-italic.css"):
                 if os.path.exists(os.path.join(pkg, f)):
-                    links += f'<link rel="stylesheet" href="file://{pkg}/{f}">'
+                    links += f'<link rel="stylesheet" href="{Path(pkg, f).as_uri()}">'
     return links
 
 
@@ -117,9 +132,10 @@ def _read_slides(folder: str) -> dict:
         body = re.search(r"</helmet>(.*?)</x-dc>", h, re.S)
         if not body:
             continue
-        no = re.search(r"NO\.(\d+)", h) or re.search(r"<title>(\d+)", h)
+        no = re.search(r"^n(\d{3})-", os.path.basename(f)) or re.search(r"NO\.(\d+)", h) or re.search(r"<title>(\d+)", h)
         text = re.sub(r"<[^>]+>", " ", body[1])
-        n = re.search(r"P\.0(\d)", text) or re.search(r"\b0?(\d)\s*/\s*0?\d\b", text)
+        n = (re.search(r"^n\d+-(\d+)\.", os.path.basename(f)) or re.search(r"P\.0(\d)", text)
+             or re.search(r"\b(\d{1,2})\s*/\s*\d{1,2}\b", text))
         if no and n and (int(n[1]) == 1 or not ASKS.search(body[1])):
             out.setdefault(no[1], {})[int(n[1])] = h
     return out
@@ -133,7 +149,7 @@ def do_import(folder: str, canvas_file: str, day: str) -> None:
     draft = json.load(open(DRAFT, encoding="utf-8")) if os.path.exists(DRAFT) else []
     draft = [d for d in draft if d["no"] not in slides or d["no"] not in info]
     with sync_playwright() as p:
-        b = p.chromium.launch()
+        b = _browser(p)
         pg = b.new_page(viewport={"width": 1080, "height": 1350})
         for no in sorted(slides):
             if no in have or no not in info:
@@ -144,10 +160,10 @@ def do_import(folder: str, canvas_file: str, day: str) -> None:
             alt, found = [], {}
             for n in sorted(k for k in slides[no] if k > 1):
                 h = slides[no][n]
-                tmp = os.path.join(FONTS, "slide.html")
+                tmp = os.path.join(FONTS, f"slide-{os.getpid()}.html")
                 page = _page(h)
                 open(tmp, "w", encoding="utf-8").write(page)
-                pg.goto("file://" + tmp)
+                pg.goto(Path(tmp).as_uri())
                 pg.evaluate("document.fonts.ready.then(()=>1)")
                 d = pg.evaluate(COLLECT)
                 if d["over"]:
@@ -190,7 +206,7 @@ def do_covers(folder: str) -> None:
         if os.path.exists(f):
             items += json.load(open(f, encoding="utf-8"))
     with sync_playwright() as p:
-        pg = p.chromium.launch().new_page(viewport={"width": 1080, "height": 1350})
+        pg = _browser(p).new_page(viewport={"width": 1080, "height": 1350})
         for i in items:
             h = slides.get(i["no"], {}).get(1)
             if not h or not i.get("cover_en"):
@@ -199,12 +215,17 @@ def do_covers(folder: str) -> None:
             def picture(m):
                 hit = glob.glob(os.path.join(os.path.abspath(folder), "**", re.search(r"/_blob/(\w+)", m[0])[1] + ".*"), recursive=True)
                 if hit:
-                    return re.sub(r"/_blob/\w+", "file://" + hit[0], m[0])
+                    return re.sub(r"/_blob/\w+", Path(hit[0]).as_uri(), m[0])
                 return '<div data-picture-slot style="margin-top:26px;width:100%;height:500px;box-sizing:border-box;display:flex;align-items:center;background:rgba(127,127,127,.18)"></div>'
 
-            tmp = os.path.join(FONTS, "slide.html")
-            open(tmp, "w", encoding="utf-8").write(re.sub(r"<img[^>]*/_blob/\w+[^>]*>", picture, _page(h)))
-            pg.goto("file://" + tmp)
+            tmp = os.path.join(FONTS, f"slide-{os.getpid()}.html")
+            page = re.sub(r"<img[^>]*/_blob/\w+[^>]*>", picture, _page(h))
+            own = glob.glob(os.path.join(os.path.abspath(folder), f"cover-{i['no']}.*"))
+            if own:         # a picture for a cover that still has its empty "Cover picture" space
+                page = re.sub(r'<div data-picture-slot[^>]*?height: (\d+)px[^>]*>[^<]*</div>',
+                              lambda m: f'<img src="{Path(own[0]).as_uri()}" style="display:block;margin-top:1px;width:100%;height:{m[1]}px;object-fit:cover">', page)
+            open(tmp, "w", encoding="utf-8").write(page)
+            pg.goto(Path(tmp).as_uri())
             pg.evaluate("document.fonts.ready.then(()=>1)")
             ok = pg.evaluate(COVER, [i["cover_en"], i.get("cover_hl", [])])
             pg.wait_for_timeout(150)
@@ -252,7 +273,7 @@ def do_publish() -> None:
     keep = {i["no"] for i in bank}
     for f in glob.glob(os.path.join(HERE, "ideas", "*")):      # pictures of anything not published stay off the site
         if os.path.basename(f) not in keep:
-            subprocess.run(["rm", "-r", f])
+            shutil.rmtree(f)
     os.remove(DRAFT)
     os.remove(REVIEW)
 

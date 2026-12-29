@@ -1,0 +1,29 @@
+[
+  {
+    "headline": "Police Bust HK$120 Million Fraud Ring, Including Forged BIGBANG and TWINS Concert Tickets",
+    "score": 5,
+    "political": false,
+    "inappropriate": false,
+    "dse_question": "What should concert organisers and fans each do differently to make ticket scams less common?",
+    "cover_ok": true,
+    "reason": "Non-political anti-scam story; archive confirms BIGBANG's mid-November Kai Tak run, no contradiction or duplicate event."
+  },
+  {
+    "headline": "Hong Kong Wins First 'Most Promising Destination' Award for Middle Eastern Travellers",
+    "score": 4,
+    "political": false,
+    "inappropriate": false,
+    "dse_question": "Is it worth Hong Kong investing in facilities for a small but growing group of tourists? Explain your view.",
+    "cover_ok": true,
+    "reason": "Non-political tourism story, distinct award and facts from the archived Dubai-airport story, clear balanced essay question."
+  },
+  {
+    "headline": "🍽️ US Influencer's Queue-Jump Attempt at Central Restaurant Sparks Online Debate",
+    "score": 4,
+    "political": false,
+    "inappropriate": false,
+    "dse_question": "Should viewers trust viral confrontation videos, and who is responsible if a clip turns out to be staged?",
+    "cover_ok": true,
+    "reason": "Different venue and people from the archived egg-roll queue-jump trend; adds useful media-literacy angle on staged content."
+  }
+]

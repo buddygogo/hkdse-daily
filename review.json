@@ -1,29 +1,38 @@
 [
   {
-    "headline": "Police Bust HK$120 Million Fraud Ring, Including Forged BIGBANG and TWINS Concert Tickets",
-    "score": 5,
-    "political": false,
-    "inappropriate": false,
-    "dse_question": "What should concert organisers and fans each do differently to make ticket scams less common?",
-    "cover_ok": true,
-    "reason": "Non-political anti-scam story; archive confirms BIGBANG's mid-November Kai Tak run, no contradiction or duplicate event."
-  },
-  {
-    "headline": "Hong Kong Wins First 'Most Promising Destination' Award for Middle Eastern Travellers",
+    "headline": "More Than 330 Young Shuttlers Compete as Hong Kong's C Me Fly Badminton Scheme Eyes a Third Year",
     "score": 4,
     "political": false,
     "inappropriate": false,
-    "dse_question": "Is it worth Hong Kong investing in facilities for a small but growing group of tourists? Explain your view.",
+    "dse_question": "Should youth sport in Hong Kong rely on charity schemes like this, or should the government guarantee the funding instead? Explain your view.",
     "cover_ok": true,
-    "reason": "Non-political tourism story, distinct award and facts from the archived Dubai-airport story, clear balanced essay question."
+    "reason": "Clear, balanced charity-vs-public-funding example for the sport/funding theme; no political or inappropriate content; new event, not archived."
   },
   {
-    "headline": "🍽️ US Influencer's Queue-Jump Attempt at Central Restaurant Sparks Online Debate",
+    "headline": "Twins Mark 25 Years Together as Fan Demand Extends Their HKCEC Run to Six Nights",
+    "score": 2,
+    "political": false,
+    "inappropriate": false,
+    "dse_question": "Does the success of veteran acts like Twins help or hurt the development of new Cantopop talent in Hong Kong? Explain your view.",
+    "cover_ok": false,
+    "reason": "Headline/cover still assert unverified 'demand extended run to six nights,' contradicting cited source's own 'three shows' title; same flaw, reworded."
+  },
+  {
+    "headline": "Hong Kong Food Festival's Final Day Brings 30 Percent Gains for Some Vendors, Flat Sales for Others",
     "score": 4,
     "political": false,
     "inappropriate": false,
-    "dse_question": "Should viewers trust viral confrontation videos, and who is responsible if a clip turns out to be staged?",
+    "dse_question": "Do bargain-driven festivals like this one actually help small vendors, or mainly benefit big brands? Explain your view.",
     "cover_ok": true,
-    "reason": "Different venue and people from the archived egg-roll queue-jump trend; adds useful media-literacy angle on staged content."
+    "reason": "Fair, consistent cost-of-living example contrasting winners and losers at a discount event; no political or inappropriate issues; event not archived."
+  },
+  {
+    "headline": "🍲 'Flying Solo' Festive Dining Trend Has Hong Kong Comparing Notes on Threads",
+    "score": 4,
+    "political": false,
+    "inappropriate": false,
+    "dse_question": "Write a short article discussing whether Hong Kong's 'flying solo' festive dining trend reflects a genuine personal choice or hidden loneliness dressed up online.",
+    "cover_ok": true,
+    "reason": "Balanced social-trend piece on festive family obligations and online performance; calm, non-harmful tone; new trend, not in archive."
   }
 ]

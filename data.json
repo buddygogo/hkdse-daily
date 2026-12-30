@@ -1,490 +1,516 @@
 {
-  "articles": [
+ "articles": [
+  {
+   "source_name": "The Standard",
+   "source_url": "https://www.thestandard.com.hk/news/article/352326/More-than-330-young-shuttlers-take-to-the-court-as-C-Me-Fly-scheme-eyes-third-edition",
+   "published_date": "12 December 2026",
+   "headline": "More Than 330 Young Shuttlers Compete as Hong Kong's C Me Fly Badminton Scheme Eyes a Third Year",
+   "category": "sports",
+   "summary_html": "<p>More than 330 students from over 40 Hong Kong secondary and primary schools gathered at the Tseung Kwan O Sports Centre on 12 December for the latest <span class=\"bw\">inter-school tournament<span class=\"tip\"><span class=\"tip-en\">a sports competition played between different schools</span><span class=\"tip-zh\">校際比賽</span></span></span> under the C Me Fly Youth Sports and Arts Development Funding Scheme, with 60 badminton teams taking to the court across the day. The HK$8 million scheme is run by the China Merchants Foundation, a <span class=\"bw\">charitable foundation<span class=\"tip\"><span class=\"tip-en\">an organisation set up to give money to good causes rather than to make a profit</span><span class=\"tip-zh\">慈善基金會</span></span></span> that launched the initiative in 2025 to widen access to organised sport and arts training for young people across the city. Organisers said they are already planning a third edition after two years of strong demand from schools.</p><p>Behind the friendly atmosphere lies a serious goal: <span class=\"bw\">grassroots sports development<span class=\"tip\"><span class=\"tip-en\">building up participation and skill in a sport from the very start, among ordinary young players rather than elite athletes</span><span class=\"tip-zh\">基層體育發展</span></span></span>. Many of the competing schools have limited budgets for <span class=\"bw\">structured coaching<span class=\"tip\"><span class=\"tip-en\">organised, planned training sessions led by a qualified coach, rather than informal practice</span><span class=\"tip-zh\">有系統嘅教練訓練</span></span></span>, so a scheme that supplies equipment, court time and professional guidance free of charge can decide whether a school has a badminton team at all. For students juggling heavy <span class=\"bw\">extracurricular commitments<span class=\"tip\"><span class=\"tip-en\">activities and responsibilities outside normal lessons, such as clubs, sport or music</span><span class=\"tip-zh\">課外活動負擔</span></span></span> alongside schoolwork, a single well-organised tournament day is also far more realistic than a season-long league.</p><p>The scheme's growth raises a fair question about who should pay for youth sport in Hong Kong. Relying on a private <span class=\"bw\">corporate sponsor<span class=\"tip\"><span class=\"tip-en\">a company that provides money or support for an event or activity, usually in exchange for publicity</span><span class=\"tip-zh\">企業贊助商</span></span></span> means a programme's future depends on one donor's continued goodwill rather than guaranteed public funding, yet supporters argue that public money alone has never stretched far enough to reach every school. Either way, organisers point to the scheme's <span class=\"bw\">character-building value<span class=\"tip\"><span class=\"tip-en\">the way an activity helps develop good personal qualities such as discipline, teamwork and resilience</span><span class=\"tip-zh\">培養品格嘅價值</span></span></span> as proof that the investment, wherever it comes from, is paying off on and off the court.</p>",
+   "summary_zh_html": "<p>12月12日，超過330名學生分別來自全港40多間中學同小學，聚集喺將軍澳運動場，參加「全城S奇」青年體藝發展基金計劃下嘅最新一屆<span class=\"bwz\">校際比賽</span>，全日一共60支羽毛球隊落場比賽。呢個涉資800萬港元嘅計劃，由招商局慈善基金會呢個<span class=\"bwz\">慈善基金會</span>營運，喺2025年推出，目的係擴闊全港青少年接觸有系統體育同藝術訓練嘅機會。主辦方表示，經過兩年反應熱烈，已經喺籌備第三屆。</p><p>喺友好氣氛背後，其實藏住一個認真嘅目標：<span class=\"bwz\">基層體育發展</span>。好多參賽學校對<span class=\"bwz\">有系統嘅教練訓練</span>嘅預算都有限，所以一個免費提供器材、場地同專業指導嘅計劃，隨時決定一間學校究竟有冇羽毛球隊。對於要兼顧繁重<span class=\"bwz\">課外活動負擔</span>同功課嘅學生嚟講，一日式嘅賽事安排，亦遠比一整季嘅聯賽實際可行。</p><p>計劃不斷擴展，亦引出一個合理嘅問題：香港青少年體育究竟應該由邊個埋單。依靠一位私人<span class=\"bwz\">企業贊助商</span>，意味住計劃嘅前景取決於一位捐助者嘅持續善意，而唔係有保證嘅公共撥款；但支持者就認為，單靠公帑從來都唔夠惠及每一間學校。無論資金嚟自邊度，主辦方都指出計劃<span class=\"bwz\">培養品格嘅價值</span>，正好證明呢筆投資喺場內場外都有回報。</p>",
+   "image_scene": "Anonymous secondary school students in sports uniforms playing badminton across several courts inside a busy indoor sports centre in Tseung Kwan O, team benches and scoreboards visible, shuttlecocks in mid-air, other students watching from the sidelines. No readable text, logos or recognisable faces.",
+   "slides": {
+    "topic_en": "Charity-Funded School Sport",
+    "background_en": "Over 330 students from 40+ schools competed in a badminton tournament under an HK$8 million charity scheme now eyeing a third year.",
+    "background_zh": "超過330名學生嚟自40多間學校，參加800萬慈善計劃嘅羽毛球賽，籌備緊第三屆。",
+    "background_hl": "HK$8 million charity scheme now eyeing a third year",
+    "analysis_en": "The scheme covers coaching and court costs many schools cannot afford alone, but it also raises the question of who should fund youth sport long-term.",
+    "analysis_zh": "計劃承擔學校負擔唔起嘅教練同場地開支，但都帶出一個問題：體育長遠資金應由邊個負責。",
+    "analysis_hl": "who should fund youth sport long-term",
+    "support_en": "A free, well-run scheme like this gives every school an equal starting point, regardless of its own budget.",
+    "support_zh": "呢類免費、營運得宜嘅計劃，無論學校本身財政點樣，都可以畀佢哋一個平等嘅起步點。",
+    "support_hl": "gives every school an equal starting point",
+    "oppose_en": "A programme that depends on one donor's continued goodwill could vanish overnight if that company's priorities change.",
+    "oppose_zh": "一個取決於單一捐助者持續善意嘅計劃，一旦嗰間公司改變優先次序，隨時會一夜之間消失。",
+    "oppose_hl": "depends on one donor's continued goodwill",
+    "vocab5": [
+     {
+      "en": "grassroots sports development",
+      "zh": "基層體育發展"
+     },
+     {
+      "en": "structured coaching",
+      "zh": "有系統嘅教練訓練"
+     },
+     {
+      "en": "widen access",
+      "zh": "擴闊參與機會"
+     },
+     {
+      "en": "corporate sponsor",
+      "zh": "企業贊助商"
+     },
+     {
+      "en": "character-building value",
+      "zh": "培養品格嘅價值"
+     }
+    ],
+    "question_en": "Should youth sport in Hong Kong rely on charity schemes like this, or should the government guarantee the funding instead? Explain your view.",
+    "question_zh": "香港嘅青少年體育應唔應該依靠呢類慈善計劃，定係政府應該保證撥款？請解釋你嘅睇法。",
+    "question_hl": "rely on charity schemes like this"
+   },
+   "cover_text": {
+    "zh_kicker": "全城S奇",
+    "zh_title": [
+     "逾330人",
+     "羽毛球競技"
+    ],
+    "zh_hl": "330",
+    "zh_sub": "800萬計劃籌備第三屆",
+    "en": "Over 330 students competed in a charity-funded inter-school badminton tournament"
+   },
+   "cover_en": "grassroots sports development",
+   "vocab": [
     {
-      "source_name": "SCMP",
-      "source_url": "https://www.scmp.com/news/hong-kong/law-and-crime/article/3379273/police-arrest-119-over-scams-totalling-hk120m-including-fake-concert-tickets",
-      "published_date": "25 December 2026",
-      "headline": "Police Bust HK$120 Million Fraud Ring, Including Forged BIGBANG and TWINS Concert Tickets",
-      "category": "law",
-      "summary_html": "<p>Hong Kong police have concluded a ten-day, territory-wide operation against online fraud, arresting 119 people linked to 117 separate scam cases with combined losses of roughly HK$120 million. Officers said most of those detained were not the scams' masterminds but holders of <span class=\"bw\">stooge accounts<span class=\"tip\"><span class=\"tip-en\">ordinary bank accounts lent or sold to a fraud ring so it can receive and move stolen money quickly</span><span class=\"tip-zh\">被借出或出售予詐騙集團、用以接收及轉移贓款的普通銀行戶口</span></span></span>, people who lent or sold access to their own bank accounts for a modest fee.</p><p>One strand of the crackdown targeted a ring selling <span class=\"bw\">forged tickets<span class=\"tip\"><span class=\"tip-en\">fake copies of something official, made to look genuine</span><span class=\"tip-zh\">偽造成與真品一模一樣的假冒物品</span></span></span> for two of the city's biggest concerts this winter: BIGBANG's mid-November show at Kai Tak Stadium and TWINS' mid-December run in Wan Chai. Police seized 17 counterfeit tickets closely copying the official HK Ticketing design — convincing enough that several fans only discovered the fraud when they were <span class=\"bw\">turned away at the gate<span class=\"tip\"><span class=\"tip-en\">refused entry at the entrance to an event</span><span class=\"tip-zh\">於活動入口被拒絕進場</span></span></span>, tickets in hand, told that their printouts simply did not exist in the system.</p><p>Investigators traced many of the fake listings to posts on Threads and a <span class=\"bw\">secondhand marketplace<span class=\"tip\"><span class=\"tip-en\">an online platform where private users buy and sell used or unwanted items directly to each other</span><span class=\"tip-zh\">供私人用戶直接買賣二手或閒置物品的網上平台</span></span></span> app, where sellers offered tickets below face value to fans who had missed the official sale. Officers argue Hong Kong's concert-going boom has turned fan demand into a <span class=\"bw\">lucrative target<span class=\"tip\"><span class=\"tip-en\">something that offers a large, tempting profit to whoever exploits it</span><span class=\"tip-zh\">能帶來可觀利潤、容易惹人覬覦的目標</span></span></span>: whenever a popular act announces a date, a wave of scam listings follows within hours, feeding off a <span class=\"bw\">fandom economy<span class=\"tip\"><span class=\"tip-en\">the spending generated by devoted fans on concerts, merchandise and related events</span><span class=\"tip-zh\">由忠實粉絲花費於演唱會、周邊商品及相關活動所帶動的經濟活動</span></span></span> many young fans are still learning to navigate safely.</p><p>Police repeated their standing advice: buy only through <span class=\"bw\">official channels<span class=\"tip\"><span class=\"tip-en\">the approved, authorised way of doing something, as opposed to an unofficial or private route</span><span class=\"tip-zh\">經批准及授權嘅正規途徑，相對於非官方或私下途徑</span></span></span> such as the promoter's own ticketing site, and always <span class=\"bw\">verify<span class=\"tip\"><span class=\"tip-en\">to check that something is true, genuine or accurate before relying on it</span><span class=\"tip-zh\">喺依賴某事物之前，先核實其真實性、真確性或準確性</span></span></span> a private seller's identity and payment method before transferring money, ideally through a traceable platform rather than cash or a personal bank transfer. Anyone who has already paid for tickets from an unknown source, they added, should keep every message and receipt and report it immediately, since early reports make recovering funds far more likely.</p>",
-      "summary_zh_html": "<p>香港警方剛完成一項為期十日、全港性嘅網絡詐騙打擊行動，拘捕119人，涉及117宗獨立騙案，損失總額約1.2億港元。警方表示，大部分被捕人士並非騙案嘅主腦，而係<span class=\"bwz\">人頭戶口</span>嘅持有人——即係將自己嘅銀行戶口出借或出售俾詐騙集團，以換取微薄酬勞嘅人。</p><p>今次行動其中一條戰線，鎖定一個售賣今個冬季兩場大型演唱會<span class=\"bwz\">偽造門票</span>嘅集團：BIGBANG十一月中喺啟德體育園嘅演出，以及Twins十二月中喺灣仔嘅演唱會。警方檢獲十七張高度仿冒官方HK Ticketing設計嘅假票——仿真程度之高，令部分歌迷手持門票抵達場館，先至喺<span class=\"bwz\">於活動入口被拒絕進場</span>，被職員告知系統內根本冇呢張票嘅紀錄。</p><p>調查人員追查到，不少假票廣告源自Threads同一個<span class=\"bwz\">供私人用戶直接買賣二手或閒置物品的網上平台</span>App，賣家以低於票面價值嘅價錢，吸引錯過官方發售嘅歌迷購買。警方指出，香港日益蓬勃嘅演唱會市場，已經令歌迷需求變成一個<span class=\"bwz\">能帶來可觀利潤、容易惹人覬覦的目標</span>：每當人氣歌手公布演出日期，數小時內就會出現一波假票廣告，趁住唔少年輕歌迷仍未摸熟呢個<span class=\"bwz\">由忠實粉絲花費於演唱會、周邊商品及相關活動所帶動的經濟活動</span>嘅水有幾深。</p><p>警方重申一貫忠告：務必經<span class=\"bwz\">經批准及授權嘅正規途徑，相對於非官方或私下途徑</span>購票，例如主辦單位自己嘅售票網站；而喺過數畀私人賣家之前，亦都應該先<span class=\"bwz\">喺依賴某事物之前，先核實其真實性、真確性或準確性</span>對方身份同付款方式，最好透過可追蹤嘅平台，而唔係現金或私人過數。警方又補充，如果已經向來歷不明嘅人士購票，應保留所有訊息同收據，並盡快舉報，因為及早舉報，追回損失嘅機會會高得多。</p>",
-      "image_scene": "Police officers in uniform laying out seized printed concert tickets and mobile phones on a table inside a stadium's outer concourse at night, anonymous young fans in winter jackets queuing at turnstiles in the background, a stadium entrance and floodlights visible, overcast winter sky overhead.",
-      "slides": {
-        "topic_en": "Fake Concert Tickets and Fandom Scams",
-        "background_en": "Police arrested 119 people in a HK$120 million fraud sweep that included forged tickets for BIGBANG and TWINS concerts.",
-        "background_zh": "警方拘捕119人，搗破一宗涉款1.2億港元嘅詐騙案，當中包括BIGBANG同Twins演唱會嘅偽造門票。",
-        "background_hl": "forged tickets for BIGBANG and TWINS concerts",
-        "analysis_en": "Scammers now treat concert fandom as an easy target, selling fake tickets through social media before fans can reach the official site.",
-        "analysis_zh": "騙徒而家視演唱會粉絲為易下手嘅目標，喺歌迷未趕及上官方網站前，已經喺社交媒體兜售假票。",
-        "analysis_hl": "concert fandom as an easy target",
-        "support_en": "Faster police warnings and stricter ticket checks can stop a scam from spreading before it reaches thousands of fans.",
-        "support_zh": "警方加快發出警告，加上更嚴格嘅驗票機制，可以喺騙案擴散至數以千計歌迷之前及早制止。",
-        "support_hl": "stop a scam from spreading",
-        "oppose_en": "Official ticketing sites sell out within minutes, which pushes desperate fans toward risky private sellers in the first place.",
-        "oppose_zh": "官方售票網站幾分鐘內就售罄，反而逼使心急嘅歌迷一開始就轉向高風險嘅私人賣家。",
-        "oppose_hl": "pushes desperate fans toward risky private sellers",
-        "vocab5": [
-          {
-            "en": "stooge account",
-            "zh": "人頭戶口"
-          },
-          {
-            "en": "forged ticket",
-            "zh": "偽造門票"
-          },
-          {
-            "en": "official ticketing platform",
-            "zh": "官方售票平台"
-          },
-          {
-            "en": "verify a seller's identity",
-            "zh": "核實賣家身份"
-          },
-          {
-            "en": "fandom economy",
-            "zh": "追星經濟"
-          }
-        ],
-        "question_en": "What should concert organisers and fans each do differently to make ticket scams less common?",
-        "question_zh": "演唱會主辦方同歌迷各自應該做啲咩,先至可以減少門票詐騙嘅發生？",
-        "question_hl": "make ticket scams less common"
-      },
-      "cover_text": {
-        "zh_kicker": "追星詐騙",
-        "zh_title": [
-          "警破飛黨",
-          "拘119人"
-        ],
-        "zh_hl": "119人",
-        "zh_sub": "騙徒瞄準演唱會歌迷",
-        "en": "Police bust HK$120m fraud ring selling fake concert tickets"
-      },
-      "cover_en": "forged tickets",
-      "vocab": [
-        {
-          "phrase": "stooge account",
-          "zh": "人頭戶口",
-          "sample": "Police said most of those arrested had simply lent out a stooge account for a cut of the stolen money."
-        },
-        {
-          "phrase": "forged ticket",
-          "zh": "偽造門票",
-          "sample": "The forged ticket looked identical to a genuine one until staff scanned its code at the gate."
-        },
-        {
-          "phrase": "secondhand marketplace",
-          "zh": "二手交易平台",
-          "sample": "Scammers increasingly list fake concert tickets on a secondhand marketplace rather than a dedicated resale site."
-        },
-        {
-          "phrase": "face value",
-          "zh": "票面價值",
-          "sample": "Buyers were tempted by tickets priced well below face value."
-        },
-        {
-          "phrase": "fandom economy",
-          "zh": "追星經濟",
-          "sample": "Hong Kong's growing fandom economy has made concert tickets a new target for organised fraud."
-        },
-        {
-          "phrase": "official ticketing platform",
-          "zh": "官方售票平台",
-          "sample": "Fans are advised to buy only through the official ticketing platform, however frustrating the queue."
-        },
-        {
-          "phrase": "verify a seller's identity",
-          "zh": "核實賣家身份",
-          "sample": "Before transferring any money, always verify a seller's identity through a traceable channel."
-        },
-        {
-          "phrase": "traceable payment",
-          "zh": "可追蹤的付款方式",
-          "sample": "Police recommend using a traceable payment method rather than handing over cash to a stranger."
-        },
-        {
-          "phrase": "turned away at the gate",
-          "zh": "被拒於場外",
-          "sample": "Several fans were turned away at the gate once staff realised their tickets were fake."
-        },
-        {
-          "phrase": "report the fraud promptly",
-          "zh": "及時舉報詐騙",
-          "sample": "Victims who report the fraud promptly stand a far better chance of recovering their money."
-        },
-        {
-          "phrase": "lucrative target",
-          "zh": "有利可圖的目標",
-          "sample": "Big-name concerts have become a lucrative target for ticket fraud syndicates."
-        }
-      ],
-      "phrases": [
-        {
-          "en": "fell victim to an online scam",
-          "zh": "墮入網絡騙局",
-          "sample": "More than a hundred fans fell victim to an online scam before the ring was caught."
-        },
-        {
-          "en": "exploited a loophole in",
-          "zh": "利用制度的漏洞",
-          "sample": "The syndicate exploited a loophole in how second-hand listings are verified."
-        },
-        {
-          "en": "poses a growing risk to",
-          "zh": "構成日益嚴重的風險",
-          "sample": "Fake ticket listings pose a growing risk to first-time concertgoers."
-        },
-        {
-          "en": "acted swiftly to shut down",
-          "zh": "迅速採取行動取締",
-          "sample": "Police acted swiftly to shut down the ticket-fraud ring before the next big show."
-        },
-        {
-          "en": "left out of pocket",
-          "zh": "蒙受金錢損失",
-          "sample": "Dozens of fans were left out of pocket after buying tickets that never existed."
-        },
-        {
-          "en": "raises the question of how",
-          "zh": "引申出……的問題",
-          "sample": "The case raises the question of how ticketing platforms should protect first-come, first-served fans."
-        },
-        {
-          "en": "a cautionary tale for",
-          "zh": "一個警世故事，提醒",
-          "sample": "The scam serves as a cautionary tale for anyone buying tickets outside official channels."
-        },
-        {
-          "en": "undermines trust in",
-          "zh": "削弱對……的信任",
-          "sample": "Repeated scams undermine trust in online ticket resale altogether."
-        },
-        {
-          "en": "a sobering reminder that",
-          "zh": "一個令人警醒的提醒",
-          "sample": "The arrests are a sobering reminder that excitement can cloud good judgement."
-        },
-        {
-          "en": "falls short of protecting",
-          "zh": "未能充分保障",
-          "sample": "Critics say current safeguards fall short of protecting young, first-time buyers."
-        },
-        {
-          "en": "widens the gap between supply and demand",
-          "zh": "擴大供求缺口",
-          "sample": "Limited ticket allocations widen the gap between supply and demand that scammers then exploit."
-        }
-      ]
+     "phrase": "inter-school tournament",
+     "zh": "校際比賽",
+     "sample": "The inter-school tournament brought together sixty badminton teams in one day."
     },
     {
-      "source_name": "The Standard",
-      "source_url": "https://www.thestandard.com.hk/news/article/351944/HK-wins-first-Most-Promising-Destination-for-Middle-Eastern-Travelers-award",
-      "published_date": "21 December 2026",
-      "headline": "Hong Kong Wins First 'Most Promising Destination' Award for Middle Eastern Travellers",
-      "category": "global",
-      "summary_html": "<p>Hong Kong has won its first \"Most Promising Destination for Middle Eastern Travellers\" award, picking up the title at the 2026 Arabian Travel Awards ceremony in Dubai, the city's tourism board announced this week. Judges credited the city's <span class=\"bw\">tourism infrastructure<span class=\"tip\"><span class=\"tip-en\">the hotels, transport, venues and other facilities a destination needs to host visitors</span><span class=\"tip-zh\">旅遊目的地接待遊客所需嘅酒店、交通、場地等設施</span></span></span>, its packed calendar of <span class=\"bw\">mega-events<span class=\"tip\"><span class=\"tip-en\">very large events, such as major concerts or sports fixtures, able to draw visitors from abroad</span><span class=\"tip-zh\">能夠吸引海外旅客嘅大型活動，例如大型演唱會或體育賽事</span></span></span> such as major concerts and sports fixtures, and years of steady improvements to its <span class=\"bw\">Muslim-friendly<span class=\"tip\"><span class=\"tip-en\">designed or adapted to suit the needs and practices of Muslim visitors</span><span class=\"tip-zh\">為配合穆斯林旅客嘅需要同習慣而設計或調整</span></span></span> facilities.</p><p>Those improvements are now fairly concrete. The Hong Kong Tourism Board says the city has close to 290 Muslim-friendly establishments, including 222 <span class=\"bw\">halal-certified<span class=\"tip\"><span class=\"tip-en\">officially confirmed to meet Islamic dietary rules</span><span class=\"tip-zh\">經官方確認符合伊斯蘭教飲食規條</span></span></span> or Muslim-owned restaurants and 61 hotels holding a <span class=\"bw\">Crescent rating<span class=\"tip\"><span class=\"tip-en\">an international rating system that scores how well a hotel serves Muslim travellers, covering details such as halal breakfasts and prayer facilities</span><span class=\"tip-zh\">一套國際評級制度，評估酒店照顧穆斯林旅客嘅程度，包括清真早餐同祈禱設施等細節</span></span></span>. The same week, Hong Kong separately placed second worldwide, among destinations outside the Islamic world, at the unrelated Halal in Travel Awards.</p><p>Behind both results sits a deliberate, years-long strategy rather than a lucky trophy. The tourism board runs a dedicated Muslim-travel section on its main booking website and has signed a <span class=\"bw\">memorandum of understanding<span class=\"tip\"><span class=\"tip-en\">a formal but not legally binding agreement between two parties setting out how they intend to cooperate</span><span class=\"tip-zh\">一份非具法律約束力、但訂明雙方合作意向嘅正式協議</span></span></span> with a Gulf-based travel platform specifically to court visitors from the region. Hong Kong welcomed 50.48 million visitors in the first eleven months of 2026, up 12 per cent on the year before — a surge still driven overwhelmingly by mainland Chinese arrivals, which makes the Middle East push a long game rather than an immediate payoff.</p><p>That is precisely the trade-off worth weighing. Catering to a market that remains a small fraction of total arrivals costs money and staff training now, for a return officials freely admit will take years to show up in visitor numbers. Whether <span class=\"bw\">diversifying<span class=\"tip\"><span class=\"tip-en\">spreading something, such as a source of income or visitors, across a wider range rather than relying on one main source</span><span class=\"tip-zh\">將某樣嘢（例如收入來源或旅客來源）分散到更多元嘅範圍，而唔係依賴單一來源</span></span></span> the city's tourist base this way is worth the investment, or whether resources would do more good aimed at Hong Kong's larger existing markets, is itself a fair question the award leaves unanswered.</p>",
-      "summary_zh_html": "<p>香港首次奪得「最具潛力中東旅客目的地」殊榮，喺杜拜舉行嘅2026年阿拉伯旅遊大獎頒獎禮上捧盃，旅遊發展局本週公布消息。評審讚揚香港嘅<span class=\"bwz\">旅遊目的地接待遊客所需嘅酒店、交通、場地等設施</span>、香港密集嘅<span class=\"bwz\">能夠吸引海外旅客嘅大型活動，例如大型演唱會或體育賽事</span>（例如大型演唱會同體育賽事），以及多年來喺<span class=\"bwz\">為配合穆斯林旅客嘅需要同習慣而設計或調整</span>配套上持續嘅改善。</p><p>呢啲改善而家已經相當具體。香港旅遊發展局表示，全港現時有接近290間穆斯林友善商戶，當中包括222間<span class=\"bwz\">經官方確認符合伊斯蘭教飲食規條</span>或穆斯林擁有嘅餐廳，以及61間持有<span class=\"bwz\">一套國際評級制度，評估酒店照顧穆斯林旅客嘅程度，包括清真早餐同祈禱設施等細節</span>嘅酒店。同一星期，香港喺另一個與此無關嘅「Halal in Travel Awards」入面，喺非伊斯蘭世界目的地組別入面，全球排名第二。</p><p>呢兩項成績嘅背後，係一套醞釀多年嘅刻意策略，而唔係碰彩贏返嚟嘅獎座。旅遊發展局喺其主要訂房網站上設有專門嘅穆斯林旅遊專頁，並同一間海灣地區嘅旅遊平台簽訂<span class=\"bwz\">一份非具法律約束力、但訂明雙方合作意向嘅正式協議</span>，專門用嚟吸引區內旅客。香港喺2026年首十一個月共錄得5,048萬人次訪港，按年上升百分之十二——但呢股升浪仍然以內地旅客為主，令中東市場嘅拓展，更似係一場要等多年先見效嘅長遠布局，而非即時回報。</p><p>呢正正係值得衡量嘅取捨。照顧一個現時只佔整體訪客一小部分嘅市場，現在就要花錢同培訓員工，而官員亦坦言，相關回報要等多年先會喺旅客數字上反映出嚟。將香港旅客來源<span class=\"bwz\">將某樣嘢（例如收入來源或旅客來源）分散到更多元嘅範圍，而唔係依賴單一來源</span>嘅做法是否值得咁大投資，抑或將資源投放喺香港現有、規模更大嘅市場會更加見效，呢個問題，獎項本身並冇答案。</p>",
-      "image_scene": "An anonymous family of visitors in modest travel clothing checking into a Hong Kong hotel lobby, a halal-friendly breakfast buffet with labelled dishes visible through an open doorway behind the front desk, Victoria Harbour skyscrapers visible through a large window, warm lobby lighting. No readable text or logos visible.",
-      "slides": {
-        "topic_en": "Hong Kong Courts Middle Eastern Tourists",
-        "background_en": "Hong Kong won its first 'Most Promising Destination' award for Middle Eastern travellers at the 2026 Arabian Travel Awards.",
-        "background_zh": "香港喺2026年阿拉伯旅遊大獎，首次奪得中東旅客「最具潛力目的地」殊榮。",
-        "background_hl": "first 'Most Promising Destination' award for Middle Eastern travellers",
-        "analysis_en": "The win rewards years of building halal food and Muslim-friendly hotels, even though Middle Eastern visitors remain a tiny slice of arrivals.",
-        "analysis_zh": "呢個獎項嘉許多年來發展清真飲食同穆斯林友善酒店嘅努力，即使中東旅客現時仍只佔訪港人數一小部分。",
-        "analysis_hl": "Middle Eastern visitors remain a tiny slice of arrivals",
-        "support_en": "Diversifying away from one dominant tourist market makes Hong Kong's economy steadier if that market ever slows down.",
-        "support_zh": "減少依賴單一主要旅客市場,可以令香港經濟喺該市場放緩時更加穩健。",
-        "support_hl": "makes Hong Kong's economy steadier",
-        "oppose_en": "Spending money and staff time on a market that is still tiny could instead go toward serving Hong Kong's much larger existing visitor groups.",
-        "oppose_zh": "將金錢同人手投放喺一個仍然規模細小嘅市場,倒不如用嚟服務香港現有、規模大得多嘅旅客群。",
-        "oppose_hl": "a market that is still tiny",
-        "vocab5": [
-          {
-            "en": "Muslim-friendly facilities",
-            "zh": "穆斯林友善設施"
-          },
-          {
-            "en": "halal-certified",
-            "zh": "清真認證"
-          },
-          {
-            "en": "diversify a visitor base",
-            "zh": "分散旅客來源"
-          },
-          {
-            "en": "memorandum of understanding",
-            "zh": "諒解備忘錄"
-          },
-          {
-            "en": "a niche but growing market",
-            "zh": "細小但增長中的市場"
-          }
-        ],
-        "question_en": "Is it worth Hong Kong investing in facilities for a small but growing group of tourists? Explain your view.",
-        "question_zh": "香港投放資源喺一個規模細小但不斷增長嘅旅客群,係咪值得?解釋你嘅睇法。",
-        "question_hl": "a small but growing group of tourists"
-      },
-      "cover_text": {
-        "zh_kicker": "旅遊大獎",
-        "zh_title": [
-          "港首奪",
-          "中東旅遊獎"
-        ],
-        "zh_hl": "首奪",
-        "zh_sub": "穆斯林友善配套獲認可",
-        "en": "Hong Kong wins first tourism award for Middle Eastern travellers"
-      },
-      "cover_en": "Muslim-friendly facilities",
-      "vocab": [
-        {
-          "phrase": "tourism infrastructure",
-          "zh": "旅遊基建",
-          "sample": "Judges praised the city's tourism infrastructure, from transport links to major venues."
-        },
-        {
-          "phrase": "Muslim-friendly facilities",
-          "zh": "穆斯林友善設施",
-          "sample": "The tourism board has spent years expanding Muslim-friendly facilities across the city."
-        },
-        {
-          "phrase": "halal-certified",
-          "zh": "清真認證",
-          "sample": "More than two hundred restaurants in the city are now halal-certified."
-        },
-        {
-          "phrase": "Crescent rating",
-          "zh": "新月評級",
-          "sample": "A hotel's Crescent rating reflects how well it serves Muslim guests, from breakfast to prayer space."
-        },
-        {
-          "phrase": "a niche but growing market",
-          "zh": "細小但增長中的市場",
-          "sample": "Middle Eastern visitors remain a niche but growing market for Hong Kong tourism."
-        },
-        {
-          "phrase": "a dedicated marketing push",
-          "zh": "專門的市場推廣攻勢",
-          "sample": "The tourism board launched a dedicated marketing push aimed squarely at Gulf travellers."
-        },
-        {
-          "phrase": "diversify a visitor base",
-          "zh": "分散旅客來源",
-          "sample": "Winning new awards is one way to diversify a visitor base that leans heavily on one region."
-        },
-        {
-          "phrase": "mega-events calendar",
-          "zh": "大型盛事年曆",
-          "sample": "A packed mega-events calendar helped Hong Kong stand out among rival destinations."
-        },
-        {
-          "phrase": "a long-term payoff",
-          "zh": "長遠回報",
-          "sample": "Officials admit courting a new market is a long-term payoff rather than an instant one."
-        },
-        {
-          "phrase": "source market",
-          "zh": "客源市場",
-          "sample": "Mainland China remains Hong Kong's single biggest source market by far."
-        },
-        {
-          "phrase": "staff training",
-          "zh": "員工培訓",
-          "sample": "Serving Muslim guests well has required extra staff training across hotels and restaurants."
-        }
-      ],
-      "phrases": [
-        {
-          "en": "picked up the title at a ceremony in",
-          "zh": "喺……嘅頒獎禮上捧盃",
-          "sample": "Hong Kong picked up the title at a ceremony in Dubai."
-        },
-        {
-          "en": "reflects years of deliberate effort",
-          "zh": "反映多年刻意經營的成果",
-          "sample": "The award reflects years of deliberate effort rather than a stroke of luck."
-        },
-        {
-          "en": "remains a small fraction of total arrivals",
-          "zh": "仍然只佔整體訪客一小部分",
-          "sample": "Visitors from the region still remain a small fraction of total arrivals."
-        },
-        {
-          "en": "is a long game rather than an immediate payoff",
-          "zh": "是一場長遠布局,而非即時回報",
-          "sample": "Courting a new market is a long game rather than an immediate payoff."
-        },
-        {
-          "en": "spreads the city's economic risk more evenly",
-          "zh": "更平均地分散城市的經濟風險",
-          "sample": "Attracting new markets spreads the city's economic risk more evenly."
-        },
-        {
-          "en": "comes down to a question of priorities",
-          "zh": "歸根究柢是優先次序的問題",
-          "sample": "Where tourism money is spent comes down to a question of priorities."
-        },
-        {
-          "en": "could instead be directed toward",
-          "zh": "本可以改為投放於",
-          "sample": "Critics argue the budget could instead be directed toward larger, proven markets."
-        },
-        {
-          "en": "signals a long-term strategy rather than a one-off win",
-          "zh": "顯示的是長遠策略,而非一次性的勝利",
-          "sample": "The award signals a long-term strategy rather than a one-off win."
-        },
-        {
-          "en": "leaves the real question unanswered",
-          "zh": "未有解答真正的問題",
-          "sample": "The trophy leaves the real question of value for money unanswered."
-        },
-        {
-          "en": "pays off only years down the road",
-          "zh": "要多年之後先見成效",
-          "sample": "Investment in a niche market often pays off only years down the road."
-        }
-      ]
-    }
-  ],
-  "trends": [
+     "phrase": "grassroots sports development",
+     "zh": "基層體育發展",
+     "sample": "Grassroots sports development matters more to most students than elite training does."
+    },
     {
-      "platforms": [
-        "ig",
-        "threads"
-      ],
-      "headline": "🍽️ US Influencer's Queue-Jump Attempt at Central Restaurant Sparks Online Debate",
-      "summary_html": "<p>A short video filmed at a high-end Cantonese restaurant in Central has become one of this week's most-shared clips on Hong Kong social media, after a restaurant manager firmly refused to let an American <span class=\"bw\">content creator<span class=\"tip\"><span class=\"tip-en\">someone who makes videos, photos or posts, often as a career, to build an online following</span><span class=\"tip-zh\">以製作影片、相片或帖文為業，藉此建立網上追隨者嘅人</span></span></span> skip a long dinner queue. In the footage, posted to the creator's Instagram account on 23 December, the influencer — who built his following playing a <span class=\"bw\">fictional, wealthy persona<span class=\"tip\"><span class=\"tip-en\">an invented character, often exaggerated, that someone performs for an audience and that may differ sharply from who they really are</span><span class=\"tip-zh\">一個刻意誇張、為咗俾觀眾睇而扮演嘅虛構角色，可能同本人真實性格相差甚遠</span></span></span> — repeatedly asks to be seated ahead of waiting diners, then demands to speak to \"the boss\" when refused. The manager calmly tells him the queue will not be jumped and eventually asks him to leave for disturbing other guests.</p><p>Local viewers on Threads and Xiaohongshu quickly turned the manager into a <span class=\"bw\">folk hero<span class=\"tip\"><span class=\"tip-en\">an ordinary person who becomes widely admired by the public for standing up for others or for a shared value</span><span class=\"tip-zh\">一個因維護他人或共同價值而廣受公眾敬重嘅普通人</span></span></span>, praising him for standing up to a visitor used to getting his way. Fewer commenters paused over an inconvenient detail: the creator has openly admitted that many of his restaurant <span class=\"bw\">stand-offs<span class=\"tip\"><span class=\"tip-en\">tense confrontations in which neither side backs down</span><span class=\"tip-zh\">雙方都唔肯讓步嘅緊張對峙場面</span></span></span> are <span class=\"bw\">scripted for views<span class=\"tip\"><span class=\"tip-en\">planned and written in advance purely to attract online attention, rather than happening spontaneously</span><span class=\"tip-zh\">事先編排、純粹為咗吸引網上關注，而非自然發生</span></span></span>, sometimes arranged with a venue's own <span class=\"bw\">cooperation<span class=\"tip\"><span class=\"tip-en\">willing participation and agreement with someone else’s plan</span><span class=\"tip-zh\">願意配合並同意他人計劃嘅合作態度</span></span></span>, and the restaurant itself has said nothing to confirm whether this clip was genuine.</p>",
-      "summary_zh_html": "<p>一條喺中環一間高級粵菜餐廳拍攝嘅短片，成為呢個星期香港社交媒體上最多人分享嘅片段之一——片中一名餐廳經理堅決拒絕一名美國<span class=\"bwz\">以製作影片、相片或帖文為業，藉此建立網上追隨者嘅人</span>插隊食飯。喺呢條喺12月23日上載到創作者Instagram帳戶嘅片段入面，呢位網紅——佢一向靠扮演一個<span class=\"bwz\">一個刻意誇張、為咗俾觀眾睇而扮演嘅虛構角色，可能同本人真實性格相差甚遠</span>嘅富豪角色而建立追隨者——不斷要求插隊到排緊隊嘅食客前面，被拒絕之後仲要求見「老闆」。經理冷靜咁告訴佢唔會畀佢插隊，最終因為佢滋擾其他客人而要求佢離開。</p><p>本地網民喺Threads同小紅書上，好快就將呢位經理捧成<span class=\"bwz\">一個因維護他人或共同價值而廣受公眾敬重嘅普通人</span>，讚賞佢敢於企硬，對抗一個慣咗為所欲為嘅訪客。但比較少人留意到一個尷尬嘅細節：呢位創作者曾經公開承認，佢好多喺餐廳發生嘅<span class=\"bwz\">雙方都唔肯讓步嘅緊張對峙場面</span>，其實都係<span class=\"bwz\">事先編排、純粹為咗吸引網上關注，而非自然發生</span>，有時甚至係事先得到場地<span class=\"bwz\">願意配合並同意他人計劃嘅合作態度</span>先至拍得成，而餐廳本身，就完全冇出聲確認今次呢條片係咪真實發生。</p>",
-      "causes": [
-        {
-          "label": "Manufactured Conflict as a Content Business Model",
-          "label_zh": "編造衝突作為內容生財之道",
-          "text": "Staging a confrontation with real staff turns someone's actual job into unpaid material for another person's advertising income; even if no one is physically hurt, the manager never agreed to perform, and a student could ask whether \"no one got hurt\" really excuses using strangers as unwilling extras in someone else's video.",
-          "text_zh": "編排一場同真實員工嘅對峙，其實係將人哋嘅正職，變成另一個人賺取廣告收入嘅免費素材；即使無人受到實際傷害，呢位經理從頭到尾都冇同意參演，學生可以思考，「冇人受傷」呢個講法，是否真係足以合理化將陌生人當做自己片段入面嘅無辜配角。"
-        },
-        {
-          "label": "Queue Discipline as a Point of Local Pride",
-          "label_zh": "排隊規矩成為本地人嘅自豪感",
-          "text": "Hong Kong's attachment to orderly queueing goes beyond simple manners: it is often held up as proof the city runs on fairness rather than money or status. When a visibly wealthy outsider tries to buy his way to the front, the online backlash reads as much like a defence of local identity as it does ordinary etiquette.",
-          "text_zh": "香港人對排隊秩序嘅堅持，遠遠超出單純禮貌嘅層面：呢種堅持經常被視為香港以公平、而非金錢或地位行事嘅證明。當一個明顯有錢嘅外來人試圖用金錢或氣勢插隊，網上嘅強烈反彈，與其話係維護一般禮儀，不如話更似係一種對本地身份認同嘅捍衛。"
-        },
-        {
-          "label": "A Viral Clip the Business Never Chose",
-          "label_zh": "一條餐廳從未揀過嘅爆紅片段",
-          "text": "The restaurant gained a week of free publicity it never asked for, but the trade-off was a disrupted dinner service, a longer wait for everyone else that night, and a manager now recognisable on camera to strangers. Viral fame imposed on a business, rather than built by it, is not an unambiguous win even when the coverage turns out flattering.",
-          "text_zh": "呢間餐廳得到咗一個星期從未主動爭取嘅免費宣傳，但代價係當晚餐廳服務受阻、其他食客要等耐咗，以及經理而家喺陌生人眼中已經樣貌盡現鏡頭。呢種由外力強加、而非自己爭取返嚟嘅爆紅，即使最終評價正面，亦未必稱得上係一場毫無疑問嘅勝利。"
-        },
-        {
-          "label": "Praising a Scene That May Never Have Happened",
-          "label_zh": "讚揚一幕可能從未真實發生嘅場面",
-          "text": "Before crowning anyone a hero, it is worth asking whether there was a real villain at all: a creator who has admitted to pre-arranging restaurant clips gives Hong Kong viewers every reason to treat this one with scepticism. Celebrating a possibly staged scene as proof of local values says more about what viewers want to believe than about what actually happened.",
-          "text_zh": "喺將任何人捧成英雄之前，值得先問一句：呢度係咪真係存在一個反派？一位曾經承認事先編排餐廳片段嘅創作者，已經俾足理由，令香港觀眾對呢條片保持懷疑。將一幕可能係編排出嚟嘅場面，當做本地價值觀嘅鐵證來慶祝，與其講係反映真相，不如講係反映觀眾自己想相信嘅嘢。"
-        }
-      ],
-      "vocab": [
-        {
-          "phrase": "folk hero",
-          "zh": "民間英雄",
-          "sample": "Online commenters turned the restaurant manager into an overnight folk hero."
-        },
-        {
-          "phrase": "staged confrontation",
-          "zh": "編排對峙場面",
-          "sample": "Many viewers only later realised the clip may have been a staged confrontation."
-        },
-        {
-          "phrase": "demanding special treatment",
-          "zh": "要求特殊待遇",
-          "sample": "His demanding special treatment at the door was exactly what made the video go viral."
-        },
-        {
-          "phrase": "viral clip",
-          "zh": "爆紅片段",
-          "sample": "The viral clip racked up millions of views within two days."
-        },
-        {
-          "phrase": "online backlash",
-          "zh": "網上強烈反彈",
-          "sample": "The influencer faced an online backlash once his past comments resurfaced."
-        },
-        {
-          "phrase": "unsolicited publicity",
-          "zh": "非自願的宣傳",
-          "sample": "The restaurant received unsolicited publicity it had never asked for."
-        },
-        {
-          "phrase": "a healthy dose of scepticism",
-          "zh": "適度的懷疑態度",
-          "sample": "Viewers should approach dramatic restaurant videos with a healthy dose of scepticism."
-        },
-        {
-          "phrase": "without his knowledge or consent",
-          "zh": "未經他本人知情或同意",
-          "sample": "Staff are sometimes filmed without their knowledge or consent for a creator's content."
-        },
-        {
-          "phrase": "overnight celebrity",
-          "zh": "一夜成名的人物",
-          "sample": "The manager became an overnight celebrity he had never set out to be."
-        },
-        {
-          "phrase": "blurred the line between entertainment and exploitation",
-          "zh": "模糊咗娛樂同剝削之間的界線",
-          "sample": "Critics said the stunt blurred the line between entertainment and exploitation."
-        }
-      ],
-      "phrases": [
-        {
-          "en": "went viral within hours",
-          "zh": "幾個鐘頭內就爆紅",
-          "sample": "The clip went viral within hours of being posted."
-        },
-        {
-          "en": "sparked a wave of comments online",
-          "zh": "引發網上一輪熱議",
-          "sample": "The video sparked a wave of comments online, mostly praising the manager."
-        },
-        {
-          "en": "should not be taken entirely at face value",
-          "zh": "唔應該全盤照單全收",
-          "sample": "A dramatic clip like this should not be taken entirely at face value."
-        },
-        {
-          "en": "comes at someone else's expense",
-          "zh": "以他人作為代價",
-          "sample": "His brand of comedy often comes at someone else's expense."
-        },
-        {
-          "en": "invites a healthy dose of scepticism",
-          "zh": "值得保持適度嘅懷疑",
-          "sample": "A creator's history of staged clips invites a healthy dose of scepticism."
-        },
-        {
-          "en": "turned an ordinary employee into an overnight celebrity",
-          "zh": "將一個普通員工變成一夜成名的人物",
-          "sample": "The video turned an ordinary employee into an overnight celebrity."
-        },
-        {
-          "en": "says more about the audience than the event itself",
-          "zh": "反映觀眾多於反映事件本身",
-          "sample": "The praise online says more about the audience than the event itself."
-        },
-        {
-          "en": "regardless of whether it was staged",
-          "zh": "無論是否經過編排",
-          "sample": "Regardless of whether it was staged, the clip touched a real nerve locally."
-        },
-        {
-          "en": "did not sign up to be part of the story",
-          "zh": "並非自願成為事件的一部分",
-          "sample": "The diners sitting nearby did not sign up to be part of the story either."
-        },
-        {
-          "en": "treats a stranger's workplace as free content",
-          "zh": "將陌生人嘅職場當作免費內容",
-          "sample": "Critics argue this genre of video treats a stranger's workplace as free content."
-        }
-      ]
+     "phrase": "structured coaching",
+     "zh": "有系統嘅教練訓練",
+     "sample": "Few small schools can afford structured coaching without outside funding."
+    },
+    {
+     "phrase": "charitable foundation",
+     "zh": "慈善基金會",
+     "sample": "A charitable foundation covered the full cost of equipment and court hire."
+    },
+    {
+     "phrase": "corporate sponsor",
+     "zh": "企業贊助商",
+     "sample": "Without a corporate sponsor, the scheme would depend entirely on public money."
+    },
+    {
+     "phrase": "widen access",
+     "zh": "擴闊參與機會",
+     "sample": "The scheme was designed to widen access to organised sport for every school, not just well-funded ones."
+    },
+    {
+     "phrase": "extracurricular commitments",
+     "zh": "課外活動負擔",
+     "sample": "Juggling extracurricular commitments with exams is a constant struggle for DSE students."
+    },
+    {
+     "phrase": "character-building value",
+     "zh": "培養品格嘅價值",
+     "sample": "Coaches often stress the character-building value of competing as a team."
+    },
+    {
+     "phrase": "equipment and court hire",
+     "zh": "器材同場地租用開支",
+     "sample": "Equipment and court hire alone can price small schools out of regular competition."
+    },
+    {
+     "phrase": "a season-long league",
+     "zh": "一整季嘅聯賽",
+     "sample": "A one-day tournament is far easier to schedule than a season-long league."
+    },
+    {
+     "phrase": "guaranteed public funding",
+     "zh": "有保證嘅公共撥款",
+     "sample": "Unlike guaranteed public funding, a charity grant can be withdrawn at any time."
+    },
+    {
+     "phrase": "strong demand from schools",
+     "zh": "學校反應熱烈",
+     "sample": "Strong demand from schools has already pushed organisers to plan a third edition."
     }
-  ]
+   ],
+   "phrases": [
+    {
+     "en": "decide whether a school has a team at all",
+     "zh": "決定一間學校究竟有冇校隊",
+     "sample": "Funding like this can decide whether a school has a team at all."
+    },
+    {
+     "en": "far more realistic than a season-long commitment",
+     "zh": "遠比一整季嘅承擔實際可行",
+     "sample": "A single tournament day is far more realistic than a season-long commitment for busy students."
+    },
+    {
+     "en": "depends on one donor's continued goodwill",
+     "zh": "取決於一位捐助者嘅持續善意",
+     "sample": "The programme's future depends on one donor's continued goodwill."
+    },
+    {
+     "en": "has never stretched far enough to reach everyone",
+     "zh": "從來都唔夠惠及每一個人",
+     "sample": "Critics say public money has never stretched far enough to reach everyone."
+    },
+    {
+     "en": "paying off on and off the court",
+     "zh": "喺場內場外都有回報",
+     "sample": "Organisers insist the investment is paying off on and off the court."
+    },
+    {
+     "en": "levels the playing field for under-resourced schools",
+     "zh": "為資源不足嘅學校拉近差距",
+     "sample": "A free scheme like this levels the playing field for under-resourced schools."
+    },
+    {
+     "en": "builds discipline that carries over into the classroom",
+     "zh": "培養出嘅紀律會延伸到課堂",
+     "sample": "Coaches argue team sport builds discipline that carries over into the classroom."
+    },
+    {
+     "en": "should not rest on a single company's generosity",
+     "zh": "唔應該單靠一間公司嘅慷慨",
+     "sample": "Some educators feel youth sport funding should not rest on a single company's generosity."
+    },
+    {
+     "en": "turns a one-off donation into a lasting programme",
+     "zh": "將一次性捐款變成持久嘅計劃",
+     "sample": "Renewing the scheme each year turns a one-off donation into a lasting programme."
+    },
+    {
+     "en": "gives every school an equal starting point",
+     "zh": "畀每間學校一個平等嘅起步點",
+     "sample": "Free equipment and coaching gives every school an equal starting point."
+    },
+    {
+     "en": "is about participation, not just podium finishes",
+     "zh": "重點在於參與，而唔單止係獎牌",
+     "sample": "For most of these schools, the tournament is about participation, not just podium finishes."
+    },
+    {
+     "en": "a cost that many families simply cannot absorb",
+     "zh": "一筆好多家庭根本負擔唔到嘅開支",
+     "sample": "Private coaching fees are a cost that many families simply cannot absorb."
+    }
+   ]
+  },
+  {
+   "source_name": "The Standard",
+   "source_url": "https://www.thestandard.com.hk/news/article/352506/Final-day-rush-at-Hong-Kong-Food-Festival-as-vendors-report-mixed-sales",
+   "published_date": "28 December 2026",
+   "headline": "Hong Kong Food Festival's Final Day Brings 30 Percent Gains for Some Vendors, Flat Sales for Others",
+   "category": "econ",
+   "summary_html": "<p>The 24th Hong Kong Food Festival closed on Monday with a late rush of shoppers at the Hong Kong Convention and Exhibition Centre, but vendors reported sharply <span class=\"bw\">uneven results<span class=\"tip\"><span class=\"tip-en\">outcomes that differ a lot from one case to another, rather than being roughly the same for everyone</span><span class=\"tip-zh\">參差不齊嘅結果</span></span></span> from the five-day event. A dried seafood stall said sales jumped more than 30 percent compared with last year, crediting lower <span class=\"bw\">supplier costs<span class=\"tip\"><span class=\"tip-en\">the price a shop pays to the companies that provide it with goods to sell</span><span class=\"tip-zh\">供應商成本</span></span></span> and shoppers stocking up early for Lunar New Year. A frozen meat vendor reported a similar 20 percent rise, which staff linked to cold weather keeping more families indoors over the weekend and cooking at home instead of eating out, pushing up demand for ingredients that keep well in a freezer.</p><p>Not every stallholder shared in the good news. A snack vendor said turnover was flat compared with previous years, as cautious shoppers held off buying until the final <span class=\"bw\">clearance discounts<span class=\"tip\"><span class=\"tip-en\">price cuts offered to sell off remaining stock quickly, usually near the end of a sale</span><span class=\"tip-zh\">清貨減價</span></span></span> appeared. By Monday, that stall had slashed prices by as much as 90 percent simply to avoid carrying unsold stock home. The gap between the two experiences highlights how a single <span class=\"bw\">footfall figure<span class=\"tip\"><span class=\"tip-en\">a total count of visitors to a place, used as a simple measure of how busy it is</span><span class=\"tip-zh\">人流數字</span></span></span> can hide very different realities for the businesses actually renting floor space inside the hall.</p><p>For ordinary shoppers, the festival remains a reliable way to <span class=\"bw\">stretch a household budget<span class=\"tip\"><span class=\"tip-en\">make a fixed amount of money cover more than it normally would</span><span class=\"tip-zh\">令家庭開支更慳</span></span></span> ahead of the Lunar New Year, when grocery spending typically rises. But the uneven sales also raise a wider question about whether <span class=\"bw\">bulk discounting<span class=\"tip\"><span class=\"tip-en\">cutting prices by buying or selling in large quantities</span><span class=\"tip-zh\">大量批發減價</span></span></span> events like this mainly reward big, established brands that can afford to sell cheaply at volume, while smaller vendors are left competing for the <span class=\"bw\">leftover footfall<span class=\"tip\"><span class=\"tip-en\">the customers who remain after the busiest and best-positioned stalls have already attracted most of the crowd</span><span class=\"tip-zh\">剩餘嘅人流</span></span></span> once the biggest names have already drawn in most of the day's crowd, well before closing time.</p>",
+   "summary_zh_html": "<p>第24屆香港美食節喺星期一喺香港會議展覽中心以一輪遲來嘅購物潮結束，但各檔攤喺呢個為期五日嘅活動入面，就錄得明顯<span class=\"bwz\">參差不齊嘅結果</span>。一間海味檔話，銷售額比去年上升超過三成，歸功於<span class=\"bwz\">供應商成本</span>下降，加上有顧客提早入貨備戰農曆新年。一間急凍肉類檔就錄得相近兩成升幅，職員將原因歸咎於寒冷天氣令更多家庭喺週末留喺屋企，改為在家煮食,而唔係出外食飯，連帶推高咗啲耐放急凍食材嘅需求。</p><p>唔係每個檔主都分享到呢份好消息。一間小食檔話，營業額同往年相比持平，因為審慎嘅顧客一直等到最後<span class=\"bwz\">清貨減價</span>先至肯買。去到星期一，嗰個檔已經將價錢劈到低至一折，純粹為咗唔使將賣剩貨帶返屋企。呢兩種截然不同嘅經歷，正好反映單一嘅<span class=\"bwz\">人流數字</span>，可以掩蓋咗場內真正租住攤位嘅商戶，各自面對嘅完全唔同嘅現實。</p><p>對一般顧客嚟講，美食節依然係農曆新年前<span class=\"bwz\">令家庭開支更慳</span>嘅可靠方法，因為新年期間嘅雜貨開支通常都會上升。但銷情參差，亦引出一個更廣泛嘅問題：呢類<span class=\"bwz\">大量批發減價</span>嘅活動，係咪主要益咗嗰啲負擔得起以低價大量促銷嘅大品牌，而規模較細嘅檔攤，就只可以爭奪大品牌搶走大部分人流之後，剩低嗰啲<span class=\"bwz\">剩餘嘅人流</span>，而嗰個時候往往已經接近閉館時間。</p>",
+   "image_scene": "Anonymous shoppers with trolley bags browsing crowded food stalls piled with dried seafood, snacks and gift boxes inside a large convention hall, price-cut signage shapes visible but no readable text, staff behind counters handing over bags. No recognisable faces or logos.",
+   "slides": {
+    "topic_en": "Mixed Fortunes at the Food Festival",
+    "background_en": "The Hong Kong Food Festival closed with some vendors reporting sales up 20-30 percent and others flat despite steep discounts.",
+    "background_zh": "香港美食節閉幕，有檔攤銷售額上升兩至三成，但亦有檔口即使大幅減價，銷情依然持平。",
+    "background_hl": "sales up 20-30 percent and others flat despite steep discounts",
+    "analysis_en": "A single busy-hall headline hides how unevenly a bargain-driven event actually benefits different vendors.",
+    "analysis_zh": "一個「場內人山人海」嘅標題，掩蓋咗呢類減價活動其實對唔同檔攤帶嚟完全唔同嘅得益。",
+    "analysis_hl": "hides how unevenly a bargain-driven event actually benefits different vendors",
+    "support_en": "Festivals like this still give budget-conscious families a genuine chance to stock up cheaply before Lunar New Year.",
+    "support_zh": "呢類活動依然畀精打細算嘅家庭一個喺農曆新年前平價入貨嘅真正機會。",
+    "support_hl": "a genuine chance to stock up cheaply",
+    "oppose_en": "Events built around bulk discounting mostly favour large brands, leaving smaller vendors to compete for whatever custom is left.",
+    "oppose_zh": "以大量批發減價為賣點嘅活動，大多數益咗大品牌，令細檔攤只可以爭奪剩低嘅客源。",
+    "oppose_hl": "leaving smaller vendors to compete for whatever custom is left",
+    "vocab5": [
+     {
+      "en": "uneven results",
+      "zh": "參差不齊嘅結果"
+     },
+     {
+      "en": "clearance discount",
+      "zh": "清貨減價"
+     },
+     {
+      "en": "footfall figure",
+      "zh": "人流數字"
+     },
+     {
+      "en": "bulk discounting",
+      "zh": "大量批發減價"
+     },
+     {
+      "en": "leftover footfall",
+      "zh": "剩餘嘅人流"
+     }
+    ],
+    "question_en": "Do bargain-driven festivals like this one actually help small vendors, or mainly benefit big brands? Explain your view.",
+    "question_zh": "呢類以平價為賣點嘅美食節，究竟係咪真係幫到小型檔攤，定係主要益咗大品牌？請解釋你嘅睇法。",
+    "question_hl": "actually help small vendors, or mainly benefit big brands"
+   },
+   "cover_text": {
+    "zh_kicker": "美食節",
+    "zh_title": [
+     "尾日搶閘",
+     "銷情兩極"
+    ],
+    "zh_hl": "兩極",
+    "zh_sub": "有檔升三成有檔劈一折",
+    "en": "Hong Kong Food Festival's final day brings mixed fortunes for vendors"
+   },
+   "cover_en": "uneven results",
+   "vocab": [
+    {
+     "phrase": "uneven results",
+     "zh": "參差不齊嘅結果",
+     "sample": "The festival produced uneven results, with some stalls thriving and others barely breaking even."
+    },
+    {
+     "phrase": "supplier costs",
+     "zh": "供應商成本",
+     "sample": "Lower supplier costs let the stall pass savings on to shoppers."
+    },
+    {
+     "phrase": "clearance discount",
+     "zh": "清貨減價",
+     "sample": "The vendor relied on a final clearance discount to avoid carrying stock home."
+    },
+    {
+     "phrase": "footfall figure",
+     "zh": "人流數字",
+     "sample": "A single footfall figure can hide very different experiences for different stalls."
+    },
+    {
+     "phrase": "stretch a household budget",
+     "zh": "令家庭開支更慳",
+     "sample": "Bulk deals at the festival help families stretch a household budget before the new year."
+    },
+    {
+     "phrase": "bulk discounting",
+     "zh": "大量批發減價",
+     "sample": "Bulk discounting favours brands large enough to sell cheaply in volume."
+    },
+    {
+     "phrase": "leftover footfall",
+     "zh": "剩餘嘅人流",
+     "sample": "Small vendors are often left competing for leftover footfall late in the day."
+    },
+    {
+     "phrase": "stocking up early",
+     "zh": "提早入貨",
+     "sample": "Many shoppers were stocking up early for Lunar New Year gatherings."
+    },
+    {
+     "phrase": "slashed prices",
+     "zh": "大幅減價",
+     "sample": "The stall slashed prices by up to 90 percent to clear its remaining stock."
+    },
+    {
+     "phrase": "carrying unsold stock home",
+     "zh": "將賣剩貨帶返屋企",
+     "sample": "No vendor wants the cost of carrying unsold stock home after a long fair."
+    },
+    {
+     "phrase": "renting floor space",
+     "zh": "租用場地",
+     "sample": "Every stall renting floor space inside the hall pays the same fee regardless of its sales."
+    },
+    {
+     "phrase": "established brands",
+     "zh": "具規模嘅品牌",
+     "sample": "Established brands can afford thinner margins that smaller vendors simply cannot match."
+    }
+   ],
+   "phrases": [
+    {
+     "en": "a late rush of shoppers",
+     "zh": "一輪遲來嘅購物潮",
+     "sample": "A late rush of shoppers arrived just before the festival's final closing hour."
+    },
+    {
+     "en": "credited lower supplier costs",
+     "zh": "歸功於供應商成本下降",
+     "sample": "The stallholder credited lower supplier costs for this year's higher sales."
+    },
+    {
+     "en": "linked to cold weather keeping families indoors",
+     "zh": "歸咎於寒冷天氣令家庭留喺屋企",
+     "sample": "The rise was linked to cold weather keeping families indoors over the weekend."
+    },
+    {
+     "en": "held off buying until the final discounts appeared",
+     "zh": "一直等到最後減價先肯買",
+     "sample": "Cautious shoppers held off buying until the final discounts appeared on Monday."
+    },
+    {
+     "en": "simply to avoid carrying stock home",
+     "zh": "純粹為咗唔使帶貨返屋企",
+     "sample": "The stall cut prices sharply, simply to avoid carrying stock home unsold."
+    },
+    {
+     "en": "hides very different realities",
+     "zh": "掩蓋咗完全唔同嘅現實",
+     "sample": "One festival-wide figure hides very different realities for individual stallholders."
+    },
+    {
+     "en": "a reliable way to stretch a budget",
+     "zh": "一個令開支更慳嘅可靠方法",
+     "sample": "For many families, the festival remains a reliable way to stretch a budget before the new year."
+    },
+    {
+     "en": "mainly reward big, established brands",
+     "zh": "主要益咗具規模嘅大品牌",
+     "sample": "Critics say bulk discount events mainly reward big, established brands."
+    },
+    {
+     "en": "left competing for whatever custom remains",
+     "zh": "只能爭奪剩低嘅客源",
+     "sample": "Smaller vendors are often left competing for whatever custom remains by closing time."
+    },
+    {
+     "en": "well before closing time",
+     "zh": "喺閉館前好耐已經",
+     "sample": "The busiest stalls had already drawn the biggest crowds well before closing time."
+    },
+    {
+     "en": "a single count can mask real differences",
+     "zh": "單一數字可以掩蓋真正嘅差異",
+     "sample": "A single footfall count can mask real differences between individual businesses."
+    },
+    {
+     "en": "not every stallholder shared in the good news",
+     "zh": "唔係每個檔主都分享到好消息",
+     "sample": "Despite the busy hall, not every stallholder shared in the good news."
+    }
+   ]
+  }
+ ],
+ "trends": [
+  {
+   "platforms": [
+    "threads",
+    "ig"
+   ],
+   "headline": "🍲 'Flying Solo' Festive Dining Trend Has Hong Kong Comparing Notes on Threads",
+   "headline_zh": "「單拖過節」熱潮：港人Threads互相分享一人過節心得",
+   "summary_html": "<p>A Threads post from a Hong Kong man who ate a big meal alone on both the Winter Solstice and Christmas Day has struck a nerve this week, after he asked how many other people were spending the festive season <span class=\"bw\">flying solo<span class=\"tip\"><span class=\"tip-en\">doing something by yourself, usually something people expect to be done with others</span><span class=\"tip-zh\">單拖；獨自一人</span></span></span> rather than with family. The post drew hundreds of replies from people doing exactly the same thing, <span class=\"bw\">normalising<span class=\"tip\"><span class=\"tip-en\">making something that once seemed unusual or embarrassing feel ordinary and acceptable</span><span class=\"tip-zh\">令某件事變得平常、唔再覺得尷尬</span></span></span> an experience many had quietly assumed was theirs alone.</p><p>Rather than treating solo celebration as something sad, commenters turned it into a small <span class=\"bw\">badge of honour<span class=\"tip\"><span class=\"tip-en\">something a person is proud of, even if others might see it as unusual</span><span class=\"tip-zh\">值得自豪嘅標誌</span></span></span>, swapping tips for a \"ritual checklist\": two different fast-food chains back to back, a short video marathon, or mulled wine with Christmas bread. Several users suggested <span class=\"bw\">checking in online<span class=\"tip\"><span class=\"tip-en\">posting a photo or update on social media to mark that you were somewhere or doing something</span><span class=\"tip-zh\">喺網上打卡報到</span></span></span> while eating, half-joking that a meal shared with followers online does not fully count as being alone.</p><p>Underneath the humour sits a real shift in how young Hong Kong adults think about <span class=\"bw\">festive obligations<span class=\"tip\"><span class=\"tip-en\">the family gatherings and traditions a person is expected to attend during a holiday season</span><span class=\"tip-zh\">節日嘅人情義務</span></span></span>. For some, eating alone is a genuine choice, a brief escape from crowded family tables and awkward questions about marriage or careers. For others, it may simply <span class=\"bw\">dress up loneliness<span class=\"tip\"><span class=\"tip-en\">make a difficult or lonely situation sound more positive or deliberate than it really feels</span><span class=\"tip-zh\">將孤獨感包裝成好事</span></span></span> as a lifestyle choice worth celebrating online, which is exactly the part of the trend that has kept the thread running all week.</p>",
+   "summary_zh_html": "<p>一位香港男士喺Threads發文，話自己喺冬至同聖誕節連續兩日都一個人食大餐，之後問有幾多人同佢一樣，呢個聖誕新年期間都係<span class=\"bwz\">單拖；獨自一人</span>，而唔係同家人或伴侶聚埋一齊，呢篇帖文喺本週引起熱烈迴響。帖文收到數以百計嘅留言，好多人話自己都係一模一樣,<span class=\"bwz\">令某件事變得平常、唔再覺得尷尬</span>一件好多人一直以為淨係自己先咁嘅經歷。</p><p>網民並冇將單獨過節當成一件傷感嘅事，反而將佢變成一種細微嘅<span class=\"bwz\">值得自豪嘅標誌</span>，互相交流「一人儀式感清單」嘅貼士：一次過食兩間連鎖快餐、睇一輪短片，或者嚟杯熱紅酒配聖誕麵包。有啲用家仲建議食嘢嗰陣要<span class=\"bwz\">喺網上打卡報到</span>，半開玩笑咁話，有followers見證嘅一餐，都唔完全算係一個人食。</p><p>喺啲笑料背後，其實反映緊香港年輕人對<span class=\"bwz\">節日嘅人情義務</span>嘅睇法，正喺度慢慢轉變。對有啲人嚟講，一個人食飯係真正嘅選擇，可以暫時逃離迫爆嘅家庭飯枱，同埋關於結婚、事業嘅尷尬提問。但對另一啲人嚟講，呢種做法，或者只不過係將<span class=\"bwz\">將孤獨感包裝成好事</span>，當做一種值得喺網上慶祝嘅生活方式，而呢一部分，正正就係令成條帖文討論成日都停唔到嘅原因。</p>",
+   "causes": [
+    {
+     "label": "Solo Dining as a Form of Self-Care",
+     "label_zh": "獨自食飯作為一種自我照顧",
+     "text": "Framing a solo meal as a deliberate ritual, rather than something that just happens to you, lets a person control the story: instead of \"nobody invited me\", it becomes \"I chose this, and I planned it carefully.\" That reframing can genuinely protect someone's mood during a season built around comparison.",
+     "text_zh": "將獨自一餐包裝成一個刻意嘅儀式，而唔係一件純粹發生喺自己身上嘅事，可以令一個人掌控返件事嘅敘事：由「冇人請我」，變成「我自己揀嘅，仲仔細計劃過」。呢種重新演繹，喺一個成日比較嘅季節入面，其實可以真正保護到一個人嘅情緒。"
+    },
+    {
+     "label": "Stepping Away From Festive Family Obligations",
+     "label_zh": "暫時逃離節日嘅家庭義務",
+     "text": "For some young adults, eating alone is not loneliness but relief: a chance to skip the crowded family table, the awkward questions about marriage, salary or exam results, and the pressure to perform a certain role in front of relatives they rarely see otherwise.",
+     "text_zh": "對部分年輕人嚟講，一個人食飯唔係孤獨，而係一種解脫：可以暫時避開迫爆嘅家庭飯枱、關於結婚、人工或者考試成績嘅尷尬提問，同埋喺平時少見嘅親戚面前，扮演某種角色嘅壓力。"
+    },
+    {
+     "label": "Restaurants Cash In With 'Solo Set Meals'",
+     "label_zh": "餐廳推出「一人餐」趁勢賺一筆",
+     "text": "Once a habit gets a catchy name, businesses move quickly: chains have begun promoting single-portion festive sets explicitly aimed at solo diners, turning what began as an organic online confession into a marketing opportunity built around a trending hashtag.",
+     "text_zh": "一個習慣一旦有咗個易記嘅名，商家好快就會跟風：連鎖店已經開始推出專為獨自用餐而設嘅一人節日套餐，將呢種本來源自網民自白嘅風氣，變成一個圍繞熱門話題打造嘅推廣機會。"
+    },
+    {
+     "label": "Celebrating Alone Could Still Be Dressed-Up Loneliness",
+     "label_zh": "獨自慶祝，或者只係包裝過嘅孤獨",
+     "text": "Turning a lonely night into a cheerful checklist does not necessarily make someone less lonely; it may just make loneliness easier to post about. A student could ask whether the trend helps people cope, or simply teaches them to perform contentment instead of admitting they wanted company.",
+     "text_zh": "將一個孤單嘅晚上，變成一張開心嘅清單，並唔代表個人真係冇咁孤獨；呢種做法，或者只係令孤獨變得更容易喺網上分享。學生可以思考，呢個潮流到底係幫到人應對孤獨，定係只係教識大家表演滿足，而唔肯承認其實想有人陪。"
+    }
+   ],
+   "vocab": [
+    {
+     "phrase": "flying solo",
+     "zh": "單拖；獨自一人",
+     "sample": "More Hongkongers are openly admitting they are flying solo this festive season."
+    },
+    {
+     "phrase": "normalising an experience",
+     "zh": "令某經歷變得平常",
+     "sample": "The viral thread played a big part in normalising an experience many felt embarrassed about."
+    },
+    {
+     "phrase": "badge of honour",
+     "zh": "值得自豪嘅標誌",
+     "sample": "Some users wore their solo dinner like a badge of honour rather than hiding it."
+    },
+    {
+     "phrase": "ritual checklist",
+     "zh": "儀式感清單",
+     "sample": "Commenters traded their own ritual checklist for celebrating completely alone."
+    },
+    {
+     "phrase": "checking in online",
+     "zh": "喺網上打卡報到",
+     "sample": "Checking in online while eating alone somehow made the meal feel less solitary."
+    },
+    {
+     "phrase": "festive obligations",
+     "zh": "節日嘅人情義務",
+     "sample": "Skipping festive obligations is, for some, the whole point of eating alone."
+    },
+    {
+     "phrase": "dress up loneliness",
+     "zh": "將孤獨感包裝成好事",
+     "sample": "Critics worry the trend simply helps people dress up loneliness as a lifestyle choice."
+    },
+    {
+     "phrase": "struck a nerve",
+     "zh": "引起強烈共鳴",
+     "sample": "The original post struck a nerve with hundreds of people in a similar situation."
+    },
+    {
+     "phrase": "a genuine choice",
+     "zh": "真正嘅選擇",
+     "sample": "For some commenters, dining alone really was a genuine choice rather than a last resort."
+    },
+    {
+     "phrase": "performing contentment",
+     "zh": "表演滿足感",
+     "sample": "A sceptic might say the trend is more about performing contentment than feeling it."
+    }
+   ],
+   "phrases": [
+    {
+     "en": "struck a nerve this week",
+     "zh": "喺呢個星期引起強烈共鳴",
+     "sample": "The original post struck a nerve this week among solo diners."
+    },
+    {
+     "en": "something many had quietly assumed was theirs alone",
+     "zh": "一件好多人一直以為淨係自己先咁嘅經歷",
+     "sample": "The habit turned out to be something many had quietly assumed was theirs alone."
+    },
+    {
+     "en": "turned it into a small badge of honour",
+     "zh": "將佢變成一種細微嘅值得自豪嘅標誌",
+     "sample": "Commenters turned a lonely dinner into a small badge of honour."
+    },
+    {
+     "en": "does not fully count as being alone",
+     "zh": "都唔完全算係一個人",
+     "sample": "Half-jokingly, users said a meal shared online does not fully count as being alone."
+    },
+    {
+     "en": "a real shift in how young adults think",
+     "zh": "反映年輕人諗法上嘅真正轉變",
+     "sample": "The trend points to a real shift in how young adults think about festive duty."
+    },
+    {
+     "en": "a brief escape from crowded family tables",
+     "zh": "暫時逃離迫爆嘅家庭飯枱",
+     "sample": "For some, the quiet dinner was a brief escape from crowded family tables."
+    },
+    {
+     "en": "awkward questions about marriage or careers",
+     "zh": "關於結婚或事業嘅尷尬提問",
+     "sample": "Relatives' awkward questions about marriage or careers drove some people to eat out alone."
+    },
+    {
+     "en": "worth celebrating online",
+     "zh": "值得喺網上慶祝",
+     "sample": "They treated the solo meal as something worth celebrating online, not hiding."
+    },
+    {
+     "en": "kept the thread running all week",
+     "zh": "令成條帖文討論成日都停唔到",
+     "sample": "The debate over whether this is healthy kept the thread running all week."
+    },
+    {
+     "en": "built around a trending hashtag",
+     "zh": "圍繞一個熱門話題打造",
+     "sample": "New restaurant menus were quickly built around a trending hashtag."
+    }
+   ]
+  }
+ ]
 }

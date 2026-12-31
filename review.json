@@ -1,38 +1,38 @@
 [
   {
-    "headline": "More Than 330 Young Shuttlers Compete as Hong Kong's C Me Fly Badminton Scheme Eyes a Third Year",
+    "headline": "Hong Kong Lights Up Victoria Harbour With Its Longest-Ever New Year Fireworks Show",
+    "score": 5,
+    "political": false,
+    "inappropriate": false,
+    "dse_question": "Do large-scale events like fireworks displays benefit a city more than they cost, or is the money better spent elsewhere?",
+    "cover_ok": true,
+    "reason": "Current, balanced tourism/events example; EN and ZH figures (50,000 fireworks, 400,000 spectators) match; no duplicate in archive."
+  },
+  {
+    "headline": "Hong Kong Proposes 40-Fold Fines and Search Warrants to Crack Down on Animal Abuse",
     "score": 4,
     "political": false,
     "inappropriate": false,
-    "dse_question": "Should youth sport in Hong Kong rely on charity schemes like this, or should the government guarantee the funding instead? Explain your view.",
+    "dse_question": "Should Hong Kong introduce a legal duty of care that punishes neglect, not just deliberate cruelty, towards animals?",
     "cover_ok": true,
-    "reason": "Clear, balanced charity-vs-public-funding example for the sport/funding theme; no political or inappropriate content; new event, not archived."
+    "reason": "Legislative policy, not officials' conduct, so allowed; no graphic detail; balanced quotes; fines/penalty figures match across languages."
   },
   {
-    "headline": "Twins Mark 25 Years Together as Fan Demand Extends Their HKCEC Run to Six Nights",
-    "score": 2,
+    "headline": "Hong Kong Students Win Six Medals at International Junior Science Olympiad in Bulgaria",
+    "score": 5,
     "political": false,
     "inappropriate": false,
-    "dse_question": "Does the success of veteran acts like Twins help or hurt the development of new Cantopop talent in Hong Kong? Explain your view.",
-    "cover_ok": false,
-    "reason": "Headline/cover still assert unverified 'demand extended run to six nights,' contradicting cited source's own 'three shows' title; same flaw, reworded."
+    "dse_question": "Do science competitions like this benefit only a talented few, or do they lift standards for all students?",
+    "cover_ok": true,
+    "reason": "Ready-to-use school/achievement example with built-in support/oppose balance; medal count (1 gold, 3 silver, 2 bronze) consistent."
   },
   {
-    "headline": "Hong Kong Food Festival's Final Day Brings 30 Percent Gains for Some Vendors, Flat Sales for Others",
+    "headline": "\ud83d\ude97\ud83e\uddf3 'Two Helpers, One Car, a Trip to Japan': Hongkongers Debate the 'Middle-Class Starter Pack'",
     "score": 4,
     "political": false,
     "inappropriate": false,
-    "dse_question": "Do bargain-driven festivals like this one actually help small vendors, or mainly benefit big brands? Explain your view.",
+    "dse_question": "Does a checklist of two helpers, international school fees, a car and an annual Japan trip really define 'middle class' in Hong Kong today?",
     "cover_ok": true,
-    "reason": "Fair, consistent cost-of-living example contrasting winners and losers at a discount event; no political or inappropriate issues; event not archived."
-  },
-  {
-    "headline": "🍲 'Flying Solo' Festive Dining Trend Has Hong Kong Comparing Notes on Threads",
-    "score": 4,
-    "political": false,
-    "inappropriate": false,
-    "dse_question": "Write a short article discussing whether Hong Kong's 'flying solo' festive dining trend reflects a genuine personal choice or hidden loneliness dressed up online.",
-    "cover_ok": true,
-    "reason": "Balanced social-trend piece on festive family obligations and online performance; calm, non-harmful tone; new trend, not in archive."
+    "reason": "Fits cost-of-living/family/social-media themes; fairly presents counter-view; no cover_en field to check; not a repeat in archive."
   }
 ]

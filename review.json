@@ -1,38 +1,20 @@
 [
   {
-    "headline": "Hong Kong Lights Up Victoria Harbour With Its Longest-Ever New Year Fireworks Show",
-    "score": 5,
+    "headline": "Hong Kong to Build Its Own AI Language Model for Schools by 2027",
+    "score": 3,
     "political": false,
     "inappropriate": false,
-    "dse_question": "Do large-scale events like fireworks displays benefit a city more than they cost, or is the money better spent elsewhere?",
+    "dse_question": "Should schools trust a government-built AI model to mark students' work, or does this risk weakening critical thinking?",
     "cover_ok": true,
-    "reason": "Current, balanced tourism/events example; EN and ZH figures (50,000 fireworks, 400,000 spectators) match; no duplicate in archive."
+    "reason": "Same Digital Education Blueprint/AI-in-schools angle as 3+ archived stories; too repetitive for fresh DSE use."
   },
   {
-    "headline": "Hong Kong Proposes 40-Fold Fines and Search Warrants to Crack Down on Animal Abuse",
+    "headline": "Hong Kong Children Get a 'D-Minus' for Physical Activity, Lagging Behind Singapore and Japan",
     "score": 4,
     "political": false,
     "inappropriate": false,
-    "dse_question": "Should Hong Kong introduce a legal duty of care that punishes neglect, not just deliberate cruelty, towards animals?",
+    "dse_question": "How can Hong Kong schools and families help children become more physically active?",
     "cover_ok": true,
-    "reason": "Legislative policy, not officials' conduct, so allowed; no graphic detail; balanced quotes; fines/penalty figures match across languages."
-  },
-  {
-    "headline": "Hong Kong Students Win Six Medals at International Junior Science Olympiad in Bulgaria",
-    "score": 5,
-    "political": false,
-    "inappropriate": false,
-    "dse_question": "Do science competitions like this benefit only a talented few, or do they lift standards for all students?",
-    "cover_ok": true,
-    "reason": "Ready-to-use school/achievement example with built-in support/oppose balance; medal count (1 gold, 3 silver, 2 bronze) consistent."
-  },
-  {
-    "headline": "\ud83d\ude97\ud83e\uddf3 'Two Helpers, One Car, a Trip to Japan': Hongkongers Debate the 'Middle-Class Starter Pack'",
-    "score": 4,
-    "political": false,
-    "inappropriate": false,
-    "dse_question": "Does a checklist of two helpers, international school fees, a car and an annual Japan trip really define 'middle class' in Hong Kong today?",
-    "cover_ok": true,
-    "reason": "Fits cost-of-living/family/social-media themes; fairly presents counter-view; no cover_en field to check; not a repeat in archive."
+    "reason": "Fresh health/family angle, distinct from archived screen-time and flu stories; balanced and classroom-ready."
   }
 ]

@@ -2,699 +2,75 @@
   "articles": [
     {
       "source_name": "SCMP",
-      "source_url": "https://www.scmp.com/news/hong-kong/transport/article/3379550/hong-kong-braces-400000-revellers-longest-new-years-eve-fireworks-record",
-      "published_date": "30 December 2026",
-      "headline": "Hong Kong Lights Up Victoria Harbour With Its Longest-Ever New Year Fireworks Show",
-      "category": "global",
-      "summary_html": "<p>Hong Kong is preparing to welcome 2027 with the <span class=\"bw\">largest fireworks display<span class=\"tip\"><span class=\"tip-en\">a show of fireworks bigger than any held before</span><span class=\"tip-zh\">歷來最大型的煙花匯演</span></span></span> in the countdown event's history. More than 50,000 fireworks will be <span class=\"bw\">launched from barges and pontoons<span class=\"tip\"><span class=\"tip-en\">fired from flat boats and floating platforms anchored on the water</span><span class=\"tip-zh\">從躉船及浮台發射</span></span></span> stretching 1.3 kilometres across Victoria Harbour, in a 15-minute show that organisers call the longest on record. The display's design includes peacocks, butterflies, jellyfish and the city's bauhinia flower, and will be <span class=\"bw\">synchronised with a live music programme<span class=\"tip\"><span class=\"tip-en\">timed to match a programme of live music exactly</span><span class=\"tip-zh\">與現場音樂節目同步</span></span></span>, including performances by veteran Cantopop singers and the countdown's first robot dance segment.</p><p>Organisers expect roughly 400,000 spectators to gather on both sides of the harbour, prompting <span class=\"bw\">phased road closures<span class=\"tip\"><span class=\"tip-en\">streets shut in planned stages rather than all at once</span><span class=\"tip-zh\">分階段封路</span></span></span> from as early as 2pm across Central, the Peak, Wan Chai and the Eastern District. Cross-border transport has also been adjusted for the occasion, with the Shenzhen Bay crossing switching to <span class=\"bw\">round-the-clock clearance<span class=\"tip\"><span class=\"tip-en\">immigration checks running all day and night without a break</span><span class=\"tip-zh\">二十四小時通關</span></span></span> so that visitors and returning residents are not stranded after the show ends near 12.20am.</p><p>The spectacle is the centrepiece of this year's WinterFest season and comes as the Hong Kong Tourism Board reports the city is on track for 55 million visitors in 2026, ahead of its earlier forecast. Officials hope the display will <span class=\"bw\">reinforce the city's image as an events hub<span class=\"tip\"><span class=\"tip-en\">strengthen the idea that the city is a good place to hold big shows and festivals</span><span class=\"tip-zh\">鞏固城市作為盛事之都的形象</span></span></span>, giving visitors a reason to extend their stay into the new year and <span class=\"bw\">generate spending for local businesses<span class=\"tip\"><span class=\"tip-en\">bring in money that shops, restaurants and hotels can earn</span><span class=\"tip-zh\">為本地商戶帶來消費</span></span></span> during what is traditionally a quieter week for tourism.</p>",
-      "summary_zh_html": "<p>香港準備以倒數活動歷來<span class=\"bwz\">最大型的煙花匯演</span>迎接二零二七年。超過五萬枚煙花將<span class=\"bwz\">從躉船及浮台發射</span>，沿維多利亞港長達一點三公里的範圍燃放，歷時十五分鐘，主辦單位稱這是歷來最長的一次匯演。設計圖案包括孔雀、蝴蝶、水母及香港的洋紫荊，並會<span class=\"bwz\">與現場音樂節目同步</span>，演出陣容包括資深粵語流行歌手，以及倒數活動首次加入的機械人舞蹈環節。</p><p>主辦單位預計約四十萬名市民會聚集在海港兩岸觀賞，因此由下午二時起，中環、山頂、灣仔及東區一帶將會<span class=\"bwz\">分階段封路</span>。跨境交通安排亦有所調整，深圳灣口岸將改為<span class=\"bwz\">二十四小時通關</span>，以免匯演約在零時二十分結束後，訪港旅客及返港市民滯留。</p><p>是次盛會為今年「香港繽紛冬日節」的重頭戲，而香港旅遊發展局亦表示，今年訪港旅客人數有望達五千五百萬人次，高於原先預測。官員期望匯演能<span class=\"bwz\">鞏固城市作為盛事之都的形象</span>，讓旅客有理由延長留港時間迎接新年，並在旅遊業傳統淡季中<span class=\"bwz\">為本地商戶帶來消費</span>。</p>",
-      "image_scene": "Crowds of anonymous spectators of all ages line the Wan Chai and Tsim Sha Tsui waterfronts at night, phones raised, as a huge fireworks burst blooms over Victoria Harbour between illuminated skyscrapers; reflections shimmer on the dark water below.",
-      "slides": {
-        "topic_en": "Hong Kong's Record New Year Fireworks",
-        "background_en": "Hong Kong will light up Victoria Harbour with its longest-ever New Year fireworks show, drawing an expected 400,000 spectators.",
-        "background_zh": "香港將於維多利亞港舉行歷來最長的新年煙花匯演，預計吸引四十萬名觀眾。",
-        "background_hl": "longest-ever New Year fireworks show",
-        "analysis_en": "The event is timed to boost tourism numbers during a usually quiet week and project Hong Kong's image as a global events hub.",
-        "analysis_zh": "活動旨在於旅遊淡季帶動旅客人數，並塑造香港作為國際盛事之都的形象。",
-        "analysis_hl": "project Hong Kong's image as a global events hub",
-        "support_en": "Large-scale spectacles like this draw visitors who spend on hotels, dining and shopping, giving the whole tourism sector a lift.",
-        "support_zh": "此類大型盛會能吸引旅客消費於酒店、餐飲及購物，帶動整個旅遊業。",
-        "support_hl": "draw visitors who spend on hotels, dining and shopping",
-        "oppose_en": "Critics ask whether public money for a 15-minute show could do more for residents if spent on long-term community projects.",
-        "oppose_zh": "亦有人質疑，與其花費公帑舉辦十五分鐘匯演，不如投放於長遠的社區項目。",
-        "oppose_hl": "whether public money for a 15-minute show could do more for residents",
-        "vocab5": [
-          {
-            "en": "events hub",
-            "zh": "盛事之都"
-          },
-          {
-            "en": "spectacle",
-            "zh": "盛會"
-          },
-          {
-            "en": "boost tourism",
-            "zh": "帶動旅遊業"
-          },
-          {
-            "en": "crowd management",
-            "zh": "人流管理"
-          },
-          {
-            "en": "a magnet for visitors",
-            "zh": "旅客磁石"
-          }
-        ],
-        "question_en": "Do large-scale events like fireworks displays benefit a city more than they cost, or is the money better spent elsewhere?",
-        "question_zh": "像煙花匯演這類大型盛事對城市的得益是否大於成本？還是應把資源用於其他地方？",
-        "question_hl": "benefit a city more than they cost"
-      },
-      "cover_text": {
-        "zh_kicker": "維港倒數",
-        "zh_title": [
-          "五萬煙花",
-          "破紀錄燃放"
-        ],
-        "zh_hl": "五萬煙花",
-        "zh_sub": "預計四十萬人睇匯演",
-        "en": "Hong Kong stages its longest-ever New Year fireworks show"
-      },
-      "cover_en": "events hub",
-      "vocab": [
-        {
-          "phrase": "a magnet for visitors",
-          "zh": "旅客磁石",
-          "sample": "A record-breaking fireworks show can act as a magnet for visitors during the usually quiet New Year week."
-        },
-        {
-          "phrase": "boost tourism numbers",
-          "zh": "帶動旅客人次",
-          "sample": "The government hopes the countdown spectacle will boost tourism numbers before the Lunar New Year."
-        },
-        {
-          "phrase": "project a city's image",
-          "zh": "塑造城市形象",
-          "sample": "Large-scale events help project a city's image as a lively, modern destination."
-        },
-        {
-          "phrase": "phased road closures",
-          "zh": "分階段封路",
-          "sample": "Phased road closures were announced to manage the crowds expected along the harbourfront."
-        },
-        {
-          "phrase": "extended border-crossing hours",
-          "zh": "延長口岸通關時間",
-          "sample": "Extended border-crossing hours let visitors travel home without delay after midnight."
-        },
-        {
-          "phrase": "a crowd-management plan",
-          "zh": "人流管理方案",
-          "sample": "Police drew up a detailed crowd-management plan to keep the waterfront safe."
-        },
-        {
-          "phrase": "a tourism drawcard",
-          "zh": "旅遊賣點",
-          "sample": "The harbour's skyline has long been a tourism drawcard for first-time visitors."
-        },
-        {
-          "phrase": "generate spending",
-          "zh": "帶來消費",
-          "sample": "Events of this scale generate spending for hotels, restaurants and shops across the city."
-        },
-        {
-          "phrase": "a seasonal lull",
-          "zh": "季節性淡季",
-          "sample": "Organisers timed the show to fill a seasonal lull in visitor arrivals."
-        },
-        {
-          "phrase": "public money well spent",
-          "zh": "公帑用得其所",
-          "sample": "Officials insist the display is public money well spent given the tourism revenue it brings."
-        },
-        {
-          "phrase": "a signature event",
-          "zh": "標誌性盛事",
-          "sample": "The countdown has become a signature event that residents and visitors both look forward to."
-        },
-        {
-          "phrase": "logistical challenge",
-          "zh": "後勤挑戰",
-          "sample": "Coordinating road closures and cross-border transport for 400,000 spectators is a major logistical challenge."
-        }
-      ],
-      "phrases": [
-        {
-          "en": "underscore the city's ambitions as an events hub",
-          "zh": "突顯城市作為盛事之都的雄心",
-          "sample": "The record-breaking display is meant to underscore the city's ambitions as an events hub."
-        },
-        {
-          "en": "translate into tangible economic benefits",
-          "zh": "轉化為實質經濟效益",
-          "sample": "Tourism officials hope the spectacle will translate into tangible economic benefits for local businesses."
-        },
-        {
-          "en": "come at a considerable cost",
-          "zh": "需付出相當代價",
-          "sample": "A show on this scale inevitably comes at a considerable cost to taxpayers."
-        },
-        {
-          "en": "strike a balance between spectacle and spending",
-          "zh": "在盛會與開支之間取得平衡",
-          "sample": "Officials must strike a balance between spectacle and spending when planning such events."
-        },
-        {
-          "en": "give the local economy a timely lift",
-          "zh": "為本地經濟帶來及時的提振",
-          "sample": "A well-attended countdown event could give the local economy a timely lift."
-        },
-        {
-          "en": "extend visitors' length of stay",
-          "zh": "延長旅客留港時間",
-          "sample": "A headline event just before the new year can extend visitors' length of stay."
-        },
-        {
-          "en": "whether the outlay is truly justified",
-          "zh": "開支是否真正合理",
-          "sample": "Some residents question whether the outlay is truly justified for a show lasting only minutes."
-        },
-        {
-          "en": "a worthwhile investment in the city's reputation",
-          "zh": "對城市聲譽而言是值得的投資",
-          "sample": "Supporters argue the fireworks are a worthwhile investment in the city's reputation."
-        },
-        {
-          "en": "draw comparisons with other world cities",
-          "zh": "與其他國際城市作比較",
-          "sample": "Hong Kong's countdown inevitably draws comparisons with other world cities' New Year shows."
-        },
-        {
-          "en": "requires careful crowd and traffic planning",
-          "zh": "需要周詳的人流及交通規劃",
-          "sample": "An event of this size requires careful crowd and traffic planning well in advance."
-        },
-        {
-          "en": "a chance to showcase local talent",
-          "zh": "展現本地才藝的機會",
-          "sample": "The performances gave local singers and dancers a chance to showcase local talent."
-        },
-        {
-          "en": "weigh the benefits against the disruption caused",
-          "zh": "衡量效益與所造成的不便",
-          "sample": "Residents living near the harbour must weigh the benefits against the disruption caused by road closures."
-        }
-      ]
-    },
-    {
-      "source_name": "SCMP",
-      "source_url": "https://www.scmp.com/news/hong-kong/society/article/3376483/hong-kong-proposes-search-warrants-and-tougher-penalties-animal-abuse",
+      "source_url": "https://www.scmp.com/news/hong-kong/education/article/3376335/hong-kong-children-get-d-minus-physical-activity-lagging-singapore-study-finds",
       "published_date": "5 December 2026",
-      "headline": "Hong Kong Proposes 40-Fold Fines and Search Warrants to Crack Down on Animal Abuse",
-      "category": "env",
-      "summary_html": "<p>Hong Kong has proposed <span class=\"bw\">raising fines by up to 40 times<span class=\"tip\"><span class=\"tip-en\">making the maximum fine up to forty times bigger than now</span><span class=\"tip-zh\">罰款最多上調四十倍</span></span></span> across eleven offences covering dog control and animal cruelty. Under the plan, serious cruelty would become an <span class=\"bw\">indictable offence<span class=\"tip\"><span class=\"tip-en\">a more serious kind of charge that can be tried before a judge and jury</span><span class=\"tip-zh\">可公訴罪行</span></span></span>, carrying a maximum penalty of HK$400,000 and five years in prison. Courts would also gain the power to issue <span class=\"bw\">disqualification orders<span class=\"tip\"><span class=\"tip-en\">legal orders that ban a convicted person from keeping animals</span><span class=\"tip-zh\">取消資格令</span></span></span> banning convicted offenders from keeping animals in future.</p><p>A key feature of the package is a new <span class=\"bw\">search warrant power<span class=\"tip\"><span class=\"tip-en\">legal permission for officers to enter and search a place</span><span class=\"tip-zh\">搜查令權力</span></span></span>: where a magistrate believes an animal is suffering or likely to suffer, officers could enter and search private premises to <span class=\"bw\">investigate and protect the animal in time<span class=\"tip\"><span class=\"tip-en\">act quickly enough to help before the animal is hurt further</span><span class=\"tip-zh\">及時調查及保護動物</span></span></span>. The change responds to an Ombudsman finding earlier this year that enforcement had been weakened because officers lacked the power to enter homes and check on animals reported to be in danger.</p><p>Advocates have broadly welcomed the tougher penalties but say the package still leaves a <span class=\"bw\">statutory duty of care<span class=\"tip\"><span class=\"tip-en\">a legal responsibility an owner must meet to look after an animal properly</span><span class=\"tip-zh\">法定照顧責任</span></span></span> off the table, despite years of lobbying. Kim McCoy, a barrister and founder of the Hong Kong Animal Law and Protection Organisation, said the stiffer penalties and disqualification orders were encouraging, but warned that without a duty-of-care rule, <span class=\"bw\">neglect can still go unpunished until real harm is done<span class=\"tip\"><span class=\"tip-en\">owners who simply fail to care for an animal properly cannot be stopped until the animal is already badly hurt</span><span class=\"tip-zh\">在真正造成傷害前，疏忽照顧仍可能不受懲處</span></span></span>. The proposals are expected to be reviewed before being brought forward as a bill.</p>",
-      "summary_zh_html": "<p>香港建議就十一項涉及狗隻管制及虐待動物的罪行，<span class=\"bwz\">罰款最多上調四十倍</span>。根據建議，嚴重虐待動物將會成為<span class=\"bwz\">可公訴罪行</span>，最高刑罰為罰款四十萬港元及監禁五年。法庭亦將獲賦權發出<span class=\"bwz\">取消資格令</span>，禁止被定罪人士日後飼養動物。</p><p>方案的一大重點，是賦予新的<span class=\"bwz\">搜查令權力</span>：若裁判官相信動物正受苦或相信動物將會受苦，人員可進入及搜查私人處所，<span class=\"bwz\">及時調查及保護動物</span>。是項修訂回應申訴專員公署今年稍早的調查結果——執法工作因人員缺乏進入住宅及檢查動物的權力而受削弱。</p><p>保護動物人士普遍歡迎較重的刑罰，但指出方案仍未訂立<span class=\"bwz\">法定照顧責任</span>，儘管業界多年來一直爭取。香港動物法律及保護協會創辦人、大律師郭凱明（Kim McCoy）表示，較重罰則及取消資格令令人鼓舞，但警告如缺乏照顧責任的規定，<span class=\"bwz\">在真正造成傷害前，疏忽照顧仍可能不受懲處</span>。該建議預料會先經檢視，再提交成為法案。</p>",
-      "image_scene": "A calm Hong Kong public housing estate courtyard in daytime; an AFCD officer in uniform and a volunteer carrying a pet carrier walk past a row of potted plants toward a ground-floor flat, a quiet street and parked bicycles in the background, no animals or distress shown directly.",
+      "headline": "Hong Kong Children Get a 'D-Minus' for Physical Activity, Lagging Behind Singapore and Japan",
+      "category": "health",
+      "summary_html": "<p>Hong Kong's children and teenagers have been handed a <span class=\"bw\">dismal overall grade<span class=\"tip\"><span class=\"tip-en\">a very poor mark given for how well something performs</span><span class=\"tip-zh\">差劣的總評</span></span></span> for physical activity, scoring a D-minus in a major international report card for the third time running. Researchers found that only around a quarter of young people in the city <span class=\"bw\">meet the recommended activity benchmark<span class=\"tip\"><span class=\"tip-en\">reach the suggested minimum amount of exercise that experts consider healthy</span><span class=\"tip-zh\">達到建議的運動量標準</span></span></span>, leaving Hong Kong trailing regional neighbours such as Singapore and Japan, both of which scored noticeably higher.</p><p>The study, now in its fourth edition, compared children across dozens of countries and territories on measures ranging from organised sport participation to how much time they spend sitting still. Hong Kong was also given a D-minus for physical fitness, a result researchers linked partly to <span class=\"bw\">long hours spent on screens and homework<span class=\"tip\"><span class=\"tip-en\">a large amount of time spent using phones, computers or TVs, and doing school assignments</span><span class=\"tip-zh\">長時間使用電子屏幕及做功課</span></span></span> rather than active play. The report also noted that close to a quarter of children and adolescents in the city are now classified as <span class=\"bw\">overweight or obese<span class=\"tip\"><span class=\"tip-en\">carrying more body weight than is considered healthy for one's height and age</span><span class=\"tip-zh\">超重或肥胖</span></span></span>, a figure researchers described as a growing concern for long-term health. Hong Kong's physical education lessons themselves were rated well, the report noted, suggesting the shortfall comes mainly from what happens outside school hours rather than during them.</p><p>Researchers said the grade has <span class=\"bw\">barely budged across three consecutive reports<span class=\"tip\"><span class=\"tip-en\">has stayed almost the same over three separate studies done one after another</span><span class=\"tip-zh\">連續三份報告幾乎原地踏步</span></span></span>, despite years of public health messaging about the importance of exercise. They called on schools and parents to treat unstructured, active play as seriously as academic study, rather than letting it become the first activity squeezed out of a packed after-school schedule. Some educators countered that with crowded curricula and limited outdoor space, meaningfully increasing activity time would require <span class=\"bw\">a citywide rethink of how the school day is structured<span class=\"tip\"><span class=\"tip-en\">a broad change in how schools organise and schedule the whole school day</span><span class=\"tip-zh\">全市重新檢視校曆及課時編排</span></span></span>, not just another awareness campaign.</p>",
+      "summary_zh_html": "<p>香港兒童及青少年在一項大型國際體能活動報告中，連續第三次錄得<span class=\"bwz\">差劣的總評</span>──D-減。研究發現，全港僅約四分之一青少年<span class=\"bwz\">達到建議的運動量標準</span>，令香港在評級上落後於新加坡及日本等鄰近地區，兩地的得分均明顯較高。</p><p>是次研究已踏入第四版，比較多個國家及地區兒童在多項指標的表現，包括有組織體育活動的參與程度，以及久坐不動的時間。香港在體能方面同樣獲評D-減，研究人員指部分原因在於<span class=\"bwz\">長時間使用電子屏幕及做功課</span>，而非進行活躍的玩樂。報告亦指出，全港接近四分之一兒童及青少年現時被列為<span class=\"bwz\">超重或肥胖</span>，研究人員形容這是長遠健康方面日益令人關注的問題。報告又指出，香港學校的體育課本身評分不俗，反映不足之處主要來自校園以外的時間，而非課堂之內。</p><p>研究人員表示，儘管多年來一直有公共衛生宣傳強調運動的重要性，但評級<span class=\"bwz\">連續三份報告幾乎原地踏步</span>。他們呼籲學校及家長應同樣重視非結構化的活躍玩樂，視之與學業同樣重要，而非任由其在繁忙的課後時間表中首先被犧牲。亦有教育工作者反駁指，在課程繁重及戶外空間有限的情況下，要真正增加活動時間，需要<span class=\"bwz\">全市重新檢視校曆及課時編排</span>，而非僅僅多辦一次宣傳活動。</p>",
+      "image_scene": "An outdoor basketball court at a Hong Kong housing estate on a grey afternoon; a few anonymous children in school uniform sit on a bench scrolling on phones while the court itself stands empty, school bags piled beside them, a faded backboard and hoop in the background.",
       "slides": {
-        "topic_en": "Tougher Penalties for Animal Abuse",
-        "background_en": "Hong Kong has proposed 40-fold fines, new search warrant powers and disqualification orders to toughen animal cruelty law.",
-        "background_zh": "香港建議將虐待動物罰款上調四十倍，並引入搜查令及取消資格令。",
-        "background_hl": "40-fold fines, new search warrant powers and disqualification orders",
-        "analysis_en": "The reform follows criticism that officers could not enter homes in time to stop neglect, but it still omits a duty-of-care law.",
-        "analysis_zh": "改革回應人員未能及時進入住宅阻止疏忽照顧的批評，但仍未訂立照顧責任法例。",
-        "analysis_hl": "it still omits a duty-of-care law",
-        "support_en": "Search warrants and harsher penalties finally give officers the power to act before an animal is seriously harmed.",
-        "support_zh": "搜查令及較重罰則，終於讓執法人員可在動物受到嚴重傷害前採取行動。",
-        "support_hl": "give officers the power to act before an animal is seriously harmed",
-        "oppose_en": "Without a statutory duty of care, owners who simply neglect an animal can still escape punishment until real harm occurs.",
-        "oppose_zh": "若無法定照顧責任，單純疏忽照顧的主人在造成真正傷害前仍可能逍遙法外。",
-        "oppose_hl": "owners who simply neglect an animal can still escape punishment",
+        "topic_en": "Hong Kong Children's Physical Activity Report Card",
+        "background_en": "A major international study gave Hong Kong children a D-minus for physical activity, behind Singapore and Japan.",
+        "background_zh": "一項大型國際研究將香港兒童的體能活動評為D-減，落後於新加坡及日本。",
+        "background_hl": "D-minus for physical activity",
+        "analysis_en": "The grade has barely changed in three reports, raising doubts about whether health campaigns alone can fix the problem.",
+        "analysis_zh": "評級連續三份報告幾乎沒有改變，令人質疑單靠健康宣傳能否解決問題。",
+        "analysis_hl": "barely changed in three reports",
+        "support_en": "Treating active play as seriously as schoolwork could help reverse a grade that has stayed poor for years.",
+        "support_zh": "若能將活躍玩樂視為與學業同樣重要，或有助扭轉多年來持續欠佳的評級。",
+        "support_hl": "stayed poor for years",
+        "oppose_en": "With crowded timetables and little outdoor space, blaming families alone ignores how the school day itself is structured.",
+        "oppose_zh": "在課程繁重、戶外空間有限下，只歸咎家庭忽略了校曆及課時編排本身的問題。",
+        "oppose_hl": "how the school day itself is structured",
         "vocab5": [
-          {
-            "en": "duty of care",
-            "zh": "照顧責任"
-          },
-          {
-            "en": "disqualification order",
-            "zh": "取消資格令"
-          },
-          {
-            "en": "indictable offence",
-            "zh": "可公訴罪行"
-          },
-          {
-            "en": "search warrant",
-            "zh": "搜查令"
-          },
-          {
-            "en": "animal cruelty",
-            "zh": "虐待動物"
-          }
+          { "en": "physical activity benchmark", "zh": "運動量標準" },
+          { "en": "sedentary behaviour", "zh": "久坐行為" },
+          { "en": "overweight or obese", "zh": "超重或肥胖" },
+          { "en": "active play", "zh": "活躍玩樂" },
+          { "en": "report card", "zh": "評級報告" }
         ],
-        "question_en": "Should Hong Kong introduce a legal duty of care that punishes neglect, not just deliberate cruelty, towards animals?",
-        "question_zh": "香港應否訂立法定照顧責任，懲處疏忽照顧而非只懲處蓄意虐待動物的行為？",
-        "question_hl": "punishes neglect, not just deliberate cruelty"
+        "question_en": "How can Hong Kong schools and families help children become more physically active?",
+        "question_zh": "香港的學校及家庭可以如何幫助兒童增加體能活動？",
+        "question_hl": "help children become more physically active"
       },
       "cover_text": {
-        "zh_kicker": "虐待動物",
-        "zh_title": [
-          "罰款擬加",
-          "四十倍"
-        ],
-        "zh_hl": "四十倍",
-        "zh_sub": "照顧責任仍欠奉",
-        "en": "Hong Kong proposes 40-fold fines for animal abuse, but no duty of care"
+        "zh_kicker": "兒童體能",
+        "zh_title": ["運動量不足", "評級D減"],
+        "zh_hl": "D減",
+        "zh_sub": "落後新加坡日本",
+        "en": "Hong Kong children score D-minus for physical activity"
       },
-      "cover_en": "duty of care",
+      "cover_en": "physical activity grade",
       "vocab": [
-        {
-          "phrase": "duty of care",
-          "zh": "照顧責任",
-          "sample": "Advocates say a legal duty of care would catch neglect long before a case turns into outright cruelty."
-        },
-        {
-          "phrase": "disqualification order",
-          "zh": "取消資格令",
-          "sample": "A disqualification order stops a convicted owner from keeping any animal again."
-        },
-        {
-          "phrase": "indictable offence",
-          "zh": "可公訴罪行",
-          "sample": "Making serious abuse an indictable offence allows for far heavier sentencing."
-        },
-        {
-          "phrase": "search warrant power",
-          "zh": "搜查令權力",
-          "sample": "The new search warrant power lets officers enter a home once a magistrate agrees an animal may be suffering."
-        },
-        {
-          "phrase": "enforcement blind spot",
-          "zh": "執法缺口",
-          "sample": "The Ombudsman's report exposed an enforcement blind spot that let suspected cruelty go unchecked for weeks."
-        },
-        {
-          "phrase": "statutory responsibility",
-          "zh": "法定責任",
-          "sample": "Campaigners want a statutory responsibility placed on every pet owner, not just a guideline."
-        },
-        {
-          "phrase": "a deterrent effect",
-          "zh": "阻嚇作用",
-          "sample": "Lawmakers hope the 40-fold fine increase will have a real deterrent effect on abusers."
-        },
-        {
-          "phrase": "neglect versus cruelty",
-          "zh": "疏忽與虐待之別",
-          "sample": "The debate over neglect versus cruelty shapes how the law should be written."
-        },
-        {
-          "phrase": "animal welfare organisation",
-          "zh": "動物保護團體",
-          "sample": "An animal welfare organisation welcomed the tougher penalties but pressed for more."
-        },
-        {
-          "phrase": "timely intervention",
-          "zh": "及時介入",
-          "sample": "Without search powers, officers could not make a timely intervention before harm was done."
-        },
-        {
-          "phrase": "close a legal loophole",
-          "zh": "堵塞法律漏洞",
-          "sample": "The reform aims to close a legal loophole that let neglectful owners avoid prosecution."
-        },
-        {
-          "phrase": "proportionate punishment",
-          "zh": "相稱的懲罰",
-          "sample": "Officials say the new fines offer a more proportionate punishment for repeat offenders."
-        }
+        { "phrase": "physical activity benchmark", "zh": "運動量標準", "sample": "Fewer than a quarter of children meet the physical activity benchmark researchers consider healthy." },
+        { "phrase": "sedentary behaviour", "zh": "久坐行為", "sample": "Long hours of sedentary behaviour were blamed for part of the poor fitness score." },
+        { "phrase": "overweight or obese", "zh": "超重或肥胖", "sample": "Close to a quarter of local children are now classified as overweight or obese." },
+        { "phrase": "active play", "zh": "活躍玩樂", "sample": "Researchers want schools to treat active play as seriously as academic lessons." },
+        { "phrase": "report card", "zh": "評級報告", "sample": "The report card has given Hong Kong a D-minus for three editions running." },
+        { "phrase": "organised sport participation", "zh": "有組織體育活動參與", "sample": "Organised sport participation remains one of the weaker indicators in the study." },
+        { "phrase": "prolonged screen exposure", "zh": "長時間接觸電子屏幕", "sample": "Prolonged screen exposure after school was cited as one reason for the poor fitness score." },
+        { "phrase": "crowded curriculum", "zh": "繁重課程", "sample": "Teachers blamed a crowded curriculum for leaving little room for unstructured exercise." },
+        { "phrase": "unstructured exercise", "zh": "非結構化運動", "sample": "Unstructured exercise, like free play in a park, barely features in most pupils' schedules." },
+        { "phrase": "physical activity grade", "zh": "體能活動評級", "sample": "Hong Kong's physical activity grade has stayed poor across three separate report cards." },
+        { "phrase": "fitness score", "zh": "體能評分", "sample": "The city's fitness score trailed well behind both Japan and Singapore." },
+        { "phrase": "public health messaging", "zh": "公共衛生宣傳", "sample": "Years of public health messaging have not been enough to move the grade on their own." }
       ],
       "phrases": [
-        {
-          "en": "a long-overdue step toward stronger protection",
-          "zh": "邁向更有力保護的遲來一步",
-          "sample": "Campaigners called the reform a long-overdue step toward stronger protection for animals."
-        },
-        {
-          "en": "fall short of what welfare groups had hoped for",
-          "zh": "未達動物保護團體的期望",
-          "sample": "Despite the heavier fines, the package falls short of what welfare groups had hoped for."
-        },
-        {
-          "en": "shift the burden of proof onto enforcement officers",
-          "zh": "將舉證責任轉移至執法人員身上",
-          "sample": "Search warrants shift the burden of proof onto enforcement officers rather than neighbours who report concerns."
-        },
-        {
-          "en": "leave a crucial gap in the law unaddressed",
-          "zh": "令法例的關鍵缺口未獲處理",
-          "sample": "Without a duty-of-care clause, the reform leaves a crucial gap in the law unaddressed."
-        },
-        {
-          "en": "act before harm becomes irreversible",
-          "zh": "在傷害變得無法挽回前採取行動",
-          "sample": "Officers need the power to act before harm becomes irreversible for a neglected animal."
-        },
-        {
-          "en": "hold owners accountable for ongoing neglect",
-          "zh": "令主人須為持續疏忽負責",
-          "sample": "A duty-of-care law would hold owners accountable for ongoing neglect, not just one cruel act."
-        },
-        {
-          "en": "send a clear signal to would-be offenders",
-          "zh": "向潛在違規者發出明確訊息",
-          "sample": "Raising the maximum fine sends a clear signal to would-be offenders that abuse carries real cost."
-        },
-        {
-          "en": "strike the right balance between powers and privacy",
-          "zh": "在權力與私隱之間取得適當平衡",
-          "sample": "Giving officers search warrants must strike the right balance between powers and privacy."
-        },
-        {
-          "en": "years of lobbying by welfare groups",
-          "zh": "動物保護團體多年來的爭取",
-          "sample": "The reform follows years of lobbying by welfare groups for tougher animal protection law."
-        },
-        {
-          "en": "a meaningful improvement, but not the full picture",
-          "zh": "是有意義的改善，但並非全貌",
-          "sample": "Advocates call the reform a meaningful improvement, but not the full picture of what is needed."
-        },
-        {
-          "en": "prevent suffering rather than merely punish it afterwards",
-          "zh": "防止動物受苦而非僅在事後懲處",
-          "sample": "A duty-of-care provision would prevent suffering rather than merely punish it afterwards."
-        },
-        {
-          "en": "bring Hong Kong's law closer to international standards",
-          "zh": "令香港的法例更貼近國際標準",
-          "sample": "Supporters say the reform would bring Hong Kong's law closer to international standards on animal welfare."
-        }
-      ]
-    },
-    {
-      "source_name": "The Standard",
-      "source_url": "https://www.thestandard.com.hk/news/article/351151/HK-students-clinch-gold-3-silvers-2-bronzes-at-junior-science-olympiad",
-      "published_date": "12 December 2026",
-      "headline": "Hong Kong Students Win Six Medals at International Junior Science Olympiad in Bulgaria",
-      "category": "school",
-      "summary_html": "<p>A team of six Hong Kong secondary students has returned from the 23rd International Junior Science Olympiad in Bulgaria with <span class=\"bw\">a full medal haul<span class=\"tip\"><span class=\"tip-en\">every team member won at least one medal</span><span class=\"tip-zh\">全員獲獎</span></span></span>: one gold, three silver and two bronze. The competition drew 227 contestants from 39 countries and regions, testing teenagers across biology, chemistry and physics in a <span class=\"bw\">gruelling, multi-day format<span class=\"tip\"><span class=\"tip-en\">a tiring test spread over several days</span><span class=\"tip-zh\">持續多日、艱辛的賽制</span></span></span> that combines theory papers with hands-on laboratory tasks. Kwok Jun of St Paul's Co-educational College took the gold medal, while He Sum-yi was among the students who earned silver.</p><p>The team was chosen through a local screening round before undergoing months of <span class=\"bw\">intensive training sessions<span class=\"tip\"><span class=\"tip-en\">frequent, focused practice sessions to prepare for something demanding</span><span class=\"tip-zh\">密集訓練課程</span></span></span> with the Hong Kong Academy for Gifted Education, where mentors helped students <span class=\"bw\">sharpen their experimental skills<span class=\"tip\"><span class=\"tip-en\">make their hands-on laboratory skills more precise and confident</span><span class=\"tip-zh\">磨練實驗技巧</span></span></span> well beyond what the school syllabus usually covers. The Education Bureau fully funded the trip, framing it as part of a wider push to <span class=\"bw\">nurture talent in the sciences<span class=\"tip\"><span class=\"tip-en\">help young people with scientific talent grow and develop it</span><span class=\"tip-zh\">培育科學人才</span></span></span> from an early age.</p><p>For the students themselves, the competition offered a rare chance to <span class=\"bw\">test their knowledge against international peers<span class=\"tip\"><span class=\"tip-en\">compare their ability and understanding with students from other countries</span><span class=\"tip-zh\">與國際同儕較量所學</span></span></span> under exam-like pressure, while also building friendships across borders. Educators say such results show what <span class=\"bw\">sustained extracurricular effort<span class=\"tip\"><span class=\"tip-en\">continued extra effort put in outside normal school lessons, over a long period</span><span class=\"tip-zh\">持之以恆的課外努力</span></span></span> can achieve, and hope the medals will encourage more students to take an interest in science competitions.</p>",
-      "summary_zh_html": "<p>六名香港中學生參加在保加利亞舉行的第二十三屆國際初中科學奧林匹克競賽，載譽歸來，<span class=\"bwz\">全員獲獎</span>，共奪得一金、三銀及兩銅。是次比賽共有來自三十九個國家及地區的二百二十七名參賽者，就生物、化學及物理進行測試，賽制<span class=\"bwz\">持續多日、艱辛</span>，結合理論試卷及實驗考核。聖保羅男女中學的郭俊奪得金牌，何心怡則是奪得銀牌的學生之一。</p><p>代表隊經本地選拔後，再接受香港資優教育學苑數月的<span class=\"bwz\">密集訓練課程</span>，導師協助學生<span class=\"bwz\">磨練實驗技巧</span>，程度遠超一般校內課程範圍。教育局全額資助是次行程，形容這是<span class=\"bwz\">培育科學人才</span>、從小做起的政策一部分。</p><p>對學生而言，是次比賽是難得機會，可在近似考試的壓力下<span class=\"bwz\">與國際同儕較量所學</span>，同時結交跨國界的朋友。教育工作者表示，這樣的成績反映<span class=\"bwz\">持之以恆的課外努力</span>所能帶來的成果，並希望獎牌能鼓勵更多學生對科學競賽產生興趣。</p>",
-      "image_scene": "A bright school science laboratory after hours; six anonymous secondary students in uniform pack test tubes and lab notebooks into bags while a teacher writes notes on a whiteboard covered in chemistry formulas, medals and a Hong Kong flag pin visible on a table nearby.",
-      "slides": {
-        "topic_en": "Hong Kong's Science Olympiad Medal Haul",
-        "background_en": "Six Hong Kong students won one gold, three silver and two bronze medals at the International Junior Science Olympiad in Bulgaria.",
-        "background_zh": "六名香港學生在保加利亞舉行的國際初中科學奧林匹克競賽中奪得一金三銀兩銅。",
-        "background_hl": "one gold, three silver and two bronze medals",
-        "analysis_en": "The result reflects months of government-funded training and raises the question of how to spread such opportunities more widely.",
-        "analysis_zh": "成績反映政府資助訓練數月的成果，亦引發如何令更多學生受惠的討論。",
-        "analysis_hl": "months of government-funded training",
-        "support_en": "Science competitions push talented students beyond the syllabus and build genuine confidence in experimental skills.",
-        "support_zh": "科學競賽能推動資優學生超越課程範圍，建立真正的實驗自信。",
-        "support_hl": "push talented students beyond the syllabus",
-        "oppose_en": "Intensive training programmes risk benefiting only a small, already high-achieving group rather than the wider student body.",
-        "oppose_zh": "密集訓練計劃可能只惠及一小群本已成績優異的學生，而非廣大學生。",
-        "oppose_hl": "benefiting only a small, already high-achieving group",
-        "vocab5": [
-          {
-            "en": "medal haul",
-            "zh": "獎牌成績"
-          },
-          {
-            "en": "intensive training",
-            "zh": "密集訓練"
-          },
-          {
-            "en": "nurture talent",
-            "zh": "培育人才"
-          },
-          {
-            "en": "experimental skills",
-            "zh": "實驗技巧"
-          },
-          {
-            "en": "extracurricular effort",
-            "zh": "課外努力"
-          }
-        ],
-        "question_en": "Do science competitions like this benefit only a talented few, or do they lift standards for all students?",
-        "question_zh": "這類科學競賽是否只惠及少數資優學生，還是能提升整體學生的水平？",
-        "question_hl": "benefit only a talented few, or do they lift standards for all students"
-      },
-      "cover_text": {
-        "zh_kicker": "科學奧賽",
-        "zh_title": [
-          "港隊六人",
-          "一金三銀兩銅"
-        ],
-        "zh_hl": "一金三銀兩銅",
-        "zh_sub": "保加利亞載譽歸來",
-        "en": "Hong Kong team wins six medals at junior science olympiad"
-      },
-      "cover_en": "sweep of medals",
-      "vocab": [
-        {
-          "phrase": "sweep of medals",
-          "zh": "獎牌成績",
-          "sample": "The team's sweep of medals was the best Hong Kong has achieved at the competition in years."
-        },
-        {
-          "phrase": "intensive training programme",
-          "zh": "密集訓練計劃",
-          "sample": "Students joined an intensive training programme months before the competition began."
-        },
-        {
-          "phrase": "nurture scientific talent",
-          "zh": "培育科學人才",
-          "sample": "The scholarship scheme aims to nurture scientific talent from a young age."
-        },
-        {
-          "phrase": "experimental rigour",
-          "zh": "實驗嚴謹度",
-          "sample": "Judges praised the students' experimental rigour during the hands-on laboratory round."
-        },
-        {
-          "phrase": "a gruelling format",
-          "zh": "艱辛的賽制",
-          "sample": "Competitors described the multi-day theory and lab format as a gruelling format to endure."
-        },
-        {
-          "phrase": "sustained extracurricular effort",
-          "zh": "持之以恆的課外努力",
-          "sample": "Coaches credited the medal haul to sustained extracurricular effort over many months."
-        },
-        {
-          "phrase": "beyond the school syllabus",
-          "zh": "超越校內課程範圍",
-          "sample": "The training pushed students' knowledge well beyond the school syllabus."
-        },
-        {
-          "phrase": "a local screening round",
-          "zh": "本地選拔賽",
-          "sample": "Hopefuls first had to pass a local screening round before joining the national team."
-        },
-        {
-          "phrase": "international peers",
-          "zh": "國際同儕",
-          "sample": "Competing against international peers gave students a realistic sense of the global standard."
-        },
-        {
-          "phrase": "government-funded scheme",
-          "zh": "政府資助計劃",
-          "sample": "The trip was supported by a government-funded scheme for gifted students."
-        },
-        {
-          "phrase": "a confidence boost",
-          "zh": "信心的提振",
-          "sample": "Winning a medal abroad gave the young scientists a genuine confidence boost."
-        },
-        {
-          "phrase": "hands-on laboratory task",
-          "zh": "實作實驗考核",
-          "sample": "Each round included a hands-on laboratory task as well as a written theory paper."
-        }
-      ],
-      "phrases": [
-        {
-          "en": "a testament to months of preparation",
-          "zh": "是數月備戰的明證",
-          "sample": "The medal haul is a testament to months of preparation under the gifted education programme."
-        },
-        {
-          "en": "narrow the gap between classroom learning and real research",
-          "zh": "縮窄課堂學習與真正研究之間的差距",
-          "sample": "Hands-on competitions help narrow the gap between classroom learning and real research."
-        },
-        {
-          "en": "whether such schemes reach beyond an elite few",
-          "zh": "此類計劃能否惠及少數精英以外的學生",
-          "sample": "Educators are debating whether such schemes reach beyond an elite few."
-        },
-        {
-          "en": "build a pipeline of future scientists and researchers",
-          "zh": "建立未來科學家及研究人員的人才庫",
-          "sample": "Officials hope competitions like this build a pipeline of future scientists and researchers."
-        },
-        {
-          "en": "reward years of quiet, unglamorous practice",
-          "zh": "回報多年默默無聞的苦練",
-          "sample": "A gold medal can reward years of quiet, unglamorous practice in the laboratory."
-        },
-        {
-          "en": "widen access to gifted-education opportunities",
-          "zh": "擴闊資優教育機會的覆蓋面",
-          "sample": "Critics argue schools should widen access to gifted-education opportunities for more students."
-        },
-        {
-          "en": "a source of pride for the whole school",
-          "zh": "全校引以為榮的事",
-          "sample": "The win became a source of pride for the whole school community."
-        },
-        {
-          "en": "demonstrate what focused coaching can achieve",
-          "zh": "展現專注指導能帶來的成果",
-          "sample": "The result demonstrates what focused coaching can achieve within a short period."
-        },
-        {
-          "en": "inspire younger students to pursue the sciences",
-          "zh": "啟發年幼學生投身科學",
-          "sample": "Organisers hope the medals will inspire younger students to pursue the sciences."
-        },
-        {
-          "en": "balance competition training with everyday schoolwork",
-          "zh": "在備戰競賽與日常課業之間取得平衡",
-          "sample": "Students had to balance competition training with everyday schoolwork throughout the term."
-        },
-        {
-          "en": "raise the profile of science education locally",
-          "zh": "提升本地科學教育的知名度",
-          "sample": "International medals help raise the profile of science education locally."
-        },
-        {
-          "en": "reflect well on the training system behind them",
-          "zh": "為背後的訓練制度帶來正面肯定",
-          "sample": "Such consistent results reflect well on the training system behind them."
-        }
+        { "en": "falls well short of international benchmarks", "zh": "遠未達到國際標準", "sample": "The city's physical activity levels fall well short of international benchmarks." },
+        { "en": "is easily squeezed out of a packed schedule", "zh": "在繁忙的時間表中容易被擠掉", "sample": "Free play is easily squeezed out of a packed after-school schedule." },
+        { "en": "cannot be solved by awareness campaigns alone", "zh": "單靠宣傳活動無法解決", "sample": "Persistently low activity levels cannot be solved by awareness campaigns alone." },
+        { "en": "reflects how the school day itself is organised", "zh": "反映校曆及課時編排本身的問題", "sample": "The poor grade reflects how the school day itself is organised, not just family habits." },
+        { "en": "has long-term consequences for public health", "zh": "對公共衛生有長遠影響", "sample": "Low childhood activity levels have long-term consequences for public health." },
+        { "en": "puts the burden on families rather than institutions", "zh": "將責任放在家庭而非制度身上", "sample": "Blaming parents alone puts the burden on families rather than institutions." },
+        { "en": "requires rethinking how space and time are allocated", "zh": "需要重新思考空間及時間的分配方式", "sample": "Fixing the problem requires rethinking how space and time are allocated in schools." },
+        { "en": "should be treated with the same seriousness as academic results", "zh": "應與學業成績同樣受到重視", "sample": "Physical activity should be treated with the same seriousness as academic results." },
+        { "en": "highlights a gap between policy goals and daily reality", "zh": "突顯政策目標與日常現實之間的差距", "sample": "The stagnant grade highlights a gap between policy goals and daily reality." },
+        { "en": "cannot keep pace with regional neighbours", "zh": "未能追上區內鄰近地區的步伐", "sample": "Hong Kong's youth fitness levels cannot keep pace with regional neighbours." },
+        { "en": "risks normalising an unhealthy routine", "zh": "有可能令不健康的生活模式變得習以為常", "sample": "Letting screen time replace outdoor play risks normalising an unhealthy routine." },
+        { "en": "deserves more than a passing mention in health policy", "zh": "在健康政策中應獲得的關注遠不止於輕輕帶過", "sample": "Children's physical activity deserves more than a passing mention in health policy." }
       ]
     }
   ],
-  "trends": [
-    {
-      "platforms": [
-        "threads"
-      ],
-      "headline": "🚗🧳 'Two Helpers, One Car, a Trip to Japan': Hongkongers Debate the 'Middle-Class Starter Pack'",
-      "headline_zh": "「兩個工人、一架車、日本旅行」：港人熱議「中產標準配搭」",
-      "summary_html": "<p>A Threads post describing a <span class=\"bw\">fixed pattern<span class=\"tip\"><span class=\"tip-en\">a set combination of things that keeps repeating</span><span class=\"tip-zh\">固定模式</span></span></span> the author claims to see among two-child households in Hong Kong has gone viral: two domestic helpers, international school fees, a private car and an annual Japan trip, all presented as today's unofficial <span class=\"bw\">“middle-class starter pack”<span class=\"tip\"><span class=\"tip-en\">a joking label for the basic set of things someone supposedly needs to count as middle class</span><span class=\"tip-zh\">「中產標準配搭」</span></span></span>, even as the economy slows. Replies quickly turned into a wider argument over what <span class=\"bw\">counts as middle class<span class=\"tip\"><span class=\"tip-en\">what level of income or lifestyle should be called middle class</span><span class=\"tip-zh\">何謂中產</span></span></span> in the city today.</p><p>Many commenters pushed back, pointing out that the checklist leaves out a detail they consider essential: having <span class=\"bw\">no ageing parents left to support<span class=\"tip\"><span class=\"tip-en\">no older parents who still need financial help</span><span class=\"tip-zh\">毋須供養年邁父母</span></span></span>. Without that, they argued, the maths behind two helpers and an international school simply does not add up on an ordinary household income. Others defended international schools as a genuine investment, while sceptics called the whole list <span class=\"bw\">an exaggerated caricature<span class=\"tip\"><span class=\"tip-en\">an unfair, over-the-top picture that makes something look more extreme than it really is</span><span class=\"tip-zh\">誇張失實的描繪</span></span></span> that says more about social media performance than real family life.</p>",
-      "summary_zh_html": "<p>一則Threads帖文形容在香港兩名子女的家庭中見到一種<span class=\"bwz\">固定模式</span>：兩個外傭、國際學校學費、私家車及每年一次日本旅行，被戲稱為今日不成文的<span class=\"bwz\">「中產標準配搭」</span>，即使經濟正在放緩。帖文引來大量回應，演變成一場關於今日香港<span class=\"bwz\">何謂中產</span>的廣泛爭論。</p><p>不少網民反駁，指清單遺漏了一個他們認為關鍵的細節：<span class=\"bwz\">毋須供養年邁父母</span>。若非如此，他們認為單靠一般家庭收入，根本無法應付兩個外傭及國際學校學費的開支。亦有人為國際學校辯護，視之為真正的投資；但也有質疑者指，整張清單只是<span class=\"bwz\">誇張失實的描繪</span>，反映的是社交媒體上的表演，多於真實的家庭生活。</p>",
-      "causes": [
-        {
-          "label": "Cost-of-living squeeze on the 'standard'",
-          "label_zh": "生活成本壓力下的「標準」",
-          "text": "The checklist assumes an income most households do not have, especially as school fees, helper wages and flight prices keep rising. Framing it as the baseline risks making ordinary families feel they are falling behind a standard that was never realistic.",
-          "text_zh": "這份清單假設大多數家庭都沒有的收入水平，尤其學費、外傭工資及機票價錢不斷上升。將其當作基本門檻，恐令一般家庭覺得自己落後於一個本來就不現實的標準。"
-        },
-        {
-          "label": "The sandwich generation's hidden advantage",
-          "label_zh": "三文治世代的隱藏優勢",
-          "text": "The detail about having no parents to support points to a quieter form of privilege: those free of eldercare costs have far more room in their budget. It is a reminder that family circumstances, not just income, shape who can appear 'middle class'.",
-          "text_zh": "「毋須供養父母」這個細節，指向一種較少被談及的優勢：毋須負擔贍養開支的人，預算自然較為寬裕。這提醒我們，塑造誰能看似「中產」的，不只是收入，還有家庭狀況。"
-        },
-        {
-          "label": "Social media turning lifestyle into performance",
-          "label_zh": "社交媒體將生活方式變成表演",
-          "text": "By listing possessions as a checklist, the post turns a private financial situation into a public measuring stick. This can push families to spend to keep up appearances online rather than according to their actual needs or means.",
-          "text_zh": "帖文將擁有的東西列成清單，把本屬私人的經濟狀況變成公開的量度標準。這可能令家庭為了在網上維持形象而消費，多於根據自身實際需要或能力。"
-        },
-        {
-          "label": "Counter-argument: the checklist is a caricature, not a definition",
-          "label_zh": "反論：清單是誇張描繪，並非定義",
-          "text": "Sceptics argue that reducing 'middle class' to four purchases is lazy and misleading. Real financial comfort depends on savings, job security and debt, none of which a helper count or a holiday photo can show, so the viral list should not be taken too seriously.",
-          "text_zh": "質疑者認為，將「中產」簡化為四項消費是偷懶且具誤導性的做法。真正的經濟寬裕取決於儲蓄、工作保障及負債情況，這些都不是外傭數目或旅行照片能反映的，因此這張瘋傳的清單不應被過分認真看待。"
-        }
-      ],
-      "vocab": [
-        {
-          "phrase": "a fixed pattern",
-          "zh": "固定模式",
-          "sample": "Commenters noticed a fixed pattern repeating across many of the photos shared in the thread."
-        },
-        {
-          "phrase": "an unofficial benchmark",
-          "zh": "不成文的標準",
-          "sample": "The checklist became an unofficial benchmark that many felt pressured to match."
-        },
-        {
-          "phrase": "keep up appearances",
-          "zh": "維持體面",
-          "sample": "Some parents admitted spending beyond their means just to keep up appearances online."
-        },
-        {
-          "phrase": "an exaggerated caricature",
-          "zh": "誇張失實的描繪",
-          "sample": "Critics dismissed the viral list as an exaggerated caricature of ordinary family life."
-        },
-        {
-          "phrase": "a hidden form of privilege",
-          "zh": "隱藏的優勢",
-          "sample": "Being free of eldercare costs is a hidden form of privilege the checklist never mentions."
-        },
-        {
-          "phrase": "financial comfort",
-          "zh": "經濟寬裕",
-          "sample": "True financial comfort depends on savings and job security, not visible possessions."
-        },
-        {
-          "phrase": "a measuring stick",
-          "zh": "量度標準",
-          "sample": "Turning a lifestyle into a public measuring stick can make ordinary families feel inadequate."
-        },
-        {
-          "phrase": "the sandwich generation",
-          "zh": "三文治世代",
-          "sample": "The sandwich generation often supports both children and ageing parents at the same time."
-        },
-        {
-          "phrase": "spending beyond one's means",
-          "zh": "超出能力消費",
-          "sample": "Several replies warned against spending beyond one's means just to fit the trend."
-        },
-        {
-          "phrase": "a realistic standard",
-          "zh": "現實的標準",
-          "sample": "Many argued the city needs a more realistic standard for what counts as comfortable, not aspirational."
-        }
-      ],
-      "phrases": [
-        {
-          "en": "reduce a complex situation to a simple checklist",
-          "zh": "將複雜情況簡化為一張清單",
-          "sample": "Critics say it is unfair to reduce a complex situation to a simple checklist of purchases."
-        },
-        {
-          "en": "blur the line between comfort and performance",
-          "zh": "模糊了寬裕與表演之間的界線",
-          "sample": "Social media can blur the line between comfort and performance for anyone watching from outside."
-        },
-        {
-          "en": "set an unrealistic yardstick for ordinary families",
-          "zh": "為一般家庭訂立不切實際的量度標準",
-          "sample": "The viral post risks setting an unrealistic yardstick for ordinary families to measure themselves against."
-        },
-        {
-          "en": "overlook circumstances beyond a household's control",
-          "zh": "忽略家庭無法控制的處境",
-          "sample": "A simple checklist tends to overlook circumstances beyond a household's control, such as eldercare duties."
-        },
-        {
-          "en": "fuel a quiet sense of inadequacy",
-          "zh": "助長一種無聲的不足感",
-          "sample": "Viral comparisons like this can fuel a quiet sense of inadequacy among hardworking parents."
-        },
-        {
-          "en": "says more about the platform than about real life",
-          "zh": "反映的是平台生態多於真實生活",
-          "sample": "Sceptics argue the trend says more about the platform than about real life in Hong Kong."
-        },
-        {
-          "en": "widen the gap between perception and reality",
-          "zh": "擴闊觀感與現實之間的差距",
-          "sample": "Highlight reels like this widen the gap between perception and reality for anyone scrolling past."
-        },
-        {
-          "en": "a snapshot, not the whole financial picture",
-          "zh": "只是一個片段，並非整體財務狀況",
-          "sample": "A holiday photo is a snapshot, not the whole financial picture of a family's situation."
-        },
-        {
-          "en": "normalise a narrow definition of success",
-          "zh": "令狹隘的成功定義變得理所當然",
-          "sample": "Trends like this risk normalising a narrow definition of success built only around spending."
-        },
-        {
-          "en": "invite comparison rather than honest reflection",
-          "zh": "引來比較多於誠實的反思",
-          "sample": "Posts framed as checklists tend to invite comparison rather than honest reflection on one's own needs."
-        }
-      ]
-    }
-  ]
+  "trends": []
 }

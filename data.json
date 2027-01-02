@@ -1,76 +1,515 @@
 {
   "articles": [
     {
-      "source_name": "SCMP",
-      "source_url": "https://www.scmp.com/news/hong-kong/education/article/3376335/hong-kong-children-get-d-minus-physical-activity-lagging-singapore-study-finds",
-      "published_date": "5 December 2026",
-      "headline": "Hong Kong Children Get a 'D-Minus' for Physical Activity, Lagging Behind Singapore and Japan",
-      "category": "health",
-      "summary_html": "<p>Hong Kong's children and teenagers have been handed a <span class=\"bw\">dismal overall grade<span class=\"tip\"><span class=\"tip-en\">a very poor mark given for how well something performs</span><span class=\"tip-zh\">差劣的總評</span></span></span> for physical activity, scoring a D-minus in a major international report card for the third time running. Researchers found that only around a quarter of young people in the city <span class=\"bw\">meet the recommended activity benchmark<span class=\"tip\"><span class=\"tip-en\">reach the suggested minimum amount of exercise that experts consider healthy</span><span class=\"tip-zh\">達到建議的運動量標準</span></span></span>, leaving Hong Kong trailing regional neighbours such as Singapore and Japan, both of which scored noticeably higher.</p><p>The study, now in its fourth edition, compared children across dozens of countries and territories on measures ranging from organised sport participation to how much time they spend sitting still. Hong Kong was also given a D-minus for physical fitness, a result researchers linked partly to <span class=\"bw\">long hours spent on screens and homework<span class=\"tip\"><span class=\"tip-en\">a large amount of time spent using phones, computers or TVs, and doing school assignments</span><span class=\"tip-zh\">長時間使用電子屏幕及做功課</span></span></span> rather than active play. The report also noted that close to a quarter of children and adolescents in the city are now classified as <span class=\"bw\">overweight or obese<span class=\"tip\"><span class=\"tip-en\">carrying more body weight than is considered healthy for one's height and age</span><span class=\"tip-zh\">超重或肥胖</span></span></span>, a figure researchers described as a growing concern for long-term health. Hong Kong's physical education lessons themselves were rated well, the report noted, suggesting the shortfall comes mainly from what happens outside school hours rather than during them.</p><p>Researchers said the grade has <span class=\"bw\">barely budged across three consecutive reports<span class=\"tip\"><span class=\"tip-en\">has stayed almost the same over three separate studies done one after another</span><span class=\"tip-zh\">連續三份報告幾乎原地踏步</span></span></span>, despite years of public health messaging about the importance of exercise. They called on schools and parents to treat unstructured, active play as seriously as academic study, rather than letting it become the first activity squeezed out of a packed after-school schedule. Some educators countered that with crowded curricula and limited outdoor space, meaningfully increasing activity time would require <span class=\"bw\">a citywide rethink of how the school day is structured<span class=\"tip\"><span class=\"tip-en\">a broad change in how schools organise and schedule the whole school day</span><span class=\"tip-zh\">全市重新檢視校曆及課時編排</span></span></span>, not just another awareness campaign.</p>",
-      "summary_zh_html": "<p>香港兒童及青少年在一項大型國際體能活動報告中，連續第三次錄得<span class=\"bwz\">差劣的總評</span>──D-減。研究發現，全港僅約四分之一青少年<span class=\"bwz\">達到建議的運動量標準</span>，令香港在評級上落後於新加坡及日本等鄰近地區，兩地的得分均明顯較高。</p><p>是次研究已踏入第四版，比較多個國家及地區兒童在多項指標的表現，包括有組織體育活動的參與程度，以及久坐不動的時間。香港在體能方面同樣獲評D-減，研究人員指部分原因在於<span class=\"bwz\">長時間使用電子屏幕及做功課</span>，而非進行活躍的玩樂。報告亦指出，全港接近四分之一兒童及青少年現時被列為<span class=\"bwz\">超重或肥胖</span>，研究人員形容這是長遠健康方面日益令人關注的問題。報告又指出，香港學校的體育課本身評分不俗，反映不足之處主要來自校園以外的時間，而非課堂之內。</p><p>研究人員表示，儘管多年來一直有公共衛生宣傳強調運動的重要性，但評級<span class=\"bwz\">連續三份報告幾乎原地踏步</span>。他們呼籲學校及家長應同樣重視非結構化的活躍玩樂，視之與學業同樣重要，而非任由其在繁忙的課後時間表中首先被犧牲。亦有教育工作者反駁指，在課程繁重及戶外空間有限的情況下，要真正增加活動時間，需要<span class=\"bwz\">全市重新檢視校曆及課時編排</span>，而非僅僅多辦一次宣傳活動。</p>",
-      "image_scene": "An outdoor basketball court at a Hong Kong housing estate on a grey afternoon; a few anonymous children in school uniform sit on a bench scrolling on phones while the court itself stands empty, school bags piled beside them, a faded backboard and hoop in the background.",
+      "source_name": "The Standard",
+      "source_url": "https://www.thestandard.com.hk/news/article/352537/Housing-Society-launches-AI-estate-management-brain-across-public-housing",
+      "published_date": "29 December 2026",
+      "headline": "Housing Society Launches 'AI Brain' to Watch Over Public Housing Estates",
+      "category": "urban",
+      "summary_html": "<p>Hong Kong's Housing Society has switched on what it calls an \"AI brain\" for public housing, a new <span class=\"bw\">centralised operations and property analytics platform<span class=\"tip\"><span class=\"tip-en\">a single system that gathers data from many buildings to manage them from one place</span><span class=\"tip-zh\">從多幢大廈收集數據、集中一處管理的系統</span></span></span> it says is the first system of its kind in public housing in the city. After a six-month trial linking six estates, the Society plans to connect all 23 of its rental estates, serving around 75,000 residents, by the end of 2027.</p><p>The system, run from a 24-hour hub in Quarry Bay, uses AI to scan <span class=\"bw\">CCTV footage for falls, improperly closed fire doors and small flames<span class=\"tip\"><span class=\"tip-en\">security camera recordings checked automatically for people falling, fire doors left open and tiny fires</span><span class=\"tip-zh\">自動檢查閉路電視片段，辨識跌倒、防煙門未關好及小火警</span></span></span>, and relies on <span class=\"bw\">sensors that track water accumulation and slope groundwater levels<span class=\"tip\"><span class=\"tip-en\">devices that continuously measure how much water is pooling and how wet a hillside's soil is</span><span class=\"tip-zh\">持續監測積水情況及山坡地下水位的感應器</span></span></span> at sites such as Cho Yiu Chuen. During emergencies, staff can also ask an AI chatbot where to find spare sandbags or pumps at other estates, while a university-developed <span class=\"bw\">mosquito trap that forecasts outbreak risk<span class=\"tip\"><span class=\"tip-en\">a device that predicts when and where mosquito numbers are likely to rise sharply</span><span class=\"tip-zh\">預測蚊患風險的捕蚊裝置</span></span></span> and predictive maintenance for lifts round out the platform's tools. Officials insist the system is meant to <span class=\"bw\">support frontline staff rather than replace them<span class=\"tip\"><span class=\"tip-en\">help workers who deal directly with residents do their jobs, instead of taking their jobs away</span><span class=\"tip-zh\">協助直接服務居民的前線員工，而非取代他們的工作</span></span></span>, with each estate still handling its own daily operations.</p><p>The Housing Society says the platform handles only building and facility data, never residents' personal information, and runs on an encrypted private cloud with <span class=\"bw\">access controls and two-factor authentication<span class=\"tip\"><span class=\"tip-en\">rules limiting who can open a system, plus a second identity check beyond just a password</span><span class=\"tip-zh\">限制誰可登入系統的規則，加上密碼以外的第二重身份驗證</span></span></span>, with CCTV footage kept for just 30 days. Supporters say round-the-clock monitoring could catch hazards human staff might miss during quiet overnight hours, while some residents and privacy advocates want more detail on exactly what the cameras record and who can review the footage before the system expands to tens of thousands more households.</p>",
+      "summary_zh_html": "<p>香港房屋協會為轄下公共房屋啟用一套名為「AI大腦」的新系統——<span class=\"bwz\">集中式營運及物業分析平台</span>，房協形容這是本港公營房屋中首套同類系統。經過連結六個屋邨、為期六個月的試驗後，房協計劃在2027年底前，將轄下全部23個出租屋邨（合共約75,000名居民）連接至此平台。</p><p>該系統由設於鰂魚涌、全日24小時運作的中心管理，利用AI<span class=\"bwz\">自動檢查閉路電視片段，辨識跌倒、防煙門未關好及小火警</span>，並依靠<span class=\"bwz\">持續監測積水情況及山坡地下水位的感應器</span>，應用於祖堯邨等地點。在緊急情況下，員工亦可向AI聊天機械人查詢其他屋邨存放沙包或抽水機的位置；系統另設由大學研發、<span class=\"bwz\">預測蚊患風險的捕蚊裝置</span>，以及升降機等設施的預測性維修功能。官員強調，系統旨在<span class=\"bwz\">支援前線員工而非取代他們</span>，各屋邨仍會自行處理日常運作。</p><p>房協表示，平台只處理建築物及設施相關數據，絕不涉及居民的個人資料，系統運行於設有<span class=\"bwz\">存取權限管制及雙重身份驗證</span>的加密私有雲端，閉路電視片段亦只保留30日。支持者認為，全天候監察有助發現人手在深夜時段容易忽略的隱患；惟部分居民及私隱倡議人士希望，在系統擴展至再多數萬戶家庭前，當局能交代鏡頭具體拍攝範圍及誰有權查閱相關片段。</p>",
+      "image_scene": "A modern control room inside a Hong Kong housing estate management office: several staff in uniform seated at a bank of monitors showing grids of generic security-camera views and simple data charts, a large wall screen with an abstract city map dotted with small icons, soft blue-toned lighting, no readable text or logos on any screen.",
       "slides": {
-        "topic_en": "Hong Kong Children's Physical Activity Report Card",
-        "background_en": "A major international study gave Hong Kong children a D-minus for physical activity, behind Singapore and Japan.",
-        "background_zh": "一項大型國際研究將香港兒童的體能活動評為D-減，落後於新加坡及日本。",
-        "background_hl": "D-minus for physical activity",
-        "analysis_en": "The grade has barely changed in three reports, raising doubts about whether health campaigns alone can fix the problem.",
-        "analysis_zh": "評級連續三份報告幾乎沒有改變，令人質疑單靠健康宣傳能否解決問題。",
-        "analysis_hl": "barely changed in three reports",
-        "support_en": "Treating active play as seriously as schoolwork could help reverse a grade that has stayed poor for years.",
-        "support_zh": "若能將活躍玩樂視為與學業同樣重要，或有助扭轉多年來持續欠佳的評級。",
-        "support_hl": "stayed poor for years",
-        "oppose_en": "With crowded timetables and little outdoor space, blaming families alone ignores how the school day itself is structured.",
-        "oppose_zh": "在課程繁重、戶外空間有限下，只歸咎家庭忽略了校曆及課時編排本身的問題。",
-        "oppose_hl": "how the school day itself is structured",
+        "topic_en": "Hong Kong's AI Housing Estate Brain",
+        "background_en": "The Housing Society has launched an AI platform to monitor and manage public housing estates around the clock.",
+        "background_zh": "房協推出AI平台，全天候監察及管理公共房屋屋邨。",
+        "background_hl": "AI platform to monitor and manage public housing estates around the clock",
+        "analysis_en": "The scheme raises the question of how far automated monitoring should go inside people's own homes and estates.",
+        "analysis_zh": "計劃帶出一個問題：自動化監察應在居民的家居及屋邨範圍內走多遠？",
+        "analysis_hl": "how far automated monitoring should go inside people's own homes and estates",
+        "support_en": "Supporters say round-the-clock AI monitoring can catch hazards like fires or falls that staff might miss overnight.",
+        "support_zh": "支持者認為，全天候AI監察有助發現員工在深夜容易忽略的火警或跌倒等隱患。",
+        "support_hl": "catch hazards like fires or falls that staff might miss overnight",
+        "oppose_en": "Privacy advocates want clearer answers on exactly what the cameras record and who can review the footage.",
+        "oppose_zh": "私隱倡議人士希望，當局能清楚交代鏡頭具體拍攝內容及誰可查閱相關片段。",
+        "oppose_hl": "exactly what the cameras record and who can review the footage",
         "vocab5": [
-          { "en": "physical activity benchmark", "zh": "運動量標準" },
-          { "en": "sedentary behaviour", "zh": "久坐行為" },
-          { "en": "overweight or obese", "zh": "超重或肥胖" },
-          { "en": "active play", "zh": "活躍玩樂" },
-          { "en": "report card", "zh": "評級報告" }
+          {
+            "en": "estate management",
+            "zh": "屋邨管理"
+          },
+          {
+            "en": "predictive maintenance",
+            "zh": "預測性維修"
+          },
+          {
+            "en": "round-the-clock monitoring",
+            "zh": "全天候監察"
+          },
+          {
+            "en": "data privacy",
+            "zh": "資料私隱"
+          },
+          {
+            "en": "frontline staff",
+            "zh": "前線員工"
+          }
         ],
-        "question_en": "How can Hong Kong schools and families help children become more physically active?",
-        "question_zh": "香港的學校及家庭可以如何幫助兒童增加體能活動？",
-        "question_hl": "help children become more physically active"
+        "question_en": "Should more public housing estates adopt AI monitoring systems like this one?",
+        "question_zh": "是否應有更多公共房屋屋邨採用類似的AI監察系統？",
+        "question_hl": "adopt AI monitoring systems like this one"
       },
       "cover_text": {
-        "zh_kicker": "兒童體能",
-        "zh_title": ["運動量不足", "評級D減"],
-        "zh_hl": "D減",
-        "zh_sub": "落後新加坡日本",
-        "en": "Hong Kong children score D-minus for physical activity"
+        "zh_kicker": "屋邨AI",
+        "zh_title": [
+          "房協推",
+          "AI大腦"
+        ],
+        "zh_hl": "AI大腦",
+        "zh_sub": "2027覆蓋23邨",
+        "en": "Housing Society launches AI brain for estates"
       },
-      "cover_en": "physical activity grade",
+      "cover_en": "round-the-clock monitoring",
       "vocab": [
-        { "phrase": "physical activity benchmark", "zh": "運動量標準", "sample": "Fewer than a quarter of children meet the physical activity benchmark researchers consider healthy." },
-        { "phrase": "sedentary behaviour", "zh": "久坐行為", "sample": "Long hours of sedentary behaviour were blamed for part of the poor fitness score." },
-        { "phrase": "overweight or obese", "zh": "超重或肥胖", "sample": "Close to a quarter of local children are now classified as overweight or obese." },
-        { "phrase": "active play", "zh": "活躍玩樂", "sample": "Researchers want schools to treat active play as seriously as academic lessons." },
-        { "phrase": "report card", "zh": "評級報告", "sample": "The report card has given Hong Kong a D-minus for three editions running." },
-        { "phrase": "organised sport participation", "zh": "有組織體育活動參與", "sample": "Organised sport participation remains one of the weaker indicators in the study." },
-        { "phrase": "prolonged screen exposure", "zh": "長時間接觸電子屏幕", "sample": "Prolonged screen exposure after school was cited as one reason for the poor fitness score." },
-        { "phrase": "crowded curriculum", "zh": "繁重課程", "sample": "Teachers blamed a crowded curriculum for leaving little room for unstructured exercise." },
-        { "phrase": "unstructured exercise", "zh": "非結構化運動", "sample": "Unstructured exercise, like free play in a park, barely features in most pupils' schedules." },
-        { "phrase": "physical activity grade", "zh": "體能活動評級", "sample": "Hong Kong's physical activity grade has stayed poor across three separate report cards." },
-        { "phrase": "fitness score", "zh": "體能評分", "sample": "The city's fitness score trailed well behind both Japan and Singapore." },
-        { "phrase": "public health messaging", "zh": "公共衛生宣傳", "sample": "Years of public health messaging have not been enough to move the grade on their own." }
+        {
+          "phrase": "estate management",
+          "zh": "屋邨管理",
+          "sample": "The new platform is billed as the next step in public estate management."
+        },
+        {
+          "phrase": "predictive maintenance",
+          "zh": "預測性維修",
+          "sample": "Predictive maintenance aims to catch lift faults before they cause breakdowns."
+        },
+        {
+          "phrase": "round-the-clock monitoring",
+          "zh": "全天候監察",
+          "sample": "Round-the-clock monitoring is run from a single hub in Quarry Bay."
+        },
+        {
+          "phrase": "data privacy",
+          "zh": "資料私隱",
+          "sample": "Officials were keen to stress data privacy safeguards built into the new system."
+        },
+        {
+          "phrase": "frontline staff",
+          "zh": "前線員工",
+          "sample": "The platform is designed to support frontline staff, not replace them."
+        },
+        {
+          "phrase": "fire safety hazard",
+          "zh": "消防安全隱患",
+          "sample": "The cameras are trained to flag a fire safety hazard such as a blocked door."
+        },
+        {
+          "phrase": "slope stability",
+          "zh": "邊坡穩定",
+          "sample": "Sensors on nearby slopes help engineers keep an eye on slope stability after heavy rain."
+        },
+        {
+          "phrase": "emergency response",
+          "zh": "緊急應變",
+          "sample": "Staff can check an AI chatbot for emergency response equipment stored at other estates."
+        },
+        {
+          "phrase": "encrypted private cloud",
+          "zh": "加密私有雲端",
+          "sample": "All the data is stored on an encrypted private cloud rather than the public internet."
+        },
+        {
+          "phrase": "two-factor authentication",
+          "zh": "雙重身份驗證",
+          "sample": "Access to the system requires two-factor authentication on top of a password."
+        },
+        {
+          "phrase": "public housing resident",
+          "zh": "公屋居民",
+          "sample": "The rollout will eventually reach around 75,000 public housing residents."
+        },
+        {
+          "phrase": "surveillance footage",
+          "zh": "監察片段",
+          "sample": "The Society says surveillance footage is kept for only 30 days before deletion."
+        }
       ],
       "phrases": [
-        { "en": "falls well short of international benchmarks", "zh": "遠未達到國際標準", "sample": "The city's physical activity levels fall well short of international benchmarks." },
-        { "en": "is easily squeezed out of a packed schedule", "zh": "在繁忙的時間表中容易被擠掉", "sample": "Free play is easily squeezed out of a packed after-school schedule." },
-        { "en": "cannot be solved by awareness campaigns alone", "zh": "單靠宣傳活動無法解決", "sample": "Persistently low activity levels cannot be solved by awareness campaigns alone." },
-        { "en": "reflects how the school day itself is organised", "zh": "反映校曆及課時編排本身的問題", "sample": "The poor grade reflects how the school day itself is organised, not just family habits." },
-        { "en": "has long-term consequences for public health", "zh": "對公共衛生有長遠影響", "sample": "Low childhood activity levels have long-term consequences for public health." },
-        { "en": "puts the burden on families rather than institutions", "zh": "將責任放在家庭而非制度身上", "sample": "Blaming parents alone puts the burden on families rather than institutions." },
-        { "en": "requires rethinking how space and time are allocated", "zh": "需要重新思考空間及時間的分配方式", "sample": "Fixing the problem requires rethinking how space and time are allocated in schools." },
-        { "en": "should be treated with the same seriousness as academic results", "zh": "應與學業成績同樣受到重視", "sample": "Physical activity should be treated with the same seriousness as academic results." },
-        { "en": "highlights a gap between policy goals and daily reality", "zh": "突顯政策目標與日常現實之間的差距", "sample": "The stagnant grade highlights a gap between policy goals and daily reality." },
-        { "en": "cannot keep pace with regional neighbours", "zh": "未能追上區內鄰近地區的步伐", "sample": "Hong Kong's youth fitness levels cannot keep pace with regional neighbours." },
-        { "en": "risks normalising an unhealthy routine", "zh": "有可能令不健康的生活模式變得習以為常", "sample": "Letting screen time replace outdoor play risks normalising an unhealthy routine." },
-        { "en": "deserves more than a passing mention in health policy", "zh": "在健康政策中應獲得的關注遠不止於輕輕帶過", "sample": "Children's physical activity deserves more than a passing mention in health policy." }
+        {
+          "en": "raises the question of how far monitoring should reach into daily life",
+          "zh": "帶出監察應深入日常生活到什麼程度的問題",
+          "sample": "The scheme raises the question of how far monitoring should reach into daily life."
+        },
+        {
+          "en": "could catch hazards that tired staff might miss overnight",
+          "zh": "有可能發現疲倦員工在深夜容易忽略的隱患",
+          "sample": "AI monitoring could catch hazards that tired staff might miss overnight."
+        },
+        {
+          "en": "should not come at the expense of residents' privacy",
+          "zh": "不應以犧牲居民私隱作為代價",
+          "sample": "Better safety should not come at the expense of residents' privacy."
+        },
+        {
+          "en": "needs clear rules on who can review sensitive footage",
+          "zh": "需要清晰規則界定誰可查閱敏感片段",
+          "sample": "The system needs clear rules on who can review sensitive footage."
+        },
+        {
+          "en": "frees up staff to focus on residents rather than routine checks",
+          "zh": "讓員工騰出時間專注居民需要，而非例行檢查",
+          "sample": "Automation frees up staff to focus on residents rather than routine checks."
+        },
+        {
+          "en": "depends on trust that the data will not be misused",
+          "zh": "取決於公眾是否信任數據不會被濫用",
+          "sample": "Public acceptance depends on trust that the data will not be misused."
+        },
+        {
+          "en": "offers a model other housing estates may eventually copy",
+          "zh": "提供一個其他屋邨日後或會仿效的模式",
+          "sample": "The pilot offers a model other housing estates may eventually copy."
+        },
+        {
+          "en": "should be judged by safety outcomes, not just convenience",
+          "zh": "應以安全成效而非純粹方便作為評判標準",
+          "sample": "The scheme should be judged by safety outcomes, not just convenience."
+        },
+        {
+          "en": "works best when residents understand what is being monitored",
+          "zh": "在居民清楚了解監察範圍時效果最佳",
+          "sample": "Any surveillance system works best when residents understand what is being monitored."
+        },
+        {
+          "en": "reduces risk without necessarily reducing staff jobs",
+          "zh": "在不一定減少員工職位下降低風險",
+          "sample": "Officials insist the platform reduces risk without necessarily reducing staff jobs."
+        },
+        {
+          "en": "deserves scrutiny given how many households it will eventually cover",
+          "zh": "鑑於最終將覆蓋大量家庭，值得仔細審視",
+          "sample": "The rollout deserves scrutiny given how many households it will eventually cover."
+        },
+        {
+          "en": "shows how ageing estates can benefit from newer technology",
+          "zh": "顯示老舊屋邨如何能受惠於較新科技",
+          "sample": "The project shows how ageing estates can benefit from newer technology."
+        }
+      ]
+    },
+    {
+      "source_name": "The Standard",
+      "source_url": "https://www.thestandard.com.hk/arts-and-culture/article/352693/Young-guardians-of-history-take-posts-at-Hong-Kong-Palace-Museum",
+      "published_date": "31 December 2026",
+      "headline": "102 Students Graduate as Hong Kong Palace Museum's New 'Guardians of History'",
+      "category": "hk",
+      "summary_html": "<p>The Hong Kong Palace Museum has welcomed its newest batch of student volunteers, with 102 secondary and university students completing the museum's <span class=\"bw\">Student Ambassador Programme<span class=\"tip\"><span class=\"tip-en\">a scheme that trains young volunteers to represent and explain a place or institution</span><span class=\"tip-zh\">訓練年輕義工代表機構並作講解的計劃</span></span></span> at a graduation ceremony. The cohort spent roughly seven months training in <span class=\"bw\">relic preservation techniques<span class=\"tip\"><span class=\"tip-en\">methods used to protect and look after old or valuable historical objects</span><span class=\"tip-zh\">用以保護及妥善處理歷史文物的方法</span></span></span>, guided-tour delivery and visitor services, learning how to handle and talk about Chinese cultural treasures the way a professional museum guide would.</p><p>Since the programme launched, it has now trained <span class=\"bw\">422 graduates across four cohorts<span class=\"tip\"><span class=\"tip-en\">a total of 422 people who completed the programme over four separate intake groups</span><span class=\"tip-zh\">四屆學員合共422人完成有關計劃</span></span></span>, turning what began as a small pilot into one of the museum's most visible youth initiatives. The China Merchants Foundation is the programme's lead sponsor, and graduates are expected to keep volunteering at future exhibitions and <span class=\"bw\">community outreach events<span class=\"tip\"><span class=\"tip-en\">activities organised to reach and involve people outside an institution's usual visitors</span><span class=\"tip-zh\">為接觸機構日常訪客以外人士而舉辦的活動</span></span></span>, bringing Chinese history and art to visitors who might otherwise never set foot inside a museum.</p><p>Organisers say the scheme gives teenagers a rare chance to build public-speaking and <span class=\"bw\">cross-generational communication skills<span class=\"tip\"><span class=\"tip-en\">the ability to talk to and connect with people of noticeably different ages</span><span class=\"tip-zh\">與年齡差距明顯的人士溝通及建立聯繫的能力</span></span></span> while developing a deeper personal connection to heritage that textbooks alone rarely provide. Supporters argue such programmes help ensure that <span class=\"bw\">appreciation for Chinese culture is carried forward<span class=\"tip\"><span class=\"tip-en\">valuing and understanding of Chinese culture continues to be passed on to later generations</span><span class=\"tip-zh\">對中國文化的欣賞得以一代一代延續下去</span></span></span> by people their own age rather than left entirely to curators and older docents, though running a scheme this size also depends on steady sponsorship and enough senior staff willing to mentor each new cohort.</p>",
+      "summary_zh_html": "<p>香港故宮文化博物館迎來新一批學生義工，102名中學及大學生在畢業禮上完成館方的<span class=\"bwz\">學生文化大使計劃</span>。這批學員花了約七個月時間，接受<span class=\"bwz\">文物保育技巧</span>、導賞講解及訪客服務的培訓，學習以專業博物館導賞員的方式，認識及講解中國文化瑰寶。</p><p>計劃推出至今，已培訓出<span class=\"bwz\">四屆合共422名畢業生</span>，令這個起初只是小型試驗的計劃，成為博物館其中一項最矚目的青年項目。招商局慈善基金會是計劃的主要贊助機構，畢業生預計將繼續在未來的展覽及<span class=\"bwz\">社區外展活動</span>中擔任義工，把中國歷史與藝術帶給一些本來未必會踏足博物館的訪客。</p><p>主辦方表示，計劃讓青少年有難得機會，建立公開演說及<span class=\"bwz\">跨世代溝通能力</span>，同時培養課本難以給予的、對文化遺產更深厚的個人連繫。支持者認為，這類計劃有助確保<span class=\"bwz\">對中國文化的欣賞能由同輩承傳下去</span>，而非完全交由策展人及年長導賞員負責；不過要維持這個規模的計劃，同樣需要持續的贊助，以及足夠且願意指導每屆新學員的資深員工。</p>",
+      "image_scene": "Inside a grand museum gallery in West Kowloon with tall ceilings and soft spotlighting on display cases of ancient Chinese artefacts: a few teenage students in matching volunteer vests standing near a display case, one gesturing as if explaining something to an older visitor, Hong Kong harbour light visible through a distant window, no readable signage.",
+      "slides": {
+        "topic_en": "Hong Kong Palace Museum's Youth Ambassadors",
+        "background_en": "102 students have completed the Hong Kong Palace Museum's Student Ambassador Programme after seven months of training.",
+        "background_zh": "102名學生完成香港故宮文化博物館的學生文化大使計劃，歷時七個月培訓。",
+        "background_hl": "completed the Hong Kong Palace Museum's Student Ambassador Programme",
+        "analysis_en": "The scheme raises a wider question about who should be responsible for keeping heritage alive for young audiences.",
+        "analysis_zh": "這個計劃帶出一個更廣泛的問題：應由誰負責為年輕觀眾延續文化遺產的生命力？",
+        "analysis_hl": "who should be responsible for keeping heritage alive for young audiences",
+        "support_en": "Supporters say teenage guides can make history feel more relevant to visitors their own age than older docents can.",
+        "support_zh": "支持者認為，青少年導賞員較年長導賞員更能令歷史對同齡訪客顯得貼身。",
+        "support_hl": "make history feel more relevant to visitors their own age",
+        "oppose_en": "Sceptics note the scheme's size still depends heavily on steady sponsorship and enough senior staff willing to mentor.",
+        "oppose_zh": "質疑者則指，計劃規模始終高度依賴持續贊助，以及足夠且願意指導的資深員工。",
+        "oppose_hl": "depends heavily on steady sponsorship and enough senior staff willing to mentor",
+        "vocab5": [
+          {
+            "en": "student ambassador",
+            "zh": "學生文化大使"
+          },
+          {
+            "en": "relic preservation",
+            "zh": "文物保育"
+          },
+          {
+            "en": "cultural heritage",
+            "zh": "文化遺產"
+          },
+          {
+            "en": "guided tour",
+            "zh": "導賞活動"
+          },
+          {
+            "en": "community outreach",
+            "zh": "社區外展"
+          }
+        ],
+        "question_en": "Should more Hong Kong museums train teenagers to lead tours for visitors their own age?",
+        "question_zh": "香港應否有更多博物館培訓青少年，為同齡訪客帶領導賞活動？",
+        "question_hl": "train teenagers to lead tours for visitors their own age"
+      },
+      "cover_text": {
+        "zh_kicker": "故宮義工",
+        "zh_title": [
+          "102學生",
+          "晉身導賞員"
+        ],
+        "zh_hl": "102",
+        "zh_sub": "四屆累積422人",
+        "en": "102 students graduate as Palace Museum guides"
+      },
+      "cover_en": "student ambassador",
+      "vocab": [
+        {
+          "phrase": "student ambassador",
+          "zh": "學生文化大使",
+          "sample": "Each student ambassador trains for about seven months before graduating."
+        },
+        {
+          "phrase": "relic preservation",
+          "zh": "文物保育",
+          "sample": "The course covers basic relic preservation so volunteers handle artefacts safely."
+        },
+        {
+          "phrase": "cultural heritage",
+          "zh": "文化遺產",
+          "sample": "Organisers hope the scheme deepens young people's connection to cultural heritage."
+        },
+        {
+          "phrase": "guided tour",
+          "zh": "導賞活動",
+          "sample": "Graduates are trained to lead a guided tour confidently in front of strangers."
+        },
+        {
+          "phrase": "outreach event",
+          "zh": "外展活動",
+          "sample": "The museum's outreach events bring artefacts closer to first-time visitors."
+        },
+        {
+          "phrase": "public speaking skills",
+          "zh": "公開演說技巧",
+          "sample": "Teenagers say the programme sharpened their public speaking skills the most."
+        },
+        {
+          "phrase": "docent",
+          "zh": "導賞員",
+          "sample": "A senior docent mentors each new batch of student volunteers."
+        },
+        {
+          "phrase": "youth initiative",
+          "zh": "青年項目",
+          "sample": "The museum now counts this as one of its most visible youth initiatives."
+        },
+        {
+          "phrase": "lead sponsor",
+          "zh": "主要贊助機構",
+          "sample": "The China Merchants Foundation remains the programme's lead sponsor."
+        },
+        {
+          "phrase": "cross-generational communication",
+          "zh": "跨世代溝通",
+          "sample": "Leading tours for older visitors tests a teenager's cross-generational communication skills."
+        },
+        {
+          "phrase": "volunteer cohort",
+          "zh": "義工學員",
+          "sample": "Each volunteer cohort trains together for about seven months before graduating."
+        },
+        {
+          "phrase": "museum education",
+          "zh": "博物館教育",
+          "sample": "The scheme is part of a wider push in museum education for teenagers."
+        }
+      ],
+      "phrases": [
+        {
+          "en": "gives young people ownership over how heritage is presented",
+          "zh": "讓年輕人掌握文化遺產呈現的方式",
+          "sample": "The scheme gives young people ownership over how heritage is presented."
+        },
+        {
+          "en": "turns a museum visit into something more personal than a textbook page",
+          "zh": "令參觀博物館變得比課本內容更為個人化",
+          "sample": "A teenage guide turns a museum visit into something more personal than a textbook page."
+        },
+        {
+          "en": "depends on sustained funding rather than one-off enthusiasm",
+          "zh": "取決於持續的資金支持，而非一時的熱情",
+          "sample": "Keeping the programme running depends on sustained funding rather than one-off enthusiasm."
+        },
+        {
+          "en": "builds confidence that reaches well beyond the museum itself",
+          "zh": "建立遠超博物館本身的自信",
+          "sample": "Organisers say the training builds confidence that reaches well beyond the museum itself."
+        },
+        {
+          "en": "should not be seen as a replacement for professional curators",
+          "zh": "不應被視為專業策展人的替代品",
+          "sample": "Student guides should not be seen as a replacement for professional curators."
+        },
+        {
+          "en": "helps close the gap between older docents and younger visitors",
+          "zh": "有助拉近年長導賞員與年輕訪客之間的距離",
+          "sample": "Peer-led tours help close the gap between older docents and younger visitors."
+        },
+        {
+          "en": "relies on enough senior staff willing to mentor each cohort",
+          "zh": "有賴足夠且願意指導每屆學員的資深員工",
+          "sample": "Scaling up the scheme relies on enough senior staff willing to mentor each cohort."
+        },
+        {
+          "en": "makes cultural heritage feel approachable rather than distant",
+          "zh": "令文化遺產顯得親近而非遙遠",
+          "sample": "A teenage guide's enthusiasm makes cultural heritage feel approachable rather than distant."
+        },
+        {
+          "en": "rewards schools that encourage students to apply in the first place",
+          "zh": "回饋那些鼓勵學生報名參加的學校",
+          "sample": "The programme ultimately rewards schools that encourage students to apply in the first place."
+        },
+        {
+          "en": "shows how volunteering can shape a teenager's sense of identity",
+          "zh": "反映義工服務如何塑造青少年的身份認同",
+          "sample": "Graduates' stories show how volunteering can shape a teenager's sense of identity."
+        },
+        {
+          "en": "needs visitors willing to engage, not just guides willing to explain",
+          "zh": "需要願意投入的訪客，而非只靠願意講解的導賞員",
+          "sample": "A good tour needs visitors willing to engage, not just guides willing to explain."
+        },
+        {
+          "en": "proves that passing on heritage can be a peer-to-peer effort",
+          "zh": "證明傳承文化遺產也可以是同輩之間的努力",
+          "sample": "The scheme proves that passing on heritage can be a peer-to-peer effort."
+        }
       ]
     }
   ],
-  "trends": []
+  "trends": [
+    {
+      "platforms": [
+        "threads"
+      ],
+      "headline": "🎉 Hongkongers' New Year Threads Trend: 'The Thing I'm Most Glad I Did'",
+      "headline_zh": "港人Threads年終熱話：今年最慶幸做過的事",
+      "summary_html": "<p>As 2026 drew to a close, a simple Threads prompt — \"the thing you're most glad you did this year\" — turned into one of the platform's biggest local talking points. Thousands of Hongkongers piled into the comments with <span class=\"bw\">career leaps<span class=\"tip\"><span class=\"tip-en\">bold, sudden changes in someone's job or profession</span><span class=\"tip-zh\">事業上大膽而突然的轉變</span></span></span> and quiet personal victories, turning a throwaway question into a collective year-end confession.</p><p>Several commenters described <span class=\"bw\">quitting stable jobs to retrain<span class=\"tip\"><span class=\"tip-en\">leaving secure employment in order to learn new skills for a different career</span><span class=\"tip-zh\">辭去穩定工作，以學習新技能轉投另一行業</span></span></span>, including a former primary school teacher who now teaches music and performs instead, admitting the pay is far lower but calling the switch worth it. Others mentioned opening a small studio or launching tiny personal brands, while a different group described <span class=\"bw\">cutting off long-standing friendships<span class=\"tip\"><span class=\"tip-en\">ending relationships with friends they had known for a long time</span><span class=\"tip-zh\">結束相識已久的朋友關係</span></span></span> to protect their own time and money.</p><p>A number of replies named <span class=\"bw\">seeking treatment for anxiety or depression<span class=\"tip\"><span class=\"tip-en\">going to see a doctor or therapist for help with anxiety or depression</span><span class=\"tip-zh\">求醫或求助心理治療師處理焦慮或抑鬱問題</span></span></span> as their proudest decision of the year, describing it as a difficult but necessary step rather than something to be ashamed of. One commenter wrote that they were <span class=\"bw\">finally taking action after months of hesitation<span class=\"tip\"><span class=\"tip-en\">deciding to do something difficult after a long period of putting it off</span><span class=\"tip-zh\">在長時間猶豫不決後終於決定採取困難的行動</span></span></span>, a line that drew an outpouring of quiet support rather than jokes, with many replies simply thanking the original poster for giving them space to say something similar. The tone throughout stayed notably gentle, with commenters encouraging one another rather than competing over whose year had been hardest.</p>",
+      "summary_zh_html": "<p>踏入2026年尾聲，Threads上一個簡單提問——「你今年最慶幸做過的事」——竟成為本地其中一個最熱門話題。大批港人湧入留言區，分享<span class=\"bwz\">事業上的轉向</span>及各種低調的個人小勝利，令一條隨口一問的帖文，變成一場集體的年終告解。</p><p>不少網民提到<span class=\"bwz\">辭去穩定工作轉行</span>，其中一名原任小學老師現轉為教授音樂及外出演出，坦言收入大減，但仍形容這個決定值得。亦有人提到開設小型工作室或創立個人小眾品牌，另一批網民則提到<span class=\"bwz\">斷絕多年的朋友關係</span>，以保留自己的時間和金錢。</p><p>有不少留言表示，今年最值得驕傲的決定是<span class=\"bwz\">求醫治療焦慮或抑鬱</span>，形容這是艱難但必要的一步，而非值得羞愧的事。有網民寫道，自己<span class=\"bwz\">在猶豫數月後終於踏出第一步</span>，這番說話引來的是安靜的支持而非玩笑，不少人只是單純感謝樓主讓他們有機會道出類似的感受。整段討論的語氣始終溫和，網民互相鼓勵，而非比較誰的一年過得更艱難。</p>",
+      "causes": [
+        {
+          "label": "Career risk-taking in an uncertain economy",
+          "label_zh": "經濟不穩下的事業冒險",
+          "text": "Several of the most-liked replies involved leaving secure jobs for less certain, lower-paid work. In a slowing economy, celebrating that kind of risk publicly challenges the usual advice to prioritise job security above all else, especially for young adults still building a career.",
+          "text_zh": "多個獲得最多讚好的留言，都涉及放棄穩定工作，轉投收入較不穩定、較低的工作。在經濟放緩的環境下，公開讚揚這種冒險，正正挑戰「工作保障永遠放第一」的主流建議，對仍在建立事業的年輕人尤其如此。"
+        },
+        {
+          "label": "Mental health and wellbeing: normalising seeking help",
+          "label_zh": "身心健康：將求助常態化",
+          "text": "Posts about starting therapy or medication for anxiety and depression drew unusually warm, non-judgmental replies. The trend suggests that admitting to mental health struggles, once something many would hide, is becoming easier to share openly on a platform where thousands of strangers are reading.",
+          "text_zh": "有關開始接受治療或服藥應對焦慮及抑鬱的帖文，引來異常溫暖、毫無批判的回應。這股熱潮顯示，承認自己有心理健康困擾——過去不少人會選擇隱藏——在一個有成千上萬陌生人閱讀的平台上，正變得愈來愈容易公開分享。"
+        },
+        {
+          "label": "Friendship and boundaries as self-care",
+          "label_zh": "友誼與界線：作為自我照顧",
+          "text": "Several commenters framed ending long friendships as a positive, even proud, decision rather than a sad one. This challenges the idea that more relationships are always better, raising the question of when loyalty to old friendships starts costing more than it gives back.",
+          "text_zh": "多名網民將結束長年友誼形容為一個正面，甚至值得驕傲的決定，而非一件可惜的事。這挑戰了「關係越多越好」的傳統想法，引申出一個問題：對舊友誼的忠誠，何時開始付出的代價多於回報？"
+        },
+        {
+          "label": "Counter-argument: public reflection can become another performance",
+          "label_zh": "反論：公開反思也可能淪為表演",
+          "text": "Sceptics might argue that turning personal milestones into a viral thread still encourages people to perform vulnerability for likes, rather than simply reflect privately. A trend built on public validation may reward whoever tells the most dramatic story, not whoever actually grew the most this year.",
+          "text_zh": "質疑者或會指出，把個人里程碑變成一條瘋傳帖文，依然是鼓勵人們為了獲得讚好而「表演脆弱」，而非單純私下反思。建基於公開認同的熱潮，獎勵的可能是講述最戲劇化故事的人，而非今年真正成長最多的人。"
+        }
+      ],
+      "vocab": [
+        {
+          "phrase": "career leap",
+          "zh": "事業上的轉向",
+          "sample": "Quitting a stable job for a creative career leap was one of the year's most-discussed decisions."
+        },
+        {
+          "phrase": "retrain",
+          "zh": "轉行進修",
+          "sample": "She chose to retrain as a full-time music teacher despite the pay cut."
+        },
+        {
+          "phrase": "personal brand",
+          "zh": "個人品牌",
+          "sample": "Launching a tiny personal brand from home was one of several proud replies."
+        },
+        {
+          "phrase": "cut ties",
+          "zh": "斷絕聯繫",
+          "sample": "He decided to cut ties with a friend group that no longer felt worth the effort."
+        },
+        {
+          "phrase": "seek treatment",
+          "zh": "求醫治療",
+          "sample": "More commenters than expected described choosing to seek treatment for anxiety this year."
+        },
+        {
+          "phrase": "year-end reflection",
+          "zh": "年終反思",
+          "sample": "The thread became an unusually open form of year-end reflection for thousands of users."
+        },
+        {
+          "phrase": "viral thread",
+          "zh": "瘋傳帖文",
+          "sample": "The original post grew into a viral thread with thousands of replies in days."
+        },
+        {
+          "phrase": "public validation",
+          "zh": "公開認同",
+          "sample": "Some sceptics worry the trend rewards public validation more than private growth."
+        },
+        {
+          "phrase": "self-care",
+          "zh": "自我照顧",
+          "sample": "Ending a draining friendship was described by one user as an act of self-care."
+        },
+        {
+          "phrase": "open up online",
+          "zh": "在網上敞開心扉",
+          "sample": "More users now feel comfortable enough to open up online about mental health struggles."
+        }
+      ],
+      "phrases": [
+        {
+          "en": "turns a private milestone into a shared moment of relief",
+          "zh": "將私人的里程碑變成一場共同的釋懷時刻",
+          "sample": "The thread turns a private milestone into a shared moment of relief for thousands of readers."
+        },
+        {
+          "en": "makes it easier to admit a struggle without feeling judged",
+          "zh": "讓人更容易坦承困難而不怕被評判",
+          "sample": "An anonymous-feeling thread makes it easier to admit a struggle without feeling judged."
+        },
+        {
+          "en": "challenges the idea that leaving a stable job is always reckless",
+          "zh": "挑戰了「辭去穩定工作等於魯莽」的想法",
+          "sample": "The replies challenge the idea that leaving a stable job is always reckless."
+        },
+        {
+          "en": "treats ending a friendship as growth rather than failure",
+          "zh": "將結束友誼視為成長而非失敗",
+          "sample": "Several users treat ending a friendship as growth rather than failure."
+        },
+        {
+          "en": "risks rewarding whoever shares the most dramatic story",
+          "zh": "有可能變成獎勵講述最戲劇化故事的人",
+          "sample": "A public trend like this risks rewarding whoever shares the most dramatic story."
+        },
+        {
+          "en": "shows how a throwaway question can become a collective confession",
+          "zh": "反映一條隨口一問的帖文如何變成集體的告解",
+          "sample": "The thread shows how a throwaway question can become a collective confession."
+        },
+        {
+          "en": "gives strangers permission to feel the same thing openly",
+          "zh": "讓陌生人也能公開坦承有相同的感受",
+          "sample": "Seeing others admit struggles gives strangers permission to feel the same thing openly."
+        },
+        {
+          "en": "blurs the line between genuine reflection and public performance",
+          "zh": "模糊了真誠反思與公開表演之間的界線",
+          "sample": "A viral format like this blurs the line between genuine reflection and public performance."
+        },
+        {
+          "en": "suggests social media can still build real emotional connection",
+          "zh": "顯示社交媒體仍然能建立真實的情感連繫",
+          "sample": "The warm replies suggest social media can still build real emotional connection."
+        },
+        {
+          "en": "reflects a quieter shift in how success is defined this year",
+          "zh": "反映今年對「成功」定義的一種低調轉變",
+          "sample": "The thread reflects a quieter shift in how success is defined this year."
+        }
+      ]
+    }
+  ]
 }

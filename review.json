@@ -1,20 +1,29 @@
 [
   {
-    "headline": "Hong Kong to Build Its Own AI Language Model for Schools by 2027",
-    "score": 3,
+    "headline": "Housing Society Launches 'AI Brain' to Watch Over Public Housing Estates",
+    "score": 5,
     "political": false,
     "inappropriate": false,
-    "dse_question": "Should schools trust a government-built AI model to mark students' work, or does this risk weakening critical thinking?",
+    "dse_question": "Should more public housing estates adopt AI monitoring systems like this one?",
     "cover_ok": true,
-    "reason": "Same Digital Education Blueprint/AI-in-schools angle as 3+ archived stories; too repetitive for fresh DSE use."
+    "reason": "Accurate, balanced tech-vs-privacy debate on public housing; not political; matches a ready DSE discussion question."
   },
   {
-    "headline": "Hong Kong Children Get a 'D-Minus' for Physical Activity, Lagging Behind Singapore and Japan",
+    "headline": "102 Students Graduate as Hong Kong Palace Museum's New 'Guardians of History'",
     "score": 4,
     "political": false,
     "inappropriate": false,
-    "dse_question": "How can Hong Kong schools and families help children become more physically active?",
+    "dse_question": "Should more Hong Kong museums train teenagers to lead tours for visitors their own age?",
     "cover_ok": true,
-    "reason": "Fresh health/family angle, distinct from archived screen-time and flu stories; balanced and classroom-ready."
+    "reason": "Heritage volunteering story with a clear peer-led-tours debate; calm, accurate, not political, though fairly routine PR framing."
+  },
+  {
+    "headline": "🎉 Hongkongers' New Year Threads Trend: 'The Thing I'm Most Glad I Did'",
+    "score": 4,
+    "political": false,
+    "inappropriate": false,
+    "dse_question": "Write a personal essay on 'the thing I'm most glad I did this year' for your school magazine.",
+    "cover_ok": true,
+    "reason": "Calm, respectful treatment of career change, friendship and mental-health help-seeking; balanced with a performative-vulnerability counter-argument."
   }
 ]
